@@ -1,0 +1,43 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="326246923" /><meta name="releaseid" content="326246923" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>General parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="General parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-39b3-4f14-bbb5-2dc30f313ba4" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-93c1-4516-abac-b9825b051923" /><meta name="Microsoft.Help.TOCOrder" content="30307" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="General parameters" /><meta name="Microsoft.Help.F1" content="parameters General" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.General parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters General" /><meta name="Microsoft.Help.Keywords" content="Example" /><meta name="System.Keywords" content="Example" /><meta name="Description" content="General parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5245 | Kinematic Optimization" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="326246923" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="326246923" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c3b4-4a37-b16b-b71f92d786ad">TF5245 | Kinematic Optimization</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-326246923"><h1 class="heading" style="color:black;">General parameters</h1><p>General parameters include:</p><ul class="list"><li value="1">Geometry of the probe and calibration sphere</li><li value="2">Safety distances for pre-positioning and measurement run</li><li value="3">Velocities for pre-positioning and measurement run</li><li value="4">Kinematics used</li><li value="5">Path to save the measurement results in "message.txt" on the default path</li></ul><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 18.7%;"></col><col style="width: 7.1%;"></col><col style="width: 74.2%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Geometry</strong>
+</p>
+</td><td><p><strong>Unit</strong>
+</p>
+</td><td><p><strong>Meaning</strong>
+</p>
+</td></tr><tr><td><p>V.P.RADIUS_TOOL</p>
+</td><td><p>mm</p>
+</td><td><p>Radius of probe tip (clamped in the spindle)</p>
+</td></tr><tr><td><p>V.P.SAFETY_POS</p>
+</td><td><p>mm</p>
+</td><td><p>Safety distance about the calibration sphere during pre-positioning</p>
+</td></tr><tr><td><p>V.P.SAFETY_DISTANCE_MEAS</p>
+</td><td><p>mm</p>
+</td><td><p>Safety distance around the calibration sphere during measurement Must be large enough to reach measurement speed.</p>
+</td></tr><tr><td><p>V.P.RADIUS_WORKPIECE</p>
+</td><td><p>mm</p>
+</td><td><p>Radius of the calibration sphere (placed on bench as workpiece)</p>
+</td></tr><tr><td><p>V.P.MEASURING_FEED</p>
+</td><td><p>mm/min</p>
+</td><td><p>Velocity for measuring (G100 blocks)</p>
+</td></tr><tr><td><p>V.P.POSITIONING_FEED</p>
+</td><td><p>mm/min</p>
+</td><td><p>Velocity for positioning</p>
+</td></tr><tr><td><p>V.P.KIN_TYP</p>
+</td><td><p>-</p>
+</td><td><p>Kinematic of the machine</p>
+</td></tr><tr><td><p>V.P.KIN_TYP_VARIANT</p>
+</td><td><p>-</p>
+</td><td><p>Variant of the kinematic if, for example, several kinematics can be grouped by one number, as with kinematic 90</p>
+</td></tr><tr><td><p>#FILE NAME [MSG = "…"]</p>
+</td><td><p>String</p>
+</td><td><p>Path to save measurement data</p>
+</td></tr><tr><td><p>V.L.PRINT (optional)</p>
+</td><td><p>-</p>
+</td><td><p>Output of a log in the parameterised file, 0 = no log, 1 = German, 2 = English</p>
+</td></tr><tr><td><p>V.P.MAX_PRECISION (optional)</p>
+</td><td><p>mm</p>
+</td><td><p>Maximum permitted deviation of measurement errors</p>
+</td></tr><tr><td><p>V.P.LIST_FORMAT</p>
+</td><td><p>-</p>
+</td><td><p>Output formats: 0 = XML, 1 = TwinCAT 2, 2 = TwinCAT 3</p>
+</td></tr></tbody></table><p>The radii of the probe tip and calibration sphere only serve to calculate the motion paths and are not used to calculate offsets. It is therefore sufficient to enter approximations for these radii. The meaning of the geometry parameters is described in the figure below.</p><figure class="img_80"><img src="/tf5245_tc3_cnc_cycles_kinopt/1033/Images/png/326247947__Web.png" width="491" height="294" alt="11994808" /><figcaption>Meaning of geometry parameters</figcaption></figure><p>The first measurement movement is in the negative Z direction. The measurement path is determined by the parameters entered by the operator and is incremental from the starting point:</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">Z = -(V.P.RADIUS_TOOL+V.P.SAFETY_DISTANCE_POS + 2*V.P.RADIUS_WORKPIECE)</div><div class="cnc-codeblock"></div><h2 class="subheading">Example</h2><p>Probe radius (as tool) V.P.RADIUS_TOOL = 3Positioning safety distance: V.P.SAFETY_DISTANCE_POS = 20Calibration sphere radius (as workpiece): V.P.RADIUS_WORKPIECE = 15</p><p>The resulting NC block is:</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">G100 G91 Z-[3+20+2*15]</div><div class="cnc-codeblock"></div><p>A distance of -53 mm is traversed in Z, then the distance between the sphere and the probe at the start must be smaller than 53mm.</p><h2 class="subheading">Example</h2><p>The safety distance must be large enough to reach the correct measuring velocity. Otherwise, deviations may occur due to the velocity-dependent switching signal.</p><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

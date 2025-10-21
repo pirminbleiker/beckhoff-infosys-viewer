@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16205778059" /><meta name="releaseid" content="16205778059" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>LeaveTrack</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="LeaveTrack" /><meta name="Microsoft.Help.Id" content="beckhoff-3da8-49cf-a945-b26c1fb81aa5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-88ad-4f56-92f4-560a72155948" /><meta name="Microsoft.Help.TOCOrder" content="31491" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="LeaveTrack" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.LeaveTrack" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="Description" content="Initiates a direct movement to the specified position ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Target (targetPosition)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16205778059" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16205778059" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b277-4f78-b31e-187edc8c5767"><span>TF5430 | TwinCAT 3 Planar Motion</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16205778059"><h1 class="heading" style="color:black;">LeaveTrack</h1><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="510" height="95" viewBox="25 0 510 95"><defs><filter id="fbshadow" height="90" width="435"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_5281111" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_commandfeedback" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_targetposition" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_constraint" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_options" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><rect id="r__leavetrack_" x="50" y="0" width="435" height="90" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_leavetrack_" x="267" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> LeaveTrack </text><text id="commandfeedback" x="55" y="35" text-anchor="start" fill="#000000">commandFeedback<tspan fill="#A9A9A9" font-style="italic">  Reference To MC_PlanarFeedback</tspan></text><text id="t_symbol1" x="38" y="45" text-anchor="start" fill="#000000">↔</text><text id="targetposition" x="55" y="50" fill="#000000">targetPosition<tspan fill="#A9A9A9" font-style="italic">  PositionXYC</tspan></text><text id="constraint" x="55" y="65" text-anchor="start" fill="#000000">constraint<tspan fill="#A9A9A9" font-style="italic">  Reference To IPlcDynamicConstraint</tspan></text><text id="options" x="55" y="80" text-anchor="start" fill="#000000">options<tspan fill="#A9A9A9" font-style="italic">  Reference To ST_LeaveTrackOptions</tspan></text></g></svg></div><p>Initiates a direct movement to the specified position. At the beginning of the movement the track is left.</p><div class="textmodule" id="16205779083"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16205779083-4cc')" id="16205779083-4cc_b"></button><code id="16205779083-4cc">METHOD LeaveTrack<br />VAR_INPUT<br />    commandFeedback : Reference To  MC_PlanarFeedback;<br />END_VAR<br />VAR_IN_OUT<br />    targetPosition  : PositionXYC;<br />END_VAR<br />VAR_INPUT<br />    constraint      : Reference To  IPlcDynamicConstraint;<br />    options         : Reference To  ST_LeaveTrackOptions;<br />END_VAR</code></pre></div><div class="textmodule" id="16205782539"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf5430_tc3_xplanar/1033/Images/jpg/9007203453831051__Web.jpg" alt="29913503" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">commandFeedback</p>
+                </td><td>
+                  <p class="text-left">
+                    <span class="emphasis-">Reference To </span>
+                    <a href="ms-xhelp:///?Id=beckhoff-0325-45b1-84e0-dd1aeb8638c8">MC_PlanarFeedback</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The feedback object for the command.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">constraint</p>
+                </td><td>
+                  <p class="text-left">Reference To IPlcDynamicConstraint</p>
+                </td><td>
+                  <p class="text-left">Dynamic constraints for this movement.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">options</p>
+                </td><td>
+                  <p class="text-left">
+                    <span class="emphasis-">Reference To </span>
+                    <a href="ms-xhelp:///?Id=beckhoff-61e3-4751-b8f1-1426ad614238">ST_LeaveTrackOptions</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Options for the movement.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0325-45b1-84e0-dd1aeb8638c8"></a><a href="ms-xhelp:///?Id=beckhoff-61e3-4751-b8f1-1426ad614238"></a></div></div><div class="textmodule" id="16205783563"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf5430_tc3_xplanar/1033/Images/jpg/9007203453831051__Web.jpg" alt="786074" /> In/Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">targetPosition</p>
+                </td><td>
+                  <p class="text-left">PositionXYC</p>
+                </td><td>
+                  <p class="text-left">Target position for the movement.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

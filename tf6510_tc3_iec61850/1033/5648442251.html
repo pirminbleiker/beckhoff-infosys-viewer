@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5648442251" /><meta name="releaseid" content="5648442251" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Binary-Time string format specification</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Binary-Time string format specification" /><meta name="Microsoft.Help.Id" content="beckhoff-d042-4f17-b27e-4b66fc19869e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-59a7-46b8-bdb1-d4e35d3be66c" /><meta name="Microsoft.Help.TOCOrder" content="35518" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Binary-Time string format specification" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Binary-Time string format specification" /><meta name="Microsoft.Help.Keywords" content="Samples" /><meta name="System.Keywords" content="Samples" /><meta name="Description" content="A TwinCAT Binary-Time string has a max ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6510 | IEC 61850" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="5648442251" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="5648442251" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2c53-4b4b-b761-7e81effd7a9d">TF6510 | TwinCAT 3 IEC 61850</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-5648442251"><h1 class="heading" style="color:black;">Binary-Time string format specification</h1><div class="textmodule" id="5648451723"><p>A TwinCAT Binary-Time string has a max. length of 26 characters and the following structure: ‘BT#[YYYY-MM-DD-]hh:mm:ss[.n[n[n]]]‘.</p><p>Using the conversion function <a href="ms-xhelp:///?Id=beckhoff-6e16-4e8e-b1c1-e17e1eaf2d10">String_To_BinaryTime6</a>, the Binary-Time information, which is formatted as a string, can easily be converted into the components of the structured type <a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740">T_BinaryTime</a>. The date is converted into the "day" component (2 bytes) and the time into the "timeOfDay" component (4 bytes).</p><p>The date in the Binary-Time string is optional and need not be specified. If the date was not specified, then the string is a 4-byte Binary-Time format (only the "timeOfDay" component). In this case the value 0 is implicitly assigned during the conversion of the "day" component (this corresponds to the date 1984-01-01). A string with date is a 6-byte Binary-Time format ("timeOfDay" and "day" component).</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col><col style="width: 15.1%;"></col><col style="width: 51.6%;"></col></colgroup><thead><tr><th><p class="text-left">Variable</p></th><th><p class="text-left">Representation</p></th><th><p class="text-left">Value range</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Prefix</p>
+</td><td><p class="text-left">BT#</p>
+</td><td><p class="text-left">‘BT#‘</p>
+</td><td><p class="text-left">Constant prefix.</p>
+</td></tr><tr><td><p class="text-left">Year</p>
+</td><td><p class="text-left">YYYY</p>
+</td><td><p class="text-left">‘1984‘..‘2106‘</p>
+</td><td><p class="text-left">Year (4 decimal places, optional).</p>
+</td></tr><tr><td><p class="text-left">Month</p>
+</td><td><p class="text-left">MM</p>
+</td><td><p class="text-left">‘01‘..‘12‘</p>
+</td><td><p class="text-left">Month (2 decimal places, optional).</p>
+</td></tr><tr><td><p class="text-left">Day</p>
+</td><td><p class="text-left">DD</p>
+</td><td><p class="text-left">‘01‘..‘31‘</p>
+</td><td><p class="text-left">Day (2 decimal places, optional).</p>
+</td></tr><tr><td><p class="text-left">Hour</p>
+</td><td><p class="text-left">hh</p>
+</td><td><p class="text-left">‘00‘..‘23‘</p>
+</td><td><p class="text-left">Hour (2 decimal places).</p>
+</td></tr><tr><td><p class="text-left">Minute</p>
+</td><td><p class="text-left">mm</p>
+</td><td><p class="text-left">‘00‘..‘59‘</p>
+</td><td><p class="text-left">Minute (2 decimal places).</p>
+</td></tr><tr><td><p class="text-left">Second</p>
+</td><td><p class="text-left">ss</p>
+</td><td><p class="text-left">‘00‘..‘59‘</p>
+</td><td><p class="text-left">Second (2 decimal places).</p>
+</td></tr><tr><td><p class="text-left">Millisecond</p>
+</td><td><p class="text-left">n[n[n]]]</p>
+</td><td><p class="text-left">‘‘,‘0‘..‘999‘</p>
+</td><td><p class="text-left">Millisecond (0 to 3 decimal places, optional).</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6e16-4e8e-b1c1-e17e1eaf2d10"></a><a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740"></a></div></div><div class="textmodule" id="5648467339"><h2 class="subheading">Samples</h2><p>The table below contains some strings and the values of the components after conversion to the structured type <a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740">T_BinaryTime</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 39.2%;"></col><col style="width: 60.7%;"></col></colgroup><thead><tr><th><p class="text-left">STRING(26)</p></th><th><p class="text-left">T_BinaryTime</p></th></tr></thead><tbody><tr><td><p class="text-left">‘BT#1984-01-01-00:00:00‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#00:00:00, day:=0)</p>
+</td></tr><tr><td><p class="text-left">‘BT#2018-03-04-11:12:55.6‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#11:12:55.600, day:=16#30C1)</p>
+</td></tr><tr><td><p class="text-left">‘BT#2018-03-04-11:12:55.678‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#11:12:55.678, day:=16#30C1)</p>
+</td></tr><tr><td><p class="text-left">‘BT#01:02:03‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#01:02:03, day:=0)</p>
+</td></tr><tr><td><p class="text-left">‘BT#01:02:03.5‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#01:02:03.500, day:=0)</p>
+</td></tr><tr><td><p class="text-left">‘BT#01:02:03.567‘</p>
+</td><td><p class="text-left">STRUCT(timeOfDay:=TOD#01:02:03.567, day:=0)</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740"></a></div></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

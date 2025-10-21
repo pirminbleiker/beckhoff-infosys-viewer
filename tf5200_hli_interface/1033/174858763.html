@@ -1,0 +1,112 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174858763" /><meta name="releaseid" content="174858763" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Requested and commanded user data</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Requested and commanded user data" /><meta name="Microsoft.Help.Id" content="beckhoff-a8bc-41ca-afbf-fdf874fe1499" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e710-4cac-b177-af3c6fddbef8" /><meta name="Microsoft.Help.TOCOrder" content="28376" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Requested and commanded user data" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Requested and commanded user data" /><meta name="Microsoft.Help.Keywords" content="Meaning of the parameter string in conjunction with the operation mode" /><meta name="System.Keywords" content="Meaning of the parameter string in conjunction with the operation mode" /><meta name="Description" content="Operation mode from which the operation mode is to be changed ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174858763" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174858763" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174858763"><h1 class="heading" style="color:black;">Requested and commanded user data</h1><div class="textmodule" id="286851723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 3.86cm;"></col><col style="width: 9.13cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Initial operation mode</strong><span class="index-entry" id="ID0E2I5O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Operation mode from which the operation mode is to be changed.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r</p>
+</td></tr><tr><td colspan="3"><p>Commanded, requested value</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td colspan="2"><p><strong>.from_mode</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UDINT</p>
+</td></tr><tr><td rowspan="6"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Constant</strong></p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>HLI_IMCM_STANDBY_MODE</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>HLI_IMCM_AUTOMATIC_MODE</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>HLI_IMCM_MDI_MODE</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>HLI_IMCM_MANUAL_MODE</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>HLI_IMCM_REFERENCE_MODE</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Special features</p>
+</td><td colspan="2"><p>This element does not need to be programmed when the operation mode is changed. However, if a value is specified, a check is conducted when the operation mode is changed to establish whether the CNC is actually in the specified operation mode. A warning is issued if this is not the case.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="286853259"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.86cm;"></col><col style="width: 10.13cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Initial state of operation mode when the operation mode is changed</strong><span class="index-entry" id="ID0EQP5O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>State within the operation mode from which the state switchover is to occur.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r</p>
+</td></tr><tr><td colspan="3"><p>Commanded, requested value</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td colspan="2"><p><strong>.from_state</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UDINT</p>
+</td></tr><tr><td rowspan="8"><p>Value range</p>
+</td><td><p>Value</p>
+</td><td><p>Significance / constant</p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>no significance</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>HLI_IMCM_PROCESS_DESELECTED</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>HLI_IMCM_PROCESS_SELECTED</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>HLI_IMCM_PROCESS_READY</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>HLI_IMCM_PROCESS_ACTIVE</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>HLI_IMCM_PROCESS_HOLD</p>
+</td></tr><tr><td><p>6</p>
+</td><td><p>HLI_IMCM_PROCESS_ERROR</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td colspan="2"><p>This element does not need to be programmed when the operation mode is changed. However, if a value is specified, a check is conducted when the operation mode is changed to establish whether the CNC is actually in the specified operation mode. A warning is issued if this is not the case.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="286854795"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Target operation mode when the operation mode is switched over</strong><span class="index-entry" id="ID0EWW5O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Operation mode to which the system is to switch.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r</p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested value</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.to_mode</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>See <a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499">“Operation mode actual value on operation mode change” → Value range</a></p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a></div></div><div class="p"></div><div class="textmodule" id="286862219"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2">
+                  <p>
+                    <strong>Target state when operation mode is changed</strong>
+                    <span class="index-entry" id="ID0ER25O"></span>
+                    <span class="index-entry" id="ID0EX25O"></span>
+                  </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Target state within the target operation mode.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r</p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested value</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.to_state</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>See <a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499">"Actual value of operation mode state for operation mode change" → value range</a></p>
+</td></tr></tbody></table><div class="textmodule" id="286873355"><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_hli_interface/1033/Images/bk_infosymbol.png" alt="47391811" /></td><td class="info-content"><p class="safety-cause">If the target state = RESETTING = 15 is specified, a CNC reset is executed explicitly.</p><p class="safety-consequence">This function is available as of the following Build:</p><p class="safety-consequence">V2.10.1033.01 and higher</p><p class="safety-consequence">V2.10.1507.02 and higher</p><p class="safety-consequence">V2.10.1800.04 and higher</p></td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a></div></div><div class="textmodule" id="286863243"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Parameters for operation mode change</strong><span class="index-entry" id="ID0EHC6O"></span><span class="index-entry" id="ID0EMC6O"></span></p></td></tr><tr><td><p>Description</p></td><td><p>Parameters for operation mode change.</p><p>It may be necessary to specify parameters when commanding an operation mode change to ensure the successful change to a specific state of an operation mode. These parameters are saved in this element.</p></td></tr><tr><td><p>ST path</p></td><td><p><strong>Commanded value</strong></p><p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p><p><strong>Requested value</strong></p><p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r.</p></td></tr><tr><td colspan="2"><p>Commanded, requested value</p></td></tr><tr><td><p>ST element</p></td><td><p><strong>.parameter</strong></p></td></tr><tr><td><p>Data type</p></td><td><p>STRING(HLI_IMCM_MODE_STATE_PARAM_STRL)</p></td></tr><tr><td><p>Special features </p></td><td><p>The string for the AUTOMATIC operation mode is limited to a maximum of 83 characters.</p><p>It is advisable to use the parameters of file paths with longer strings. See P-CHAN-00401 to P-CHAN-00404.</p></td></tr></tbody></table><div class="p"></div><p>If an operation mode change is commanded, it may be necessary to specify a parameter so that commanding can be executed successfully. The table below lists the cases where this is necessary and what type of parameter needs to be transferred. </p><p>If one of the listed state transitions is involved in the operation mode and state change, the corresponding parameter must be specified. Use the <a href="ms-xhelp:///?Id=beckhoff-73a8-4bb5-a6b3-f4808de84077">"State graph of other operation modes"</a> to determine whether one of the state transitions listed below is executed in the case of a commanded operation mode change. </p><div class="p"></div><h2 class="subheading">Meaning of the parameter string in conjunction with the operation mode</h2><p>The NC kernel only adopts the content of the “parameter” structure element if a state transition is executed from SELECTED to one of the states READY, ACTIVE or HOLD.</p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.38cm;"></col><col style="width: 10.15cm;"></col></colgroup><tbody><tr><td><p><strong>Operation mode setpoint</strong></p></td><td><p><strong>Parameter</strong></p></td></tr><tr><td><p>Automatic mode</p></td><td><p>The NC program name as character string.</p></td></tr><tr><td><p>Manual block</p></td><td><p>NC block (blocks)</p></td></tr><tr><td><p>Manual mode</p></td><td><ul class="list-in-table"><li value="1">no parameter: all axes are activated (G200)</li><li value="2">explicit activation of specific axes with G200[Axis_1, ...]</li><li value="3">General NC block sequence comprising several lines,<br />e.g. activate a kinematic<br />#KIN ID[1] $R$N G200<br /><br />$R$N: String denoting line break in IEC61131-3</li></ul></td></tr><tr><td><p>Homing</p></td><td><ul class="list-in-table"><li value="1">no parameter: NC program <strong>rpf.nc</strong> is started</li><li value="2">explicit selection of axes by manual block (e.g.: <strong>G74 X1 Z2</strong> )</li></ul></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-73a8-4bb5-a6b3-f4808de84077"></a></div></div><div class="p"></div><div class="textmodule" id="286864267"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Channel number</strong><span class="index-entry" id="ID0EUJ6O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the channel whose operation mode is to be switched over.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.command_w</p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.channel_mc_control.mode_and_state.request_r.</p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested value</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.channel_number</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Not used (only for compatibility with the HÜMNOS standard).</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-73a8-4bb5-a6b3-f4808de84077"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-73a8-4bb5-a6b3-f4808de84077"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

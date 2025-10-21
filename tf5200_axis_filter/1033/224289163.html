@@ -1,0 +1,189 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="224289163" /><meta name="releaseid" content="224289163" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Axis filter parameter</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Axis filter parameter" /><meta name="Microsoft.Help.Id" content="beckhoff-18e7-4462-bf6e-0586683a7961" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a52d-4e58-8fb5-e97c7a71ea62" /><meta name="Microsoft.Help.TOCOrder" content="28629" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Axis filter parameter" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Axis filter parameter" /><meta name="Microsoft.Help.Keywords" content="Axis" /><meta name="Microsoft.Help.Keywords" content="filter" /><meta name="Microsoft.Help.Keywords" content="parameter" /><meta name="System.Keywords" content="Axis" /><meta name="System.Keywords" content="filter" /><meta name="System.Keywords" content="parameter" /><meta name="Description" content="Axis filter parameter" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis filter" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="224289163" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="224289163" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7a3f-4fab-93b6-a4a500a46168">TF5200 | Axis filter</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-224289163"><h1 class="heading" style="color:black;">Axis filter parameter</h1><div class="textmodule" id="151754251"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00319</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EU3AI"></span><strong>Activate the axis-specific command value filter (for standard filters)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter controls the general enabling/disabling of the filter function.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].enable</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: Filter is disabled</p>
+<p>1: Filter is enabled</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The filter function is only activated for filter order &gt; 0 (P-AXIS-00140).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151727243"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00067</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EQCBI"></span><strong>Characteristic frequency of the axis-specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>- The frequency range parameter defines the following standard filters:</p>
+<ul class="list-in-table"><li value="1">Low-pass: Beginning of cut-off frequency range (ideal filter)</li><li value="2">High-pass : Beginning of pass-band frequency range (ideal filter)</li><li value="3">Band-pass and band-stop filters : Middle frequency</li></ul>
+
+<p>- This parameter defines the first natural frequency to be suppressed for the HSC NoVib</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].fg_f0</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ fg_f0 &lt; 0.5/T<sub>fall   </sub>(where T<sub>fall</sub> is the NC cycle time)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Hz</p>
+</td><td><p>R,S: Hz</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>3.000000e+001</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151731979"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00080</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EOIBI"></span><strong>Bandwidth of axis specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Definition of reciprocal of bandwidth for band-pass and band-stop filter types.</p>
+<p>The figure below illustrates the parameter behaviour.</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_axis_filter/1033/Images/png/224399115__Web.png" alt="4019825" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].guete</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ guete ≤ 10</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1.0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151700235"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00140</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E2OBI"></span><strong>Order of axis specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the filter order. In addition, this parameter is a value which expresses the fall of frequency response (fall = - order x 20 dB/ decade).</p>
+<p>The value <strong>order = 0</strong> means: no filter is active. </p>
+<p>With HSC NoVib or time delay filters, the order is calculated internally but an order &gt; 0 is required, otherwise the filter is not active.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].order</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ order ≤ 6 for low-pass, high-pass and all-pass filters</p>
+<p>0 ≤ order ≤ 3 for band-pass and band-stop filters</p>
+<p>order = 0 or 1 for PT1 filters</p>
+<p>order = 0 or 2 for PT2 filters</p>
+<p>order = 0 or &gt; 0 for time delay filters</p>
+<p>0 ≤ order ≤ 200 for HSC filters</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151704971"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00153</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E2UBI"></span><strong>Characteristic of axis-specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the filter characteristic.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].prototype</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>CRIT_DAMPING 1: 'Critical damping’ filter characteristic:</p>
+<p>BUTTERWORTH 2: Butterworth filter characteristic</p>
+<p>BESSEL 3: Bessel filter characteristic</p>
+<p>HSC - 5: Filter characteristic 'HSC'</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>CRIT_DAMPING</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151749515"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00164</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EL1BI"></span><strong>Signal share of axis specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the signal share in percent which is processed by the filter.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>filter[i].share_percent</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ share_percent ≤ 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1.000000e+002</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151709707"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 1.06cm;"></col><col style="width: 6.09cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00204</strong></p>
+</td><td colspan="3"><p><span class="index-entry" id="ID0ES6BI"></span><strong>Type of axis-specific command value filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>The parameter defines the filter type.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="3"><p>filter[i].type</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>UNS32</p>
+</td></tr><tr><td rowspan="13"><p>Data range</p>
+</td><td colspan="3"><p>1 ≤ type ≤ 12 where: </p>
+</td></tr><tr><td><p>1</p>
+</td><td colspan="2"><p>Low-pass filter</p>
+</td></tr><tr><td><p>2</p>
+</td><td colspan="2"><p>High-pass filter</p>
+</td></tr><tr><td><p>3</p>
+</td><td colspan="2"><p>Band-pass filter</p>
+</td></tr><tr><td><p>4</p>
+</td><td colspan="2"><p>Band-stop filter</p>
+</td></tr><tr><td><p>5</p>
+</td><td colspan="2"><p>All-pass filter</p>
+</td></tr><tr><td><p>6</p>
+</td><td colspan="2"><p>PT1 filter</p>
+</td></tr><tr><td><p>7</p>
+</td><td colspan="2"><p>reserved</p>
+</td></tr><tr><td><p>8</p>
+</td><td colspan="2"><p>HSC average</p>
+</td></tr><tr><td><p>9</p>
+</td><td colspan="2"><p>reserved</p>
+</td></tr><tr><td><p>10</p>
+</td><td colspan="2"><p>PT2 filter</p>
+</td></tr><tr><td><p>11</p>
+</td><td colspan="2"><p>Time delay filter (as of CNC Build 3013 and higher)</p>
+</td></tr><tr><td><p>12</p>
+</td><td colspan="2"><p>HSC NoVib</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="3"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="3"><p>1 for standard filters (filter[i].prototype 1-4)</p>
+<p>8 for HSC filters (filter[i].prototype 5)</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="3"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="3"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151759115"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00357</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ELJCI"></span><strong>Time constant of axis specific command value filter</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>- Application for standard filters:</p><p>The parameter defines the time constants of the PT1, PT2 and time delay filters.</p><p>- Application with HSC filters:</p><p>Filter order in µs [alternative to parameter <a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961">P-AXIS-00140</a> The value time_constant is only used if <a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961">P-AXIS-00140</a> is not configured or has the value 0. If time_constant &lt; NC cycle time, the filter is not active unless the parameter order <a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961">P-AXIS-00140</a> has a valid value which is then used in this case. </p><p>With HSC NoVib, the order is calculated internally but an order &gt; 0 is required, otherwise the filter is not active.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>filter[i].time_constant</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>- Standard filters:</p><p>For PT1 / PT2 filters: TAb ≤ P-AXIS-00357 ≤ MAX(UNS32)</p><p>For time delay filters: 0 ≤ P-AXIS-00357 &lt; 6 * TAb</p><p>(where TAb is NC cycle time in s)</p><p>- HSC filters:</p><p>TAb &lt; P-AXIS-00357 &lt; 200 * TAb</p><p>(where TAb is NC cycle time in µs)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>10000</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a><a href="ms-xhelp:///?Id=beckhoff-18e7-4462-bf6e-0586683a7961"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

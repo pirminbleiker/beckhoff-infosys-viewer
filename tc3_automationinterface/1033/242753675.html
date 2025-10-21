@@ -1,0 +1,103 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242753675" /><meta name="releaseid" content="18014398752235659" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSysManager</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSysManager" /><meta name="Microsoft.Help.Id" content="beckhoff-2557-4c40-aba7-45cbf9c8caf8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8db7-40fa-84b1-a8278cbca602" /><meta name="Microsoft.Help.TOCOrder" content="50911" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSysManager" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ITcSysManager" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Comments" /><meta name="Microsoft.Help.Keywords" content="Version information" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Comments" /><meta name="System.Keywords" content="Version information" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="ITcSysManager is the main interface of the TwinCAT Automation Interface ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="This (This interface is supported in TwinCAT 2.11 and above)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242753675" lang="en-US" data-node-id="242753675" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242753675"><h1 class="heading" style="color:black;">ITcSysManager</h1><p>ITcSysManager is the main interface of the TwinCAT Automation Interface. This interface allows basic operations to configure TwinCAT 3 XAE and consists of several methods for doing so. Over the years, the ITcSysManager interface has been extended with more functionalities to give customers a better way to access all Automation Interface features. However, due to restrictions in the COM object model, these features needed to be added as separate interfaces to the Automation Interface. Therefore, each time a new set of features was added, these features were assembled in a new interface which was named ITcSysManagerX, where X is a number which is incremented each time a new interface was added. The following tables explain which methods are part of the ITcSysManager interface and which have been added to each new "feature-set" interface.</p><div class="textmodule" id="243274891"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcSysManager methods</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5084-4889-8f50-d97d244f8bcf">NewConfiguration</a> </p>
+</td><td>
+<p class="text-left">Generates a new configuration</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e2a8-4ffa-b4e9-5109aaec1981">OpenConfiguration</a> </p>
+</td><td>
+<p class="text-left">Loads a prior created configuration file (WSM file) </p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2743-48f1-ba9d-8e3fd106fc07">SaveConfiguration</a> </p>
+</td><td>
+<p class="text-left">Saves the configuration in a file with the given name or with the current name</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ca21-4b9e-8f7a-50e66fe32e7f">ActivateConfiguration</a> </p>
+</td><td>
+<p class="text-left">Activates the configuration (same as "Save To Registry")</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6">LookupTreeItem</a> </p>
+</td><td>
+<p class="text-left">Looks up to a configuration item (item in the tree) by name and returns a <a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a> interface</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a055-492d-b739-13383ca300a4">StartRestartTwinCAT</a> </p>
+</td><td>
+<p class="text-left">Starts or Restarts the TwinCAT System</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e63d-4dd5-80de-cd795728e4df">IsTwinCATStarted</a> </p>
+</td><td>
+<p class="text-left">Evaluates if the TwinCAT System is running </p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-220e-4b02-b5cf-bd804d284dbf">LinkVariables</a> </p>
+</td><td>
+<p class="text-left">Links two variables given by names</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-3ef4-4201-954f-92afc7fc6d4a">UnlinkVariables</a> </p>
+</td><td>
+<p class="text-left">Clears the link between two variables given by names or all links from one variable.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcSysManager2 methods</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-496f-4842-a775-e969c3f2d90b">SetTargetNetId</a> </p>
+</td><td>
+<p class="text-left">Set the target NetId of the currently opened TwinCAT configuration.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"> <a href="ms-xhelp:///?Id=beckhoff-f671-4904-9dbe-0c21dbc1fb51">GetTargetNetId</a> </p>
+</td><td>
+<p class="text-left">Gets the target NetId of the currently opened TwinCAT configuration.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-75e0-4e4d-9780-41c7b980585e">GetLastErrorMessages</a> </p>
+</td><td>
+<p class="text-left">Get the last error messages which occurred in the TwinCAT subsystem.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcSysManager3 methods</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d9b1-49e3-9280-d910ba65ec57">LookupTreeItemById</a> </p>
+</td><td>
+<p class="text-left">Looks for a configuration tree item with the specifed Item id.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-45e6-4991-9895-7ad1a731bca0">ProduceMappingInfo</a> </p>
+</td><td>
+<p class="text-left">Produces a Xml-Description of the actual configuration mappings.</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left">ClearMappingInfo </p>
+</td><td>
+<p class="text-left">Clears the mapping info.</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5084-4889-8f50-d97d244f8bcf"></a><a href="ms-xhelp:///?Id=beckhoff-e2a8-4ffa-b4e9-5109aaec1981"></a><a href="ms-xhelp:///?Id=beckhoff-2743-48f1-ba9d-8e3fd106fc07"></a><a href="ms-xhelp:///?Id=beckhoff-ca21-4b9e-8f7a-50e66fe32e7f"></a><a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a><a href="ms-xhelp:///?Id=beckhoff-a055-492d-b739-13383ca300a4"></a><a href="ms-xhelp:///?Id=beckhoff-e63d-4dd5-80de-cd795728e4df"></a><a href="ms-xhelp:///?Id=beckhoff-220e-4b02-b5cf-bd804d284dbf"></a><a href="ms-xhelp:///?Id=beckhoff-3ef4-4201-954f-92afc7fc6d4a"></a><a href="ms-xhelp:///?Id=beckhoff-496f-4842-a775-e969c3f2d90b"></a><a href="ms-xhelp:///?Id=beckhoff-f671-4904-9dbe-0c21dbc1fb51"></a><a href="ms-xhelp:///?Id=beckhoff-75e0-4e4d-9780-41c7b980585e"></a><a href="ms-xhelp:///?Id=beckhoff-d9b1-49e3-9280-d910ba65ec57"></a><a href="ms-xhelp:///?Id=beckhoff-45e6-4991-9895-7ad1a731bca0"></a></div></div><div class="textmodule" id="243276427"><h2 class="subheading">Comments</h2><p>The ITcSysManager interface contains two methods used for navigating within TwinCAT XAE: <a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6">ITcSysManager::LookupTreeItem</a> and <a href="ms-xhelp:///?Id=beckhoff-d9b1-49e3-9280-d910ba65ec57">ITcSysManager3::LookupTreeItemById</a>. A detailed explanation of browsing TwinCAT XAE can be found in the chapter <a href="ms-xhelp:///?Id=beckhoff-f1a4-43dc-81c4-ad3756e46e7d">TreeItem Browsing Models</a>.</p><p>Warning: The three methods <a href="ms-xhelp:///?Id=beckhoff-5084-4889-8f50-d97d244f8bcf">ITcSysManager::NewConfiguration</a>, <a href="ms-xhelp:///?Id=beckhoff-e2a8-4ffa-b4e9-5109aaec1981">ITcSysManager::OpenConfiguration</a> and <a href="ms-xhelp:///?Id=beckhoff-2743-48f1-ba9d-8e3fd106fc07">ITcsSysManager::SaveConfiguration</a> are only available in <a href="ms-xhelp:///?Id=beckhoff-38c4-4f8a-a716-dc56f72c8850">Compatiblity Mode</a>. Calling them in standard mode will throw an E_NOTSUPPORTED Exception.</p><p>The <strong>ITcSysmanager</strong> and the <a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a> interface allows full access to a TwinCAT configuration. In the How to... section of this documentation there is a long (but incomplete) list of samples how to manipulate a TwinCAT configuration automatically. </p><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6"></a><a href="ms-xhelp:///?Id=beckhoff-d9b1-49e3-9280-d910ba65ec57"></a><a href="ms-xhelp:///?Id=beckhoff-f1a4-43dc-81c4-ad3756e46e7d"></a><a href="ms-xhelp:///?Id=beckhoff-5084-4889-8f50-d97d244f8bcf"></a><a href="ms-xhelp:///?Id=beckhoff-e2a8-4ffa-b4e9-5109aaec1981"></a><a href="ms-xhelp:///?Id=beckhoff-2743-48f1-ba9d-8e3fd106fc07"></a><a href="ms-xhelp:///?Id=beckhoff-38c4-4f8a-a716-dc56f72c8850"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a></div></div><h2 class="subheading">Version information</h2><div class="textmodule" id="243277963"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left"><strong>Required TwinCAT version </strong> </p></th></tr></thead><tbody><tr><td>
+<p class="text-left">This interface is supported in TwinCAT 2.11 and above</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

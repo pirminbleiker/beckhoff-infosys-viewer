@@ -1,0 +1,58 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7312862347" /><meta name="releaseid" content="7312862347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsConnection.TryRead Method (UInt32, UInt32, .Byte., Int32, Int32, Int32.)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsConnection.TryRead Method (UInt32, UInt32, .Byte., Int32, Int32, Int32.)" /><meta name="Microsoft.Help.Id" content="beckhoff-3376-418a-a05f-cce4ad0b8a42" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7816-4bcf-9219-faef0e94fc17" /><meta name="Microsoft.Help.TOCOrder" content="48399" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsConnection.TryRead Method (UInt32" /><meta name="Microsoft.Help.F1" content="UInt32" /><meta name="Microsoft.Help.F1" content=".Byte." /><meta name="Microsoft.Help.F1" content="Int32" /><meta name="Microsoft.Help.F1" content="Int32" /><meta name="Microsoft.Help.F1" content="Int32.)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsConnection.TryRead Method (UInt32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.UInt32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace..Byte." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Int32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Int32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Int32.)" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Exceptions" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Exceptions" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Reads data synchronously from an ADS device and writes it to the given stream ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7312862347" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7312862347" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7312862347"><h1 class="heading" style="color:black;">AdsConnection.TryRead Method (UInt32, UInt32, .Byte., Int32, Int32, Int32.)</h1><p>Reads data synchronously from an ADS device
+and writes it to the given stream.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="7316886795"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public AdsErrorCode TryRead(<br />    uint indexGroup,<br />    uint indexOffset,<br />    byte[] readBuffer,<br />    int offset,<br />    int length,<br />    out int readBytes<br />)</pre></div><div class="textmodule" id="7316888587"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Function TryRead ( <br />    indexGroup As UInteger,<br />    indexOffset As UInteger,<br />    readBuffer As Byte(),<br />    offset As Integer,<br />    length As Integer,<br />    &lt;OutAttribute&gt; ByRef readBytes As Integer<br />) As AdsErrorCode</pre></div><div class="textmodule" id="7316890379"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">indexGroup</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ctys3981">System.UInt32</a><br />
+Contains the index group number of the requested ADS service.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">indexOffset</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ctys3981">System.UInt32</a><br />
+Contains the index offset number of the requested ADS service.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">readBuffer</p>
+                </td><td>
+                  <p class="text-left">Type: .<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/yyb1w04y">System.Byte</a>.<br />
+The read buffer.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">offset</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/td2s409d">System.Int32</a><br />
+The offset.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">length</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/td2s409d">System.Int32</a><br />
+The length.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">readBytes</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/td2s409d">System.Int32</a>.<br />
+The read bytes.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="7316891915"><h2 class="subheading">Return Value</h2><p>
+Type: <a href="ms-xhelp:///?Id=beckhoff-03b5-4e34-8756-35f7f95de575">AdsErrorCode</a><br />
+AdsErrorCode.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-03b5-4e34-8756-35f7f95de575"></a></div></div><div class="textmodule" id="7316892939"><h2 class="subheading">Exceptions</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Exception</p>
+                </th><th>
+                  <p class="text-left">Condition</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/y31w16ca">ObjectDisposedException</a>
+                  </p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/y31w16ca">ObjectDisposedException</a>
+                  </p>
+                </td><td></td></tr></tbody></table></div><div class="textmodule" id="7316894475"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-99bd-4efc-9b35-634379a65526">AdsConnection
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7816-4bcf-9219-faef0e94fc17">TryRead
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-99bd-4efc-9b35-634379a65526"></a><a href="ms-xhelp:///?Id=beckhoff-7816-4bcf-9219-faef0e94fc17"></a><a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

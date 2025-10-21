@@ -1,0 +1,38 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3290369675" /><meta name="releaseid" content="3290369675" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Read Actual Axis Value</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Read Actual Axis Value" /><meta name="Microsoft.Help.Id" content="beckhoff-6a40-4ad7-bdb5-836562d8b777" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e892-4ed6-94ef-57304f709eba" /><meta name="Microsoft.Help.TOCOrder" content="19555" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Read Actual Axis Value" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Read Actual Axis Value" /><meta name="Microsoft.Help.Keywords" content="Read actual axes value without decoder stop" /><meta name="System.Keywords" content="Read actual axes value without decoder stop" /><meta name="Description" content="Read Actual Axis Value" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5100 | NC I" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3290369675" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3290369675" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-3290369675"><h1 class="heading" style="color:black;">Read Actual Axis Value</h1><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><tbody><tr><td><p class="text-left">Command</p>
+</td><td><p class="text-left">@361</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p class="text-left">Parameter 1</p>
+</td><td><p class="text-left">R&lt;n&gt;</p>
+</td><td><p class="text-left">R parameter to which the actual axis value is assigned</p>
+</td></tr><tr><td><p class="text-left">Parameter 2</p>
+</td><td><p class="text-left">K&lt;m&gt;</p>
+</td><td><p class="text-left">Constant for the axis coordinate that is to be read<br /> 0: X axis<br /> 1: Y axis<br /> 2: Z axis<br /> 3: Q1 axis<br /> 4: Q2 axis<br /> . . .<br /> 7: Q5 axis</p>
+</td></tr></tbody></table><div class="p"></div><p><em>Sample 1:</em> </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290369675-5cc')" id="3290369675-5cc_b"></button><code id="3290369675-5cc">N10 G0 X0 Y0 Z0 F24000<br />N30 G01 X1000<br />N40 @361 R1 K0 (read position of x axis)<br />N50 R0=X<br />N60 G01 X=R0+R1<br />N70 M30 </code></pre><p>A decoder stop is implicitly executed by @361 command. This ensures that, in this example, the position is read when block N30 has been processed.</p><p>A possible application would be in combination with the deletion of any remaining travel.</p><div class="p"></div><div class="textmodule" id="3290381707"><h2 class="subheading">Read actual axes value without decoder stop</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><tbody><tr><td>
+                <p class="text-left">Command</p>
+              </td><td>
+                <p class="text-left">#get PathAxesPos( R&lt;a&gt;; R&lt;b&gt;; R&lt;c&gt; )#</p>
+              </td><td>
+                <p class="text-left"> </p>
+              </td></tr><tr><td>
+                <p class="text-left">Parameter 1</p>
+              </td><td>
+                <p class="text-left">R&lt;a&gt;</p>
+              </td><td>
+                <p class="text-left">R parameter to which the actual axes value of the X axis is assigned</p>
+              </td></tr><tr><td>
+                <p class="text-left">Parameter 2</p>
+              </td><td>
+                <p class="text-left">R&lt;b&gt;</p>
+              </td><td>
+                <p class="text-left">R parameter to which the actual axes value of the Y axis is assigned</p>
+              </td></tr><tr><td>
+                <p class="text-left">Parameter 3</p>
+              </td><td>
+                <p class="text-left">R&lt;c&gt;</p>
+              </td><td>
+                <p class="text-left">R parameter to which the actual axes value of the Z axis is assigned</p>
+              </td></tr></tbody></table><div class="p"></div><p>The command #get PathAxesPos( )# reads the current actual positions of the path axes (X, Y &amp; Z). It behaves similarly to @361, with the difference that this command does not trigger an implicit decoder stop. This means that the programmer must himself ensure that at the time when the command is being processed in the interpreter the axes have not yet moved, or else a decoder stop (@714) must be programmed in the block before this command.</p><p>#get PathAxesPos( )# is an alternative to @361, but it is linked to certain specific conditions.</p><div class="p"></div><p>
+        <em>Sample 2:</em>
+      </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290381707-8cc')" id="3290381707-8cc_b"></button><code id="3290381707-8cc">@714(optional)<br />N27 #get PathAxesPos( R0; R1; R20 )# </code></pre><div class="p"></div><p>
+        <span class="embedded-safety"><span class="emb-safety-sig-notice">Notice</span> If a path axis is not assigned (e.g. no axis is assigned to Z) the value 0 is passed to the associated R parameter.</span>
+      </p></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,161 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="248701067" /><meta name="releaseid" content="248701067" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Channel parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Channel parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-613b-401b-98c3-56577a6e6565" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4bf9-4810-b901-479ec57b32bc" /><meta name="Microsoft.Help.TOCOrder" content="29374" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Channel parameters" /><meta name="Microsoft.Help.F1" content="parameters Channel" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Channel parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Channel" /><meta name="Microsoft.Help.Keywords" content="Channel" /><meta name="Microsoft.Help.Keywords" content="parameters" /><meta name="System.Keywords" content="Channel" /><meta name="System.Keywords" content="parameters" /><meta name="Description" content="Channel parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic characteristics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="248701067" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="248701067" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3969-4745-9dd8-33ce28e004cb">TF5200 | Dynamic characteristics</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-248701067"><h1 class="heading" style="color:black;">Channel parameters</h1><div class="textmodule" id="157021067"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00001</strong></p></td><td><p><span class="index-entry" id="ID0EOXDI"></span> <strong>Default effect of acceleration weighting at program start</strong></p></td></tr><tr><td><p>Description</p></td><td><p>Default value to set acceleration weighting.</p></td></tr><tr><td><p>Parameter</p></td><td><p>prog_start.slope.acceleration</p></td></tr><tr><td><p>Data type</p></td><td><p>SGN16</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Weighting acts on all accelerations (default)</p><p>1: Weighting acts on a<sub>accel</sub> </p><p>2: Weighting acts on a<sub>decel</sub> </p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><div class="cnc-codeblock"></div></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156371083"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00002</strong></p></td><td><p><span class="index-entry" id="ID0EX1DI"></span><strong>Path acceleration limit</strong></p></td></tr><tr><td><p>Description</p></td><td><p>If no change is made to the parameter values by NC programming, this value limits path acceleration after it is activated in the NC program.</p></td></tr><tr><td><p>Parameter</p></td><td><p>vector.acceleration</p></td></tr><tr><td><p>Data type</p></td><td><p>REAL64</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... Maximum acceleration, application-specific</p></td></tr><tr><td><p>Dimension</p></td><td><p>mm/min² or mm/s² *</p></td></tr><tr><td><p>Default value</p></td><td><p>100000000</p></td></tr><tr><td><p>Remarks</p></td><td><p>* The dimension used depends on <a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00351</a>.</p><p>Parameterisation example:</p><div class="cnc-codeblock"><em>vector.acceleration 1800000</em></div><p>The specified default value is in mm/min².</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></div><div class="p"></div><div class="textmodule" id="157109387"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00009</strong></p></td><td><p><span class="index-entry" id="ID0EO5DI"></span><strong>Reduction of tangential transition velocity between circles</strong></p></td></tr><tr><td><p>Description</p></td><td><p>Tangential block transitions between circles with different radii and circles and linear blocks and vice versa lead to a jerk depending on circle radius. A jerk produced by activating this function can be reduced in order to reduce the excitation of vibrations on the machine when non-linear velocity profiles are active. At tangential block transitions, the speed is reduced dependent on the permissible jerk. The calculation is based on axis-specific jerk parameters for non-linear speed profiles (see also [AXIS] documentation).</p><p>On the other hand, the reduction of speed at tangential block transitions is not acceptable with specific machining technologies since the machining process has a very sensitive reaction to a reduction in velocity.</p></td></tr><tr><td><p>Parameter</p></td><td><p>corr_v_trans_jerk</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: No inclusion of jerk at tangential block transitions.</p><p>1: Inclusion of jerk at tangential block transitions.</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156315147"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00056</strong></p>
+</td><td><p><span class="index-entry" id="ID0EHCAK"></span><strong>Limiting maximum channel override</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter limits the maximum override in the channel.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>max_vb_override</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 ≤ max_vb_override ≤ 2000 (maximum value of channel override, application-specific)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>0.1%</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>1000</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: The limit of the maximum channel override is 150%.</p>
+<p><em>max_vb_override     1500</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156998283"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00071</strong></p></td><td><p><span class="index-entry" id="ID0EKGAK"></span><strong>Default acceleration profile at program start</strong></p></td></tr><tr><td><p>Description</p></td><td><p>Default value for the selected acceleration profile type with path motions and oscillating axis motions.</p></td></tr><tr><td><p>Parameter</p></td><td><p>prog_start.slope.profile</p></td></tr><tr><td><p>Data type</p></td><td><p>SGN16</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Step-shaped acceleration profile, (default, linear profile)</p><p>1: Trapezoidal acceleration profile</p><p>2: Sine-square acceleration profile</p><p>3: Trapezoidal HSC acceleration profile (across blocks)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>The acceleration profile and the associated acceleration and ramp time weighting can be programmed in the NC program with the #SLOPE [TYPE..] command [PROG].</p><p>The maximum of the weighted ramp times P-AXIS-00195 is always effective with the trapezoidal HSC acceleration profile. P-AXIS-00198.</p><p>For every independent axis, the acceleration profile can also be programmed specifically in the NC command with the key word SLOPE_TYPE [PROG].</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="157003275"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00073</strong></p></td><td><p><span class="index-entry" id="ID0EMLAK"></span><strong>Default effect of ramp time weighting at program start</strong></p></td></tr><tr><td><p>Description</p></td><td><p>Default value for setting ramp time weighting. This value is only relevant for trapezoidal or sine-square acceleration profiles.</p></td></tr><tr><td><p>Parameter</p></td><td><p>prog_start.slope.ramp_time</p></td></tr><tr><td><p>Data type</p></td><td><p>SGN16</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Weighting affects all ramp times (default)</p><p>1: Weighting acts on T<sub>R,accel,inc</sub></p><p>2: Weighting acts on T<sub>R,accel,red</sub></p><p>3: Weighting acts on T<sub>R,decel,inc</sub></p><p>4: Weighting acts on T<sub>R,decel,red</sub></p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="155845131"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00078</strong></p>
+</td><td><p><span class="index-entry" id="ID0E5OAK"></span><strong>Resolution of rotary axes</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This value represents the conversion factor between the path motions or the positions programmed in the NC program and the internal representation for position values with rotary axes.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>rund_aufloes</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; rund_aufloes &lt; MAX(REAL64)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>10000</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Not to be confused with the resolution of the drive encoder P-AXIS-00234/P-AXIS-00235.</p>
+<p>As of CNC Build V2.11.2026.09 P-CHAN-00315 replaces the parameters lin_aufloes, rund_aufloes and spind_aufloes (P-CHAN-00034, P-CHAN-00035 and P-CHAN-00036). It is recommended to use only P-CHAN-00315 as of this CNC Build.</p>
+<p>Parameterisation example: All rotary axes are specified in the dimension 'Degree' [°] in the NC program.</p>
+<p><em>rund_aufloes     10000</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156389771"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00090</strong></p></td><td><p><span class="index-entry" id="ID0EPWAK"></span><strong>Path velocity limit</strong></p></td></tr><tr><td><p>Description</p></td><td><p>If no change is made to the parameter values by NC programming, this value limits path velocity after it is activated in the NC program.</p></td></tr><tr><td><p>Parameter</p></td><td><p>vector.velocity</p></td></tr><tr><td><p>Data type</p></td><td><p>REAL64</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... Maximum acceleration, application-specific</p></td></tr><tr><td><p>Dimension</p></td><td><p>mm/min</p></td></tr><tr><td><p>Default value</p></td><td><p>2000000000</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example:</p><div class="cnc-codeblock"><em>vector.velocity 1500</em></div></td></tr></tbody></table></div><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p>P-CHAN-00090</p></td><td><p>Path velocity limit</p></td></tr><tr><td><p>Description</p></td><td><p>If no change is made to the parameter values by NC programming, this value limits path velocity after it is activated in the NC program.</p></td></tr><tr><td><p>Parameter</p></td><td><p>vector.velocity</p></td></tr><tr><td><p>Data type</p></td><td><p>REAL64</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... Maximum acceleration, application-specific SLOPE_VB_MAX</p></td></tr><tr><td><p>Dimension</p></td><td><p>mm/min</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example:</p><div class="cnc-codeblock"><em>vector.velocity</em>            <em> 1500</em></div><div class="cnc-codeblock"><em>vector.acceleration</em>    <em> 1800000</em></div><div class="cnc-codeblock"><em>vector.deceleration</em>    <em> 2000000</em></div></td></tr></tbody></table><div class="p"></div><div class="textmodule" id="156505227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00097</strong></p></td><td><p><span class="index-entry" id="ID0E32AK"></span><strong>Valid deceleration ramp at FEEDHOLD</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the deceleration ramp used when FEEDHOLD is active.</p><p>When P-CHAN-00097 is set, the parameterised delay is dependent on the slope used.</p><p>With a linear slope, the delay is defined by P-AXIS-00024; if the slop is non-linear, it is defined by <a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9">P-AXIS-00053</a> and P-AXIS-00081.</p></td></tr><tr><td><p>Parameter</p></td><td><p>use_drive_curr_limit</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: When FEEDHOLD is set, deceleration takes place using the currently valid deceleration rate.</p><p>1: When FEEDHOLD is set, deceleration takes place using the parameterised delay depending on the slope used. If these two parameters are not set, deceleration takes place at the currently valid deceleration rate (<a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9">P-AXIS-00004</a>).</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a></div></div><div class="p"></div><div class="textmodule" id="157114379"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00110</strong></p>
+</td><td><p><span class="index-entry" id="ID0EHBBK"></span><strong>Including jerk in the polynomial</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The curvature of the programmed contour (polynomial) results in an axis jerk. If the value is 1 or 3, this jerk is monitored together with the axis-specific dynamic parameters of the geometrical ramp time (P-AXIS-00199).</p>
+<p>In addition, an active kinematic compensation movement is included when value 3 is in the polynomial.</p>
+<p>If the value is 2, the ramp times P-AXIS-00195… P-AXIS-00198 are used for jerk monitoring.</p>
+<p>If a relatively small maximum jerk is specified in the axis, the velocity on the path is reduced accordingly. If this reduction is not wanted for technological reasons, these parameters suppress jerk monitoring in polynomials.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>check_jerk_on_poly_path</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: No jerk limiting in the polynomial.</p>
+<p>1: Jerk limiting in the polynomial based on P-AXIS-00199 (default).</p>
+<p>2: Jerk limiting in the polynomial based on the maximum of P-AXIS-00195, P-AXIS-00196, P-AXIS-00197, P-AXIS-00198.</p>
+<p>3: As for value 1 and in addition polynomials in combination with kinematic compensation movement.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>1</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="157623179"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00195</strong></p>
+</td><td><p><span class="index-entry" id="ID0E6IBK"></span><strong>Command speed of a linear axis in manual operation mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis for an X, Y, Z movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.v_max_pos</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; v_max_pos &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µm/s or 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.v_max_pos</em>     <em>100000</em> <em>[µm/s]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157628171"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00196</strong></p>
+</td><td><p><span class="index-entry" id="ID0EJNBK"></span><strong>Command acceleration of a linear axis in manual operation mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis for an X, Y, Z movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.a_max_pos</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; a_max_pos &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>mm/s² or °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.a_max_pos</em>     <em>1000</em> <em>[mm/s²]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157633163"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00197</strong></p>
+</td><td><p><span class="index-entry" id="ID0ETRBK"></span><strong>Ramp time of a linear axis in manual operation mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis for an X, Y, Z movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.tr_pos</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; tr_pos &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.tr_pos</em>     <em>100000</em> <em>[µs]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157639051"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00198</strong></p>
+</td><td><p><span class="index-entry" id="ID0E4VBK"></span><strong>Command speed of an orientation axis in manual mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis with an A, B, C movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.v_max_ori</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; v_max_ori &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µm/s or 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.v_max_ori</em>      <em>50000</em> <em>[µm/s]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157643531"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00199</strong></p>
+</td><td><p><span class="index-entry" id="ID0EH1BK"></span><strong>Command acceleration of an orientation axis in manual mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis with an A, B, C movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.a_max_ori</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; a_max_ori &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>mm/s² or °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.a_max_ori</em>     <em>500</em> <em>[mm/s²]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157648523"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00200</strong></p>
+</td><td><p><span class="index-entry" id="ID0ER5BK"></span><strong>Ramp time of an orientation axis in manual mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the Cartesian dynamics of a manual mode axis with an A, B, C movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>man_mode.vector_limit.tr_ori</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 &lt; tr_ori &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>man_mode.vector_limit.tr_ori</em>     <em>100000</em> <em>[µs]</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156375819"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00208</strong></p></td><td><p><span class="index-entry" id="ID0EYCCK"></span><strong>Path deceleration limit</strong></p></td></tr><tr><td><p>Description</p></td><td><p>If no change is made to the parameter values by NC programming, this value limits path deceleration after it is activated in the NC program.</p></td></tr><tr><td><p>Parameter</p></td><td><p>vector.deceleration</p></td></tr><tr><td><p>Data type</p></td><td><p>REAL64</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... Maximum deceleration, application-specific</p></td></tr><tr><td><p>Dimension</p></td><td><p>mm/min² or mm/s² *</p></td></tr><tr><td><p>Default value</p></td><td><p>100000000</p></td></tr><tr><td><p>Remarks</p></td><td><p>* The dimension used depends on <a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00351</a>.</p><p>Parameterisation example:</p><div class="cnc-codeblock"><em>vector.deceleration 2000000</em></div><p>The specified default value is in mm/min².</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></div><div class="p"></div><div class="textmodule" id="162006539"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00351</strong></p></td><td><p><span class="index-entry" id="ID0EPGCK"></span><strong>Unit for path acceleration and path deceleration</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This channel parameter switches over the unit of acceleration/deceleration in the #VECTOR LIMIT command. The default unit is mm/min² or mm/min<sup>3</sup>. This unit is switched over to mm/s² by setting the parameters to MM_S2. The arguments ACC, DEC, RADIAL_ACC and RADIAL_JERK in the NC command are then interpreted in the unit mm/s² or mm/s<sup>3</sup>.</p></td></tr><tr><td><p>Parameter</p></td><td><p>vector.acc_dec_unit</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>MM_M2: Unit is mm/min<sup>2 </sup>or mm/min<sup>3</sup></p><p>MM_S2: Unit is mm/sec<sup>2 </sup>or mm/sec<sup>3</sup></p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>MM_M2</p></td></tr><tr><td><p>Remarks</p></td><td><p>This parameter cannot be set using the NC command #VECTOR LIMIT.</p><p>Parameterisation example:</p><div class="cnc-codeblock"><em>vector.acc_dec_unit MM_S2</em></div></td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

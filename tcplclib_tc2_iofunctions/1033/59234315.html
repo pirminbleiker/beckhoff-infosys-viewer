@@ -1,0 +1,120 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="59234315" /><meta name="releaseid" content="45035996332939275" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ST_UPSStatus</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ST_UPSStatus" /><meta name="Microsoft.Help.Id" content="beckhoff-8c78-4c37-945d-f6a75a2ed0f9" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ff50-4698-9c7e-4f1a291129e4" /><meta name="Microsoft.Help.TOCOrder" content="3080" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ST_UPSStatus" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ST_UPSStatus" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="Not all UPS models can supply every item of status information ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_IoFunctions (TwinCAT v3.1.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="59234315" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="59234315" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7596-4249-917b-1428d48b8639">TwinCAT 3 | PLC Library: Tc2_IoFunctions</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-59234315"><h1 class="heading" style="color:black;">ST_UPSStatus</h1><div class="metalist"></div><div class="textmodule" id="2561252875"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2561252875-2cc')" id="2561252875-2cc_b"></button><code id="2561252875-2cc">TYPE ST_UPSStatus<br />STRUCT<br />    Vendor             : STRING; (* UPS vendor name  *)<br />    Model              : STRING; (* UPS model name *)<br />    FirmwareRev        : STRING; (* UPS firmware revision *)<br />    SerialNumber       : STRING; (* UPS serial number *)<br />    BatteryLifePercent : DWORD; (* The percent of battery capacity remaining in the UPS (0..100%) *)<br />    BatteryLifeTime    : DWORD; (* Remaining UPS run time, in minutes *)<br />    eBatteryStatus     : E_BatteryStatus; (* UPS battery state *)<br />    eCommStatus        : E_UpsCommStatus; (* Status of the communication path to the UPS *)<br />    ePowerStatus       : E_UpsPowerStatus; (* Status of utility-supplied power into the UPS *)<br />    nPowerFailCnt      : DWORD; (* Power Fail counter. Increments every time the UPS service detects power fail *)<br />    dwChargeFlags      : DWORD; (* Battery charge status flags. This member can be one or more of the following values.<br />    Bits0..7 := General battery status flags (if all bits are set to 0 =&gt; unknown status)<br />        Bit0 := High (bit set =&gt; high battery charge)<br />        Bit1 := Low (bit set =&gt; low battery charge)<br />        Bit2 := Critical (bit set  =&gt; battery is near empty)<br />        Bit3 := Charging (bit set  =&gt; battery is charging)<br />        Bits4..6 := reserved (all bits are 0)<br />        Bit7 := No Battery (bit set =&gt; battery not found or not connected, bit not set =&gt; battery is existing or unknown state) <br />   Bits8..15 := Special status information (if all bits are set to 0 =&gt; state ok or unknown state)<br />        Bit8 := UPS Fan Error (bit set =&gt; fan hardware reports an error, bit not set =&gt; fan is ok)<br />        Bit9 := Over Temperature (bit set =&gt; over temperature detected, bit not set =&gt; temperature is ok)<br />        Bit10 := Service Interval Notify (bit set =&gt; service interval time expired, bit not set =&gt;service interval time not expired )<br />        Bit11 := Under Temperature (bit set =&gt; under temperature detected , bit not set =&gt; temperature is ok )<br />        Bit12 := Fuse Not Ok (bit set =&gt; fuse broken or missed, bit not set =&gt; fuse ok)<br />        Bit13 := Alarm1 (reserved for later use, bit is 0)<br />        Bit14 := Alarm2 (reserved for later use, bit is 0)<br />        Bit15 := Alarm3 (reserved for later use, bit is 0)<br />    Bits16..31 := (reserved for later use, all bits are 0)<br /> *)<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="2561254411"><div class="metalist"></div><p>Not all UPS models can supply every item of status information.</p><p><strong>X</strong>: The status information is available with this model.</p><p>*) Available only if the model “Smart Signaling to any APC UPS &amp; TwinCAT” has been configured.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 9.5%;"></col><col style="width: 13.6%;"></col><col style="width: 13.6%;"></col><col style="width: 13.6%;"></col><col style="width: 14.9%;"></col><col style="width: 5.2%;"></col><col style="width: 9.1%;"></col><col style="width: 20.2%;"></col></colgroup><thead><tr><th><p class="text-left">Status information</p></th><th><p class="text-left">Beckhoff BAPI v1</p></th><th><p class="text-left">Beckhoff P24Vxxxx UPS</p></th><th><p class="text-left">Beckhoff 24V UPS on the CP903x card</p></th><th><p class="text-left">CX2100-09x4</p></th><th><p class="text-left">APC Back-UPS Pro 280</p></th><th><p class="text-left">APC Smart-UPS 420</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><strong>Vendor</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Vendor name.</p>
+</td></tr><tr><td><p class="text-left"><strong>Model</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Model string. Empty string if no UPS has been configured.</p>
+</td></tr><tr><td><p class="text-left"><strong>FirmwareRev</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">UPS firmware version information. Empty string if the UPS does not support this parameter.</p>
+</td></tr><tr><td><p class="text-left"><strong>SerialNumber</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">None</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Serial number of the UPS. Empty string if the UPS does not support this parameter. </p>
+</td></tr><tr><td><p class="text-left"><strong>BatteryLifePercent</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">None</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Remaining battery life in percent. The value is always zero if the UPS cannot supply this parameter.</p>
+</td></tr><tr><td><p class="text-left"><strong>BatteryLifeTime</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">None</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Remaining battery life in minutes. The value is always zero if the UPS cannot supply this parameter.</p>
+</td></tr><tr><td><p class="text-left"><strong>eBatteryStatus</strong> </p>
+</td><td><p class="text-left"><strong>BatteryOk</strong></p>
+</td><td><p class="text-left"><strong>BatteryUnknownStatus</strong> if no battery exists; from UPS software version &gt;= 2.0.0.6 and UPS firmware &gt;= 25.1.I</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>BatteryOk</strong> </p>
+</td><td><p class="text-left"><strong>BatteryUnknownStatus</strong> if no battery exists.</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>BatteryOk</strong> </p>
+</td><td><p class="text-left"><strong>BatteryUnknownStatus</strong> when no battery is present (applicable only for the model with "Smart Battery" and not with capacitors)</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>BatteryOk</strong></p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Battery status (type: E_BatteryStatus).</p>
+</td></tr><tr><td><p class="text-left"><strong>eCommStatus</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Status of the communication with the UPS (type: E_UpsCommStatus).</p>
+</td></tr><tr><td><p class="text-left"><strong>ePowerStatus</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-left">Status of external power supply (type: E_UpsPowerStatus).</p>
+</td></tr><tr><td><p class="text-left"><strong>nPowerFailCnt</strong> </p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">X</p>
+</td><td><p class="text-center">*X</p>
+</td><td><p class="text-center">*X</p>
+</td><td><p class="text-left">Power-fail counter. The counter is incremented if a voltage failure is detected by the UPS service.</p>
+</td></tr><tr><td><p class="text-left"><strong>dwChargeFlags</strong> </p>
+</td><td><p class="text-left"><strong>No Battery</strong> (bit 7 set) from UPS firmware &gt;=33.12-0 if no battery isconnected.</p>
+<p class="text-left"><strong>Service Interval Notify</strong> (bit 10 set). The configured battery change interval service has expired<strong></strong></p>
+</td><td><p class="text-left"><strong>No Battery</strong> (bit 7 set) from UPS software version &gt;= 2.0.0.6 and firmware &gt;= 25.1.I. The existence of the battery is checked every minute.</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>UPS Fan Error</strong> (bit 8 set) from UPS software version &gt;= 2.0.0.7 and firmware &gt;= 40.1.I. The UPS fan status is checked each minute.</p>
+<p class="text-left"><strong>Requires a newer (second) hardware revision!</strong></p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Service Interval Notify</strong> (bit 10 set). The configured battery change interval service has expired. Implemented in the UPS software version &gt;= 3.0.0.8;</p>
+</td><td><p class="text-left"><strong>High </strong>(bit 0 set) if battery is fully charged.</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Charging </strong>(bit 3 set)</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>No Battery</strong> (bit 7 set) if no battery was found.</p>
+</td><td><p class="text-left"><strong>No Battery</strong> (bit 7 set). No communication to the battery (applicable only for the model with "Smart Battery" and not with capacitors).</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Over Temperature</strong> (bit 9 set) was detected and the charging of the battery was interrupted.</p>
+<p class="text-left"><strong>Requires a newer (second) hardware revision.</strong> Implemented in the UPS software version &gt;= 3.0.0.18. </p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Service Interval Notify</strong> (bit 10 set). The configured battery service interval has expired.</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Under Temperature</strong> (bit 11 set) was detected and the charging of the battery was interrupted.</p>
+<p class="text-left"><strong>Requires a newer (second) hardware revision.</strong> Implemented in the UPS software version &gt;= 3.0.0.18.</p>
+<p class="text-left"> </p>
+<p class="text-left"><strong>Fuse Not Ok</strong> (bit 12 set). The "Smart Battery" fuse is defective or not available. <strong>Requires a newer (second) hardware revision.</strong> Implemented in the UPS software version &gt;= 3.0.0.18.</p>
+</td><td><p class="text-center">None</p>
+</td><td><p class="text-center">None</p>
+</td><td><p class="text-left">Battery charge status flags and special status information.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="60010635"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 18.0%;"></col><col style="width: 27.8%;"></col><col style="width: 34.4%;"></col><col style="width: 19.6%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">UPS hardware</p></th><th><p class="text-left">PLC libraries to be integrated (category group)</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.0</p>
+</td><td><p class="text-left">PC or CX (x86, x64, ARM)</p>
+</td><td><ul class="list-in-table"><li value="1">Beckhoff BAPI v1;</li><li value="2">Beckhoff P24Vxxxx;</li><li value="3">Beckhoff CP903x card (PCI/ISA);</li><li value="4">Beckhoff CX2100-09x4 models (e.g. CX2100-0904 or CX2100-0914 + "Smart Battery" CX2900-0192);</li><li value="5">The APC devices that come supplied with Beckhoff Industrial PC support the Smart protocol and can be configured with the Windows UPS service.</li></ul>
+
+</td><td><p class="text-left">Tc2_IoFunctions (IO)</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

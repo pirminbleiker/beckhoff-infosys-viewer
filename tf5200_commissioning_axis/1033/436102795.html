@@ -1,0 +1,36 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="436102795" /><meta name="releaseid" content="436102795" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Drive type specific differences</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Drive type specific differences" /><meta name="Microsoft.Help.Id" content="beckhoff-f558-4912-9019-2b572b1f76f8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8321-4624-8fce-e49854e7ad86" /><meta name="Microsoft.Help.TOCOrder" content="28484" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Drive type specific differences" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Drive type specific differences" /><meta name="Microsoft.Help.Keywords" content="Drive" /><meta name="Microsoft.Help.Keywords" content="type" /><meta name="Microsoft.Help.Keywords" content="specific" /><meta name="Microsoft.Help.Keywords" content="differences" /><meta name="System.Keywords" content="Drive" /><meta name="System.Keywords" content="type" /><meta name="System.Keywords" content="specific" /><meta name="System.Keywords" content="differences" /><meta name="Description" content="Depending on the drive type, the actual position controller for the axes is implemented in the CNC or in the drive ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Before (Before starting up the axes, check the electrical safety devices of the axes, especially the emergency stop devices and hardware limit switches. They must be operational.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="436102795" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="436102795" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b191-4217-91b3-ddb568370046">TF5200 | Commissioning of axis</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-436102795"><h1 class="heading" style="color:black;">Drive type specific differences</h1><p>Depending on the drive type, the actual position controller for the axes is implemented in the CNC or in the drive. </p><p>With an intelligent drive, the drive assumes position control. The axis parameters for the position control loop are carried out by corresponding drive parameters. In this case, the CNC position control loop is disabled. The CNC assumes monitoring functions only (e.g. position lag monitoring or collision monitoring) and supplies command value cyclically to the drive.</p><p>On the other hand, if the CNC position controller is used (e.g. Terminal drive type), a manipulated variable is output cyclically to the drive. This manipulated variable contains the appropriate normalisations based on the set axis parameters.</p><p>The table below shows the effect of the above parameters with different drive types:</p><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.25cm;"></col><col style="width: 2.25cm;"></col><col style="width: 2.15cm;"></col><col style="width: 2.16cm;"></col><col style="width: 2.16cm;"></col><col style="width: 2.16cm;"></col></colgroup><tbody><tr><td rowspan="2"><p class="text-left"> </p>
+</td><td colspan="5"><p><strong>Position controller..</strong></p>
+</td></tr><tr><td><p><strong>..in the drive</strong></p>
+</td><td colspan="4"><p><strong>..in the controller</strong></p>
+</td></tr><tr><td><p><strong>Drive type</strong></p>
+</td><td rowspan="2"><p>SERCOS</p>
+</td><td rowspan="2"><p>SERCOS</p>
+</td><td rowspan="2"><p>ProfiDrive MC</p>
+</td><td rowspan="2"><p>Lightbus</p>
+</td><td rowspan="2"><p>Terminal (±10V)</p>
+</td></tr><tr><td><p><strong>Parameter</strong></p>
+</td></tr><tr><td><p>Measuring system resolution<br />wegauf_z,<br />wegauf_n</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>Gain factor of P position control loop Kv</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>Adaptation to D/A<br />multi_gain_z,<br />multi_gain_n</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>X</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>Sign<br />vz_stellgr,<br />vz_istw</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td><td><p>X</p>
+</td></tr></tbody></table><div class="p"></div><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause"><strong>Before starting up the axes, check the electrical safety devices of the axes, especially the emergency stop devices and hardware limit switches. They must be operational.</strong></p></td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

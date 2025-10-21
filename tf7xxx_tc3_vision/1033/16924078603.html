@@ -1,0 +1,197 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16924078603" /><meta name="releaseid" content="16924078603" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnParamsBlobDetection</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnParamsBlobDetection" /><meta name="Microsoft.Help.Id" content="beckhoff-dce3-4a95-ac6f-987b2fcf7815" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-57cb-4d3c-8a1b-346748f23812" /><meta name="Microsoft.Help.TOCOrder" content="37292" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnParamsBlobDetection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnParamsBlobDetection" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="TcVnParamsBlobDetection" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16924078603" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16924078603" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16924078603"><h1 class="heading" style="color:black;">TcVnParamsBlobDetection</h1><div class="textmodule" id="5779239435"></div><p>Offers parameters for blob detection</p><div class="textmodule" id="16924079627"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16924079627-4cc')" id="16924079627-4cc_b"></button><code id="16924079627-4cc">TYPE TcVnParamsBlobDetection :<br />STRUCT<br />    bFilterByArea         : BOOL;<br />    bFilterByCircularity  : BOOL;<br />    bFilterByConvexity    : BOOL;<br />    bFilterByEccentricity : BOOL;<br />    bFilterByInertiaRatio : BOOL;<br />    fMinArea              : REAL;<br />    fMaxArea              : REAL;<br />    fMinCircularity       : REAL;<br />    fMaxCircularity       : REAL;<br />    fMinConvexity         : REAL;<br />    fMaxConvexity         : REAL;<br />    fMinEccentricity      : REAL;<br />    fMaxEccentricity      : REAL;<br />    fMinInertiaRatio      : REAL;<br />    fMaxInertiaRatio      : REAL;<br />    eThresholdType        : ETcVnThresholdType;<br />    fMinThreshold         : REAL;<br />    fMaxThreshold         : REAL;<br />    fThresholdStep        : REAL;<br />    fMinBlobDistance      : REAL;<br />    nMinRepeatability     : UDINT;<br />    eBlobCombination      : ETcVnBlobCombination;<br />    bExcludeBorderBlobs   : BOOL;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="16924081419"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bFilterByArea</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by area (fMinArea &lt;= area &lt;= fMaxArea); strongly recommended to activate for filtering noise with fMinArea.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByCircularity</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by circularity (fMinCircularity &lt;= circularity(4pi * area / perimeter^2) &lt;= fMaxCircularity).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByConvexity</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by convexity (fMinConvexity &lt;= convexity(area / hullArea) &lt;= fMaxConvexity).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByEccentricity</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by eccentricity (fMinEccentricity &lt;= eccentricity &lt;= fMaxEccentricity).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByInertiaRatio</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by inertia ratio (fMinInertiaRatio &lt;= inertia ratio &lt;= fMaxInertiaRatio).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinArea</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">10</p>
+                </td><td>
+                  <p class="text-left">Min estimated blob area in pixel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxArea</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">100000000</p>
+                </td><td>
+                  <p class="text-left">Max estimated blob area in pixel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinCircularity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min circularity (1.0: ideal circle, &lt; 1: less circular, 0: not circular at all)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxCircularity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max circularity (1.0: ideal circle, &lt; 1: less circular, 0: not circular at all)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinConvexity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min convexity (1.0: blob fully convex, &lt; 1: less convex)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxConvexity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max convexity (1.0: blob fully convex, &lt; 1: less convex)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinEccentricity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min eccentricity (0.0: circular, 1.0: linear)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxEccentricity</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max eccentricity (0.0: circular, 1.0: linear)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinInertiaRatio</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min inertia ratio (1.0: equal width and height, 0.0: linear)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxInertiaRatio</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max inertia ratio (1.0: equal width and height, 0.0: linear)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eThresholdType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7e9a-4aa0-ac33-35bf49beec82">ETcVnThresholdType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">TCVN_TT_BINARY</p>
+                </td><td>
+                  <p class="text-left">Threshold type for internally applied threshold method (OTSU_XXX only supported for USINT images).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinThreshold</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">30</p>
+                </td><td>
+                  <p class="text-left">Threshold to start with (if fThresholdStep &gt; 0, otherwise this is the only threshold used).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxThreshold</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">225</p>
+                </td><td>
+                  <p class="text-left">Threshold to end with (if fThresholdStep &gt; 0, otherwise this value is not used).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fThresholdStep</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Sets to 0 if only 1 threshold should be used (much faster than multiple thresholds and combining the results).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinBlobDistance</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">5</p>
+                </td><td>
+                  <p class="text-left">Minimum distance between the center points of two different blobs (only used if fThresholdStep &gt; 0; if distance &lt; fMinBlobDistance, the blobs are treated as the same).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMinRepeatability</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">2</p>
+                </td><td>
+                  <p class="text-left">Minimum number of threshold steps, for which the same contour has to be detected (only used if fThresholdStep &gt; 0; same means center point distance &lt; fMinBlobDistance).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eBlobCombination</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9cb4-47a0-b705-cf29330375b8">ETcVnBlobCombination</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">TCVN_BC_MEDIAN_THRESHOLD</p>
+                </td><td>
+                  <p class="text-left">Selects, which of the multi-threshold blob contours should be returned.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bExcludeBorderBlobs</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">If true, blobs touching the image border are excluded from the results.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7e9a-4aa0-ac33-35bf49beec82"></a><a href="ms-xhelp:///?Id=beckhoff-9cb4-47a0-b705-cf29330375b8"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

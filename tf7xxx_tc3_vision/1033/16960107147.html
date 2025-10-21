@@ -1,0 +1,40 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16960107147" /><meta name="releaseid" content="16960107147" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TrainSampleCluster</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TrainSampleCluster" /><meta name="Microsoft.Help.Id" content="beckhoff-3d7a-4dd3-8b2f-adf97a3a57bb" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6271-4e2b-9e65-151a526ee8bf" /><meta name="Microsoft.Help.TOCOrder" content="40100" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TrainSampleCluster" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TrainSampleCluster" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Train a clusterer with a single sample and return the ID of the cluster the sample has been assigned to, if requested ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16960107147" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16960107147" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16960107147"><h1 class="heading" style="color:black;">TrainSampleCluster</h1><div class="textmodule" id="13467862411"></div><p>Train a clusterer with a single sample and return the ID of the cluster the sample has been assigned to, if requested. The clusterer must be online trainable.</p><div class="textmodule" id="16960108171"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960108171-4cc')" id="16960108171-4cc_b"></button><code id="16960108171-4cc">HRESULT TrainSampleCluster(<br />    HRESULT       hrPrev,<br />    ITcVnMlModel* ipClusterer,<br />    ITcUnknown*   ipSample,<br />    LONG*         pCluster<br />)</code></pre></div><div class="textmodule" id="16960109963"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipClusterer</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3676-4334-a7f3-110bcdb54269">ITcVnMlModel*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Clusterer to be used</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipSample</p>
+                </td><td>
+                  <p class="text-left">
+                    ITcUnknown*
+                  </p>
+                </td><td>
+                  <p class="text-left">Container holding a single input sample (ContainerType_Vector_REAL or ContainerType_Vector_LREAL)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pCluster</p>
+                </td><td>
+                  <p class="text-left">LONG*</p>
+                </td><td>
+                  <p class="text-left">Returns the ID of the cluster the sample has been assigned to (If the pointer is 0, no cluster ID is requested.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-3676-4334-a7f3-110bcdb54269"></a></div></div><div class="textmodule" id="16960110987"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="45560991" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16960112011"><h2 class="subheading">Required License</h2><p>TC3 Machine Learning Realtime Inference</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

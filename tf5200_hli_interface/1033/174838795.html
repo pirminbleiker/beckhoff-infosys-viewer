@@ -1,0 +1,98 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174838795" /><meta name="releaseid" content="174838795" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Data of the M/H function</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Data of the M/H function" /><meta name="Microsoft.Help.Id" content="beckhoff-e881-4273-9531-9c570d187f78" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d5dd-40ea-8fcb-63a7fa23babe" /><meta name="Microsoft.Help.TOCOrder" content="28362" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Data of the M/H function" /><meta name="Microsoft.Help.Keywords" content="Data" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="M/H" /><meta name="Microsoft.Help.Keywords" content="function" /><meta name="System.Keywords" content="Data" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="M/H" /><meta name="System.Keywords" content="function" /><meta name="Description" content="The function number and the execution time are transferred as additional parameters of an M or H function ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174838795" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174838795" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174838795"><h1 class="heading" style="color:black;">Data of the M/H function</h1><div class="metalist"></div><div class="textmodule" id="291464971"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Data of the M/H function</strong><span class="index-entry" id="ID0EDGZO"></span><span class="index-entry" id="ID0EIGZO"></span><span class="index-entry" id="ID0ENGZO"></span><span class="index-entry" id="ID0ESGZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The function number and the execution time are transferred as additional parameters of an M or H function. </p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>HLI_M_H_PROZESS</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p>pMHProcess: POINTER TO HLI_M_H_PROZESS;</p>
+<p class="text-left"> </p>
+<p><strong>Channel-specific, default synchronisation:</strong></p>
+<p><strong>pMHProcess</strong> := ADR(gpCh[<em>channel_idx</em>]^.techno_unit_std_sync[<em>tech_unit_idx</em>].attribut_r.data[0]);</p>
+<p class="text-left"> </p>
+<p><strong>Channel-specific, cross-block synchronisation:</strong></p>
+<p><strong>pMHProcess</strong> := ADR(gpCh[<em>channel_idx</em>]^.techno_unit_late_sync[<em>tech_unit_idx</em>].attribut_r.data[0]);</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC is reading</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="477719691"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number of the M function/H function</strong><span class="index-entry" id="ID0EFLZO"></span><span class="index-entry" id="ID0EKLZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the M or H function. This corresponds to the number for an M or H function programmed in the NC program.</p>
+<p>Example: For instance, if M4711 was programmed.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>FktNr: UDINT;</p>
+<p>FktNr := pMHProcess^.<strong>nr</strong></p>
+</td></tr></tbody></table></div><div class="textmodule" id="477721227"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Probable execution time M/H function</strong><span class="index-entry" id="ID0EPOZO"></span><span class="index-entry" id="ID0EUOZO"></span><span class="index-entry" id="ID0EZOZO"></span><span class="index-entry" id="ID0E5OZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Contains values configured for the channel parameters in the entry P-CHAN-00040 or P-CHAN-00026 (m_prozess_zeit[]). These values can be used to implement timeout monitoring for technology functions in the PLC application.</p>
+<p>or</p>
+<p>If synchronisation type MOS_TS is configured, the sample time offset of the M/H technology function is indicated in this element. It is calculated and output by the NC kernel.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.time</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>Time     : DINT;</p>
+<p>Time := pMHProcess^.<strong>time</strong></p>
+</td></tr><tr><td><p>Characteristics</p>
+</td><td><p>Re. 1.): For spindle-specific M functions the corresponding parameter is called m<em>X</em><em>_prozess_zeit where [</em>X = 3, 4, 5, 19].</p>
+<p>Example: The parameter for the M3 function of a spindle is:</p>
+<p>spindel[<em>index</em>].m3_prozess_zeit.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="291465995"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Block number of the M/H function</strong><span class="index-entry" id="ID0ELUZO"></span><span class="index-entry" id="ID0EQUZO"></span><span class="index-entry" id="ID0EVUZO"></span><span class="index-entry" id="ID0E1UZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Block number from the NC program to specify the program line in the NC program in which the M or H function was programmed.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.satz_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>BlockNr     : UDINT;</p>
+<p>BlockNr := pMHProcess^.<strong>satz_nr</strong></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="477741195"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Program line number of the M/H function</strong><span class="index-entry" id="ID0E5YZO"></span><span class="index-entry" id="ID0EDZZO"></span><span class="index-entry" id="ID0EIZZO"></span><span class="index-entry" id="ID0ENZZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the NC program line in which the M/H function was programmed.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.prg_zeilen_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PrgLineNr: UDINT;</p>
+<p>PrgLineNr := pMHProcess^.<strong>prg_zeilen_nr</strong></p>
+</td></tr></tbody></table></div><div class="textmodule" id="477742731"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number as additional information</strong><span class="index-entry" id="ID0EP3ZO"></span><span class="index-entry" id="ID0EU3ZO"></span><span class="index-entry" id="ID0EZ3ZO"></span><span class="index-entry" id="ID0E53ZO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>A number assigned to an M or H function in the NC program and transferred when the M/H function is output to the interface.</p>
+<p>See [PROG//M/H- functions with additional information].</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.add_nr_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>AddNr     : DINT;</p>
+<p>AddNr := pMHProcess^.<strong>add_nr_r</strong></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="477743755"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number of cross-block synchronised technology functions not acknowledged by the PLC</strong><span class="index-entry" id="ID0EVA1O"></span><span class="index-entry" id="ID0E1A1O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of technology functions not yet acknowledged by the PLC but with cross-block synchronisation and waiting at the interface. The number contains all types of technology functions.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.nr_late_sync</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>NrLateSync     : UINT;</p>
+<p>NrLateSync := pMHProcess^.<strong>nr_late_sync</strong></p>
+</td></tr></tbody></table></div><div class="textmodule" id="477745291"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.3%;"></col><col style="width: 79.6%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Synchronisation type of the M/H function</strong><span class="index-entry" id="ID0E3D1O"></span><span class="index-entry" id="ID0EBE1O"></span><span class="index-entry" id="ID0EGE1O"></span><span class="index-entry" id="ID0ELE1O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Synchronisation type of an M or H function. This value corresponds to the values defined in the channel parameters P-CHAN-00041 and P-CHAN-00027 for a particular technology function.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.synch_ctrl</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DWORD</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>SynchCtrl: DWORD;</p>
+<p>SynchCtrl := pMHProcess^.<strong>synch_ctrl</strong></p>
+</td></tr><tr><td><p>Characteristics</p>
+</td><td><p><strong>This datum is not available in all PLC environments.</strong></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

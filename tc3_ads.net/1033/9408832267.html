@@ -1,0 +1,807 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408832267" /><meta name="releaseid" content="9408832267" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsServer Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsServer Class" /><meta name="Microsoft.Help.Id" content="beckhoff-be6e-49a9-8410-74a5ea9701e8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-905d-47d9-b16c-7e94efdb371e" /><meta name="Microsoft.Help.TOCOrder" content="45328" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsServer Class" /><meta name="Microsoft.Help.F1" content="Class AdsServer" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsServer Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class AdsServer" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Events" /><meta name="Microsoft.Help.Keywords" content="Fields" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Examples" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Events" /><meta name="System.Keywords" content="Fields" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Examples" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Base implementation for an ADS Server ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408832267" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408832267" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408832267"><h1 class="heading" style="color:black;">AdsServer Class</h1><p>Base implementation for an ADS Server.</p><div class="textmodule" id="9417510155"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">System.Object</a>
+          <br />
+  TwinCAT.Ads.Server.AdsServer<br />
+    <a href="ms-xhelp:///?Id=beckhoff-de41-4aa5-9142-d18fa25971a8">TwinCAT.Ads.Server.AdsSymbolicServer</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e">TwinCAT.Ads.Server</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Server (in
+TwinCAT.Ads.Server.dll) Version: 6.0.328+39e3229
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e"></a><a href="ms-xhelp:///?Id=beckhoff-de41-4aa5-9142-d18fa25971a8"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="9417511179"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public abstract class AdsServer : IDisposable</pre><p>The AdsServer type exposes the
+following members.</p></div><div class="textmodule" id="9417512971"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665744395__Web.gif" alt="66676947" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cec9-4826-a6e1-1fcd3da05b3f">AmsServer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the the internal <a href="ms-xhelp:///?Id=beckhoff-cec9-4826-a6e1-1fcd3da05b3f">AmsServer</a>
+object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="63221618" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f68a-43e1-b58d-2bcaf4ea848e">IsConnected</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether AdsServer is connected.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665744395__Web.gif" alt="32123650" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f7c0-4276-bbe2-c5a9e3ff5056">IsDisconnecting</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates, that the AdsServer is actually disconnecting.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="20677397" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fad2-484a-8adc-f5a8f3aa9c1a">IsDisposed</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is disposed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="51878853" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4c32-4abd-983d-dcfbb0c1977c">IsDynamicPort</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating this AdsServer has a dynamic/unfixed port.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="64256498" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-395e-44ef-a658-3bc98ea4e639">Logger</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the logger object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="41437573" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1986-490f-a4a8-93f2a467472e">ServerAddress</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The AMS address of this server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="37393839" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5478-4c75-9429-9af1cd8c9f95">ServerName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="1000233" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2101-4135-b8a5-749eba628026">ServerPort</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the server port.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="9002100" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-256f-4456-8dc8-3160187e68d1">ServerVersion</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Version of the Server.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cec9-4826-a6e1-1fcd3da05b3f"></a><a href="ms-xhelp:///?Id=beckhoff-f68a-43e1-b58d-2bcaf4ea848e"></a><a href="ms-xhelp:///?Id=beckhoff-f7c0-4276-bbe2-c5a9e3ff5056"></a><a href="ms-xhelp:///?Id=beckhoff-fad2-484a-8adc-f5a8f3aa9c1a"></a><a href="ms-xhelp:///?Id=beckhoff-395e-44ef-a658-3bc98ea4e639"></a><a href="ms-xhelp:///?Id=beckhoff-1986-490f-a4a8-93f2a467472e"></a><a href="ms-xhelp:///?Id=beckhoff-5478-4c75-9429-9af1cd8c9f95"></a><a href="ms-xhelp:///?Id=beckhoff-2101-4135-b8a5-749eba628026"></a><a href="ms-xhelp:///?Id=beckhoff-256f-4456-8dc8-3160187e68d1"></a><a href="ms-xhelp:///?Id=beckhoff-4c32-4abd-983d-dcfbb0c1977c"></a></div></div><div class="textmodule" id="9417513995"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="13910042" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4e38-4c4b-8da9-f6636c130d55">AddDeviceNotificationRequest</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Add Device Notification request
+(synchronous).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="58081514" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4177-45a9-b32c-6f17597eb5f6">AddDeviceNotificationRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Add Device Notification request
+(async)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="52971583" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7e92-4128-b0f3-6cfe72a603e5">AddDeviceNotificationResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Add Device Notification
+response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6982200" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9531-46e2-99c5-5f92fbced943">ConnectServer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connect this ADS server to the local ADS
+router.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="62839808" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa6d-4c3e-a86a-e81e84d25832">ConnectServerAndWaitAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Registers the AdsServer at the router asynchronously.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="28687367" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3ff2-4dc3-9bef-43fa347ca6ae">DeleteDeviceNotificationRequest</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Delete Device Notification
+request (synchronous).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="56859719" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4ac5-4985-802f-3182bb918590">DeleteDeviceNotificationRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Delete Device Notification
+request (async).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="41975423" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fe2e-404c-a263-b942ac400e60">DeleteDeviceNotificationResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Delete Device Notification
+response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="42234489" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a49c-4565-9d14-4c8325566e93">DeviceNotificationRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Device Notification request
+asynchronously</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="44566087" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b4be-4a04-bb72-2379944ca812">DeviceNotificationRequestSync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Device Notification request
+(sync)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="65550464" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-74b6-4666-a6f0-a2325f422ce6">Disconnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Disconnects this ADS server from the local ADS
+router.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="53083271" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0f76-46b9-bb26-a21de4aff4bc">Dispose.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Performs application-defined tasks associated
+with freeing, releasing, or resetting unmanaged resources.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="7987396" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-353e-4c11-be34-98606f0e14c0">Dispose(Boolean)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Releases unmanaged and - optionally - managed
+resources.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="4777704" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="42999340" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4687-4883-ad52-85336caa515d">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Finalizes an instance of the AdsServer class.
+(Overrides <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.finalize#system-object-finalize">Object.Finalize.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="51449745" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="60394529" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6cdd-4f07-ac6b-b5f02f391257">GetServerName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6679851" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a> of the current
+instance.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="60118666" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone#system-object-memberwiseclone">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="4197086" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d66f-49c9-86d8-79a0ba48b6fb">OnAddDeviceNotificationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Add Device Notification
+indication is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="37773776" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d5f6-4e1a-a3fe-52dad8275254">OnAddDeviceNotificationConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Add Device Notification
+confirmation is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="4419665" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-eeaa-4e93-85c0-08eab6667926">OnBeforeConnected</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function that is called, when the
+AdsServer is connected, but before
+calling <a href="ms-xhelp:///?Id=beckhoff-2221-4228-82b9-d08d0dd22225">OnConnected.</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="39776986" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2221-4228-82b9-d08d0dd22225">OnConnected</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function that is called, when the
+AdsServer is connected.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="22448556" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3f89-489d-8887-dd3e21b02466">OnDeleteDeviceNotificationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Delete Device Notification
+indication is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="710416" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-068b-4522-889a-0cf8fed83b70">OnDeleteDeviceNotificationConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Delete Device Notification
+confirmation is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="6393752" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cc90-45f4-afbd-5eaa9048bc58">OnDisconnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when the AdsServer is about to be disconnected.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="57543772" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b268-40ef-9daf-00eebfe8aba4">OnReadAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read indication is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="48131900" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5e5b-454e-ab7b-a7714bf417d6">OnReadConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read confirmation is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="30533923" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0765-41d5-aa02-f6b80964f383">OnReadDeviceInfoConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read Device Info
+confirmation is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="6369857" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b919-493a-b7e0-fddd4a7ae290">OnReadDeviceStateAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read State indication is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="57328719" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b8ed-461a-bf13-51b5a6a3f726">OnReadDeviceStateConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read State confirmation is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="46196431" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6807-440b-9b85-f87b3821f5de">OnReadWriteAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read Write indication is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="13114696" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b454-4f88-a00e-b7f62059bc5f">OnReadWriteConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Read Write confirmation is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="50923405" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8c0b-4352-9a46-fb0a9a5e9f30">OnRouterNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler Function for a Router
+Notification.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="55657461" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9e12-490e-b51d-9b2f97350500">OnServerConnectionStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handles the <a href="ms-xhelp:///?Id=beckhoff-4606-416e-8f65-734c0d5d2cd4">ServerConnectionStateChanged</a>
+event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="31155107" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2d46-4146-9747-e9d563daed82">OnWriteAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Write indication is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="11960511" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-226a-40e3-9c54-7412a67eea18">OnWriteConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Write confirmation is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="40535738" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8524-4c87-9bc8-0e9d34d76884">OnWriteControlAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Write Control indication is
+received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="29277325" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fcc8-4ba0-8d7f-3b2521273051">OnWriteControlConfirmationAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Called when an ADS Write Control confirmation
+is received.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="62169337" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e3d5-4ce5-adf0-b75225988be4">ReadDeviceInfoRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Device Info request
+asynchronously</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="22653128" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a156-49d0-a7fb-bf857606cd7e">ReadDeviceInfoRequestSync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Device Info request
+synchronously.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="2551561" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-effd-4610-9daf-160a0a626413">ReadDeviceInfoResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Device Info response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="22964055" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-909b-4f05-993b-febbde2e2b94">ReadDeviceStateRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read State request
+(asynchronous)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="5349906" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5a13-463f-96ce-75fb23dc2e41">ReadDeviceStateRequestSync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read State request
+(synchronous)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="48149155" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c51e-4fce-90e6-da7f2ac98003">ReadDeviceStateResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read State response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="30689211" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b8e3-4510-9259-7abb6bd90dba">ReadRequest</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Request.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="7767443" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d358-46fc-8b3d-c327d7fa624c">ReadRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Request
+asynchronously.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="2798124" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-309b-4b18-8d62-4d327e87c5bb">ReadResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="25183119" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-890f-4348-abe0-4e0374d8e2f7">ReadWriteRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Write request.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="25321486" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e9d6-490b-bb0d-e0de27e33b40">ReadWriteRequestSync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Write request
+synchronously</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="26566784" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3f4f-4652-a76a-9b2d551acc36">ReadWriteResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Read Write Response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="37774472" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="4425934" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f219-46d3-a870-bfb46b9cd6d9">WriteControlRequest</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write Control request
+(synchronous)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="39833411" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8adc-4be2-9b7c-2915a201a7b8">WriteControlRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write Control request
+(asynchronous).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="22956384" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ab88-4079-871c-1502eab40580">WriteControlRequestSync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write Control request
+(synchronous).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="5280871" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e0a8-403b-a049-86718b8997e8">WriteControlResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write Control response.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="47527839" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-576b-44a8-b5b1-0c99992ca21b">WriteRequest</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write request
+synchronously.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="25097370" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8c3b-4326-8c9d-8c0c836c0c02">WriteRequestAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write request
+asynchronously.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="24549746" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c787-4ecc-942b-1c56c47a353d">WriteResponseAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sends an ADS Write response.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4e38-4c4b-8da9-f6636c130d55"></a><a href="ms-xhelp:///?Id=beckhoff-4177-45a9-b32c-6f17597eb5f6"></a><a href="ms-xhelp:///?Id=beckhoff-7e92-4128-b0f3-6cfe72a603e5"></a><a href="ms-xhelp:///?Id=beckhoff-9531-46e2-99c5-5f92fbced943"></a><a href="ms-xhelp:///?Id=beckhoff-fa6d-4c3e-a86a-e81e84d25832"></a><a href="ms-xhelp:///?Id=beckhoff-3ff2-4dc3-9bef-43fa347ca6ae"></a><a href="ms-xhelp:///?Id=beckhoff-4ac5-4985-802f-3182bb918590"></a><a href="ms-xhelp:///?Id=beckhoff-fe2e-404c-a263-b942ac400e60"></a><a href="ms-xhelp:///?Id=beckhoff-a49c-4565-9d14-4c8325566e93"></a><a href="ms-xhelp:///?Id=beckhoff-b4be-4a04-bb72-2379944ca812"></a><a href="ms-xhelp:///?Id=beckhoff-74b6-4666-a6f0-a2325f422ce6"></a><a href="ms-xhelp:///?Id=beckhoff-0f76-46b9-bb26-a21de4aff4bc"></a><a href="ms-xhelp:///?Id=beckhoff-353e-4c11-be34-98606f0e14c0"></a><a href="ms-xhelp:///?Id=beckhoff-4687-4883-ad52-85336caa515d"></a><a href="ms-xhelp:///?Id=beckhoff-d5f6-4e1a-a3fe-52dad8275254"></a><a href="ms-xhelp:///?Id=beckhoff-2221-4228-82b9-d08d0dd22225"></a><a href="ms-xhelp:///?Id=beckhoff-cc90-45f4-afbd-5eaa9048bc58"></a><a href="ms-xhelp:///?Id=beckhoff-8c0b-4352-9a46-fb0a9a5e9f30"></a><a href="ms-xhelp:///?Id=beckhoff-9e12-490e-b51d-9b2f97350500"></a><a href="ms-xhelp:///?Id=beckhoff-4606-416e-8f65-734c0d5d2cd4"></a><a href="ms-xhelp:///?Id=beckhoff-e3d5-4ce5-adf0-b75225988be4"></a><a href="ms-xhelp:///?Id=beckhoff-a156-49d0-a7fb-bf857606cd7e"></a><a href="ms-xhelp:///?Id=beckhoff-effd-4610-9daf-160a0a626413"></a><a href="ms-xhelp:///?Id=beckhoff-909b-4f05-993b-febbde2e2b94"></a><a href="ms-xhelp:///?Id=beckhoff-5a13-463f-96ce-75fb23dc2e41"></a><a href="ms-xhelp:///?Id=beckhoff-c51e-4fce-90e6-da7f2ac98003"></a><a href="ms-xhelp:///?Id=beckhoff-b8e3-4510-9259-7abb6bd90dba"></a><a href="ms-xhelp:///?Id=beckhoff-d358-46fc-8b3d-c327d7fa624c"></a><a href="ms-xhelp:///?Id=beckhoff-309b-4b18-8d62-4d327e87c5bb"></a><a href="ms-xhelp:///?Id=beckhoff-890f-4348-abe0-4e0374d8e2f7"></a><a href="ms-xhelp:///?Id=beckhoff-e9d6-490b-bb0d-e0de27e33b40"></a><a href="ms-xhelp:///?Id=beckhoff-3f4f-4652-a76a-9b2d551acc36"></a><a href="ms-xhelp:///?Id=beckhoff-f219-46d3-a870-bfb46b9cd6d9"></a><a href="ms-xhelp:///?Id=beckhoff-8adc-4be2-9b7c-2915a201a7b8"></a><a href="ms-xhelp:///?Id=beckhoff-ab88-4079-871c-1502eab40580"></a><a href="ms-xhelp:///?Id=beckhoff-e0a8-403b-a049-86718b8997e8"></a><a href="ms-xhelp:///?Id=beckhoff-576b-44a8-b5b1-0c99992ca21b"></a><a href="ms-xhelp:///?Id=beckhoff-8c3b-4326-8c9d-8c0c836c0c02"></a><a href="ms-xhelp:///?Id=beckhoff-c787-4ecc-942b-1c56c47a353d"></a><a href="ms-xhelp:///?Id=beckhoff-d66f-49c9-86d8-79a0ba48b6fb"></a><a href="ms-xhelp:///?Id=beckhoff-eeaa-4e93-85c0-08eab6667926"></a><a href="ms-xhelp:///?Id=beckhoff-3f89-489d-8887-dd3e21b02466"></a><a href="ms-xhelp:///?Id=beckhoff-068b-4522-889a-0cf8fed83b70"></a><a href="ms-xhelp:///?Id=beckhoff-b268-40ef-9daf-00eebfe8aba4"></a><a href="ms-xhelp:///?Id=beckhoff-5e5b-454e-ab7b-a7714bf417d6"></a><a href="ms-xhelp:///?Id=beckhoff-0765-41d5-aa02-f6b80964f383"></a><a href="ms-xhelp:///?Id=beckhoff-b919-493a-b7e0-fddd4a7ae290"></a><a href="ms-xhelp:///?Id=beckhoff-b8ed-461a-bf13-51b5a6a3f726"></a><a href="ms-xhelp:///?Id=beckhoff-6807-440b-9b85-f87b3821f5de"></a><a href="ms-xhelp:///?Id=beckhoff-b454-4f88-a00e-b7f62059bc5f"></a><a href="ms-xhelp:///?Id=beckhoff-2d46-4146-9747-e9d563daed82"></a><a href="ms-xhelp:///?Id=beckhoff-226a-40e3-9c54-7412a67eea18"></a><a href="ms-xhelp:///?Id=beckhoff-8524-4c87-9bc8-0e9d34d76884"></a><a href="ms-xhelp:///?Id=beckhoff-fcc8-4ba0-8d7f-3b2521273051"></a><a href="ms-xhelp:///?Id=beckhoff-6cdd-4f07-ac6b-b5f02f391257"></a></div></div><div class="textmodule" id="9417515019"><h2 class="subheading">Events</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665734411__Web.gif" alt="19621127" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4606-416e-8f65-734c0d5d2cd4">ServerConnectionStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The connection status has changed</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4606-416e-8f65-734c0d5d2cd4"></a></div></div><div class="textmodule" id="12210649995"><h2 class="subheading">Fields</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-008d-4a3b-84a9-4b2f203f59e3">serverVersion</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The version of the AdsServer</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-008d-4a3b-84a9-4b2f203f59e3"></a></div></div><div class="textmodule" id="9417516043"><h2 class="subheading">Remarks</h2><p>Derived classes
+should overwrite the AMS indication methods to react on incoming
+requests. AMS The confirmation methods should be overwritten to
+receive replies on asynchronous requests sent by this ADS
+server.</p></div><div class="textmodule" id="9417517579"><h2 class="subheading">Examples</h2><p>The following
+sample shows how to derive from the AdsServer class and create your own Customized
+ADS Server.
+</p></div><div class="textmodule" id="12210651019"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">class Program<br />{<br />    public static void Main(string[] args)<br />    {<br />    CreateHostBuilder(args).Build().Run();<br />    }<br /><br />    public static IHostBuilder CreateHostBuilder(string[] args) =&gt;<br />    Host.CreateDefaultBuilder(args)<br />        .ConfigureServices((hostContext, services) =&gt;<br />        {<br />        services.AddHostedService&lt;ServerWorker&gt;();<br />        });<br />}</pre></div><div class="textmodule" id="12210652811"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class ServerWorker : BackgroundService<br />{<br />    private readonly ILogger&lt;ServerWorker&gt; _logger;<br /><br />    public ServerWorker(ILogger&lt;ServerWorker&gt; logger)<br />    {<br />    _logger = logger;<br />    }<br /><br />    protected override async Task ExecuteAsync(CancellationToken cancel)<br />    {<br />    // Instantiate the server<br />    AdsSampleServer server = new AdsSampleServer(_logger);<br />    // Connect the server and wait for cancel<br />    await server.ConnectServerAndWaitAsync(cancel); <br />    }<br />}</pre></div><div class="textmodule" id="12210654603"><h2 class="subheading">C#</h2><pre class="codeblock">/*<br /> * Extend the AdsServer class to implement your own ADS server.<br /> */<br />public class AdsSampleServer : AdsServer<br />{<br />    /// &lt;summary&gt;<br />    /// Fixed ADS Port (to be changed ...)<br />    /// &lt;/summary&gt;<br />    const ushort ADS_PORT = 42;<br /><br />    /// &lt;summary&gt;<br />    /// Fixed Name for the ADS Port (change this ...)<br />    /// &lt;/summary&gt;<br />    const string ADS_PORT_NAME = "AdsSampleServer_Port42";<br /><br />    /// &lt;summary&gt;<br />    /// Some simple data / ProcessImage<br />    /// &lt;/summary&gt;<br />    private byte[] _dataBuffer = {1, 2, 3, 4};<br /><br />    /// &lt;summary&gt;<br />    /// Ads State<br />    /// &lt;/summary&gt;<br />    private AdsState _adsState = AdsState.Config;<br />    /// &lt;summary&gt;<br />    /// Device State<br />    /// &lt;/summary&gt;<br />    private ushort _deviceState = 0;<br /><br />    /// &lt;summary&gt;<br />    /// Notification dictionary, thread safe<br />    /// &lt;/summary&gt;<br />    private ConcurrentDictionary&lt;uint, NotificationRequestEntry&gt; _notificationTable = new ConcurrentDictionary&lt;uint, NotificationRequestEntry&gt;();<br /><br />    /// &lt;summary&gt;<br />    /// Simple counter for different Notification handles here.<br />    /// &lt;/summary&gt;<br />    private uint _currentNotificationHandle = 0;<br /><br />    /// &lt;summary&gt;<br />    /// Logger<br />    /// &lt;/summary&gt;<br />    private ILogger _logger;<br /><br />    /* Instantiate an ADS server with a fix ADS port assigned by the ADS router.<br />    */<br /><br />    public AdsSampleServer()<br />    : this(null)<br />    {<br />    }<br /><br />    public AdsSampleServer(ILogger logger) : base(ADS_PORT, ADS_PORT_NAME)<br />    {<br />    base.serverVersion = new Version(0, 0, 1);<br />    _logger = logger;<br />    }<br /><br />    /* Overwrite the indication handlers of the AdsServer class for the services your ADS server<br />     * provides. They are called upon incoming requests. Indications that are not overwritten in<br />     * this class return the ADS DeviceServiceNotSupported error code to the requester.<br />     */<br /><br />    /* Handler function for Write Indication */<br />    protected override Task&lt;ResultWrite&gt; OnWriteAsync(AmsAddress target, uint invokeId, uint indexGroup, uint indexOffset, ReadOnlyMemory&lt;byte&gt; writeData, CancellationToken cancel)<br />    {<br />    ResultWrite result;<br /><br />    switch (indexGroup)     /* use index group (and offset) to distinguish between the services<br />                of this server */<br />    {<br />        case 0x10000:<br />        if (writeData.Length == 4)<br />        {<br />            writeData.CopyTo(_dataBuffer);<br />            result = ResultWrite.CreateSuccess();<br />        }<br />        else<br />        {<br />            result = ResultWrite.CreateError(AdsErrorCode.DeviceInvalidSize);<br />        }<br />        break;<br /><br />        case 0x20000: /* used for the PLC Sample */<br />        if (writeData.Length == 4)<br />        {<br />            uint value = BinaryPrimitives.ReadUInt32LittleEndian(writeData.Span);<br />            result = ResultWrite.CreateSuccess();<br />        }<br />        else<br />        {<br />            result = ResultWrite.CreateError(AdsErrorCode.DeviceInvalidSize);<br />        }<br /><br />        break;<br /><br />        default: /* other services are not supported */<br />        result = ResultWrite.CreateError(AdsErrorCode.DeviceServiceNotSupported);<br />        break;<br />    }<br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for Read Indication */<br />    protected override Task&lt;ResultReadBytes&gt; OnReadAsync(AmsAddress target, uint invokeId, uint indexGroup, uint indexOffset, int readLength, CancellationToken cancel)<br />    {<br />    ResultReadBytes result;<br /><br />    /* Distinguish between services like in OnWriteAsync */<br />    result = ResultReadBytes.CreateSuccess(_dataBuffer.AsMemory());<br /><br />    // or Error with ErrorCode<br />    // result = ResultReadBytes.CreateError(AdsErrorCode.DeviceNotSupported);<br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for ReadWrite Indication */<br />    protected override Task&lt;ResultReadWriteBytes&gt; OnReadWriteAsync(AmsAddress target, uint invokeId, uint indexGroup, uint indexOffset, int readLength, ReadOnlyMemory&lt;byte&gt; writeData, CancellationToken cancel)<br />    {<br />    ResultReadWriteBytes result;<br /><br />    /* Distinguish between services like in AdsWriteInd */<br /><br />    if (readLength == 4 &amp;&amp; writeData.Length == 4)<br />    {<br />        result = ResultReadWriteBytes.CreateSuccess(_dataBuffer.AsMemory(0, 4));<br />    }<br />    else<br />    {<br />        result = ResultReadWriteBytes.CreateError(AdsErrorCode.DeviceInvalidSize);<br />    }<br /><br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for ReadDeviceState Indication */<br />    protected override Task&lt;ResultReadDeviceState&gt; OnReadDeviceStateAsync(AmsAddress target, uint invokeId, CancellationToken cancel)<br />    {<br />    StateInfo state = new StateInfo(_adsState, _deviceState);<br />    ResultReadDeviceState result = ResultReadDeviceState.CreateSuccess(state);<br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for WriteControl Indication */<br />    protected override Task&lt;ResultAds&gt; OnWriteControlAsync(AmsAddress target, uint invokeId, AdsState adsState, ushort deviceState, ReadOnlyMemory&lt;byte&gt; data, CancellationToken cancel)<br />    {<br />    // Set requested ADS and device status<br /><br />    _adsState = adsState;<br />    _deviceState = deviceState;<br /><br />    ResultAds result = ResultAds.CreateSuccess();<br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for AddDeviceNotification Indication */<br />    protected override Task&lt;ResultHandle&gt; OnAddDeviceNotificationAsync(AmsAddress target, uint invokeId, uint indexGroup, uint indexOffset, int dataLength, AmsAddress receiver, NotificationSettings settings, CancellationToken cancel)<br />    {<br />    /* Create a new notification entry an store it in the notification table */<br />    NotificationRequestEntry notEntry = new NotificationRequestEntry(receiver, indexGroup, indexOffset, dataLength, settings);<br /><br />    _notificationTable.AddOrUpdate(_currentNotificationHandle, notEntry, (key, value) =&gt; notEntry);<br />    ResultHandle result = ResultHandle.CreateSuccess(_currentNotificationHandle);<br /><br />    _currentNotificationHandle++;<br />    return Task.FromResult(result);<br /><br />    }<br /><br />    /* Handler function for DeleteDeviceNotification Indication */<br />    protected override Task&lt;ResultAds&gt; OnDeleteDeviceNotificationAsync(AmsAddress target, uint invokeId, uint hNotification, CancellationToken cancel)<br />    {<br />    ResultAds result;<br /><br />    /* check if the requested notification handle is still in the notification table */<br />    if (_notificationTable.ContainsKey(hNotification))<br />    {<br />        NotificationRequestEntry entry = null;<br />        _notificationTable.TryRemove(hNotification, out entry);<br />        result = ResultAds.CreateSuccess();<br />    }<br />    else // notification handle is not in the notification table -&gt; return an error code<br />        // to the requester<br />    {<br />        result =  ResultAds.CreateError(AdsErrorCode.DeviceNotifyHandleInvalid);<br />    }<br /><br />    return Task.FromResult(result);<br />    }<br /><br />    /* Handler function for DeviceNotification Indication */<br />    protected override Task&lt;ResultAds&gt; OnDeviceNotificationAsync(AmsAddress sender, NotificationSamplesStamp[] stampHeaders, CancellationToken cancel)<br />    {<br />    /*<br />     * Call notification handlers.<br />     */<br />    return Task.FromResult(ResultAds.CreateSuccess());<br />    }<br />}<br /><br />/// &lt;summary&gt;<br />/// AdsSampleServer Notification request entry<br />/// &lt;/summary&gt;<br />internal class NotificationRequestEntry<br />{<br />    private AmsAddress _sender;     // the AmsNetId of the requester<br />    private uint _indexGroup;       // the requested index group<br />    private uint _indexOffset;      // the requested index offset<br />    private int _length;        // the number of bytes to send<br />    NotificationSettings _settings; // the notification settings<br /><br />    internal NotificationRequestEntry(AmsAddress sender,<br />                      uint indexGroup,<br />                      uint indexOffset,<br />                      int dataLength,<br />                      NotificationSettings settings)<br />    {<br />    _sender = sender;<br />    _indexGroup = indexGroup;<br />    _indexOffset = indexOffset;<br />    _length = dataLength;<br />    _settings = settings;<br />    }<br />}</pre></div><div class="textmodule" id="9417520651"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e">TwinCAT.Ads.Server
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-a7c1-4a75-9021-d82d69087b23">AdsServer Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3829-406a-a387-02711eda3759">AdsServer Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-31c6-44e8-bf0d-0089e866d66f">AdsServer Events</a></li><li><a href="ms-xhelp:///?Id=beckhoff-6cce-4990-8ad3-ccde82029179">AdsServer Fields</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,42 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242855691" /><meta name="releaseid" content="27021598007078667" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcPlcProject</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcPlcProject" /><meta name="Microsoft.Help.Id" content="beckhoff-08d3-4edb-a69c-4908efbd729e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2e37-4ea5-8754-2084ec5976fa" /><meta name="Microsoft.Help.TOCOrder" content="50962" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcPlcProject" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ITcPlcProject" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Version information" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Version information" /><meta name="Description" content="The class ITcPlcProject enables developers to set properties for a PLC project ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="This (This interface is supported in TwinCAT 3.1 and above)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242855691" lang="en-US" data-node-id="242855691" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242855691"><h1 class="heading" style="color:black;">ITcPlcProject</h1><p>The class ITcPlcProject enables developers to set properties for a PLC project. It usually targets the root node of a PLC project, as shown in the picture below.</p><p><img style="vertical-align: baseline;" src="/tc3_automationinterface/1033/Images/png/243087243__en-US__Web.png" alt="11967790" /> </p><p>The following C# code snippet shows an example about how this class may be used in Automation Interface code:</p><div class="textmodule" id="394707467"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>ITcSmTreeItem plcProjectRootItem = systemManager.LookupTreeItem("TIPC^PlcGenerated");<br />ITcPlcProject iecProjectRoot = (ITcPlcProject)plcProjectRootItem;<br />iecProjectRoot.BootProjectAutostart = true;<br />iecProjectRoot.GenerateBootProject (true);</code> </pre></div><p><strong>Please note: </strong>If you would like to<strong>compile </strong>a PLC project, please use the compiler functionalities of the Visual Studio COM objectEnvDTE, as shown in many of our <a href="ms-xhelp:///?Id=beckhoff-cc3d-486b-bbb4-6ca36fcdacaa">Samples</a> .</p><div class="textmodule" id="394709003"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 57.1%;"></col><col style="width: 17.8%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcPlcProject methods</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-bc45-4c96-ae20-c7ebea32bdd9">GenerateBootProject()</a> </p>
+</td><td>
+<p class="text-left">Equals the entry "Activate Boot project" from the TwinCAT XAE context menu</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-bc45-4c96-ae20-c7ebea32bdd9"></a></div></div><div class="p"></div><div class="textmodule" id="243491467"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 12.5%;"></col><col style="width: 44.6%;"></col><col style="width: 17.8%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcPlcProject properties</p></th><th>
+<p class="text-left">Get/Set</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">BootProjectAutoStart</p>
+</td><td>
+<p class="text-left">Yes / Yes</p>
+</td><td>
+<p class="text-left">Equals the checkbox "Autostart Boot Project" in the dialog shown above</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left">BootProjectEncryption</p>
+</td><td>
+<p class="text-left">Yes / Yes</p>
+</td><td>
+<p class="text-left">Equals the dropdown box "Encryption" in the dialog shown above</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left">TmcFileCopy</p>
+</td><td>
+<p class="text-left">Yes / Yes</p>
+</td><td>
+<p class="text-left">Equals the checkbox "Copy TMC File to Target" in the dialog shown above</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243494027"><h2 class="subheading">Version information</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Required TwinCAT version  </p>
+</td></tr><tr><td>
+<p class="text-left">This interface is supported in TwinCAT 3.1 and above</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,79 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6101048459" /><meta name="releaseid" content="27021603865271435" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>FB_PMA_Source_1Ph</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FB_PMA_Source_1Ph" /><meta name="Microsoft.Help.Id" content="beckhoff-1fac-4591-96d2-d6badd39d087" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8d8d-4e2f-a3d7-0e55c39e2836" /><meta name="Microsoft.Help.TOCOrder" content="18371" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FB_PMA_Source_1Ph" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FB_PMA_Source_1Ph" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="Microsoft.Help.Keywords" content=" Methods" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="System.Keywords" content=" Methods" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="The function block FB_PMA_Source_1Ph writes data from an external PLC data buffer into a multi-array buffer ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_PowerMonitoring (TwinCAT v3.1.4024.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6101048459" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6101048459" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-d8bc-44f4-bd44-18ceb3af0225">TF3650 | TwinCAT 3 Power Monitoring</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6101048459"><h1 class="heading" style="color:black;">FB_PMA_Source_1Ph</h1><div class="textmodule" id="6101059723"><p>The function block FB_PMA_Source_1Ph writes data from an external PLC data buffer into a multi-array buffer.</p><p>It accumulates input data continuously, until the maximum size of the multi-array is reached. When the multi-array is completely filled, it is passed to a function block with the target analysis ID.</p><p>The output buffers are provided for the function blocks whose ID is entered in the array of target IDs. They contain the current and voltage values. The required size of the output buffer may vary depending on the analysis block used. It depends either on the FFT length used or the buffer size.</p></div><div class="textmodule" id="6101084043"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st">FUNCTION BLOCK FB_PMA_Source_1Ph<br />VAR_INPUT<br />    nOwnID            : UDINT;<br />    aDestIDs          : ARRAY[1..GVL_PMA.cMA_MaxDest] OF UDINT;<br />    nResultBuffers    : UDINT := 4;<br />    tTransferTimeout  : LTIME := LTIME#40US;<br />    stInitPars        : ST_PMA_Source_InitPars;<br />END_VAR<br />VAR_OUTPUT<br />    bError            : BOOL;<br />    ipResultMessage   : I_TcMessage;<br />    bNewResults       : BOOL;<br />    nCntResults       : ULINT;<br />END_VAR</pre></div><div class="textmodule" id="6101202827"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199090059__Web.bmp" alt="28521985" /> Inputs</h2><p>The input parameters of this function block represent initialization parameters and have to be assigned during the declaration of the function block instance (alternatively: <a href="ms-xhelp:///?Id=beckhoff-f89b-4843-9904-3d33e230f7e3">Init</a> method). They may only be assigned once. A change at runtime is not possible.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nOwnID</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Identifies the function block instance with a unique ID. This must always be greater than zero. A proven approach is to define an enumeration for this purpose.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aDestIDs</p>
+                </td><td>
+                  <p class="text-left">ARRAY[1..GVL_PMA.cMA_MaxDest] OF UDINT</p>
+                </td><td>
+                  <p class="text-left">Identifies the function block instance with a unique ID. This must always be greater than zero. A proven approach is to define an enumeration for this purpose.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nResultBuffers</p>
+                </td><td>
+                  <p class="text-left">UDINT </p>
+                </td><td>
+                  <p class="text-left">Number of multi-array buffers that are initialized for the results.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">tTransferTimeout</p>
+                </td><td>
+                  <p class="text-left">LTIME </p>
+                </td><td>
+                  <p class="text-left">Setting of the synchronous timeout for internal multi-array forwardings.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">stInitPars</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cf53-429d-9619-c8ff8f264f7b">ST_PMA_Source_InitPars</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Function block-specific structure with initialization parameters. The parameters must match the definition of the input and output buffers.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cf53-429d-9619-c8ff8f264f7b"></a><a href="ms-xhelp:///?Id=beckhoff-f89b-4843-9904-3d33e230f7e3"></a></div></div><div class="textmodule" id="6101099147"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199093771__Web.bmp" alt="55371273" /> Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bError</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE if an error occurs.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipResultMessage</p>
+                </td><td>
+                  <p class="text-left">I_TcMessage</p>
+                </td><td>
+                  <p class="text-left">The interface offers detailed information about the return value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bNewResult</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE once new results have been provided.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nCntResults</p>
+                </td><td>
+                  <p class="text-left">ULINT</p>
+                </td><td>
+                  <p class="text-left">Count value is incremented with new output data.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6101070731"><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/gif/4199082635__Web.gif" alt="28579416" /> Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 76.7%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-48d8-4a73-87b0-3ea62182497e">Call </a></p>
+</td><td><p class="text-left">The method is called in each cycle to write the values to the output buffer.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5255-4ff1-b037-d99c730317be">ResetData </a></p>
+</td><td><p class="text-left">This method can be used to reset the data currently in the buffer.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a3cd-4321-b678-d02ef30519d6">ResetAnalysisChain</a></p>
+</td><td><p class="text-left">Calling this method causes an automatic reset of all algorithms in the full analysis chain.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-f89b-4843-9904-3d33e230f7e3">Init</a> </p>
+</td><td><p class="text-left">Alternative to the function block initialization</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a3cd-4321-b678-d02ef30519d6"></a><a href="ms-xhelp:///?Id=beckhoff-48d8-4a73-87b0-3ea62182497e"></a><a href="ms-xhelp:///?Id=beckhoff-5255-4ff1-b037-d99c730317be"></a><a href="ms-xhelp:///?Id=beckhoff-f89b-4843-9904-3d33e230f7e3"></a></div></div><div class="textmodule" id="1538066955"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4024.0</p></td><td><p class="text-left">PC or CX (x86, x64)</p></td><td><p class="text-left">Tc3_PowerMonitoring</p></td></tr></tbody></table></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-48d8-4a73-87b0-3ea62182497e">Call</a></li><li><a href="ms-xhelp:///?Id=beckhoff-5255-4ff1-b037-d99c730317be">ResetData</a></li><li><a href="ms-xhelp:///?Id=beckhoff-f89b-4843-9904-3d33e230f7e3">Init</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a3cd-4321-b678-d02ef30519d6">ResetAnalysisChain</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,49 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="402355211" /><meta name="releaseid" content="402355211" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>kernelv_ch_get_total_cs_def()</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="kernelv_ch_get_total_cs_def()" /><meta name="Microsoft.Help.Id" content="beckhoff-3be0-4066-bcfd-135927f9602b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d2d6-49c2-a935-a6ae21b27d3f" /><meta name="Microsoft.Help.TOCOrder" content="30589" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="kernelv_ch_get_total_cs_def()" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.kernelv_ch_get_total_cs_def()" /><meta name="Microsoft.Help.Keywords" content="Prototype" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Return values" /><meta name="System.Keywords" content="Prototype" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Return values" /><meta name="Description" content="kernelv_ch_get_total_cs_def(unsigned long int chanIndex, double ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5270/71 | Virtual NCK" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="402355211" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="402355211" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-79bf-4a4d-be4d-c61c3c08b624">TF5270/71 | Virtual NCK</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-402355211"><h1 class="heading" style="color:black;">kernelv_ch_get_total_cs_def()</h1><h2 class="subheading"><strong>Prototype</strong></h2><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 3.90cm;"></col><col style="width: 11.81cm;"></col></colgroup><tbody><tr><td><p>KERNELV_RETURN</p>
+<p class="text-left"> </p>
+</td><td><p>kernelv_ch_get_total_cs_def(unsigned long int chanIndex,<br />                                              double *vector,<br />                                              unsigned long int bufferSize,<br />                                              unsigned long int *retBytes);</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Description</strong></h2><p>Returns the shift and rotation angle of the coordinate system resulting from concatenating all active coordinate systems.</p><p>A vector with six elements is returned. The first three elements contain the shift of the coordinate system origin to the origin of the basic coordinate system. The three following vector elements contain the rotation angle in degrees required to generate the coordinate system from the basic coordinate system. Similar to the documentation of the #CS documentation, the sequence to execute the rotations is <em>ϕ3, </em>.<em> ϕ2, </em>ϕ1 in this order.</p><p><strong>#CS DEF [CS1] [ &lt;v1&gt;,&lt;v2&gt;,&lt;v3&gt;,&lt;ϕ1&gt;,&lt;ϕ2&gt;,&lt;ϕ3&gt; ]</strong></p><div class="p"></div><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 16.3%;"></col><col style="width: 83.6%;"></col></colgroup><tbody><tr><td><p>Index</p>
+</td><td><p>Meaning in the #CS command</p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>&lt;v1&gt;</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>&lt;v2&gt;</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>&lt;v3&gt;</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>&lt;ϕ1&gt;</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>&lt;ϕ2&gt;</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>&lt;ϕ3&gt;</p>
+</td></tr></tbody></table><div class="p"></div><p>If no coordinate system is active, a zero vector is returned.</p><div class="p"></div><h2 class="subheading"><strong>Parameter</strong></h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.50cm;"></col><col style="width: 3.75cm;"></col><col style="width: 11.76cm;"></col></colgroup><tbody><tr><td><p><strong>Name</strong></p>
+</td><td><p><strong>Type</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>chanIndex</p>
+</td><td><p>unsigned long</p>
+</td><td><p>Channel index of the channel.</p>
+</td></tr><tr><td><p>vector</p>
+</td><td><p>double*</p>
+</td><td><p>Pointer to the memory location for the translation vector.</p>
+</td></tr><tr><td><p>bufferSize</p>
+</td><td><p>unsigned long</p>
+</td><td><p>Length of the memory area for the rotation matrix must be at least 3 x sizeof(double).</p>
+</td></tr><tr><td><p>returnLength</p>
+</td><td><p>unsigned long*</p>
+</td><td><p>Pointer to the value to which the actually returned number of bytes is to be written.</p>
+<p>If the transferred memory is too small for the return value, the return value ERR_CNC_RET_MEMORY is returned and this parameter returns the required memory size.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Return values</strong></h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 5.75cm;"></col><col style="width: 1.50cm;"></col><col style="width: 11.75cm;"></col></colgroup><tbody><tr><td><p><strong>Symbol</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>RET_FINISHED</p>
+</td><td><p>0</p>
+</td><td><p>The function was executed without error.</p>
+</td></tr><tr><td><p>ERR_INVALID_CHAN</p>
+</td><td><p>-1</p>
+</td><td><p>The transferred channel index is higher than the number of configured channels –1</p>
+</td></tr><tr><td><p>ERR_CNC_NOT_INIT</p>
+</td><td><p>-3</p>
+</td><td><p>The simulation CNC kernel was not yet initialised.</p>
+</td></tr><tr><td><p>ERR_CNC_RET_MEMORY</p>
+</td><td><p>-4</p>
+</td><td><p>The return value(s) does/do not fit into the memory provided. In this case, the minimum size required for the return is returned in returnLength.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

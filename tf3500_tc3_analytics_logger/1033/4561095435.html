@@ -1,0 +1,79 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4561095435" /><meta name="releaseid" content="9007203815836427" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Overview</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-24T20:46:48.4766893+02:00" /><meta name="Title" content="Overview" /><meta name="Microsoft.Help.Id" content="beckhoff-8b38-4b02-9635-153878a42665" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-058b-4a76-afd5-c6e7c5f87257" /><meta name="Microsoft.Help.TOCOrder" content="17046" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Overview" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Overview" /><meta name="Microsoft.Help.Keywords" content="Components" /><meta name="Microsoft.Help.Keywords" content="List of key features" /><meta name="System.Keywords" content="Components" /><meta name="System.Keywords" content="List of key features" /><meta name="Description" content="The TwinCAT Analytics Logger records process and application data of the machine controller in synchronization with task cycles ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF3500 | Analytics Logger" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4561095435" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4561095435" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-058b-4a76-afd5-c6e7c5f87257"><span>TF3500 | TwinCAT 3 Analytics Logger</span></a></li></ol></header><article role="main" aria-labelledby="heading-4561095435"><h1 class="heading" style="color:black;">Overview</h1><div class="textmodule" id="6898396555"><p>The TwinCAT Analytics Logger records process and application data of the machine controller in synchronization with task cycles. The logger is characterized by its high performance as it operates directly in the real-time context of the TwinCAT controller.</p></div><div class="textmodule" id="6898399755"><p>The TwinCAT Analytics Logger may either act as an MQTT client and transmit the data to a MQTT message broker on a regular basis (called MQTT-mode) or store the data locally in a file on the hard disk of the machine controller (called file-mode). The configuration required is performed in Microsoft Visual Studio®. All variables of the process image and the PLC application can be added easily to the configuration via check boxes without the need for programming.</p></div><div class="textmodule" id="6898401291"><p>When used as an MQTT Client the Logger is able to bypass short disconnects to the Message Broker using a ring buffer functionality to prevent loss of data temporarily. Used in file-mode, a ring buffer can also be configured, which may be useful in case of limited storage capacity or if there is no need for data to be recorded (henceforth referred to as logged) permanently, instead focusing on a fixed time interval.</p></div><div class="textmodule" id="6898402827"><p>The logged data may be used in various ways but its main intention is data analysis with TwinCAT Analytics as wells as data visualization with TwinCAT Scope.</p></div><div class="p"></div><div class="textmodule" id="6898404363"><h2 class="subheading">Components</h2><ul class="list"><li value="1">Configuration surface in TwinCAT project tree</li><li value="2">Description files TcAnalytics.tmc and TcIotBase.tmc</li><li value="3">Drivers TcAnayltics.sys and TcIotDrivers.sys</li></ul></div><div class="p"></div><div class="p"></div><div class="textmodule" id="6898405899"><h2 class="subheading">List of key features</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 30%;"></col><col style="width: 35%;"></col><col style="width: 35%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">
+              <strong>Functionality</strong>
+            </p>
+          </th><th>
+            <p class="text-left">
+              <strong>TwinCAT 3 Analytics Logger<br />as MQTT client</strong>
+            </p>
+          </th><th>
+            <p class="text-left">
+              <strong>TwinCAT 3 Analytics Logger<br />for local storage</strong>
+            </p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">Programable record control</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">Configuration Interface</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">RT Context</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">MQTT</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">No</p>
+          </td></tr><tr><td>
+            <p class="text-left">Analytics Binary Format</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">JSON Format</p>
+          </td><td>
+            <p class="text-center">No</p>
+          </td><td>
+            <p class="text-center">No</p>
+          </td></tr><tr><td>
+            <p class="text-left">File Storage</p>
+          </td><td>
+            <p class="text-center">No</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">Ring Buffer</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">Authentication</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">No</p>
+          </td></tr><tr><td>
+            <p class="text-left">Encryption</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr><tr><td>
+            <p class="text-left">Compression</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td><td>
+            <p class="text-center">Yes</p>
+          </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

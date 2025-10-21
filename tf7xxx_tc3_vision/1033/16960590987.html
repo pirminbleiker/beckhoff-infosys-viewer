@@ -1,0 +1,95 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16960590987" /><meta name="releaseid" content="16960590987" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>WriteCalibrationResult</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="WriteCalibrationResult" /><meta name="Microsoft.Help.Id" content="beckhoff-d716-45d5-a69f-acb69f9c7ca0" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b67a-4f5d-86b2-7804008c550c" /><meta name="Microsoft.Help.TOCOrder" content="40188" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="WriteCalibrationResult" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.WriteCalibrationResult" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="This FB writes calibration results as a json file to the hard drive ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16960590987" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16960590987" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16960590987"><h1 class="heading" style="color:black;">WriteCalibrationResult</h1><div class="textmodule" id="13002227979"></div><p>This FB writes calibration results as a json file to the hard drive.</p><div class="textmodule" id="16960592011"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Constructor:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960592011-4cc')" id="16960592011-4cc_b"></button><code id="16960592011-4cc">WriteCalibrationResult()</code></pre><br /><p>Execute main:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960592011-7cc')" id="16960592011-7cc_b"></button><code id="16960592011-7cc">FB_Main()<br /><br />FB_Main(<br />    PCCH                 sFilePath,<br />    TcVnMatrix3x3_LREAL* paCameraMatrix,<br />    TcVnArray8_LREAL*    paDistortionCoefficients,<br />    TcVnMatrix3x3_LREAL* paRotationMatrix,<br />    TcVnVector3_LREAL*   paTranslationVector,<br />    bool                 bWrite<br />)<br /><br />FB_Main(<br />    bool bWrite<br />)<br /></code></pre></div><div class="textmodule" id="16960593803"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/9007203453831051__Web.jpg" alt="41881763" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 20.0%;"></col><col style="width: 40.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">sFilePath</p>
+                </td><td>
+                  <p class="text-left">PCCH</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Full path of the file or relative path to the default directory on the target pc (e.g. only a file name). If the string is empty, a file name will be generated (containing the current time).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">paCameraMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>*</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the camera matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">paDistortionCoefficients</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnArray8_LREAL</a>*</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the distortion coefficients</p>
+                </td></tr><tr><td>
+                  <p class="text-left">paRotationMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>*</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the rotation matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">paTranslationVector</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnVector3_LREAL</a>*</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the translation vector</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bWrite</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Writing the container is triggered by a rising edge at this input.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nTimeout</p>
+                </td><td>
+                  <p class="text-left">unsigned int</p>
+                </td><td>
+                  <p class="text-left">VISION_ADS_TIMEOUT</p>
+                </td><td>
+                  <p class="text-left">Indicates the time before the function is cancelled.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd"></a></div></div><div class="textmodule" id="16960594827"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="41391553" /> Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bBusy</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">This output remains TRUE until the function block has executed a command, but at the longest for the duration supplied to the 'nTimeout' input. While bBusy = TRUE, no new command will be accepted at the inputs.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bError</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">This output is switched to TRUE as soon as an error occurs during the execution of a command. The command-specific error code is contained in ‘nErrorId’. If the function block has a timeout error, 'bError' is TRUE and 'nErrorId' is 1861 (hexadecimal 0x745). Is reset to FALSE by the execution of a command at the inputs.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nErrorId</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">Contains the ADS error code or the command-specific error code of the last executed command. Is reset to 0 by the execution of a command at the inputs.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="16960595851"><h2 class="subheading">Required License</h2><p>TC3 Vision Base</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,723 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1134249227" /><meta name="releaseid" content="1134249227" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Start of job</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Start of job" /><meta name="Microsoft.Help.Id" content="beckhoff-c906-4e47-80f3-41543ee04ba6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e82b-46c6-9f33-e5423619a7f4" /><meta name="Microsoft.Help.TOCOrder" content="29589" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Start of job" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Start of job" /><meta name="Microsoft.Help.Keywords" content="Start" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="job" /><meta name="System.Keywords" content="Start" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="job" /><meta name="Description" content="There are three options to store a job in the job queue of a channel ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="When (When both command types are used, the user is responsible for avoiding deadlocks or collisions with Job Manager jobs.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1134249227" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1134249227" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8595-40a8-a050-263564931636">TF5200 | Job Manager</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1134249227"><h1 class="heading" style="color:black;">Start of job</h1><p>There are three options to store a job in the job queue of a channel. If the options are used in parallel, they are processed from by the interfaces described below in descending order of priority. If the job queue is full, the client must wait. Implicitly, subordinate clients and their jobs also wait. The figure below shows start variants a) to c):</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.15429in" height="5.36413in" viewBox="0 0 587.109 386.217" xml:space="preserve" color-interpolation-filters="sRGB" class="st19">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st2 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st3 {fill:#e6e6e6;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st4 {fill:#ffffcc;stroke:#0000ff;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.2}
+		.st5 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st6 {fill:#000000;font-family:Calibri;font-size:0.583328em}
+		.st7 {fill:#000000;font-family:Arial;font-size:0.75em}
+		.st8 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st9 {stroke:#000000;stroke-dasharray:5.04,3.6;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st10 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st11 {fill:#00ffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st12 {marker-end:url(#mrkr13-216);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st13 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.46153846153846}
+		.st14 {fill:#ff00ff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st15 {fill:#ffff00;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st16 {fill:#008080;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st17 {font-size:1em}
+		.st18 {fill:#808000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st19 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-216" class="st13" v:arrowType="13" v:arrowSize="2" v:setback="6.5" refX="-6.5" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.1666666666667,-2.1666666666667) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="shape1-1" v:mID="1" v:groupContext="shape" transform="translate(546.712,4.8) rotate(90)">
+			<title>Tabelle.1</title>
+			<path d="M0 386.22 L365.67 386.22" class="st1" />
+		</g>
+		<g id="shape2-4" v:mID="2" v:groupContext="shape" transform="translate(285.809,-234.564)">
+			<title>Tabelle.2</title>
+			<rect x="0" y="258.658" width="70.8661" height="127.559" class="st2" />
+		</g>
+		<g id="group3-6" transform="translate(293.723,-260.945)" v:mID="3" v:groupContext="group">
+			<title>Tabelle.3</title>
+			<g id="group4-7" transform="translate(0,-66.4724)" v:mID="4" v:groupContext="group">
+				<title>Tabelle.4</title>
+				<g id="shape5-8" v:mID="5" v:groupContext="shape">
+					<title>Tabelle.5</title>
+					<rect x="0" y="357.729" width="13.064" height="28.4882" class="st3" />
+				</g>
+				<g id="shape6-10" v:mID="6" v:groupContext="shape" transform="translate(389.837,357.729) rotate(90)">
+					<title>Tabelle.6</title>
+					<path d="M0 386.22 L28.49 386.22" class="st1" />
+				</g>
+			</g>
+			<g id="group7-13" transform="translate(0,-12.5503)" v:mID="7" v:groupContext="group">
+				<title>Tabelle.7</title>
+				<g id="shape8-14" v:mID="8" v:groupContext="shape">
+					<title>Tabelle.8</title>
+					<rect x="0" y="317.98" width="13.064" height="68.2371" class="st3" />
+				</g>
+				<g id="shape9-16" v:mID="9" v:groupContext="shape" transform="translate(389.837,317.98) rotate(90)">
+					<title>Tabelle.9</title>
+					<path d="M0 386.22 L68.24 386.22" class="st1" />
+				</g>
+			</g>
+		</g>
+		<g id="shape10-19" v:mID="10" v:groupContext="shape" transform="translate(285.809,-64.485)">
+			<title>Tabelle.10</title>
+			<rect x="0" y="258.658" width="70.8661" height="127.559" class="st2" />
+		</g>
+		<g id="shape11-21" v:mID="11" v:groupContext="shape" transform="translate(8.16661,-231.918)">
+			<title>Tabelle.11</title>
+			<rect x="0" y="256.013" width="141.449" height="130.205" class="st4" />
+		</g>
+		<g id="shape12-23" v:mID="12" v:groupContext="shape" transform="translate(8.16661,-337.792)">
+			<title>Tabelle.12</title>
+			<desc>AxesGroup</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="31.8898" cy="380.548" width="63.78" height="11.3386" />
+			<rect x="0" y="374.879" width="63.7795" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />AxesGroup</text>		</g>
+		<g id="shape13-26" v:mID="13" v:groupContext="shape" transform="translate(8.16661,-327.02)">
+			<title>Tabelle.13</title>
+			<desc>PathData</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="36.1417" cy="380.548" width="72.29" height="11.3386" />
+			<rect x="0" y="374.879" width="72.2835" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />PathData</text>		</g>
+		<g id="shape14-29" v:mID="14" v:groupContext="shape" transform="translate(77.6154,-337.792)">
+			<title>Tabelle.14</title>
+			<desc>AxesGroup</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="36" cy="380.548" width="72" height="11.3386" />
+			<rect x="0" y="374.879" width="72" height="11.3386" class="st5" />
+			<text x="36.79" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />AxesGroup</text>		</g>
+		<g id="shape15-32" v:mID="15" v:groupContext="shape" transform="translate(79.0328,-327.02)">
+			<title>Tabelle.15</title>
+			<desc>PathData</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="35.2913" cy="380.548" width="70.59" height="11.3386" />
+			<rect x="0" y="374.879" width="70.5827" height="11.3386" class="st5" />
+			<text x="40.23" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />PathData</text>		</g>
+		<g id="shape16-35" v:mID="16" v:groupContext="shape" transform="translate(8.16661,-345.115)">
+			<title>Tabelle.16</title>
+			<desc>MC_MovePath</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="70.7244" cy="377.713" width="141.45" height="17.0079" />
+			<rect x="0" y="369.209" width="141.449" height="17.0079" class="st5" />
+			<text x="40.96" y="380.41" class="st7" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />MC_MovePath</text>		</g>
+		<g id="shape17-38" v:mID="17" v:groupContext="shape" transform="translate(8.16661,-310.663)">
+			<title>Tabelle.17</title>
+			<desc>Execute</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="34.7244" cy="380.548" width="69.45" height="11.3386" />
+			<rect x="0" y="374.879" width="69.4488" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />Execute</text>		</g>
+		<g id="shape18-41" v:mID="18" v:groupContext="shape" transform="translate(83.2847,-299.761)">
+			<title>Tabelle.18</title>
+			<desc>Busy</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="48.94" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Busy</text>		</g>
+		<g id="shape19-44" v:mID="19" v:groupContext="shape" transform="translate(83.2847,-265.875)">
+			<title>Tabelle.19</title>
+			<desc>Error</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="47.9" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Error</text>		</g>
+		<g id="shape20-47" v:mID="20" v:groupContext="shape" transform="translate(1.08,-328.421)">
+			<title>Tabelle.20</title>
+			<path d="M0 386.22 L7.09 386.22" class="st8" />
+		</g>
+		<g id="shape21-50" v:mID="21" v:groupContext="shape" transform="translate(1.08,-316.769)">
+			<title>Tabelle.21</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape22-53" v:mID="22" v:groupContext="shape" transform="translate(149.615,-339.446)">
+			<title>Tabelle.22</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape23-56" v:mID="23" v:groupContext="shape" transform="translate(149.615,-328.431)">
+			<title>Tabelle.23</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape24-59" v:mID="24" v:groupContext="shape" transform="translate(149.615,-316.769)">
+			<title>Tabelle.24</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape25-62" v:mID="25" v:groupContext="shape" transform="translate(149.615,-305.43)">
+			<title>Tabelle.25</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape26-65" v:mID="26" v:groupContext="shape" transform="translate(1.08,-339.446)">
+			<title>Tabelle.26</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape27-68" v:mID="27" v:groupContext="shape" transform="translate(83.2847,-310.663)">
+			<title>Tabelle.27</title>
+			<desc>Done</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="47.17" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Done</text>		</g>
+		<g id="shape28-71" v:mID="28" v:groupContext="shape" transform="translate(149.651,-260.111)">
+			<title>Tabelle.28</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape29-74" v:mID="29" v:groupContext="shape" transform="translate(149.615,-294.091)">
+			<title>Tabelle.29</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape30-77" v:mID="30" v:groupContext="shape" transform="translate(8.16661,-339.446)">
+			<title>Tabelle.30</title>
+			<path d="M0 386.22 L141.45 386.22" class="st9" />
+		</g>
+		<g id="shape31-80" v:mID="31" v:groupContext="shape" transform="translate(83.2847,-253.97)">
+			<title>Tabelle.31</title>
+			<desc>ErrorID</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="41.83" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />ErrorID</text>		</g>
+		<g id="shape32-83" v:mID="32" v:groupContext="shape" transform="translate(82.7178,-277.781)">
+			<title>Tabelle.32</title>
+			<desc>CommandAborted</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="9.65" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />CommandAborted</text>		</g>
+		<g id="shape33-86" v:mID="33" v:groupContext="shape" transform="translate(149.615,-271.414)">
+			<title>Tabelle.33</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape34-89" v:mID="34" v:groupContext="shape" transform="translate(149.615,-282.753)">
+			<title>Tabelle.34</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape35-92" v:mID="35" v:groupContext="shape" transform="translate(8.15528,-328.426)">
+			<title>Tabelle.35</title>
+			<path d="M0 386.22 L141.45 386.22" class="st9" />
+		</g>
+		<g id="shape36-95" v:mID="36" v:groupContext="shape" transform="translate(82.5647,-289.308)">
+			<title>Tabelle.36</title>
+			<desc>Active</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="44.72" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Active</text>		</g>
+		<g id="shape37-98" v:mID="37" v:groupContext="shape" transform="translate(149.746,-249.02)">
+			<title>Tabelle.37</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape38-101" v:mID="38" v:groupContext="shape" transform="translate(83.3792,-242.879)">
+			<title>Tabelle.38</title>
+			<desc>JobID</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="46.66" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />JobID</text>		</g>
+		<g id="shape39-104" v:mID="39" v:groupContext="shape" transform="translate(8.01354,-299.383)">
+			<title>Tabelle.39</title>
+			<desc>BufferMode</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="34.7244" cy="380.548" width="69.45" height="11.3386" />
+			<rect x="0" y="374.879" width="69.4488" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />BufferMode</text>		</g>
+		<g id="shape40-107" v:mID="40" v:groupContext="shape" transform="translate(0.926929,-305.489)">
+			<title>Tabelle.40</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape41-110" v:mID="41" v:groupContext="shape" transform="translate(83.5455,-231.54)">
+			<title>Tabelle.41</title>
+			<desc>Fb</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="55.44" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Fb</text>		</g>
+		<g id="shape42-113" v:mID="42" v:groupContext="shape" transform="translate(60.4545,-366.217)">
+			<title>Tabelle.42</title>
+			<desc>Prio 1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.8425" cy="376.217" width="39.69" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Prio 1</text>		</g>
+		<g id="shape43-115" v:mID="43" v:groupContext="shape" transform="translate(8.16661,-61.8394)">
+			<title>Tabelle.43</title>
+			<rect x="0" y="256.013" width="141.449" height="130.205" class="st4" />
+		</g>
+		<g id="shape44-117" v:mID="44" v:groupContext="shape" transform="translate(8.16661,-167.713)">
+			<title>Tabelle.44</title>
+			<desc>AxesGroup</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="31.8898" cy="380.548" width="63.78" height="11.3386" />
+			<rect x="0" y="374.879" width="63.7795" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />AxesGroup</text>		</g>
+		<g id="shape45-120" v:mID="45" v:groupContext="shape" transform="translate(8.16661,-156.942)">
+			<title>Tabelle.45</title>
+			<desc>PathData</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="36.1417" cy="380.548" width="72.29" height="11.3386" />
+			<rect x="0" y="374.879" width="72.2835" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />PathData</text>		</g>
+		<g id="shape46-123" v:mID="46" v:groupContext="shape" transform="translate(77.6154,-167.713)">
+			<title>Tabelle.46</title>
+			<desc>AxesGroup</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="36" cy="380.548" width="72" height="11.3386" />
+			<rect x="0" y="374.879" width="72" height="11.3386" class="st5" />
+			<text x="36.79" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />AxesGroup</text>		</g>
+		<g id="shape47-126" v:mID="47" v:groupContext="shape" transform="translate(79.0328,-156.942)">
+			<title>Tabelle.47</title>
+			<desc>PathData</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="35.2913" cy="380.548" width="70.59" height="11.3386" />
+			<rect x="0" y="374.879" width="70.5827" height="11.3386" class="st5" />
+			<text x="40.23" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />PathData</text>		</g>
+		<g id="shape48-129" v:mID="48" v:groupContext="shape" transform="translate(8.16661,-175.036)">
+			<title>Tabelle.48</title>
+			<desc>MC_MovePath</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="70.7244" cy="377.713" width="141.45" height="17.0079" />
+			<rect x="0" y="369.209" width="141.449" height="17.0079" class="st5" />
+			<text x="40.96" y="380.41" class="st7" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />MC_MovePath</text>		</g>
+		<g id="shape49-132" v:mID="49" v:groupContext="shape" transform="translate(8.16661,-140.584)">
+			<title>Tabelle.49</title>
+			<desc>Execute</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="34.7244" cy="380.548" width="69.45" height="11.3386" />
+			<rect x="0" y="374.879" width="69.4488" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />Execute</text>		</g>
+		<g id="shape50-135" v:mID="50" v:groupContext="shape" transform="translate(83.2847,-129.682)">
+			<title>Tabelle.50</title>
+			<desc>Busy</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="48.94" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Busy</text>		</g>
+		<g id="shape51-138" v:mID="51" v:groupContext="shape" transform="translate(83.2847,-95.7965)">
+			<title>Tabelle.51</title>
+			<desc>Error</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="47.9" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Error</text>		</g>
+		<g id="shape52-141" v:mID="52" v:groupContext="shape" transform="translate(1.08,-158.342)">
+			<title>Tabelle.52</title>
+			<path d="M0 386.22 L7.09 386.22" class="st8" />
+		</g>
+		<g id="shape53-144" v:mID="53" v:groupContext="shape" transform="translate(1.08,-146.69)">
+			<title>Tabelle.53</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape54-147" v:mID="54" v:groupContext="shape" transform="translate(149.615,-169.367)">
+			<title>Tabelle.54</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape55-150" v:mID="55" v:groupContext="shape" transform="translate(149.615,-158.352)">
+			<title>Tabelle.55</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape56-153" v:mID="56" v:groupContext="shape" transform="translate(149.615,-146.69)">
+			<title>Tabelle.56</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape57-156" v:mID="57" v:groupContext="shape" transform="translate(149.615,-135.351)">
+			<title>Tabelle.57</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape58-159" v:mID="58" v:groupContext="shape" transform="translate(1.08,-169.367)">
+			<title>Tabelle.58</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape59-162" v:mID="59" v:groupContext="shape" transform="translate(83.2847,-140.584)">
+			<title>Tabelle.59</title>
+			<desc>Done</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="47.17" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Done</text>		</g>
+		<g id="shape60-165" v:mID="60" v:groupContext="shape" transform="translate(149.651,-90.0328)">
+			<title>Tabelle.60</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape61-168" v:mID="61" v:groupContext="shape" transform="translate(149.615,-124.013)">
+			<title>Tabelle.61</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape62-171" v:mID="62" v:groupContext="shape" transform="translate(8.16661,-169.367)">
+			<title>Tabelle.62</title>
+			<path d="M0 386.22 L141.45 386.22" class="st9" />
+		</g>
+		<g id="shape63-174" v:mID="63" v:groupContext="shape" transform="translate(83.2847,-83.891)">
+			<title>Tabelle.63</title>
+			<desc>ErrorID</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="41.83" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />ErrorID</text>		</g>
+		<g id="shape64-177" v:mID="64" v:groupContext="shape" transform="translate(82.7178,-107.702)">
+			<title>Tabelle.64</title>
+			<desc>CommandAborted</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="9.65" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />CommandAborted</text>		</g>
+		<g id="shape65-180" v:mID="65" v:groupContext="shape" transform="translate(149.615,-101.335)">
+			<title>Tabelle.65</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape66-183" v:mID="66" v:groupContext="shape" transform="translate(149.615,-112.674)">
+			<title>Tabelle.66</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape67-186" v:mID="67" v:groupContext="shape" transform="translate(8.15528,-158.348)">
+			<title>Tabelle.67</title>
+			<path d="M0 386.22 L141.45 386.22" class="st9" />
+		</g>
+		<g id="shape68-189" v:mID="68" v:groupContext="shape" transform="translate(82.5647,-119.23)">
+			<title>Tabelle.68</title>
+			<desc>Active</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="44.72" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Active</text>		</g>
+		<g id="shape69-192" v:mID="69" v:groupContext="shape" transform="translate(149.746,-78.9417)">
+			<title>Tabelle.69</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape70-195" v:mID="70" v:groupContext="shape" transform="translate(83.3792,-72.8)">
+			<title>Tabelle.70</title>
+			<desc>JobID</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="46.66" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />JobID</text>		</g>
+		<g id="shape71-198" v:mID="71" v:groupContext="shape" transform="translate(8.01354,-129.304)">
+			<title>Tabelle.71</title>
+			<desc>BufferMode</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="34.7244" cy="380.548" width="69.45" height="11.3386" />
+			<rect x="0" y="374.879" width="69.4488" height="11.3386" class="st5" />
+			<text x="4" y="382.65" class="st6" v:langID="1031"><v:paragraph /><v:tabList />BufferMode</text>		</g>
+		<g id="shape72-201" v:mID="72" v:groupContext="shape" transform="translate(0.926929,-135.41)">
+			<title>Tabelle.72</title>
+			<path d="M0 386.22 L7.09 386.22" class="st1" />
+		</g>
+		<g id="shape73-204" v:mID="73" v:groupContext="shape" transform="translate(83.5455,-61.4614)">
+			<title>Tabelle.73</title>
+			<desc>Fb</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="380.548" width="66.34" height="11.3386" />
+			<rect x="0" y="374.879" width="66.3307" height="11.3386" class="st5" />
+			<text x="55.44" y="382.65" class="st6" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />Fb</text>		</g>
+		<g id="shape74-207" v:mID="74" v:groupContext="shape" transform="translate(15.1002,-33.2252)">
+			<title>Tabelle.74</title>
+			<desc>a) MC_MovePath</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="52.4409" cy="376.217" width="104.89" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />a) MC_MovePath</text>		</g>
+		<g id="shape75-209" v:mID="75" v:groupContext="shape" transform="translate(312.454,-275.312)">
+			<title>Tabelle.75</title>
+			<rect x="0" y="345.824" width="22.9606" height="40.3937" class="st11" />
+		</g>
+		<g id="shape76-211" v:mID="76" v:groupContext="shape" transform="translate(215.226,-332.359)">
+			<title>Tabelle.76</title>
+			<path d="M0 386.22 L55.14 386.22" class="st12" />
+		</g>
+		<g id="shape77-217" v:mID="77" v:groupContext="shape" transform="translate(311.888,-107.005)">
+			<title>Tabelle.77</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st14" />
+		</g>
+		<g id="shape78-219" v:mID="78" v:groupContext="shape" transform="translate(315.573,-279.918)">
+			<title>Tabelle.78</title>
+			<rect x="0" y="372.592" width="15.874" height="13.6252" class="st15" />
+		</g>
+		<g id="group79-221" transform="translate(195.384,-139.603)" v:mID="79" v:groupContext="group">
+			<title>Tabelle.79</title>
+			<g id="shape80-222" v:mID="80" v:groupContext="shape">
+				<title>Tabelle.80</title>
+				<rect x="0" y="335.194" width="19.2756" height="51.0236" class="st16" />
+			</g>
+			<g id="shape81-224" v:mID="81" v:groupContext="shape" transform="translate(7.93701,-36.8504)">
+				<title>Tabelle.81</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape82-226" v:mID="82" v:groupContext="shape" transform="translate(7.93701,-28.3465)">
+				<title>Tabelle.82</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape83-228" v:mID="83" v:groupContext="shape" transform="translate(7.93701,-19.8425)">
+				<title>Tabelle.83</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape84-230" v:mID="84" v:groupContext="shape" transform="translate(7.93701,-11.3386)">
+				<title>Tabelle.84</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+		</g>
+		<g id="group85-232" transform="translate(195.384,-309.682)" v:mID="85" v:groupContext="group">
+			<title>Tabelle.85</title>
+			<g id="shape86-233" v:mID="86" v:groupContext="shape">
+				<title>Tabelle.86</title>
+				<rect x="0" y="335.194" width="19.2756" height="51.0236" class="st16" />
+			</g>
+			<g id="shape87-235" v:mID="87" v:groupContext="shape" transform="translate(7.93701,-36.8504)">
+				<title>Tabelle.87</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape88-237" v:mID="88" v:groupContext="shape" transform="translate(7.93701,-28.3465)">
+				<title>Tabelle.88</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape89-239" v:mID="89" v:groupContext="shape" transform="translate(7.93701,-19.8425)">
+				<title>Tabelle.89</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+			<g id="shape90-241" v:mID="90" v:groupContext="shape" transform="translate(7.93701,-11.3386)">
+				<title>Tabelle.90</title>
+				<ellipse cx="2.83465" cy="383.383" rx="2.83465" ry="2.83465" class="st15" />
+			</g>
+		</g>
+		<g id="shape91-243" v:mID="91" v:groupContext="shape" transform="translate(149.561,-267.162)">
+			<title>Tabelle.91</title>
+			<path d="M0 386.22 L121.21 386.22" class="st12" />
+		</g>
+		<g id="shape92-248" v:mID="92" v:groupContext="shape" transform="translate(215.226,-165.115)">
+			<title>Tabelle.92</title>
+			<path d="M0 386.22 L56.36 386.22" class="st12" />
+		</g>
+		<g id="shape93-253" v:mID="93" v:groupContext="shape" transform="translate(185.179,-366.217)">
+			<title>Tabelle.93</title>
+			<desc>Prio 2</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.8425" cy="376.217" width="39.69" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Prio 2</text>		</g>
+		<g id="shape94-255" v:mID="94" v:groupContext="shape" transform="translate(298.565,-366.217)">
+			<title>Tabelle.94</title>
+			<desc>Prio 3</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.8425" cy="376.217" width="39.69" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Prio 3</text>		</g>
+		<g id="shape95-257" v:mID="95" v:groupContext="shape" transform="translate(161.912,-26.1386)">
+			<title>Tabelle.95</title>
+			<desc>b) Write CNC objects</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="52.4409" cy="376.217" width="104.89" height="20" />
+			<text x="4" y="372.62" class="st10" v:langID="1031"><v:paragraph /><v:tabList />b) Write CNC <tspan x="4" dy="1.2em" class="st17">objects </tspan> </text>		</g>
+		<g id="shape96-260" v:mID="96" v:groupContext="shape" transform="translate(155.959,-267.162)">
+			<title>Tabelle.96</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st11" />
+		</g>
+		<g id="shape97-262" v:mID="97" v:groupContext="shape" transform="translate(155.959,-95.1181)">
+			<title>Tabelle.97</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st14" />
+		</g>
+		<g id="shape98-264" v:mID="98" v:groupContext="shape" transform="translate(226.826,-332.359)">
+			<title>Tabelle.98</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st18" />
+		</g>
+		<g id="shape99-266" v:mID="99" v:groupContext="shape" transform="translate(225.692,-166.532)">
+			<title>Tabelle.99</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st16" />
+		</g>
+		<g id="shape100-268" v:mID="100" v:groupContext="shape" transform="translate(292.508,-272.831)">
+			<title>Tabelle.100</title>
+			<path d="M0 386.22 L55.66 386.22" class="st1" />
+		</g>
+		<g id="shape101-271" v:mID="101" v:groupContext="shape" transform="translate(322.182,-291.257)">
+			<title>Tabelle.101</title>
+			<desc>n ... 2 1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="22.207" cy="350.726" width="44.42" height="70.982" />
+			<text x="19.05" y="325.53" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />n<v:newlineChar /><tspan x="17.66" dy="1.2em" class="st17">...<v:newlineChar /></tspan><tspan x="19.17" dy="1.2em" class="st17">2<v:newlineChar /><v:newlineChar /></tspan><tspan x="19.17" dy="2.4em" class="st17">1</tspan></text>		</g>
+		<g id="shape102-276" v:mID="102" v:groupContext="shape" transform="translate(313.208,-107.005)">
+			<title>Tabelle.102</title>
+			<desc>n ... 3 2 1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="22.207" cy="350.726" width="44.42" height="70.982" />
+			<text x="19.05" y="325.53" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />n<v:newlineChar /><tspan x="17.66" dy="1.2em" class="st17">...<v:newlineChar /></tspan><tspan x="19.17" dy="1.2em" class="st17">3<v:newlineChar /></tspan><tspan x="19.17" dy="1.2em" class="st17">2<v:newlineChar /></tspan><tspan x="19.17" dy="1.2em" class="st17">1</tspan></text>		</g>
+		<g id="shape103-282" v:mID="103" v:groupContext="shape" transform="translate(311.888,-121.178)">
+			<title>Tabelle.103</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st16" />
+		</g>
+		<g id="shape104-284" v:mID="104" v:groupContext="shape" transform="translate(311.888,-135.351)">
+			<title>Tabelle.104</title>
+			<rect x="0" y="372.044" width="15.874" height="14.1732" class="st15" />
+		</g>
+		<g id="shape105-286" v:mID="105" v:groupContext="shape" transform="translate(335.415,-284.17)">
+			<title>Tabelle.105</title>
+			<path d="M0 386.22 L31.18 386.22" class="st8" />
+		</g>
+		<g id="shape106-289" v:mID="106" v:groupContext="shape" transform="translate(310.731,-225.512)">
+			<title>Tabelle.106</title>
+			<path d="M55.87 327.56 L55.87 386.22 L0 386.22" class="st8" />
+		</g>
+		<g id="shape107-292" v:mID="107" v:groupContext="shape" transform="translate(696.948,160.706) rotate(90)">
+			<title>Tabelle.107</title>
+			<path d="M0 386.22 L17.55 386.22" class="st12" />
+		</g>
+		<g id="shape108-297" v:mID="108" v:groupContext="shape" transform="translate(295.73,-102.753)">
+			<title>Tabelle.108</title>
+			<path d="M0 386.22 L52.44 386.22" class="st1" />
+		</g>
+		<g id="shape109-300" v:mID="109" v:groupContext="shape" transform="translate(292.895,-33.2252)">
+			<title>Tabelle.109</title>
+			<desc>c) #MC_MovePath command</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="94.9606" cy="376.217" width="189.93" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />c) #MC_MovePath command</text>		</g>
+		<g id="shape110-302" v:mID="110" v:groupContext="shape" transform="translate(479.392,-338.071)">
+			<title>Tabelle.110</title>
+			<desc>Client</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="53.8583" cy="376.217" width="107.72" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Client</text>		</g>
+		<g id="shape111-304" v:mID="111" v:groupContext="shape" transform="translate(297.047,-64.485)">
+			<title>Tabelle.111</title>
+			<desc>Channel n</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="28.7008" cy="376.217" width="57.41" height="20" />
+			<text x="4.3" y="379.82" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Channel n</text>		</g>
+		<g id="shape112-306" v:mID="112" v:groupContext="shape" transform="translate(291.378,-234.564)">
+			<title>Tabelle.112</title>
+			<desc>Channel m</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="31.8898" cy="376.217" width="63.78" height="20" />
+			<text x="5.85" y="379.82" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Channel m</text>		</g>
+		<g id="shape113-308" v:mID="113" v:groupContext="shape" transform="translate(479.392,-168.661)">
+			<title>Tabelle.113</title>
+			<desc>Agent</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="48.189" cy="376.217" width="96.38" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Agent</text>		</g>
+		<g id="shape114-310" v:mID="114" v:groupContext="shape" transform="translate(311.888,-316.769)">
+			<title>Tabelle.114</title>
+			<rect x="0" y="372.044" width="23.5276" height="14.1732" class="st18" />
+		</g>
+		<g id="group115-312" transform="translate(392.936,-66.7717)" v:mID="115" v:groupContext="group">
+			<title>Tabelle.115</title>
+			<g id="group116-313" transform="translate(0,-19.8425)" v:mID="116" v:groupContext="group">
+				<title>Tabelle.116</title>
+				<g id="shape117-314" v:mID="117" v:groupContext="shape">
+					<title>Tabelle.117</title>
+					<rect x="0" y="377.713" width="10.2294" height="8.50394" class="st3" />
+				</g>
+				<g id="shape118-316" v:mID="118" v:groupContext="shape" transform="translate(389.052,377.713) rotate(90)">
+					<title>Tabelle.118</title>
+					<path d="M0 386.22 L8.5 386.22" class="st1" />
+				</g>
+			</g>
+			<g id="group119-319" transform="translate(0,-3.74636)" v:mID="119" v:groupContext="group">
+				<title>Tabelle.119</title>
+				<g id="shape120-320" v:mID="120" v:groupContext="shape">
+					<title>Tabelle.120</title>
+					<rect x="0" y="370.121" width="10.2294" height="16.0962" class="st3" />
+				</g>
+				<g id="shape121-322" v:mID="121" v:groupContext="shape" transform="translate(389.052,370.121) rotate(90)">
+					<title>Tabelle.121</title>
+					<path d="M0 386.22 L16.1 386.22" class="st1" />
+				</g>
+			</g>
+		</g>
+		<g id="shape122-325" v:mID="122" v:groupContext="shape" transform="translate(404.274,-72.2835)">
+			<title>Tabelle.122</title>
+			<desc>Job queue (FIFO = FirstInFirstOut)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="69.4488" cy="376.217" width="138.9" height="20" />
+			<text x="4" y="372.62" class="st10" v:langID="1031"><v:paragraph /><v:tabList />Job queue<v:newlineChar /><tspan x="4" dy="1.2em" class="st17">(FIFO = FirstInFirstOut)</tspan></text>		</g>
+		<g id="shape123-328" v:mID="123" v:groupContext="shape" transform="translate(163.329,-289.291)">
+			<title>Tabelle.123</title>
+			<desc>CNC objects</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="52.4409" cy="376.217" width="104.89" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />CNC objects</text>		</g>
+		<g id="shape124-330" v:mID="124" v:groupContext="shape" transform="translate(-151.44,-117.203) rotate(-60.041)">
+			<title>Tabelle.124</title>
+			<path d="M0 386.22 L42.32 386.22" class="st1" />
+		</g>
+		<g id="shape125-333" v:mID="125" v:groupContext="shape" transform="translate(-81.6641,-205.449) rotate(-43.2921)">
+			<title>Tabelle.125</title>
+			<path d="M0 386.22 L28.85 386.22" class="st1" />
+		</g>
+		<g id="shape126-336" v:mID="126" v:groupContext="shape" transform="translate(-18.4785,-253.729) rotate(-31.4743)">
+			<title>Tabelle.126</title>
+			<path d="M0 386.22 L23.79 386.22" class="st1" />
+		</g>
+		<g id="shape127-339" v:mID="127" v:groupContext="shape" transform="translate(371.676,-289.213)">
+			<title>Tabelle.127</title>
+			<desc>MC_MovePath[...]</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="97.0866" cy="376.217" width="194.18" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />MC_MovePath[...]  </text>		</g>
+		<g id="shape128-341" v:mID="128" v:groupContext="shape" transform="translate(262.075,-283.01) rotate(-10.3476)">
+			<title>Tabelle.128</title>
+			<path d="M0 386.22 L39.45 386.22" class="st1" />
+		</g>
+		<g id="shape129-344" v:mID="129" v:groupContext="shape" transform="translate(6.00661,-55.4331)">
+			<title>Tabelle.129</title>
+			<path d="M0 386.22 L537.66 386.22" class="st1" />
+		</g>
+		<g id="shape130-347" v:mID="130" v:groupContext="shape" transform="translate(654.429,4.8) rotate(90)">
+			<title>Tabelle.130</title>
+			<path d="M0 386.22 L365.67 386.22" class="st1" />
+		</g>
+		<g id="shape131-350" v:mID="131" v:groupContext="shape" transform="translate(149.156,-95.1181)">
+			<title>Tabelle.131</title>
+			<path d="M0 386.22 L122.43 386.22" class="st12" />
+		</g>
+		<g id="shape132-355" v:mID="132" v:groupContext="shape" transform="translate(60.4545,5.68434E-14)">
+			<title>Tabelle.132</title>
+			<desc>PLC</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.8425" cy="376.217" width="39.69" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />PLC</text>		</g>
+		<g id="shape133-357" v:mID="133" v:groupContext="shape" transform="translate(190.259,5.68434E-14)">
+			<title>Tabelle.133</title>
+			<desc>HMI</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.8425" cy="376.217" width="39.69" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />HMI</text>		</g>
+		<g id="shape134-359" v:mID="134" v:groupContext="shape" transform="translate(298.565,5.68434E-14)">
+			<title>Tabelle.134</title>
+			<desc>CNC program</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="122.304" cy="376.217" width="244.61" height="20" />
+			<text x="4" y="379.82" class="st10" v:langID="1031"><v:paragraph /><v:tabList />CNC program</text>		</g>
+		<g id="group135-361" transform="translate(293.723,-90.8661)" v:mID="135" v:groupContext="group">
+			<title>Tabelle.135</title>
+			<g id="group136-362" transform="translate(0,-66.4724)" v:mID="136" v:groupContext="group">
+				<title>Tabelle.136</title>
+				<g id="shape137-363" v:mID="137" v:groupContext="shape">
+					<title>Tabelle.137</title>
+					<rect x="0" y="357.729" width="13.064" height="28.4882" class="st3" />
+				</g>
+				<g id="shape138-365" v:mID="138" v:groupContext="shape" transform="translate(389.837,357.729) rotate(90)">
+					<title>Tabelle.138</title>
+					<path d="M0 386.22 L28.49 386.22" class="st1" />
+				</g>
+			</g>
+			<g id="group139-368" transform="translate(0,-12.5503)" v:mID="139" v:groupContext="group">
+				<title>Tabelle.139</title>
+				<g id="shape140-369" v:mID="140" v:groupContext="shape">
+					<title>Tabelle.140</title>
+					<rect x="0" y="317.98" width="13.064" height="68.2371" class="st3" />
+				</g>
+				<g id="shape141-371" v:mID="141" v:groupContext="shape" transform="translate(389.837,317.98) rotate(90)">
+					<title>Tabelle.141</title>
+					<path d="M0 386.22 L68.24 386.22" class="st1" />
+				</g>
+			</g>
+		</g>
+		<g id="shape142-374" v:mID="142" v:groupContext="shape" transform="translate(554.126,-57.5324) rotate(32.8285)">
+			<title>Tabelle.142</title>
+			<path d="M0 386.22 L52.29 386.22" class="st1" />
+		</g>
+	</g>
+</svg><figcaption>Variants to start a job</figcaption></div><ul class="list"><li value="1">Variant a) Commanding via (PLC) PLCopen Part 4 block <a href="ms-xhelp:///?Id=beckhoff-6442-4cf2-a87c-163cc52c265c">MC_MovePath</a>. The block can be used for both commanding and commanded channels.</li><li value="2">Variant b) Describe several CNC objects in specified order. The MC_MovePath function described in a) is triggered. Typically, this access is used by an HMI. The interface can be used for commanding and commanded channels. (see <a href="ms-xhelp:///?Id=beckhoff-700d-433f-b851-fdc0d4f42df4">CNC objects</a>)</li></ul><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_jobmanager/1033/Images/bk_infosymbol.png" alt="49668646" /></td><td class="info-content"><p class="safety-cause">Variant c) requires at least one commanding channel and one commanded channel.<br />Variant a) can only be commanded by the PLC.<br />Variants a) and b) can basically be used in any CNC channel irrespective of the Job Manager mode.</p></td></tr></tbody></table><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_jobmanager/1033/Images/bk_infosymbol.png" alt="44364630" /></td><td class="info-content"><p class="safety-cause">Starting an NC program is still possible using the previously known HLI MCM automatic state indicator despite the fact that the Job Manager is in use.</p><p class="safety-consequence">Regardless of whether it is started in the agent or client, only a single program is executed without parameters and without job identification. A program start commanded by the MCM automatic state indicator is not stored in the job queue. It does not recognise any job statuses, only known and documented (channel) statuses.</p></td></tr></tbody></table><div class="p"></div><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">When both command types are used, the user is responsible for avoiding deadlocks or collisions with Job Manager jobs.</p></td></tr></tbody></table><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6442-4cf2-a87c-163cc52c265c"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-49e0-85c4-59ba0f38bc17"></a><a href="ms-xhelp:///?Id=beckhoff-700d-433f-b851-fdc0d4f42df4"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,176 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117463563" /><meta name="releaseid" content="27021597881686539" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Specification of the ADS system services</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-24T20:46:48.4766893+02:00" /><meta name="Title" content="Specification of the ADS system services" /><meta name="Microsoft.Help.Id" content="beckhoff-1d5a-4685-85ea-99112360abfe" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ff1c-4061-85a9-5c0f1507cef3" /><meta name="Microsoft.Help.TOCOrder" content="162" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Specification of the ADS system services" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Specification of the ADS system services" /><meta name="Microsoft.Help.Keywords" content="Specification" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="ADS" /><meta name="Microsoft.Help.Keywords" content="system" /><meta name="Microsoft.Help.Keywords" content="services" /><meta name="System.Keywords" content="Specification" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="ADS" /><meta name="System.Keywords" content="system" /><meta name="System.Keywords" content="services" /><meta name="Description" content="This section covers those ADS services which have identical meanings and effects with every TwinCAT ADS unit ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117463563" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117463563" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e53b-49b5-8c0c-cf832352e39f"><span>TwinCAT 3 | Basics</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117463563"><h1 class="heading" style="color:black;">Specification of the ADS system services</h1><p>This section covers those ADS services which have identical meanings and effects with every TwinCAT ADS unit. In this section are also included services to access the PLC process diagram of the physical inputs and outputs. </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 12.5%;"></col><col style="width: 18.7%;"></col><col style="width: 9.3%;"></col><col style="width: 29.6%;"></col><col style="width: 29.6%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Index<br /> Group</p></th><th>
+<p class="text-left">Index<br /> Offset</p></th><th>
+<p class="text-left">Access</p></th><th>
+<p class="text-left">Data type</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x0000F003</p>
+</td><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W: UINT8[n] R: UINT32</p>
+</td><td>
+<p class="text-left"><strong>GET_SYMHANDLE_BYNAME </strong>A handle (code word) is assigned to the name contained in the write data and is returned to the caller as a result.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F004</p>
+</td><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left">Reserved.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F005 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF=symHandle</p>
+</td><td>
+<p class="text-left">R/W</p>
+</td><td>
+<p class="text-left">UINT8[n]</p>
+</td><td>
+<p class="text-left"><strong>READ_/WRITE_SYMVAL_BYHANDLE </strong>Reads the value of the variable identified by ‚symHdl' or assigns a value to the variable. The ‚symHdl' must first have been determined by the GET_SYMHANDLE_BYNAME services.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F006</p>
+</td><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left">W</p>
+</td><td>
+<p class="text-left">UINT32</p>
+</td><td>
+<p class="text-left"><strong>RELEASE_SYMHANDLE </strong>The code (handle) contained in the write data for an interrogated, named PLC variable is released.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F020 </p>
+</td><td>
+<p class="text-left">0x0001F400- 0xFFFFFFFF</p>
+</td><td>
+<p class="text-left">R/W</p>
+</td><td>
+<p class="text-left">UINT8[n]</p>
+</td><td>
+<p class="text-left"><strong>READ_I - WRITE_I </strong>PLC process diagram of the physical inputs (%I field). Offset is byte offset.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F021 </p>
+</td><td>
+<p class="text-left">0x000FA000- 0xFFFFFFFF</p>
+</td><td>
+<p class="text-left">R/W</p>
+</td><td>
+<p class="text-left">UINT8</p>
+</td><td>
+<p class="text-left"><strong>READ_IX - WRITE_IX </strong>PLC process diagram of the physical inputs (%IX field). The index offset contains the bit address which is calculated from base offset (0xFA000) + byte number +8 + bit number</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F025 </p>
+</td><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">ULONG</p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_IOIMAGE_RISIZE</strong>Byte length of the PLC process diagram of the physical inputs.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F030 </p>
+</td><td>
+<p class="text-left">0x0003E800- 0xFFFFFFFF</p>
+</td><td>
+<p class="text-left">R/W</p>
+</td><td>
+<p class="text-left">UINT8[n]</p>
+</td><td>
+<p class="text-left"><strong>READ_Q - WRITE_Q </strong>PLC process diagram of the physical outputs (%Q field). Offset is byte offset.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F031 </p>
+</td><td>
+<p class="text-left">0x001F4000- 0xFFFFFFFF</p>
+</td><td>
+<p class="text-left">R/W</p>
+</td><td>
+<p class="text-left">UINT8</p>
+</td><td>
+<p class="text-left"><strong>READ_QX - WRITE_QX </strong>PLC process diagram of the physical outputs(%QX field). The index offset contains the bit address which is calculated from the base offset (0x1F4000) + byte number *8 + bit number.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F035 </p>
+</td><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">ULONG</p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_IOIMAGE_ROSIZE </strong>Byte length of the PLC process diagram of the physical outputs.</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F080 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> n * ULONG[3] :=<br />IG1, IO1, Len1,<br /> IG2, IO2, Len2,<br /> ...,<br /> IG(n), IO(n), Len(n)<br /><br />R:<br /> n * ULONG<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br />Result1, Result2, ..., Result(n),<br /> Data1, Data2, ..., Data(n)<br /></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_READ </strong>The write-data contains a list of multiple, separate AdsReadReq(IG, IO, Len, Data) sub-commands. The read-data contains a list of return codes followed by the requested data.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F081 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> (n * ULONG[3])<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br /><strong>IG1, IO1, Len1,<br /> IG2, IO2, Len2,<br /> ...,<br /> IG(n), IO(n), Len(n),<br /> Data1, Data2, ..., Data(n)</strong><br /><br /> R:<br /> n * ULONG :=<br /><strong>Result1, Result2, ..., Result(n)<br /></strong></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_WRITE </strong>The write-data contains a list of multiple, separate AdsWriteReq(IG, IO, Len, Data) sub-commands.<br />The read-data contains a list of return codes.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F082 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> (n * ULONG[4])<br /> + UINT8[WriteLen1]<br /> + UINT8[WriteLen2]<br /> + ...,<br /> + UINT8[WriteLen(n)] :=<br /><strong>IG1, IO1, ReadLen1, WriteLen1,<br /> IG2, IO2, ReadLen2, WriteLen2,<br /> ...,<br /> IG(n), IO(n), ReadLen(n), ..., WriteLen(n),<br /> WriteData1, WriteData2, ..., WriteData(n)</strong><br /><br /> R:<br /> (n * ULONG[2])<br /> + UINT8[ReturnLen1]<br /> + UINT8[ReturnLen2]<br /> + ...,<br /> + UINT8[ReturnLen(n)] :=<br /><strong>Result1, ReturnLen1,<br /> Result2, ReturnLen2,<br /> ...,<br /> Result(n), ReturnLen(n),<br /> Read</strong>Data1, ReadData2, ..., ReadData(n)<strong><br /></strong></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_READWRITE </strong>The write-data contains a list of multiple, separate AdsReadWriteReq(IG, IO, readLen, writeLen, Data) sub-commands.<br />The read-data contains a list of return codes and return data length followed by the requested data.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F083 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> n * ULONG[3] :=<br />IG1, IO1, Len1,<br /> IG2, IO2, Len2,<br /> ...,<br /> IG(n), IO(n), Len(n)<br /><br />R:<br /> n * ULONG<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br />Result1, Result2, ..., Result(n),<br /> Data1, Data2, ..., Data(n)<br /></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_READEX </strong>The write-data contains a list of multiple, separate AdsReadReq(IG, IO, Len, Data) sub-commands.The read-data contains a list of return codes followed by the requested data.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F084 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> n * ULONG[3] :=<br />IG1, IO1, Len1,<br /> IG2, IO2, Len2,<br /> ...,<br /> IG(n), IO(n), Len(n)<br /><br />R:<br /> n * ULONG<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br />Result1, Result2, ..., Result(n),<br /> Data1, Data2, ..., Data(n)<br /></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_READEX2 </strong>The write-data contains a list of multiple, separate AdsReadReq(IG, IO, Len, Data) sub-commands.The read-data contains a list of return codes followed by the requested data.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F085 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /> (n * ULONG[3]) :=<br /><strong>IG1, IO1, Len1,<br /> IG2, IO2, Len2,<br /> ...,<br /> IG(n), IO(n), Len(n)</strong><br /><br /><br />R:<br /> (n * ULONG)<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br /><strong>Result1, Result2, ..., Result(n),<br /> Handle1, Handle2,..., Handle(n)<br /></strong></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_ADDDEVNOTE </strong>The write-data contains a list of multiple, separate AdsAddDeviceNotifications(IG, IO, Len, Data) sub-commands.The read-data contains a list of return codes followed by the requested notification handles.<br /></p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F086 </p>
+</td><td>
+<p class="text-left">0x00000000- 0xFFFFFFFF= n (number of internal sub-commands)n(max) = 500</p>
+</td><td>
+<p class="text-left">R&amp;W</p>
+</td><td>
+<p class="text-left">W:<br /><strong>Handle1, Handle2,..., Handle(n)<br /></strong><br /><br />R:<br /> (n * ULONG)<br /> + UINT8[Len1]<br /> + UINT8[Len2]<br /> + ...,<br /> + UINT8[Len(n)] :=<br /><strong>Result1, Result2, ..., Result(n)</strong><br /></p>
+</td><td>
+<p class="text-left"><strong>ADSIGRP_SUMUP_DELDEVNOTE </strong>The write-data contains a list of multiple handles.The read-data contains a list of return codes.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

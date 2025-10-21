@@ -1,0 +1,142 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="297420683" /><meta name="releaseid" content="297420683" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Profile rounding, technology and dynamics during feed motion</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Profile rounding, technology and dynamics during feed motion" /><meta name="Microsoft.Help.Id" content="beckhoff-f19e-4088-8c69-e98814389ca5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-db15-4b1c-84ee-d4b265f87eed" /><meta name="Microsoft.Help.TOCOrder" content="30785" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Profile rounding" /><meta name="Microsoft.Help.F1" content="technology and dynamics during feed motion" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Profile rounding" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.technology and dynamics during feed motion" /><meta name="Microsoft.Help.Keywords" content="Machining on profile roundings" /><meta name="Microsoft.Help.Keywords" content="Dynamics in the profile rounding" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Machining on profile roundings" /><meta name="System.Keywords" content="Dynamics in the profile rounding" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="In comparison to straight sections, there may be deviations in material characteristics (e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5290 | Cutting Plus" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="297420683" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="297420683" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fc0c-4d0e-812c-fb838f1f601f">TF5290 | Cutting Plus</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-297420683"><h1 class="heading" style="color:black;">Profile rounding, technology and dynamics during feed motion</h1><h2 class="subheading"><strong>Machining on profile roundings</strong></h2><p>In comparison to straight sections, there may be deviations in material characteristics (e.g. wall thickness) in the area of the profile roundings. When the limits to the profile roundings are crossed, this can be signalled by M/H functions. As a result, the process can be influenced by the PLC. The M/H functions are always of the MOS type (M functions without synchronisation).</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="850" viewBox="0 0 500 850"><defs><style>
+      .a27728fe-7f87-4fff-84cd-de1116db66a1, .a2cf11bd-144a-44e0-b0d9-eae917ae4041, .ab19126f-4b98-4c48-947c-ee7e6f4d6a6e {
+        stroke: #3f3f3f;
+      }
+
+      .a27728fe-7f87-4fff-84cd-de1116db66a1, .a2cf11bd-144a-44e0-b0d9-eae917ae4041, .ab19126f-4b98-4c48-947c-ee7e6f4d6a6e, .f426ca93-e6fa-43e4-95d6-2abfea21d643 {
+        stroke-linejoin: round;
+      }
+
+      .a27728fe-7f87-4fff-84cd-de1116db66a1, .a2cf11bd-144a-44e0-b0d9-eae917ae4041, .a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb, .a63b2c8b-a1de-41dd-8517-825e2b740ec4, .a714ad2f-24b5-47cc-ade5-ef034953ce2e, .ab19126f-4b98-4c48-947c-ee7e6f4d6a6e, .ab1f8d66-9842-4c94-8eca-05db83208caa, .bac9854a-cb48-4aa8-800a-05ff1cab08e7, .f2185d89-6896-4c7d-a572-d01cb015d292, .f426ca93-e6fa-43e4-95d6-2abfea21d643 {
+        stroke-width: 0.75px;
+      }
+
+      .ab19126f-4b98-4c48-947c-ee7e6f4d6a6e {
+        fill: url(#ba9e942b-63f5-43ae-9b62-1a14d8cffd1a);
+      }
+
+      .a27728fe-7f87-4fff-84cd-de1116db66a1 {
+        fill: url(#be7948ca-d09b-4748-b0bc-24f8a43a9713);
+      }
+
+      .a2cf11bd-144a-44e0-b0d9-eae917ae4041 {
+        fill: url(#a56646fc-304d-4c8e-8698-01c84688cf42);
+      }
+
+      .a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb, .a63b2c8b-a1de-41dd-8517-825e2b740ec4, .a714ad2f-24b5-47cc-ade5-ef034953ce2e, .ab1f8d66-9842-4c94-8eca-05db83208caa, .ab9c0d9e-ec87-44eb-ace3-7a676b332550, .b2e9fd55-8852-4904-862d-7eb8ca690075, .b6dd9575-a043-4c8c-b779-9fbf4227df23, .bac9854a-cb48-4aa8-800a-05ff1cab08e7, .f426ca93-e6fa-43e4-95d6-2abfea21d643 {
+        stroke: #00133f;
+      }
+
+      .ab1f8d66-9842-4c94-8eca-05db83208caa {
+        fill: url(#ad1cf020-cb76-4665-8538-cbacaf9cd6ba);
+      }
+
+      .a63b2c8b-a1de-41dd-8517-825e2b740ec4 {
+        fill: url(#af614580-4d3e-45a4-8b84-834c9354a94d);
+      }
+
+      .a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb, .f426ca93-e6fa-43e4-95d6-2abfea21d643 {
+        fill: none;
+      }
+
+      .a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb, .ab9c0d9e-ec87-44eb-ace3-7a676b332550, .b2e9fd55-8852-4904-862d-7eb8ca690075, .b6dd9575-a043-4c8c-b779-9fbf4227df23 {
+        stroke-miterlimit: 1;
+      }
+
+      .a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb {
+        stroke-dasharray: 4.943 4.943;
+      }
+
+      .aa9f55d9-f2f1-4a79-b8be-8d7900024c6c, .ab9c0d9e-ec87-44eb-ace3-7a676b332550, .b6dd9575-a043-4c8c-b779-9fbf4227df23, .eb8171c3-51bb-4d4b-8663-b7b9160dc10c {
+        fill: #00133f;
+      }
+
+      .a836c762-f3ff-42df-840c-574c8593446b, .aa9f55d9-f2f1-4a79-b8be-8d7900024c6c {
+        font-size: 16px;
+        font-family: ArialMT, Arial;
+      }
+
+      .f2185d89-6896-4c7d-a572-d01cb015d292 {
+        stroke: #515151;
+        fill: url(#f45345de-c86c-45c0-857f-bbc3030f1277);
+      }
+
+      .a714ad2f-24b5-47cc-ade5-ef034953ce2e {
+        fill: url(#a33d070a-9411-46da-b2de-d65c0d5f481a);
+      }
+
+      .f2c03507-c2c5-4c85-a3f1-1136bbee60c2 {
+        font-size: 14px;
+      }
+
+      .bac9854a-cb48-4aa8-800a-05ff1cab08e7 {
+        fill: url(#a9930496-89c3-4ff9-81e5-86aecef7fdcd);
+      }
+
+      .b2e9fd55-8852-4904-862d-7eb8ca690075, .b6dd9575-a043-4c8c-b779-9fbf4227df23 {
+        stroke-width: 0.5px;
+      }
+
+      .b2e9fd55-8852-4904-862d-7eb8ca690075 {
+        fill: #fff;
+      }
+    </style><linearGradient id="ba9e942b-63f5-43ae-9b62-1a14d8cffd1a" data-name="Neues Verlaufsfeld 26" x1="97.775" y1="257.218" x2="355.036" y2="-0.043" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#949494" /><stop offset="0.085" stop-color="#9a9a9a" /><stop offset="0.203" stop-color="#acacac" /><stop offset="0.339" stop-color="#c9c9c9" /><stop offset="0.488" stop-color="#f2f2f2" /><stop offset="0.532" stop-color="#fff" /><stop offset="0.667" stop-color="#ddd" /><stop offset="0.89" stop-color="#a8a8a8" /><stop offset="1" stop-color="#949494" /></linearGradient><linearGradient id="be7948ca-d09b-4748-b0bc-24f8a43a9713" x1="110.322" y1="381.367" x2="342.919" y2="148.77" xlink:href="#ba9e942b-63f5-43ae-9b62-1a14d8cffd1a" /><linearGradient id="a56646fc-304d-4c8e-8698-01c84688cf42" x1="97.752" y1="530.622" x2="355.014" y2="273.361" xlink:href="#ba9e942b-63f5-43ae-9b62-1a14d8cffd1a" /><linearGradient id="ad1cf020-cb76-4665-8538-cbacaf9cd6ba" data-name="Neues Verlaufsfeld 27" x1="146.119" y1="287.032" x2="311.335" y2="121.816" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00a3d9" /><stop offset="0.043" stop-color="#1faede" /><stop offset="0.145" stop-color="#62c6e8" /><stop offset="0.243" stop-color="#9adbf0" /><stop offset="0.332" stop-color="#c6eaf6" /><stop offset="0.411" stop-color="#e5f6fb" /><stop offset="0.478" stop-color="#f8fdfe" /><stop offset="0.525" stop-color="#fff" /><stop offset="0.565" stop-color="#f6fcfe" /><stop offset="0.631" stop-color="#ddf3fa" /><stop offset="0.715" stop-color="#b5e4f4" /><stop offset="0.813" stop-color="#7dd0ec" /><stop offset="0.922" stop-color="#37b7e1" /><stop offset="1" stop-color="#00a3d9" /></linearGradient><linearGradient id="af614580-4d3e-45a4-8b84-834c9354a94d" x1="146.006" y1="404.166" x2="311.222" y2="238.951" xlink:href="#ad1cf020-cb76-4665-8538-cbacaf9cd6ba" /><linearGradient id="f45345de-c86c-45c0-857f-bbc3030f1277" data-name="Unbenannter Verlauf 30" x1="128.169" y1="830.45" x2="352.025" y2="606.594" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.078" stop-color="#838383" /><stop offset="0.14" stop-color="#8d8d8d" /><stop offset="0.197" stop-color="#9e9e9e" /><stop offset="0.25" stop-color="#b6b6b6" /><stop offset="0.301" stop-color="#d4d4d4" /><stop offset="0.333" stop-color="#ebebeb" /><stop offset="0.353" stop-color="#e2e2e2" /><stop offset="0.477" stop-color="#adadad" /><stop offset="0.537" stop-color="#999" /><stop offset="0.593" stop-color="#bcbcbc" /><stop offset="0.655" stop-color="#dbdbdb" /><stop offset="0.707" stop-color="#eee" /><stop offset="0.743" stop-color="#f5f5f5" /><stop offset="0.781" stop-color="#dcdcdc" /><stop offset="0.836" stop-color="#bfbfbf" /><stop offset="0.891" stop-color="#aaa" /><stop offset="0.945" stop-color="#9d9d9d" /><stop offset="0.996" stop-color="#999" /></linearGradient><linearGradient id="a33d070a-9411-46da-b2de-d65c0d5f481a" x1="129.503" y1="818.204" x2="93.939" y2="782.639" xlink:href="#ad1cf020-cb76-4665-8538-cbacaf9cd6ba" /><linearGradient id="a9930496-89c3-4ff9-81e5-86aecef7fdcd" x1="93.898" y1="654.565" x2="129.992" y2="618.47" xlink:href="#ad1cf020-cb76-4665-8538-cbacaf9cd6ba" /></defs><title>2-3-3_1 Ausgabe einer Technologiefunktion an Profilrundung (image12)</title><g id="be898916-a0f6-47e3-beb5-558b48cdbd1a" data-name="mantelflaeche"><rect class="ab19126f-4b98-4c48-947c-ee7e6f4d6a6e" x="82.946" y="67.64" width="291.395" height="117.42" /><rect class="a27728fe-7f87-4fff-84cd-de1116db66a1" x="82.946" y="223.932" width="291.395" height="78.225" /><rect class="a2cf11bd-144a-44e0-b0d9-eae917ae4041" x="82.923" y="341.044" width="291.395" height="117.42" /><rect class="ab1f8d66-9842-4c94-8eca-05db83208caa" x="83.029" y="184.906" width="291.395" height="39.035" /><rect class="a63b2c8b-a1de-41dd-8517-825e2b740ec4" x="82.916" y="302.041" width="291.395" height="39.036" /><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="388.419" y1="204.208" x2="68.838" y2="204.208" /></g><g id="b9e82624-fcb3-40fd-8a52-d85bde7a7f36" data-name="bemassung 1"><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="388.399" y1="321.519" x2="68.818" y2="321.519" /><polygon class="eb8171c3-51bb-4d4b-8663-b7b9160dc10c" points="296.8 159.548 294.349 156.943 302.086 155.122 299.796 162.733 297.346 160.128 178.59 272.551 178.044 271.97 296.8 159.548" /><path class="ab9c0d9e-ec87-44eb-ace3-7a676b332550" d="M273.376,185.955a3,3,0,1,1-1.895-3.8A3,3,0,0,1,273.376,185.955Z" /><polygon class="eb8171c3-51bb-4d4b-8663-b7b9160dc10c" points="265.589 271.75 265.589 268.174 258.706 272.148 265.589 276.123 265.589 272.547 334.353 272.547 334.353 271.75 265.589 271.75" /><rect class="eb8171c3-51bb-4d4b-8663-b7b9160dc10c" x="178.589" y="271.75" width="118.763" height="0.797" /><circle class="ab9c0d9e-ec87-44eb-ace3-7a676b332550" cx="229.215" cy="223.946" r="3" /><text id="bbf8c894-8211-4f66-aeeb-6f772ec321be" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(248.714 258.672)">N10</text><text id="b058005a-6671-4cb5-ac2e-cd164618d1b6" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(256.743 153.719)">N20</text><text id="b59c4049-85c7-4387-b2f8-e7f22e90b33a" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(100.87 149.856)">Output M300</text><line class="f426ca93-e6fa-43e4-95d6-2abfea21d643" x1="173.531" y1="158.916" x2="229.012" y2="223.926" /><text id="e092b6e2-4e7d-4802-acea-8a6c07f53cea" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(155.328 111.22)">Output M400</text><line class="f426ca93-e6fa-43e4-95d6-2abfea21d643" x1="214.989" y1="120.28" x2="270.471" y2="185.29" /></g><g id="aa115096-c292-4502-a3b7-c0c7e5679a21" data-name="rechteckprofil"><path class="f2185d89-6896-4c7d-a572-d01cb015d292" d="M364.22,805.255H131.267A24.1,24.1,0,0,1,107.2,781.184V655.86a24.1,24.1,0,0,1,24.072-24.071H364.22v-13H131.267A37.18,37.18,0,0,0,94.2,655.86V781.184a37.18,37.18,0,0,0,37.072,37.071H364.22Z" /><path class="a714ad2f-24b5-47cc-ade5-ef034953ce2e" d="M107.224,782.353h-13A37.188,37.188,0,0,0,129.5,818.21V805.183A24.1,24.1,0,0,1,107.224,782.353Z" /></g><g id="b4410760-dc35-4625-a7ea-800e8b8c4625" data-name="bemassung 2"><polygon points="381.414 717.618 381.414 714.042 388.297 718.016 381.414 721.991 381.414 718.415 77.651 718.415 77.651 717.618 381.414 717.618" /><text id="bab7ff82-fb27-45d5-9b3a-cecc33f8f07c" data-name="p9" class="a836c762-f3ff-42df-840c-574c8593446b" transform="translate(398.038 722.722)">Y<tspan class="f2c03507-c2c5-4c85-a3f1-1136bbee60c2" x="10.672" y="5">ACS</tspan></text><text id="f7975b94-16b5-435d-a032-0eb09eec4a16" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(208.854 767.497)">U<tspan class="f2c03507-c2c5-4c85-a3f1-1136bbee60c2" x="11.555" y="5">ACS</tspan></text><circle class="ab9c0d9e-ec87-44eb-ace3-7a676b332550" cx="229.037" cy="718.055" r="3" /><path class="eb8171c3-51bb-4d4b-8663-b7b9160dc10c" d="M254.74,723.943c-.011.1,1.642,7.955,1.642,7.955l-7.711-2.557Z" /><path class="eb8171c3-51bb-4d4b-8663-b7b9160dc10c" d="M238.031,743.7a25.791,25.791,0,0,1-34.681-19.934H202.8a26.313,26.313,0,0,0,50.826,4.561l-.67.257A25.729,25.729,0,0,1,238.031,743.7Z" /><text id="e9532aca-86d6-46e6-aa80-2093a30f9516" data-name="p9" class="aa9f55d9-f2f1-4a79-b8be-8d7900024c6c" transform="translate(262.46 733.059)">+</text><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="130.352" y1="603.075" x2="130.352" y2="677.009" /><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="151.781" y1="654.932" x2="77.848" y2="654.932" /><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="77.707" y1="782.37" x2="151.641" y2="782.37" /><line class="a3f20196-ce4e-4c1d-b6be-19f23a2fdfdb" x1="129.564" y1="759.94" x2="129.564" y2="833.874" /><path class="bac9854a-cb48-4aa8-800a-05ff1cab08e7" d="M130.335,631.812v-13A37.175,37.175,0,0,0,94.22,654.887h13A24.1,24.1,0,0,1,130.335,631.812Z" /></g><g id="ad2100c4-e641-4918-a75e-eb1d3ef3f920" data-name="koordinatensystem 1"><polygon points="58.823 49.868 62.399 49.868 58.424 42.985 54.449 49.868 58.025 49.868 58.025 506.631 58.823 506.631 58.823 49.868" /><polygon points="410.656 484.432 410.656 488.008 417.539 484.034 410.656 480.059 410.656 483.635 35.893 483.635 35.893 484.432 410.656 484.432" /><text id="bd231ecb-eaf4-4f58-8c3c-86d57f1f2500" data-name="p9" class="a836c762-f3ff-42df-840c-574c8593446b" transform="translate(39 26.291)">Y<tspan class="f2c03507-c2c5-4c85-a3f1-1136bbee60c2" x="10.672" y="5">PCS</tspan></text><text id="ecc17f00-68a5-469a-a978-168b99ac422c" data-name="p9" class="a836c762-f3ff-42df-840c-574c8593446b" transform="translate(428.627 489.78)">X<tspan class="f2c03507-c2c5-4c85-a3f1-1136bbee60c2" x="10.672" y="5">PCS</tspan></text></g><g id="ba4a1a37-fa30-4f23-b608-78a57ab4a27c" data-name="np1"><path class="b6dd9575-a043-4c8c-b779-9fbf4227df23" d="M58.381,475.075a9,9,0,0,0-9,9h9Z" /><path class="b2e9fd55-8852-4904-862d-7eb8ca690075" d="M49.381,484.075a9,9,0,0,0,9,9v-9Z" /><path class="b6dd9575-a043-4c8c-b779-9fbf4227df23" d="M58.381,493.075a9,9,0,0,0,9-9h-9Z" /><path class="b2e9fd55-8852-4904-862d-7eb8ca690075" d="M67.381,484.075a9,9,0,0,0-9-9v9Z" /></g><g id="efa8de56-78a8-42d7-8921-1235faf7a190" data-name="koordinatenkreuz 2"><polygon points="228.682 574.023 225.106 574.023 229.081 567.14 233.056 574.023 229.479 574.023 229.479 625.786 228.682 625.786 228.682 574.023" /><polygon points="297.779 618.388 297.779 614.812 304.662 618.786 297.779 622.761 297.779 619.185 222.016 619.185 222.016 618.388 297.779 618.388" /><text id="aade7a19-fb6c-4fc3-b000-f1d93a6093a0" data-name="p9" class="a836c762-f3ff-42df-840c-574c8593446b" transform="translate(209.776 550.579)">Z<tspan class="f2c03507-c2c5-4c85-a3f1-1136bbee60c2" x="9.773" y="5">PCS</tspan></text></g></svg><figcaption>Output of a technology function at a profile rounding</figcaption></div><h2 class="subheading"><strong>Dynamics in the profile rounding</strong></h2><p>At the transition points of the profile roundings, the CNC may possibly reduce the feed rate due to the acceleration of other axes depending on the parameterised axis dynamics of the participating axes.</p><p>The dynamics on the profile rounding can be influenced by parameters in the NC command #CYL[...]. In addition to the normal path velocity and acceleration limit (cf. #VECTOR LIMIT[ VEL ACC]), the values from the #CYL[...] command are also considered in the profile rounding.</p><div class="p"></div><h2 class="subheading">Programming Example</h2><p>Machining on profile roundings</p><div class="p"></div><div class="cnc-codeblock"></div><div class="cnc-codeblock">#CYL[EDGES=4 ROUNDING=5 LENGTH1=50 LENGTH2=50<br />                            ACC=500000 VEL=1000]</div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" width="790" height="470" viewBox="0 0 790 470"><defs><style>
+      .bd135231-5336-4972-b8b4-964dc496d533 {
+        font-size: 18px;
+      }
+
+      .ad8f07f0-1220-4e47-ba34-b6cc08052d95, .bd135231-5336-4972-b8b4-964dc496d533, .f2756905-9610-4c07-a6a7-20e86b8fd165 {
+        fill: #00133f;
+      }
+
+      .ad8f07f0-1220-4e47-ba34-b6cc08052d95, .b0dc71ef-8de2-49b9-8848-a960f71b1098, .bd135231-5336-4972-b8b4-964dc496d533, .f2756905-9610-4c07-a6a7-20e86b8fd165 {
+        font-family: ArialMT, Arial;
+      }
+
+      .ad8f07f0-1220-4e47-ba34-b6cc08052d95, .f2756905-9610-4c07-a6a7-20e86b8fd165 {
+        font-size: 17px;
+      }
+
+      .afb9fa3c-8fc8-4d06-8886-6e4e547c605c {
+        letter-spacing: -0.055em;
+      }
+
+      .f2756905-9610-4c07-a6a7-20e86b8fd165 {
+        letter-spacing: -0.111em;
+      }
+
+      .ef5fbcff-f070-4ff2-bdc4-792db95c4bb0 {
+        letter-spacing: 0em;
+      }
+
+      .a4ad5eb7-5003-4416-b115-a0e557180198, .b8ff9cc3-74c1-457a-9403-2378e1279e2b, .ee2dc871-885d-42c3-99f8-45d4802be921 {
+        fill: none;
+      }
+
+      .a4ad5eb7-5003-4416-b115-a0e557180198 {
+        stroke: #00133f;
+        stroke-width: 0.5px;
+        stroke-dasharray: 4.943 4.943;
+      }
+
+      .a4ad5eb7-5003-4416-b115-a0e557180198, .b8ff9cc3-74c1-457a-9403-2378e1279e2b {
+        stroke-miterlimit: 1;
+      }
+
+      .ee2dc871-885d-42c3-99f8-45d4802be921 {
+        stroke: #00a3d9;
+      }
+
+      .b0dc71ef-8de2-49b9-8848-a960f71b1098 {
+        font-size: 16px;
+      }
+
+      .eedadfce-47f7-48e0-b266-7be9a122fe9e {
+        font-size: 14px;
+      }
+
+      .b8ff9cc3-74c1-457a-9403-2378e1279e2b {
+        stroke: #000;
+        stroke-width: 0.75px;
+      }
+    </style></defs><title>2-3-3_2 Bahndynamikanpassung auf Profilrundung (image13)</title><g id="abbeb73c-588f-48a0-8028-202024a60292" data-name="bemassung 1"><text id="b3bddc28-4654-4300-8e1c-79bb5bcde946" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(95.034 325.102)">0,2</text><text id="ff7496e5-c1fb-4185-8e43-2c2acfaa41ed" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(95.034 254.102)">0,4</text><text id="bd9c3004-e360-4d44-9025-5ed99ccd71ab" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(95.034 184.102)">0,6</text><text id="ae896701-1604-4e64-b339-d859c5979dcf" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(95.034 113.102)">0,8</text><text id="a7af84cc-58fc-4ed8-952d-89aa6b84e8d4" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(110.045 42.102)">1</text><text id="b66c21b4-1143-45dd-808d-0669fd590deb" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(110.045 421.624)">0</text><text id="e91bf97e-a226-4b5f-b681-af9df1cd0a2b" data-name="p9" class="ad8f07f0-1220-4e47-ba34-b6cc08052d95" transform="translate(11.642 198.18)">path<tspan x="0" y="20.4">velocity</tspan><tspan class="afb9fa3c-8fc8-4d06-8886-6e4e547c605c" x="45.364" y="20.4" /><tspan x="56.703" y="20.4" /></text><text id="b264f904-969a-433b-9af5-68cbaf8af6dc" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(373.968 421.641)">0,6</text><text id="f0ed171e-8c0e-4b86-ade9-fe3248867836" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(282.269 421.624)">0,4</text><text id="a453ca0d-6757-4186-903d-f7b70dd013a6" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(189.89 421.624)">0,2</text><text id="bc91c6e9-9140-4bd9-a2e1-e30e4aa0487b" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(466.389 421.624)">0,8 </text><text id="b328cf0a-559d-47c2-9755-df1b14dd79f4" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(565.381 421.627)">1</text><text id="f5c293ff-0c7e-4a8b-ac8f-67163779ceae" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(649.875 421.627)">1,2</text><text id="b59ab62d-8e36-4826-8e45-223f64041f82" data-name="p9" class="bd135231-5336-4972-b8b4-964dc496d533" transform="translate(740.875 421.627)">1,4</text><text id="a13beac9-06b0-42ff-8e5e-843739a65b95" data-name="p9" class="f2756905-9610-4c07-a6a7-20e86b8fd165" transform="translate(436.308 454.229)">c<tspan class="ef5fbcff-f070-4ff2-bdc4-792db95c4bb0" x="8.5" y="0">ycles</tspan></text><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="202.444" y1="389.708" x2="202.444" y2="18.456" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="294.773" y1="389.708" x2="294.773" y2="18.458" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="386.153" y1="389.708" x2="386.153" y2="19.05" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="478.552" y1="389.708" x2="478.552" y2="19.05" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="569.954" y1="389.708" x2="569.954" y2="19.05" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="662.329" y1="389.708" x2="662.329" y2="19.05" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="141.791" y1="318.871" x2="771.177" y2="318.871" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="141.791" y1="248.034" x2="771.177" y2="248.034" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="141.791" y1="177.192" x2="771.177" y2="177.192" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="141.791" y1="106.354" x2="771.177" y2="106.354" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="141.791" y1="35.491" x2="771.177" y2="35.491" /><line class="a4ad5eb7-5003-4416-b115-a0e557180198" x1="753.718" y1="389.708" x2="753.718" y2="19.05" /></g><g id="a7b3bce5-5306-486b-b68c-c6997c0d4501" data-name="stern"><path class="ee2dc871-885d-42c3-99f8-45d4802be921" d="M141.68,389.773c4.955-.065,5.074-19.236,5.074-19.236L153.829,93.96l24.951.02,9.02,290.051c.013-.072-.128,5.219,2.473,5.677,2.771.488,4-7.527,4-7.527l9.712-43.011a16.089,16.089,0,0,1,2.815-5.7c2.483-3.243,4.153-3.091,4.153-3.091h30.71a6.766,6.766,0,0,1,5.577,3.4c2.081,3.469,10.48,48.993,10.48,48.993s.835,7.026,4.552,6.944c3.575-.079,3.319-18.226,3.354-17.064L272.3,93.98l59.7-.594,7.152,282.461s.045,13.649,4.537,13.579c3.619-.057,5.858-11.838,5.858-11.838l7.9-38.4a22.924,22.924,0,0,1,2.12-5.742c1.447-2.531,4.779-3.075,4.779-3.075H394a6.151,6.151,0,0,1,5.318,3.173c2.855,4.579,3.916,11.149,3.916,11.149l7.573,36.609s1.381,8.114,4.792,7.924,3.606-15.7,3.606-15.7L425.261,93.98l59.246.031,9.487,288.655s-.075,6.858,3.17,7c2.144.1,3.306-6.169,3.306-6.169l9.8-46.032s.189-1.956,2.72-4.487a7.917,7.917,0,0,1,5.015-2.56l29.652-.043s2.912,0,5.31,3.469A21.883,21.883,0,0,1,555.358,340l9.228,41.885s1.4,7.821,4.258,7.821c1.924,0,2.114-7.317,2.114-7.317l.418-27.568L578.221,93.98h60.437l7.931,285.432s.142,10.016,2.493,10.055c3.121.051,5.824-13.309,5.824-13.309l7.055-32.308a34.6,34.6,0,0,1,3.288-9.058,9.991,9.991,0,0,1,4.861-4.477l32.357.061s3.786.943,5.594,7.452,8.744,40.508,8.744,40.508,1.832,11.161,4.725,11.161,2.8-26,2.8-26l7.2-269.522h25.7l8.319,289.41s.173,6.318,5.621,6.318" /></g><g id="aea3eb9e-93e8-4e65-bcf2-cb5701dff943" data-name="koordinatensystem 1"><text id="fc505c55-27f7-4fb8-a1a9-6ef42e088c1c" data-name="p9" class="b0dc71ef-8de2-49b9-8848-a960f71b1098" transform="translate(12.393 40.487)">X 10<tspan class="eedadfce-47f7-48e0-b266-7be9a122fe9e" x="32.915" y="-8">5</tspan></text><rect class="b8ff9cc3-74c1-457a-9403-2378e1279e2b" x="141.68" y="19.06" width="629.497" height="370.713" /><text id="a81f1625-6273-4c27-bbea-64fab4d1746e" data-name="p9" class="b0dc71ef-8de2-49b9-8848-a960f71b1098" transform="translate(731.1 454.273)">X 10<tspan class="eedadfce-47f7-48e0-b266-7be9a122fe9e" x="32.914" y="-8">3</tspan></text></g></svg><figcaption>Path dynamics adjustment on profile rounding</figcaption></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

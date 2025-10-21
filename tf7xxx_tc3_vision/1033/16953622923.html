@@ -1,0 +1,79 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953622923" /><meta name="releaseid" content="16953622923" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnCameraCalibrationOptions</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnCameraCalibrationOptions" /><meta name="Microsoft.Help.Id" content="beckhoff-529a-44f2-8fb7-97c21922b76d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38892" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnCameraCalibrationOptions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnCameraCalibrationOptions" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Offers camera calibration options ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953622923" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953622923" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953622923"><h1 class="heading" style="color:black;">TcVnCameraCalibrationOptions</h1><p>Offers camera calibration options.</p><div class="textmodule" id="16953623947"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953623947-4cc')" id="16953623947-4cc_b"></button><code id="16953623947-4cc">struct TcVnCameraCalibrationOptions<br />{<br />    UCHAR bUseIntrinsicGuess : 1;<br />    UCHAR bFixAspectRatio : 1;<br />    UCHAR bFixPrincipalPoint : 1;<br />    UCHAR bZeroTangentDist : 1;<br />    UCHAR bFixFocalLength : 1;<br />    UCHAR bFixK1 : 1;<br />    UCHAR bFixK2 : 1;<br />    UCHAR bFixK3 : 1;<br />    UCHAR bFixK4 : 1;<br />    UCHAR bFixK5 : 1;<br />    UCHAR bFixK6 : 1;<br />    UCHAR bRationalModel : 1;<br />};</code></pre></div><div class="textmodule" id="16953625739"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bUseIntrinsicGuess</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The camera matrix and distortion coefficients already contain a valid initial guess, which is optimized further.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixAspectRatio</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The ratio fx/fy stays the same as in the input camera matrix.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixPrincipalPoint</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The principal point is fixed to the image center (or provided cx,cy if bUseIntrinsicGuess).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bZeroTangentDist</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The tangential distortion coefficients (p1, p2) are forced to 0.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixFocalLength</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The parameters fx and fy stay the same as in the input camera matrix.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK1</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k1 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK2</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k2 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK3</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k3 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK4</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k4 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK5</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k5 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFixK6</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficient k6 is fixed to 0 (or provided input if bUseIntrinsicGuess)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bRationalModel</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">The radial distortion coefficients k4, k5, k6 are enabled.</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

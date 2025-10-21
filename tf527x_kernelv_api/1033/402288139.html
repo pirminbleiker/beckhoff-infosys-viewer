@@ -1,0 +1,30 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="402288139" /><meta name="releaseid" content="402288139" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>kernelv_ax_ackn_techno_func()</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="kernelv_ax_ackn_techno_func()" /><meta name="Microsoft.Help.Id" content="beckhoff-8f78-43f9-8ba2-4d2076f674b7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-741f-4044-9f34-5c599bc93fa5" /><meta name="Microsoft.Help.TOCOrder" content="30542" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="kernelv_ax_ackn_techno_func()" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.kernelv_ax_ackn_techno_func()" /><meta name="Microsoft.Help.Keywords" content="Prototype" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Return values" /><meta name="System.Keywords" content="Prototype" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Return values" /><meta name="Description" content="kernelv_ax_ackn_techno_func(unsigned long int axIndex, ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5270/71 | Virtual NCK" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="402288139" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="402288139" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-79bf-4a4d-be4d-c61c3c08b624">TF5270/71 | Virtual NCK</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-402288139"><h1 class="heading" style="color:black;">kernelv_ax_ackn_techno_func()</h1><h2 class="subheading"><strong>Prototype</strong></h2><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 3.90cm;"></col><col style="width: 11.11cm;"></col></colgroup><tbody><tr><td><p>KERNELV_RETURN</p>
+</td><td><p>kernelv_ax_ackn_techno_func(unsigned long int axIndex,<br />                                                 E_KERNELV_TECHNO_TYPE type,<br />                                                 unsigned long int number);</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Description</strong></h2><p>Acknowledges a technoogy function for which the user acknowledgement was activated.</p><p>If the specified technology function is not open (acknowledgement pending), the return value ERR_TECHNO_NOT_FOUND is returned, otherwise RET_FINISHED.</p><div class="p"></div><h2 class="subheading"><strong>Parameter</strong></h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.50cm;"></col><col style="width: 3.75cm;"></col><col style="width: 11.75cm;"></col></colgroup><tbody><tr><td><p><strong>Name</strong></p>
+</td><td><p><strong>Type</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>axdex</p>
+</td><td><p>unsigned long int</p>
+</td><td><p>Axis index.</p>
+</td></tr><tr><td><p>type</p>
+</td><td><p>E_KERNELV_TECHNO_TYPE</p>
+</td><td><p>Type of technology function to be acknowledged.</p>
+</td></tr><tr><td><p>number</p>
+</td><td><p>unsigned long int</p>
+</td><td><p>Number of the technology function.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Return values</strong></h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 5.75cm;"></col><col style="width: 1.50cm;"></col><col style="width: 11.75cm;"></col></colgroup><tbody><tr><td><p><strong>Symbol</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>RET_FINISHED</p>
+</td><td><p>0</p>
+</td><td><p>The technology function was acknowledged.</p>
+</td></tr><tr><td><p>ERR_INVALID_CHAN</p>
+</td><td><p>-1</p>
+</td><td><p>The transferred axis index is higher than the number of configured axes -1</p>
+</td></tr><tr><td><p>ERR_CNC_NOT_INIT</p>
+</td><td><p>-3</p>
+</td><td><p>The simulation CNC kernel was not yet initialised.</p>
+</td></tr><tr><td><p>ERR_TECHNO_NOT_<br />FOUND</p>
+</td><td><p>-29</p>
+</td><td><p>The specified technology function was not found.</p>
+</td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

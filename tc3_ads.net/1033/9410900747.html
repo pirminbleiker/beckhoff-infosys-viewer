@@ -1,0 +1,179 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9410900747" /><meta name="releaseid" content="9410900747" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>SymbolIterator.T. Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="SymbolIterator.T. Class" /><meta name="Microsoft.Help.Id" content="beckhoff-9c56-4b73-b4ad-a0c3c4cd7af2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-cb37-4828-a59c-f31150b3c28a" /><meta name="Microsoft.Help.TOCOrder" content="47886" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="SymbolIterator.T. Class" /><meta name="Microsoft.Help.F1" content="Class SymbolIterator.T." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.SymbolIterator.T. Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class SymbolIterator.T." /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Type Parameters" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Examples" /><meta name="Microsoft.Help.Keywords" content="Browsing and filtering Symbols" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Type Parameters" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Examples" /><meta name="System.Keywords" content="Browsing and filtering Symbols" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Iterator class for enumerations of Symbols ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9410900747" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9410900747" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9410900747"><h1 class="heading" style="color:black;">SymbolIterator.T. Class</h1><p>Iterator class for enumerations of <a href="ms-xhelp:///?Id=beckhoff-f657-42e3-9faf-9537979f4318">Symbols</a>.</p><div class="textmodule" id="9426686475"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>System.Object<br />
+  TwinCAT.TypeSystem.Generic.SymbolIterator.T.<br />
+    <a href="ms-xhelp:///?Id=beckhoff-b09c-44ed-aed1-28feea817af6">TwinCAT.Ads.TypeSystem.SymbolIterator</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-cb37-4828-a59c-f31150b3c28a">TwinCAT.TypeSystem.Generic</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 6.0.328+39e3229
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b09c-44ed-aed1-28feea817af6"></a><a href="ms-xhelp:///?Id=beckhoff-cb37-4828-a59c-f31150b3c28a"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="9426687499"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class SymbolIterator&lt;T&gt; : IEnumerable&lt;T&gt;, <br />    IEnumerable<br />where T : class, ISymbol</pre></div><div class="textmodule" id="9426689291"><h2 class="subheading">Type Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">T</p>
+                </td><td>
+                  <p class="text-left">Concrete <a href="ms-xhelp:///?Id=beckhoff-f657-42e3-9faf-9537979f4318">ISymbol</a> type.</p>
+                </td></tr></tbody></table><p>The SymbolIterator.T. type exposes the following members.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f657-42e3-9faf-9537979f4318"></a></div></div><div class="textmodule" id="9426690315"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="9078015" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-94ac-47bd-99cc-0ef4837db7a8">SymbolIterator.T.(IInstanceCollection.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SymbolIterator.T. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="14593276" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a614-491c-83dd-26080411292c">SymbolIterator.T.(IEnumerable.T., Boolean)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SymbolIterator.T. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="64230624" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9e4d-4ddf-b8fa-febcdfe5200a">SymbolIterator.T.(IInstanceCollection.T., Func.T, Boolean.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SymbolIterator.T. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="41204708" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9c31-4d79-baf3-72bd3ca65d88">SymbolIterator.T.(IEnumerable.T., Boolean, Func.T, Boolean.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SymbolIterator.T. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="35298057" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ed9a-421c-b4fa-04421f499189">SymbolIterator.T.(IEnumerable.T., Boolean, SymbolIterationMask, Func.T, Boolean., Func.T, Boolean.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SymbolIterator.T. class.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-94ac-47bd-99cc-0ef4837db7a8"></a><a href="ms-xhelp:///?Id=beckhoff-a614-491c-83dd-26080411292c"></a><a href="ms-xhelp:///?Id=beckhoff-9e4d-4ddf-b8fa-febcdfe5200a"></a><a href="ms-xhelp:///?Id=beckhoff-9c31-4d79-baf3-72bd3ca65d88"></a><a href="ms-xhelp:///?Id=beckhoff-ed9a-421c-b4fa-04421f499189"></a></div></div><div class="textmodule" id="9426691339"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="49247065" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-04e2-42b3-852d-1a1a27c89653">Mask</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets the <a href="ms-xhelp:///?Id=beckhoff-f835-4a72-97d5-f1cd31a6bb21">SymbolIterationMask</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="40570403" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8150-4a59-8749-0e26345bb824">SymbolRecursionDetection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets a value indicating whether the
+iterator checks for Symbol recursions (true by default).</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-04e2-42b3-852d-1a1a27c89653"></a><a href="ms-xhelp:///?Id=beckhoff-8150-4a59-8749-0e26345bb824"></a><a href="ms-xhelp:///?Id=beckhoff-f835-4a72-97d5-f1cd31a6bb21"></a></div></div><div class="textmodule" id="9426692363"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="29589314" />
+                  </p>
+                </td><td>
+                  <p class="text-left">Equals</p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from Object.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="64977238" />
+                  </p>
+                </td><td>
+                  <p class="text-left">Finalize</p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from Object.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="47924232" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0ccb-4dba-bdc4-ccea483c61af">GetEnumerator</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the enumerator that enumerates through a
+collection</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="28664905" />
+                  </p>
+                </td><td>
+                  <p class="text-left">GetHashCode</p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from Object.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="56657554" />
+                  </p>
+                </td><td>
+                  <p class="text-left">GetType</p>
+                </td><td>
+                  <p class="text-left">Gets the Type of
+the current instance.
+(Inherited from Object.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="40155940" />
+                  </p>
+                </td><td>
+                  <p class="text-left">MemberwiseClone</p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current
+Object.
+(Inherited from Object.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="25859144" />
+                  </p>
+                </td><td>
+                  <p class="text-left">ToString</p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from Object.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0ccb-4dba-bdc4-ccea483c61af"></a></div></div><div class="textmodule" id="9426693387"><h2 class="subheading">Remarks</h2><p>This iterator
+class can be used to iterate over collections of symbol trees (root
+symbols + sub symbols). By constructor the user can choose if the
+iterator works recursively within the symbol tree and optionally a
+filter function to select only specific symbols (predicate).</p></div><div class="textmodule" id="9426694923"><h2 class="subheading">Examples</h2><p>The following
+example shows how to determine, browse and filter symbols.
+</p></div><div class="textmodule" id="9426696459"><div class="metalist"></div><h2 class="subheading">Browsing and filtering Symbols</h2><pre class="prettyprint lang-cs">using (AdsClient client = new AdsClient())<br />{<br />    CancellationToken cancel = CancellationToken.None;<br /><br />    uint valueToRead = 0;<br />    uint valueToWrite = 42;<br /><br />    client.Connect(AmsNetId.Local, 851);<br /><br />    // Load all Symbols + DataTypes<br />    ISymbolLoader loader = SymbolLoaderFactory.Create(client, SymbolLoaderSettings.Default);<br /><br />    ResultSymbols resultSymbols  = await loader.GetSymbolsAsync(cancel);<br /><br />    if (resultSymbols.Succeeded)<br />    {<br />    Symbol symbol = (Symbol)resultSymbols.Symbols["MAIN.nCounter"];<br /><br />    // Works for ALL Primitive 'ANY TYPES' Symbols<br />    ResultWriteAccess resultWrite = await symbol.WriteValueAsync(valueToWrite, cancel);<br />    ResultReadValueAccess resultRead = await symbol.ReadValueAsync(cancel);<br /><br />    if (resultRead.Succeeded)<br />        valueToRead = (uint)resultRead.Value;<br /><br />    // Simple filtering of Symbols<br />    Regex filterExpression = new Regex(pattern: @"^MAIN.*"); // Everything that starts with "MAIN"<br /><br />    // FilterFunction that filters for the InstancePath<br />    Func&lt;ISymbol, bool&gt; filter = s =&gt; filterExpression.IsMatch(s.InstancePath);<br />    SymbolIterator iterator = new SymbolIterator(symbols: resultSymbols.Symbols, recurse: true, selector: filter);<br /><br />    foreach (ISymbol filteredSymbol in iterator)<br />    {<br />        Console.WriteLine(filteredSymbol.InstancePath);<br />    }<br />    }<br />}</pre></div><div class="textmodule" id="9426697995"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-cb37-4828-a59c-f31150b3c28a">TwinCAT.TypeSystem.Generic
+Namespace</a>
+        </p><p>System.Collections.Generic.IEnumerable.T.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cb37-4828-a59c-f31150b3c28a"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-a6bd-4c88-93f9-2b88609be4b8">SymbolIterator.T. Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d462-4dce-9885-4deb58ca7bbf">SymbolIterator.T. Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-e38f-4f9e-b105-9c43e249e1ef">SymbolIterator.T. Methods</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

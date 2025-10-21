@@ -1,0 +1,31 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1521654539" /><meta name="releaseid" content="9007200776395531" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Publisher</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Publisher" /><meta name="Microsoft.Help.Id" content="beckhoff-bcd6-4ec6-9845-d87fa9c820b5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-c28a-4edb-a5b3-d963192b99dc" /><meta name="Microsoft.Help.TOCOrder" content="51037" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Publisher" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Publisher" /><meta name="Microsoft.Help.Keywords" content="Publisher" /><meta name="System.Keywords" content="Publisher" /><meta name="Description" content="The diagnostic variables VarState and FrameState are available in the publisher ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="EAP" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1521654539" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1521654539" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e078-47a6-a1cf-2e2a17a2da9e"><span>TE1000 | TwinCAT 3 EAP </span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1521654539"><h1 class="heading" style="color:black;">Publisher</h1><p>The diagnostic variables <em>VarState</em> and <em>FrameState</em> are available in the publisher. Detailed properties for the transmission of an EAP telegram are clarified by means of these diagnostic variables.</p><p><strong>VarState</strong><br /><em>VarState</em> (size: 16 bits) provides information about the current state of the <em>TxData</em>.<br />The following values are possible for <em>VarState</em>:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 10.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Short description</p></th><th>
+<p class="text-left">Bit</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><strong>Not Sent (variable skipped)</strong></p>
+</td><td>
+<p class="text-left">VS.0</p>
+</td><td>
+<p class="text-left">The TxProcessData is transmitted as long as the value is 0. The transmission of the TxProcessData is otherwise suspended.</p>
+</td></tr></tbody></table><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/eap/1033/safety/notice_bk_infosymbol.png" alt="40273077" /></td><td class="info-content"><p class="safety-cause">EL6601/EL6614</p><p class="safety-consequence">This variable is not created when using the EL66xx terminals.</p></td></tr></tbody></table><p><strong>FrameState <br /></strong><em>FrameState</em> (size: 16 bits) provides information about the current state of the <em>TxFrame</em>. The following values are possible for the <em>FrameState</em>:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 10.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Short description</p></th><th>
+<p class="text-left">Bit</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><strong>Not Sent (frame skipped)</strong></p>
+</td><td>
+<p class="text-left">FS.0</p>
+</td><td>
+<p class="text-left">The Ethernet frame is transmitted as long as the value is 0. The transmission of the frame is otherwise suspended.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Error (frame oversized)</strong></p>
+</td><td>
+<p class="text-left">FS.1</p>
+</td><td>
+<p class="text-left">If the value is 1, the maximum size of an Ethernet frame has been exceeded. The linked variable should be smaller.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Subscriber Missing (Unicast only)</strong></p>
+</td><td>
+<p class="text-left">FS.2</p>
+</td><td>
+<p class="text-left">This bit is only set if the Subscriber Monitoring is activated (see chapter <a href="ms-xhelp:///?Id=beckhoff-6838-4eba-9b12-b08487c5e5d6">Publisher Box</a>). The value is set as soon as the Subscriber Monitoring mechanism detects that the EAP device to which the Ethernet frame is sent is no longer reachable. The bit is reset to 0 as soon as the reachability is restored.</p>
+</td></tr></tbody></table><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/eap/1033/safety/notice_bk_infosymbol.png" alt="26913380" /></td><td class="info-content"><p class="safety-cause">EL6601/EL6614</p><p class="safety-consequence">This variable is not created when using the EL66xx terminals.</p></td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

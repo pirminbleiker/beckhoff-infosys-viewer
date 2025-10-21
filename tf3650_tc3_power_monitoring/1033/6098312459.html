@@ -1,0 +1,67 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6098312459" /><meta name="releaseid" content="18014404607794443" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ST_PMA_Scaling_InitPars</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ST_PMA_Scaling_InitPars" /><meta name="Microsoft.Help.Id" content="beckhoff-acfa-4160-9e36-168135aacc6f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0638-48b0-a18b-87cd5bda8aaa" /><meta name="Microsoft.Help.TOCOrder" content="18487" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ST_PMA_Scaling_InitPars" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ST_PMA_Scaling_InitPars" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="Function block-specific structure with initialization parameters which are evaluated when the function block FB_PMA_Scaling is initialized ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_PowerMonitoring (TwinCAT v3.1.4024.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6098312459" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6098312459" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-d8bc-44f4-bd44-18ceb3af0225">TF3650 | TwinCAT 3 Power Monitoring</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6098312459"><h1 class="heading" style="color:black;">ST_PMA_Scaling_InitPars</h1><div class="metalist"></div><p>Function block-specific structure with initialization parameters which are evaluated when the function block <a href="ms-xhelp:///?Id=beckhoff-e71e-45f6-a26d-21e9daae061d">FB_PMA_Scaling</a> is initialized.</p><div class="textmodule" id="6098324363"><div class="metalist"></div><p><strong>Syntax</strong></p><p>Definition:</p><pre class="prettyprint lang-st">TYPE ST_PMA_Scaling_InitPars :<br />STRUCT<br />    nOversamples              : UDINT := 10;      // Oversampling factor<br />    nResolutionVoltage        : UDINT := (1..32); // in bit<br />    fMaxVoltage               : LREAL;            // Max input amplitude<br />    fOffsetVoltage            : LREAL := 0;       // Output = (input * gain) + offset<br />    fGainVoltage              : LREAL := 1;       //  ||<br />    nResolutionCurrent        : UDINT := (1..32); // in bit<br />    fMaxCurrent               : LREAL;            // Max input amplitude<br />    fOffsetCurrent            : LREAL := 0;       // Output = (input * gain) + offset<br />    fGainCurrent              : LREAL := 1;       //  ||<br />    fFactorCurrentTransformer : LREAL := 1;       // Factor of current transformer (input / output)<br />END_STRUCT<br />END_TYPE</pre></div><div class="textmodule" id="6098335243"><h2 class="subheading">Parameter</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Parameter</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nOversamples</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Oversampling factor </p>
+                </td></tr><tr><td>
+                  <p class="text-left">nResolutionVoltage</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Resolution of the voltage in bits. Range of values: 0-32</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxVoltage</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicated the maximum amplitude of the input voltage.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fOffsetVoltage</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined offset for the voltage scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fGainVoltage</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined gain factor for the voltage scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nResolutionCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Resolution of the current in bits. Range of values: 0-32</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates the maximum amplitude of the input current.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fOffsetCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined offset for the current scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fGainCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Specifies a user-defined gain factor for the current scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fFactorCurrentTransformer</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Current transformer factor. This is calculated from the input current and output current.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="1538066955"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4024.0</p></td><td><p class="text-left">PC or CX (x86, x64)</p></td><td><p class="text-left">Tc3_PowerMonitoring</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

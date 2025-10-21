@@ -1,0 +1,120 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16205947915" /><meta name="releaseid" content="9007215460688907" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>MC_PlanarTrack</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="MC_PlanarTrack" /><meta name="Microsoft.Help.Id" content="beckhoff-a9b6-40dc-8c7b-0832158abd42" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-234f-4d54-a931-5dd57c203f34" /><meta name="Microsoft.Help.TOCOrder" content="31523" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="MC_PlanarTrack" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.MC_PlanarTrack" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Methods" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="&#xD;&#xA;           Methods" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="A track within a plane which Planar Movers can follow ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Mc3PlanarMotion, (TwinCAT V3.1.4024.12Advanced Motion Pack V3.1.10.11)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16205947915" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16205947915" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b277-4f78-b31e-187edc8c5767"><span>TF5430 | TwinCAT 3 Planar Motion</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16205947915"><h1 class="heading" style="color:black;">MC_PlanarTrack</h1><div class="textmodule" id="13510223883"></div><p>A track within a plane which Planar Movers can follow. Planar Movers on the track automatically avoid collisions with each other. The Planar Track can consist of several consecutive segments and be joined with other Planar Tracks at its start/end.</p><p>Do not call the main FB directly. Only use the available methods.</p><div class="textmodule" id="16205948939"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf5430_tc3_xplanar/1033/Images/gif/4199082635__Web.gif" alt="15327625" /> Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 30.0%;"></col><col style="width: 70.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-101a-411d-b63e-171cae940968">Clear</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Clears the geometric information of the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0e16-4bc0-9470-9677dc599c09">AppendPosition</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Appends a position to the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ce14-4853-8518-af10c2755301">AppendLine</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Appends a line to the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b9d-4fca-97a8-53f94ad16797">AppendCircle</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Appends a circular arc to the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-535a-4da1-99f2-ed97dd58c072">CloseLoop</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Closes the loop of the Planar Track, no further part can be appended.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a7c2-47e3-9ac8-07303960163f">StartFromTrack</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the other Planar Track's endpoint as start point of this Planar Track, transition is smooth. The other Planar Track is blocked for further changes (until it is cleared).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ffae-461a-9c83-7f6746a23caa">EndAtTrack</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Appends a smooth transition from the end of this Planar Track to the other Planar Track's start point. The Planar Track is blocked for further changes (until it is cleared).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a862-418b-8faa-43a14aa0e67c">StartFromTrackAdvanced</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the other Planar Track's endpoint as start point of this Planar Track, transition is smooth. The other Planar Track is blocked for further geometrical changes (until it is cleared).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2957-4d85-adb5-c5126299600e">EndAtTrackAdvanced</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Appends a smooth transition from the end of this Planar Track to the other Planar Track's start point. The Planar Track is blocked for further geometrical changes (until it is cleared).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b3bb-444d-af25-25478e3d987d">Enable</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Starts enabling the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9f82-4f2d-ba1c-5bb3cded6296">Disable</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Starts disabling the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1457-46f0-ae44-49b71c91c2d3">Reset</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Starts resetting the Planar Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4852-4645-8f88-4da9d93bfb9a">GetArcLengthClosestTo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Calculate the arc length value where the Planar Track is closest to a geometry's center point.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3231-485d-b562-b905760b9beb">GetPositionAt</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Get a position on the Planar Track at a specific arc length value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-afd9-40e3-bc75-e5b64c78a98a">GetLength</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the Planar Track's length, -1 return value indicates no connection to Nc Track.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa10-431b-b0dc-8874ac25458e">GetPlanarObjectInfo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns track object info (type: track, id: OID of nc track).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5fc7-4cbb-9266-7c5994ee025b">Update</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Updates internal state of the object, must be triggered each cycle.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2e3f-4706-9840-3dd94f7bcea3">AddToGroup</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Adds the Planar Track to the given Planar Group.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d4fe-4603-b8f4-f5143c0834f1">RemoveFromGroup</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Removes the Planar Track from its current Planar Group, i.e. disables collision checks.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-101a-411d-b63e-171cae940968"></a><a href="ms-xhelp:///?Id=beckhoff-0e16-4bc0-9470-9677dc599c09"></a><a href="ms-xhelp:///?Id=beckhoff-ce14-4853-8518-af10c2755301"></a><a href="ms-xhelp:///?Id=beckhoff-3b9d-4fca-97a8-53f94ad16797"></a><a href="ms-xhelp:///?Id=beckhoff-535a-4da1-99f2-ed97dd58c072"></a><a href="ms-xhelp:///?Id=beckhoff-a7c2-47e3-9ac8-07303960163f"></a><a href="ms-xhelp:///?Id=beckhoff-ffae-461a-9c83-7f6746a23caa"></a><a href="ms-xhelp:///?Id=beckhoff-a862-418b-8faa-43a14aa0e67c"></a><a href="ms-xhelp:///?Id=beckhoff-2957-4d85-adb5-c5126299600e"></a><a href="ms-xhelp:///?Id=beckhoff-b3bb-444d-af25-25478e3d987d"></a><a href="ms-xhelp:///?Id=beckhoff-9f82-4f2d-ba1c-5bb3cded6296"></a><a href="ms-xhelp:///?Id=beckhoff-1457-46f0-ae44-49b71c91c2d3"></a><a href="ms-xhelp:///?Id=beckhoff-4852-4645-8f88-4da9d93bfb9a"></a><a href="ms-xhelp:///?Id=beckhoff-3231-485d-b562-b905760b9beb"></a><a href="ms-xhelp:///?Id=beckhoff-afd9-40e3-bc75-e5b64c78a98a"></a><a href="ms-xhelp:///?Id=beckhoff-fa10-431b-b0dc-8874ac25458e"></a><a href="ms-xhelp:///?Id=beckhoff-5fc7-4cbb-9266-7c5994ee025b"></a><a href="ms-xhelp:///?Id=beckhoff-2e3f-4706-9840-3dd94f7bcea3"></a><a href="ms-xhelp:///?Id=beckhoff-d4fe-4603-b8f4-f5143c0834f1"></a></div></div><div class="textmodule" id="16206063755"><h2 class="subheading">Required License</h2><p>TC3 Planar Motion Base</p></div><div class="textmodule" id="16205572875"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.5%;"></col><col style="width: 27.6%;"></col><col style="width: 36.7%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target system type</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.12</p><p class="text-left">Advanced Motion Pack V3.1.10.11</p></td><td><p class="text-left">PC or CX (x64)</p></td><td><p class="text-left">Tc3_Mc3PlanarMotion, Tc3_Physics</p></td></tr></tbody></table></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-101a-411d-b63e-171cae940968">Clear</a></li><li><a href="ms-xhelp:///?Id=beckhoff-0e16-4bc0-9470-9677dc599c09">AppendPosition</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ce14-4853-8518-af10c2755301">AppendLine</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3b9d-4fca-97a8-53f94ad16797">AppendCircle</a></li><li><a href="ms-xhelp:///?Id=beckhoff-535a-4da1-99f2-ed97dd58c072">CloseLoop</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a7c2-47e3-9ac8-07303960163f">StartFromTrack</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ffae-461a-9c83-7f6746a23caa">EndAtTrack</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a862-418b-8faa-43a14aa0e67c">StartFromTrackAdvanced</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2957-4d85-adb5-c5126299600e">EndAtTrackAdvanced</a></li><li><a href="ms-xhelp:///?Id=beckhoff-b3bb-444d-af25-25478e3d987d">Enable</a></li><li><a href="ms-xhelp:///?Id=beckhoff-9f82-4f2d-ba1c-5bb3cded6296">Disable</a></li><li><a href="ms-xhelp:///?Id=beckhoff-1457-46f0-ae44-49b71c91c2d3">Reset</a></li><li><a href="ms-xhelp:///?Id=beckhoff-4852-4645-8f88-4da9d93bfb9a">GetArcLengthClosestTo</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3231-485d-b562-b905760b9beb">GetPositionAt</a></li><li><a href="ms-xhelp:///?Id=beckhoff-afd9-40e3-bc75-e5b64c78a98a">GetLength</a></li><li><a href="ms-xhelp:///?Id=beckhoff-fa10-431b-b0dc-8874ac25458e">GetPlanarObjectInfo</a></li><li><a href="ms-xhelp:///?Id=beckhoff-5fc7-4cbb-9266-7c5994ee025b">Update</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2e3f-4706-9840-3dd94f7bcea3">AddToGroup</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d4fe-4603-b8f4-f5143c0834f1">RemoveFromGroup</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

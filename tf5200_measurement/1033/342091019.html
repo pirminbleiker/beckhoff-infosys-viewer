@@ -1,0 +1,89 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="342091019" /><meta name="releaseid" content="342091019" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Channel parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Channel parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-cbfd-4571-8ed1-525f000663c7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3400-4003-a571-42d08814ef77" /><meta name="Microsoft.Help.TOCOrder" content="28836" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Channel parameters" /><meta name="Microsoft.Help.F1" content="parameters Channel" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Channel parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Channel" /><meta name="Microsoft.Help.Keywords" content="Channel" /><meta name="Microsoft.Help.Keywords" content="parameters" /><meta name="System.Keywords" content="Channel" /><meta name="System.Keywords" content="parameters" /><meta name="Description" content="Channel parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Measurement" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="342091019" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="342091019" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-69a2-4d33-b83d-b01c6222a8ca">TF5200 | Measurement</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-342091019"><h1 class="heading" style="color:black;">Channel parameters</h1><div class="textmodule" id="156048139"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00057</strong></p>
+</td><td><p><span class="index-entry" id="ID0ENPAK"></span><strong>Predefine measurement type</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Seven different measurement types are available. This element sets the required measurement type.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>messtyp</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1*: Measurement travel with at least one axis,</p>
+<p>Measurement feed programmable by F word.</p>
+<p>2*: Measurement travel with exactly one axis.</p>
+<p>Measurement feed is specified in the axis data list.</p>
+<p>3: Measurement travel with at least one axis,</p>
+<p>Measurement feed programmable by F word,</p>
+<p>optionally continue motion up to the target point.</p>
+<p>4: Measurement travel only with the maximum of 3 main axes,</p>
+<p>Measurement feed programmable by F word.</p>
+<p>5: Interruptible measurement travel with at least one axis,</p>
+<p>Measurement feed programmable by F word.</p>
+<p>6: Interruptible measurement travel with at least one SERCOS axis,</p>
+<p>Measurement feed programmable by F word.</p>
+<p>7*: Measurement travel (G100) by moving to a fixed stop with at least one axis,</p>
+<p>Measurement feed programmable by F word.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>1</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>* for these measurement types a measurement travel is also possible with independent axes.</p>
+<p>This measurement type can be changed at any time in the NC program with #MEAS MODE or #MEAS [TYPE..]. Further information is described in detail in [PROG].</p>
+<p>Parameterisation example: Select measurement type 3 for a measurement travel with two axes and then continue motion up to the programmed target point.</p>
+<p><em>Measurement type     3</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156505227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00097</strong></p></td><td><p><span class="index-entry" id="ID0ESVAK"></span><strong>Valid deceleration ramp at FEEDHOLD</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the deceleration ramp used when FEEDHOLD is active.</p><p>When P-CHAN-00097 is set, the parameterised delay is dependent on the slope used.</p><p>With a linear slope, the delay is defined by P-AXIS-00024; if the slop is non-linear, it is defined by P-AXIS-00053 and P-AXIS-00081.</p></td></tr><tr><td><p>Parameter</p></td><td><p>use_drive_curr_limit</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: When FEEDHOLD is set, deceleration takes place using the currently valid deceleration rate.</p><p>1: When FEEDHOLD is set, deceleration takes place using the parameterised delay depending on the slope used. If these two parameters are not set, deceleration takes place at the currently valid deceleration rate (P-AXIS-00004).</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156052875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00176</strong></p>
+</td><td><p><span class="index-entry" id="ID0E41AK"></span><strong>Error reaction with measurement type 1</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>With measurement type 1, this parameter can influence the error reaction when the measurement signal is missing from the measurement block.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>meas_error_no_signal</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: No output of an error message if no measurement signal is received (default).</p>
+<p>1: Output of an error message if no measurement signal is received.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>meas_error_no_signal     1</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156058891"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.44cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00214</strong></p>
+</td><td><p><span class="index-entry" id="ID0EG6AK"></span><strong>Active delay with measurement signal</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>In general, the effective feedhold deceleration is selected in all motion blocks by the channel parameter P-CHAN-00097 . The controller uses this deceleration to brake motion by default, even after the measurement signal is activated (e.g. measuring probe). Set the parameter to 1 if braking is required on activation of the measurement signal with rapid traverse deceleration.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>meas_deceleration_mode</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: When the measurement signal is received, the motion is braked with feedhold deceleration (P-AXIS-00053 for non-linear slope) (default).</p>
+<p>1: When the measurement signal is received, the motion is braked with rapid traverse deceleration (P-AXIS-00004 for non-linear slope).</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>meas_deceleration_mode     1</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156062859"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00266</strong></p>
+</td><td><p><span class="index-entry" id="ID0EDFBK"></span><strong>Error reaction with measurement type 7</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>With measurement type 7 (measuring with motion to fixed stop), this parameter influences the error response when the fixed stop is not detected in the measurement block.</p>
+<p>If no error message is output when the fixed stop is not found, the CNC still goes to the position of the current axis actual value at the end of the measurement travel in order to eliminate a possible position lag (e.g. if the specified position lag is not reached completely).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>meas_fixed_stop_no_error</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: Output of an error message if the fixed stop is not detected (default).</p>
+<p>1: No output of an error message if the fixed stop is not detected.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p><em>meas_fixed_stop_no_error     1</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156072331"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00296</strong></p></td><td><p><span class="index-entry" id="ID0EMJBK"></span><strong>Active dynamic for measurement run</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The measurement travel profile planning is executed based on G00 dynamic parameters. In general, this ensures that the system can stop the motion in good time if the probe deflection is limited.</p><p>If the measurement travel profile planning must be executed with G01 values, set the parameter to 1.</p><p>The deceleration ramp used when the measuring signal is received is always dependent on <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00097</a> and <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00214</a>.</p></td></tr><tr><td><p>Parameter</p></td><td><p>meas_use_std_dynamic</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: The measurement travel profile planning is executed based on rapid traverse acceleration values (G00) dependent on <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00097</a> and <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00214</a> . The CNC functions for acceleration and ramp time weighting are not effective here.</p><p>1: The dynamics of the measurement travel is dependent on <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00097</a> and <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00214</a> and is executed based on the dynamics of feed blocks (G01). CNC functions for acceleration and ramp time weighting can be used here.</p><p>The deceleration ramp used when the measurement signal is received is always a_feedh.</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example:</p><p><em>meas_use_std_dynamic    1</em></p><p>The effective dynamics dependent on the parameters <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00097</a> and <a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7">P-CHAN-00214</a> are shown in the table below.<em> </em><img style="vertical-align: baseline;" src="/tf5200_measurement/1033/Images/png/325465099__Web.png" alt="21046213" /></p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a><a href="ms-xhelp:///?Id=beckhoff-cbfd-4571-8ed1-525f000663c7"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

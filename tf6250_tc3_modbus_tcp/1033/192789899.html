@@ -1,0 +1,46 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="192789899" /><meta name="releaseid" content="27021597957012875" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Sample: Digital IO access</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Sample: Digital IO access" /><meta name="Microsoft.Help.Id" content="beckhoff-2464-4285-89ad-4304aca77bca" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2a6a-4208-8d65-73340597674b" /><meta name="Microsoft.Help.TOCOrder" content="32885" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Sample: Digital IO access" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="This sample explains the access to a TwinCAT system via Modbus ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_ModbusSrv (TwinCAT v3.0.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="192789899" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="192789899" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2ae7-42aa-9dd3-c00915066ace"><span>TF6250 | TwinCAT 3 Modbus TCP</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-192789899"><h1 class="heading" style="color:black;">Sample: Digital IO access</h1><div class="metalist"></div><p>This sample explains the access to a TwinCAT system via Modbus.</p><p>The <a href="ms-xhelp:///?Id=beckhoff-51cc-4039-8ba4-1a3efbff1ea0">default mapping</a> of the TwinCAT Modbus TCP mapps the digital output (coils) to the physical outputs of the PLC.</p><div class="p"></div><div class="textmodule" id="13807645707"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('13807645707-2cc')" id="13807645707-2cc_b"></button><code id="13807645707-2cc">PROGRAM MAIN<br />VAR<br />  Q00 AT%QX0.0  : BOOL;<br />  Q01 AT%QX0.1  : BOOL;<br />  Q02 AT%QX0.2  : BOOL;<br />  Q03 AT%QX0.3  : BOOL;<br />  Q04 AT%QX0.4  : BOOL;<br />  Q05 AT%QX0.5  : BOOL;<br />  Q06 AT%QX0.6  : BOOL;<br />  Q07 AT%QX0.7  : BOOL;<br /><br />  fbWriteCoils  : FB_MBWriteCoils;<br />  bWrite        : BOOL;<br />  nValue        : INT;<br />END_VAR </code></pre><p><br /></p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('13807645707-4cc')" id="13807645707-4cc_b"></button><code id="13807645707-4cc">IF NOT bWrite THEN<br />  nValue := nValue + 1;<br /><br />  bWrite :=  TRUE;<br /><br />  fbWriteCoils.nQuantity := 8;<br />  fbWriteCoils.cbLength  := SIZEOF(nValue);<br />  fbWriteCoils.pSrcAddr  := ADR(nValue);<br />  fbWriteCoils.tTimeout  := T#5s;<br />  fbWriteCoils(bExecute:=TRUE);<br /><br />ELSIF NOT fbWriteCoils.bBUSY THEN<br />    bWrite := FALSE;<br />END_IF<br />  fbWriteCoils(bExecute:=FALSE);</code></pre></div><p><br /></p><p>The counter nValue will be written to physical outputs of the plc (Q00-Q07) by a rising edge of bWrite.</p><div class="p"></div><p>The bit ordering is explained in this table:</p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col><col style="width: 1.78cm;"></col></colgroup><tbody><tr><td>
+<p class="text-center"><strong>Bit</strong> </p>
+</td><td>
+<p class="text-center">8 <strong>MSB</strong></p>
+</td><td>
+<p class="text-center">7</p>
+</td><td>
+<p class="text-center">6</p>
+</td><td>
+<p class="text-center">5</p>
+</td><td>
+<p class="text-center">4</p>
+</td><td>
+<p class="text-center">3</p>
+</td><td>
+<p class="text-center">2</p>
+</td><td>
+<p class="text-left">1 <strong>LSB</strong></p>
+</td></tr><tr><td>
+<p class="text-center"><strong>Output</strong> </p>
+</td><td>
+<p class="text-center">7</p>
+</td><td>
+<p class="text-center">6</p>
+</td><td>
+<p class="text-center">5</p>
+</td><td>
+<p class="text-center">4</p>
+</td><td>
+<p class="text-center">3</p>
+</td><td>
+<p class="text-center">2</p>
+</td><td>
+<p class="text-center">1</p>
+</td><td>
+<p class="text-center">0</p>
+</td></tr></tbody></table><div class="p"></div><p><strong>MSB</strong> = Most significant bit</p><p><strong>LSB</strong> = Least significant bit</p><div class="p"></div><div class="textmodule" id="193138059"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Development environment</p></th><th>
+<p class="text-left">Target system type</p></th><th>
+<p class="text-left">PLC libraries to be linked</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">TwinCAT v3.0.0</p>
+</td><td>
+<p class="text-left">PC or CX (x86)</p>
+</td><td>
+<p class="text-left">Tc2_ModbusSrv</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

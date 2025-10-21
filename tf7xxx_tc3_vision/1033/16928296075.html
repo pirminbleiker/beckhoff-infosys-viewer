@@ -1,0 +1,103 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16928296075" /><meta name="releaseid" content="16928296075" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>F_VN_DecomposeHomography</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="F_VN_DecomposeHomography" /><meta name="Microsoft.Help.Id" content="beckhoff-2eaf-46a5-b933-448a6114c77b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2505-4ff0-8f66-f504b0077574" /><meta name="Microsoft.Help.TOCOrder" content="38400" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="F_VN_DecomposeHomography" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.F_VN_DecomposeHomography" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Decompose a homography matrix into four solutions of rotation, translation, and plane normal ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16928296075" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16928296075" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16928296075"><h1 class="heading" style="color:black;">F_VN_DecomposeHomography</h1><div class="textmodule" id="10847623691"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="635" height="170" viewBox="25 0 635 170"><defs><filter id="fbshadow" height="165" width="560"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_5853458" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_ahomography" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_acameramatrix" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_arotationmatrixa" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_atranslationvectora" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_anormvectora" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_arotationmatrixb" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_atranslationvectorb" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_anormvectorb" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_hrprev" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_nsolutions" x1="610" y1="30" x2="635" y2="30" stroke="#000000" stroke-width="1" /><line id="l_f_vn_decomposehomography" x1="610" y1="45" x2="635" y2="45" stroke="#000000" stroke-width="1" /><rect id="r__f_vn_decomposehomography_" x="50" y="0" width="560" height="165" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_f_vn_decomposehomography_" x="330" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> F_VN_DecomposeHomography </text><text id="t_symbol1" x="38" y="30" text-anchor="start" fill="#000000">↔</text><text id="ahomography" x="55" y="35" fill="#000000">aHomography<tspan fill="#A9A9A9" font-style="italic">  TcVnMatrix3x3_LREAL</tspan></text><text id="t_symbol1" x="38" y="45" text-anchor="start" fill="#000000">↔</text><text id="acameramatrix" x="55" y="50" fill="#000000">aCameraMatrix<tspan fill="#A9A9A9" font-style="italic">  TcVnMatrix3x3_LREAL</tspan></text><text id="t_symbol1" x="38" y="60" text-anchor="start" fill="#000000">↔</text><text id="arotationmatrixa" x="55" y="65" fill="#000000">aRotationMatrixA<tspan fill="#A9A9A9" font-style="italic">  TcVnMatrix3x3_LREAL</tspan></text><text id="t_symbol1" x="38" y="75" text-anchor="start" fill="#000000">↔</text><text id="atranslationvectora" x="55" y="80" fill="#000000">aTranslationVectorA<tspan fill="#A9A9A9" font-style="italic">  TcVnVector3_LREAL</tspan></text><text id="t_symbol1" x="38" y="90" text-anchor="start" fill="#000000">↔</text><text id="anormvectora" x="55" y="95" fill="#000000">aNormVectorA<tspan fill="#A9A9A9" font-style="italic">  TcVnVector3_LREAL</tspan></text><text id="t_symbol1" x="38" y="105" text-anchor="start" fill="#000000">↔</text><text id="arotationmatrixb" x="55" y="110" fill="#000000">aRotationMatrixB<tspan fill="#A9A9A9" font-style="italic">  TcVnMatrix3x3_LREAL</tspan></text><text id="t_symbol1" x="38" y="120" text-anchor="start" fill="#000000">↔</text><text id="atranslationvectorb" x="55" y="125" fill="#000000">aTranslationVectorB<tspan fill="#A9A9A9" font-style="italic">  TcVnVector3_LREAL</tspan></text><text id="t_symbol1" x="38" y="135" text-anchor="start" fill="#000000">↔</text><text id="anormvectorb" x="55" y="140" fill="#000000">aNormVectorB<tspan fill="#A9A9A9" font-style="italic">  TcVnVector3_LREAL</tspan></text><text id="hrprev" x="55" y="155" text-anchor="start" fill="#000000">hrPrev<tspan fill="#A9A9A9" font-style="italic">  HRESULT</tspan></text><text id="nsolutions" x="605" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">UDINT  </tspan>nSolutions</text><text id="f_vn_decomposehomography" x="605" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">HRESULT  </tspan>F_VN_DecomposeHomography</text></g></svg></div><p>Decompose a homography matrix into four solutions of rotation, translation, and plane normal. It returns two solutions (Ra, Ta, Nb) and (Rb, Tb, Nb). The third and the fourth solutions can be calculated as follows: (Ra, -Ta, -Na) and (Rb, -Tb, -Nb).</p><div class="textmodule" id="16928297099"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16928297099-4cc')" id="16928297099-4cc_b"></button><code id="16928297099-4cc">FUNCTION F_VN_DecomposeHomography : HRESULT<br />VAR_IN_OUT<br />    aHomography         : TcVnMatrix3x3_LREAL;<br />    aCameraMatrix       : TcVnMatrix3x3_LREAL;<br />    aRotationMatrixA    : TcVnMatrix3x3_LREAL;<br />    aTranslationVectorA : TcVnVector3_LREAL;<br />    aNormVectorA        : TcVnVector3_LREAL;<br />    aRotationMatrixB    : TcVnMatrix3x3_LREAL;<br />    aTranslationVectorB : TcVnVector3_LREAL;<br />    aNormVectorB        : TcVnVector3_LREAL;<br />END_VAR<br />VAR_INPUT<br />    hrPrev              : HRESULT;<br />END_VAR<br />VAR_OUTPUT<br />    nSolutions          : UDINT;<br />END_VAR</code></pre></div><div class="textmodule" id="16928300555"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/9007203453831051__Web.jpg" alt="1233985" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16928301579"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/9007203453831051__Web.jpg" alt="11105867" /> In/Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">aHomography</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnMatrix3x3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Homography matrix (a perspective transformation between two planes)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aCameraMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnMatrix3x3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Camera matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aRotationMatrixA</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnMatrix3x3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Rotation matrix of the first solution (Ra)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aTranslationVectorA</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnVector3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Translation vector of the first solution (Ta)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aNormVectorA</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnVector3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Norm vector of the first solution (Na)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aRotationMatrixB</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnMatrix3x3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Rotation matrix of the second solution (Rb)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aTranslationVectorB</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnVector3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Translation vector of the second solution (Tb)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aNormVectorB</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95">TcVnVector3_LREAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Norm vector of the second solution Nb</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1478-4caa-bb82-c49b94c56e95"></a></div></div><div class="textmodule" id="16928302603"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="32843947" /> Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nSolutions</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Returns the number of solutions. In normal cases, it is equal four. </p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="16928303627"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="27160073" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16928304651"><h2 class="subheading">Required License</h2><p>TC3 Vision Base</p></div><div class="textmodule" id="16923691531"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

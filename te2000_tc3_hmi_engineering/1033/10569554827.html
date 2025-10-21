@@ -1,0 +1,128 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="10569554827" /><meta name="releaseid" content="10569554827" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>How to migrate</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="How to migrate" /><meta name="Microsoft.Help.Id" content="beckhoff-b12e-4956-a2ac-6a2ae9144719" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d377-420d-996c-1ac5204eb212" /><meta name="Microsoft.Help.TOCOrder" content="11426" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="How to migrate" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.How to migrate" /><meta name="Microsoft.Help.Keywords" content="1. Migrate&#xD;&#xA;assembly references" /><meta name="Microsoft.Help.Keywords" content="2. Adjust types&#xD;&#xA;and namespaces" /><meta name="Microsoft.Help.Keywords" content="3. Rename enum&#xD;&#xA;constants" /><meta name="Microsoft.Help.Keywords" content="4. Change event&#xD;&#xA;handler signatures" /><meta name="Microsoft.Help.Keywords" content="5. Adjust the&#xD;&#xA;initialization method" /><meta name="Microsoft.Help.Keywords" content="6. Replace the&#xD;&#xA;logger" /><meta name="Microsoft.Help.Keywords" content="7. Migrate&#xD;&#xA;methods" /><meta name="Microsoft.Help.Keywords" content="8. Replace&#xD;&#xA;iterators" /><meta name="Microsoft.Help.Keywords" content=" 9. Adjustments&#xD;&#xA;for dynamic symbols (only required if you used TcHmiSrvExtNet.DynamicSymbols)" /><meta name="Microsoft.Help.Keywords" content="Other Resources" /><meta name="System.Keywords" content="1. Migrate&#xD;&#xA;assembly references" /><meta name="System.Keywords" content="2. Adjust types&#xD;&#xA;and namespaces" /><meta name="System.Keywords" content="3. Rename enum&#xD;&#xA;constants" /><meta name="System.Keywords" content="4. Change event&#xD;&#xA;handler signatures" /><meta name="System.Keywords" content="5. Adjust the&#xD;&#xA;initialization method" /><meta name="System.Keywords" content="6. Replace the&#xD;&#xA;logger" /><meta name="System.Keywords" content="7. Migrate&#xD;&#xA;methods" /><meta name="System.Keywords" content="8. Replace&#xD;&#xA;iterators" /><meta name="System.Keywords" content=" 9. Adjustments&#xD;&#xA;for dynamic symbols (only required if you used TcHmiSrvExtNet.DynamicSymbols)" /><meta name="System.Keywords" content="Other Resources" /><meta name="Description" content="This guide describes how to migrate a TwinCAT HMI server extension project from the former TwinCAT HMI server extension API TcHmiSrvExtNet to TcHmiSrvExtNet ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE2000 | HMI Engineering" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="10569554827" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="10569554827" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4a71-4629-a7e8-6db2231ecb8c"><span>TE2000 | TwinCAT 3 HMI Engineering</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-10569554827"><h1 class="heading" style="color:black;">How to migrate</h1><p>This guide describes how to migrate a TwinCAT HMI server
+extension project from the former TwinCAT HMI server extension API
+TcHmiSrvExtNet to TcHmiSrvExtNet.Core.</p><div class="textmodule" id="10571225739"><h2 class="subheading">1. Migrate
+assembly references</h2><p>These steps migrate the assembly references in your TwinCAT HMI
+server extension project from version 1.10 to 1.12.<br />
+For example, this changes the reference to TcHmiSrvExtNet.dll to TcHmiSrvExtNet.Core.dll.<br />
+To migrate all assembly references in your TwinCAT HMI server
+extension project, follow these steps:</p><ol class="list"><li value="1">Right-click on the TwinCAT HMI server extension project in the
+solution explorer.</li><li value="2">Click on <em>Migrate References (1.12)</em>.</li></ol></div><div class="textmodule" id="10571227275"><h2 class="subheading">2. Adjust types
+and namespaces</h2><p>Your TwinCAT HMI server extension project will now complain
+about missing types and namespaces that cannot be found.<br />
+This is because the newly references assemblies use different
+namespaces than the old assemblies to clearly distinguish the
+types.<br />
+Follow these steps to tell your TwinCAT HMI server extension
+project where the missing types and namespaces are:</p><ol class="list"><li value="1">Replace all occurrences of using
+TcHmiSrv; with using
+TcHmiSrv.Core;.<br />
+If you directly refer to the <a target="_blank" href="ms-xhelp:///?Id=beckhoff-fa2c-4180-82c5-359465b11601">TcHmiSrv</a> namespace in your TwinCAT HMI server
+extension project (for example: TcHmiSrv.ValueType), replace it with <a href="ms-xhelp:///?Id=beckhoff-e9da-4905-a618-b96338cbebe4">TcHmiSrv.Core</a>.<br />
+This will fix most of the missing types errors in your TwinCAT HMI
+server extension project.</li><li value="2">Remove TcHmiSrv from all listener
+types that inherit from the <a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842">TcHmiSrv.Core.Listeners.IListener</a> interface.<br />
+For example: TcHmiSrvRequestListener
+-&gt; RequestListener</li><li value="3">Add using TcHmiSrv.Core.Listeners; to
+all C# source files of your TwinCAT HMI server extension project
+that use listener types that inherit from the <a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842">TcHmiSrv.Core.Listeners.IListener</a> interface or use TwinCAT HMI specific event
+data types that inherit from the <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.eventargs">System.EventArgs</a> class.</li><li value="4">The <a target="_blank" href="ms-xhelp:///?Id=beckhoff-e58a-4dc9-a58e-68cf457a5a8f">TcHmiSrv.Management.ExtensionTypeAttribute</a>
+class was replaced by <a href="ms-xhelp:///?Id=beckhoff-a4d6-410c-abde-6f1b0458597b">TcHmiSrv.Core.Tools.TypeAttribute.ServerExtensionTypeAttribute</a>.<br />
+If you want to use this attribute in your TwinCAT HMI server
+extension project add a reference to TcHmiSrvExtNet.Tools.TypeAttribute.dll.</li><li value="5">If you use TcHmiSrv.DynamicSymbols in
+your TwinCAT HMI server extension project, replace all occurrences
+with TcHmiSrv.Tools.DynamicSymbols.</li><li value="6">If you use TcHmiSrv.Management in your
+TwinCAT HMI server extension project, replace all occurrences with
+TcHmiSrv.Tools.Management.</li></ol><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e9da-4905-a618-b96338cbebe4"></a><a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842"></a><a href="ms-xhelp:///?Id=beckhoff-a4d6-410c-abde-6f1b0458597b"></a></div></div><div class="textmodule" id="10571228299"><h2 class="subheading">3. Rename enum
+constants</h2><p>As already mentioned in the <a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212">API Differences</a>, the
+prefixes have been removed from all enum constants in the <a href="ms-xhelp:///?Id=beckhoff-e9da-4905-a618-b96338cbebe4">TcHmiSrv.Core</a>
+namespace.</p><p>Rename the enum constants in your TwinCAT HMI server extension
+project to the correct definitions by removing the prefixes.<br />
+For example: Severity.Severity_Info -&gt;
+Severity.Info</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212"></a><a href="ms-xhelp:///?Id=beckhoff-e9da-4905-a618-b96338cbebe4"></a></div></div><div class="textmodule" id="10571229323"><h2 class="subheading">4. Change event
+handler signatures</h2><p>Event handlers associated with events of listener types that
+inherit from the <a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842">TcHmiSrv.Core.Listeners.IListener</a> and returned an <a target="_blank" href="ms-xhelp:///?Id=beckhoff-3a25-4d93-b1a3-193cb89e6eab">TcHmiSrv.ErrorValue</a> or an instance of the
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-c4f9-4383-a582-8633452b8895">TcHmiSrv.ResultPair</a> class must not return them
+any more:</p><ol class="list"><li value="1">Change the return type of event handlers associated with events
+of listener types that inherit from the <a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842">TcHmiSrv.Core.Listeners.IListener</a> and return an <a target="_blank" href="ms-xhelp:///?Id=beckhoff-3a25-4d93-b1a3-193cb89e6eab">TcHmiSrv.ErrorValue</a> or an instance of the
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-c4f9-4383-a582-8633452b8895">TcHmiSrv.ResultPair</a> class to void.</li><li value="2">Throw a <a href="ms-xhelp:///?Id=beckhoff-f1e3-4c48-96e4-9c31474e086d">TcHmiSrv.Core.General.TcHmiException</a> with the appropriate information in
+your TwinCAT HMI server extension project instead of returning an
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-3a25-4d93-b1a3-193cb89e6eab">TcHmiSrv.ErrorValue</a> or an instance of the
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-c4f9-4383-a582-8633452b8895">TcHmiSrv.ResultPair</a> class that indicates an
+error.</li><li value="3">If you don't return an <a target="_blank" href="ms-xhelp:///?Id=beckhoff-3a25-4d93-b1a3-193cb89e6eab">TcHmiSrv.ErrorValue</a> or an instance of the
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-c4f9-4383-a582-8633452b8895">TcHmiSrv.ResultPair</a> class that indicates an
+error, you can omit the entire return
+statement or replace it with an empty return statement depending on the following code in
+your TwinCAT HMI server extension project.</li></ol><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e418-4468-9dca-a09c574a8842"></a><a href="ms-xhelp:///?Id=beckhoff-f1e3-4c48-96e4-9c31474e086d"></a></div></div><div class="textmodule" id="10571230347"><h2 class="subheading">5. Adjust the
+initialization method</h2><p>The signature of the method that initializes your TwinCAT HMI
+server extension has changed.<br />
+Follow these steps to adopt the new signature in your TwinCAT HMI
+server extension project:</p><ol class="list"><li value="1">Remove the <a target="_blank" href="ms-xhelp:///?Id=beckhoff-653b-469f-9764-2124afde6cc7">TcHmiSrv.Management.IExtension</a> interface or
+<a target="_blank" href="ms-xhelp:///?Id=beckhoff-6809-4c54-9c57-19207c60c7f2">TcHmiSrv.Management.ExtensionWithPath</a> abstract
+base class from the main type of your TwinCAT HMI server extension
+if it inherits from them.</li><li value="2">Implement <a href="ms-xhelp:///?Id=beckhoff-8642-4c20-83ae-0f5391ea1f94">TcHmiSrv.Core.Tools.Management.IServerExtension</a> in the main type of your TwinCAT HMI
+server extension by removing the parameters from the existing
+Init(ITcHmiSrvExtHost, Context) method
+and remove the override modifier if
+specified.</li><li value="3">Do not explicitly register listeners that don't need any
+settings.<br />
+Listeners that don't need any settings are automatically
+registered when you add an event handler to one of the events of
+the listener.</li><li class="list-indent-1">The only listener that currently needs settings is the <a href="ms-xhelp:///?Id=beckhoff-4e21-4713-9e76-0829c097a3f8">TcHmiSrv.Core.Listeners.ConfigListener</a>.<br />
+Use the <a href="ms-xhelp:///?Id=beckhoff-5c36-41d7-8842-f83b45baa56a">TcHmiSrv.Core.Tools.Settings.ConfigListenerSettings</a> class from the TcHmiSrvExtNet.Tools.Settings.dll to create a
+<a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264">TcHmiSrv.Core.Value</a> that represents the settings for the <a href="ms-xhelp:///?Id=beckhoff-4e21-4713-9e76-0829c097a3f8">TcHmiSrv.Core.Listeners.ConfigListener</a> class and pass them to the <a href="ms-xhelp:///?Id=beckhoff-013b-4bb6-8cbc-c306d348a9e3">ITcHmiSrvExtHost.RegisterListener(Context, IListener, Value)</a>
+method.</li><li value="4">An instance of the <a href="ms-xhelp:///?Id=beckhoff-6a5a-4fa8-91c9-68e3fcec9b3b">TcHmiSrv.Core.ITcHmiSrvExtHost</a> class is provided by the <a href="ms-xhelp:///?Id=beckhoff-a02c-482b-b7db-e84b717faac8">TcHmiApplication.Host</a> property which replaces the first parameter of
+the previous Init(ITcHmiSrvExtHost,
+Context) method.</li><li value="5">An instance of the <a href="ms-xhelp:///?Id=beckhoff-7ed8-440e-a5e8-bc439155917c">TcHmiSrv.Core.Context</a> class is provided by the <a href="ms-xhelp:///?Id=beckhoff-6d61-42a0-8abc-79400615cddc">TcHmiApplication.Context</a> property which replaces the second parameter
+of the previous Init(ITcHmiSrvExtHost,
+Context) method.<br />
+You don't need to make a deep copy of the administrator
+<a href="ms-xhelp:///?Id=beckhoff-7ed8-440e-a5e8-bc439155917c">TcHmiSrv.Core.Context</a> because the <a href="ms-xhelp:///?Id=beckhoff-6d61-42a0-8abc-79400615cddc">TcHmiApplication.Context</a> property already returns a deep copy of
+it.</li><li value="6">The path of your TwinCAT HMI server extension is provided by the
+<a href="ms-xhelp:///?Id=beckhoff-e275-4349-8386-ef540aacfd64">TcHmiApplication.Path</a> property.</li></ol><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8642-4c20-83ae-0f5391ea1f94"></a><a href="ms-xhelp:///?Id=beckhoff-4e21-4713-9e76-0829c097a3f8"></a><a href="ms-xhelp:///?Id=beckhoff-5c36-41d7-8842-f83b45baa56a"></a><a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264"></a><a href="ms-xhelp:///?Id=beckhoff-013b-4bb6-8cbc-c306d348a9e3"></a><a href="ms-xhelp:///?Id=beckhoff-6a5a-4fa8-91c9-68e3fcec9b3b"></a><a href="ms-xhelp:///?Id=beckhoff-a02c-482b-b7db-e84b717faac8"></a><a href="ms-xhelp:///?Id=beckhoff-7ed8-440e-a5e8-bc439155917c"></a><a href="ms-xhelp:///?Id=beckhoff-6d61-42a0-8abc-79400615cddc"></a><a href="ms-xhelp:///?Id=beckhoff-e275-4349-8386-ef540aacfd64"></a></div></div><div class="textmodule" id="10571231371"><h2 class="subheading">6. Replace the
+logger</h2><p>Most TwinCAT HMI server extensions use a custom Log class to send messages to the TwinCAT HMI server
+and localize text.<br />
+A default implementation of this Log
+class was shipped with the TwinCAT HMI server extension
+templates.<br />
+Since it is a very commom scenario to send messages to the TwinCAT
+HMI server and localize text, the <a href="ms-xhelp:///?Id=beckhoff-438a-450b-b4e2-ccc26382c20a">TcHmiSrv.Core.General.TcHmiLogger</a> class has now been added.<br />
+Follow these steps to replace the custom Log class in your TwinCAT HMI server extension
+project with the <a href="ms-xhelp:///?Id=beckhoff-438a-450b-b4e2-ccc26382c20a">TcHmiSrv.Core.General.TcHmiLogger</a> class:</p><ol class="list"><li value="1">Remove the C# source file Log.cs from
+your TwinCAT HMI server extension project.</li><li value="2">Remove all occurrences of the Log
+class from your TwinCAT HMI server extension project.</li><li value="3">Replace the invoked Send and
+Localize methods with the appropriate
+<a href="ms-xhelp:///?Id=beckhoff-52b4-4e62-996a-a6af3ff75c87">TcHmiLogger.Send</a> and <a href="ms-xhelp:///?Id=beckhoff-650f-4bed-b0fb-f619f473f9ed">TcHmiLogger.Localize</a> methods.<br />
+Note that the order of the parameters when sending a <a href="ms-xhelp:///?Id=beckhoff-0ad1-4796-a857-30cf2dc2e3e9">TcHmiSrv.Core.Message</a> has changed to support specifying multiple
+params string[] parameters more
+easily.</li></ol><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-438a-450b-b4e2-ccc26382c20a"></a><a href="ms-xhelp:///?Id=beckhoff-52b4-4e62-996a-a6af3ff75c87"></a><a href="ms-xhelp:///?Id=beckhoff-650f-4bed-b0fb-f619f473f9ed"></a><a href="ms-xhelp:///?Id=beckhoff-0ad1-4796-a857-30cf2dc2e3e9"></a></div></div><div class="textmodule" id="10571232395"><h2 class="subheading">7. Migrate
+methods</h2><p>Unlike most properties, many method names and signatures of the
+<a href="ms-xhelp:///?Id=beckhoff-cc53-43ef-be16-2abd0169df64">TcHmiSrv.Core.CommandGroup</a> and <a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264">TcHmiSrv.Core.Value</a> classes have changed to implement the <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ilist-1">System.Collections.Generic.IList.T.</a> and / or <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">System.Collections.Generic.IDictionary.TKey, TValue.</a> interfaces.<br />
+If you're using such methods in your TwinCAT HMI server
+extension project, take a look at the <a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212">API Differences</a> to
+see how they can be replaced.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cc53-43ef-be16-2abd0169df64"></a><a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264"></a><a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212"></a></div></div><div class="textmodule" id="10571233419"><h2 class="subheading">8. Replace
+iterators</h2><p>The <a target="_blank" href="ms-xhelp:///?Id=beckhoff-14ae-433f-9be8-a63165727b18">TcHmiSrv.CommandVectorIterator</a>, <a target="_blank" href="ms-xhelp:///?Id=beckhoff-bf44-4393-ae17-4be19c2a61e2">TcHmiSrv.ValueVectorIterator</a> and <a target="_blank" href="ms-xhelp:///?Id=beckhoff-3630-444c-8b6d-741e168f11a1">TcHmiSrv.ValueIterator</a> classes were removed
+because they were considered unsafe when the underlying collection
+was modified.<br />
+To access <a href="ms-xhelp:///?Id=beckhoff-774a-4bba-884e-b07702429fc1">TcHmiSrv.Core.Command</a>s in a <a href="ms-xhelp:///?Id=beckhoff-cc53-43ef-be16-2abd0169df64">TcHmiSrv.Core.CommandGroup</a> and <a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264">TcHmiSrv.Core.Value</a>s in a <a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264">TcHmiSrv.Core.Value</a>, use the methods and indexers provided by the
+implementation of the <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.collections.generic.ilist-1">System.Collections.Generic.IList.T.</a> and <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.collections.generic.idictionary-2">System.Collections.Generic.IDictionary.TKey, TValue.</a> interfaces instead.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-774a-4bba-884e-b07702429fc1"></a><a href="ms-xhelp:///?Id=beckhoff-cc53-43ef-be16-2abd0169df64"></a><a href="ms-xhelp:///?Id=beckhoff-4679-4f29-b1ea-439afb24b264"></a></div></div><div class="textmodule" id="10571234443"><h2 class="subheading"> 9. Adjustments
+for dynamic symbols (only required if you used TcHmiSrvExtNet.DynamicSymbols)</h2><p>The implementation of <a target="_blank" href="ms-xhelp:///?Id=beckhoff-c3d3-45d3-9c1a-3ff05ab49ec1">TcHmiSrvExtNet.DynamicSymbols</a> was completely
+replaced by <a class="externallink" target="_blank" href="https://www.newtonsoft.com/json/help/html/Introduction.htm">Newtonsoft.Json</a> and <a class="externallink" target="_blank" href="https://www.newtonsoft.com/jsonschema/help/html/Introduction.htm">Newtonsoft.Json.Schema</a> as well as the <a href="ms-xhelp:///?Id=beckhoff-6dcb-4fc2-ab78-a4aeb8de4103">TcHmiSrv.Core.Tools.Json</a>,
+<a href="ms-xhelp:///?Id=beckhoff-1216-4bbe-a61e-e8bca7647205">TcHmiSrv.Core.Tools.DynamicSymbols</a>
+and <a href="ms-xhelp:///?Id=beckhoff-c837-4c94-9e66-2885f63b1bff">TcHmiSrv.Core.Tools.Resolving</a>
+namespaces.<br />
+There is no one-to-one guide, as with the other sections, for the
+necessary adjustments for dynamic symbols, because these may have
+been implemented very differently depending on the TwinCAT HMI
+server extension.<br />
+Instead, the new concept for implementing dynamic symbols in
+TwinCAT HMI server extensions using the current API will be shown
+here. A good starting point for this is the documentation of the
+<a href="ms-xhelp:///?Id=beckhoff-1216-4bbe-a61e-e8bca7647205">TcHmiSrv.Core.Tools.DynamicSymbols</a>
+namespace, which explains the basic concepts for providing dynamic
+symbols in TwinCAT HMI server extensions.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6dcb-4fc2-ab78-a4aeb8de4103"></a><a href="ms-xhelp:///?Id=beckhoff-1216-4bbe-a61e-e8bca7647205"></a><a href="ms-xhelp:///?Id=beckhoff-c837-4c94-9e66-2885f63b1bff"></a></div></div><div class="textmodule" id="10571235467"><h2 class="subheading">Other Resources</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212">API
+Differences</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-fea6-4931-a788-354840e8f68b">Version
+1.10.1018.48</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d377-420d-996c-1ac5204eb212"></a><a href="ms-xhelp:///?Id=beckhoff-fea6-4931-a788-354840e8f68b"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

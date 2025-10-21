@@ -1,0 +1,172 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="80174347" /><meta name="releaseid" content="80174347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Schemata</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Schemata" /><meta name="Microsoft.Help.Id" content="beckhoff-62f6-49d8-bfd9-e4938a6c916e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7df7-4240-a4a9-935e4e1887ec" /><meta name="Microsoft.Help.TOCOrder" content="32759" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Schemata" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Schemata" /><meta name="Microsoft.Help.Keywords" content="Device-Parameters" /><meta name="Microsoft.Help.Keywords" content="Signal-Parameters" /><meta name="Microsoft.Help.Keywords" content="Conversion-Parameters" /><meta name="System.Keywords" content="Device-Parameters" /><meta name="System.Keywords" content="Signal-Parameters" /><meta name="System.Keywords" content="Conversion-Parameters" /><meta name="Description" content="Req ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6120 | OPC DA" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="80174347" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="80174347" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-48e3-4359-b494-1733043a6e59">TF6120 | TwinCAT 3 OPC DA</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-80174347"><h1 class="heading" style="color:black;">Schemata</h1><div class="textmodule" id="80523147"><h2 class="subheading">Device-Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Type</p></th><th>
+<p class="text-left">Req./Opt.</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Name</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left">Name for device like "PLC1". OPC-Client browse this name</p>
+</td></tr><tr><td>
+<p class="text-left">Description</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">AdsPort</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left">Number of ADS-PortID, like 801 for first PLC-runtime system</p>
+</td></tr><tr><td>
+<p class="text-left">AdsNetId</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">specific ADS-NetId, like "174.12.15.45.1.1" Note:<br /> If not specified or like "0.0.0.0.0.0", the OPC-Server will always communicate to AdsNetId of local ADS-router</p>
+</td></tr><tr><td>
+<p class="text-left">AdsTimeout</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">ADS timeout in ms for this ADS device</p>
+</td></tr><tr><td>
+<p class="text-left">AdsTimeSuspend</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">ADS suspend time in ms for this ADS device, if the ads communication fails</p>
+</td></tr><tr><td>
+<p class="text-left">AutoCfg</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">0 : do not include symbol-file defined under &lt;AutoCfgSymFile&gt;<br /> 1 : Include sym-file of TwinCAT-<em>PLC</em> defined under &lt;AutoCfgSymFile&gt;<br /> 2 : Include sym-file of TwinCAT-<em>BCxxxx-project</em> defined under &lt;AutoCfgSymFile&gt;<br /> 5 : Upload symbolic from ADS-device<br /> 7 : Include tpy-file of TwinCAT28-projec<em>t</em> defined under &lt;AutoCfgSymFile&gt; 8 : Include tpy-file of TwinCAT28-projec<em>t</em> defined under &lt;AutoCfgSymFile&gt;, but import only symbols with symbol-property "OPC=1"</p>
+</td></tr><tr><td>
+<p class="text-left">AutoCfgSymFile</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">full path and name of symbol-file to be included like<br /> "C:\Test\demo.sym" or "\\User1\Test\demo.sym" or "C:\User1\Test\demo.tpy"</p>
+</td></tr></tbody></table></div><div class="textmodule" id="80525707"><h2 class="subheading">Signal-Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Type</p></th><th>
+<p class="text-left">Req./Opt.</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">SignalID</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left">unique ID-number which identifies this simulation-signal</p>
+</td></tr><tr><td>
+<p class="text-left">SignalDesc</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">SignalType</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left"><strong>0 : Read Count</strong> <strong>1 : Write Count<br /> 2 : Random<br /> 3 : Ramp<br /> 4 : Sine<br /> 5 : Square<br /> 6 : Triangle<br /> 7 : Step<br /> 8 : Reserver<br /> 9 : Step</strong> <strong>Read Count</strong> : incremented by one every time when the item is read<strong>Write Count</strong> : incremented by one every time when the item is written<strong>Random:</strong> generates random value within the Amplitude range starting with Position<strong>Ramp</strong>, <strong>Sine</strong>, <strong>Square</strong>, <strong>Triangle</strong>, <strong>Step: (</strong>periodical signals) Their time behavior is influenced by Period and Phase parameters. Period specifies the signal frequency, while Phase moves the signal origin on the time axisSquare and Triangle signal types have one more parameter: Ratio. Ratio defines Triangle signal steepness, or Square signal H/L proportions. NumSteps parameter of the Step signal defines a number of steps signal amplitude will be divided into.</p>
+</td></tr><tr><td>
+<p class="text-left">NumSteps</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">Amplitude</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">Period</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">Phase</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">Position</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">Ratio</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;SignalType&gt;</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="textmodule" id="80528267"><h2 class="subheading">Conversion-Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Type</p></th><th>
+<p class="text-left">Req./Opt.</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">ConversionID</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left">unique ID-number which identifies this conversion</p>
+</td></tr><tr><td>
+<p class="text-left">ConversionDesc</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left"> </p>
+</td></tr><tr><td>
+<p class="text-left">ConversionType</p>
+</td><td>
+<p class="text-left">Req</p>
+</td><td>
+<p class="text-left">0 : NoConversion<br /> 1 : LinearConversion</p>
+</td></tr><tr><td>
+<p class="text-left">Clamping</p>
+</td><td>
+<p class="text-left">Optional</p>
+</td><td>
+<p class="text-left">0 : No clamping 1 : Clamp on EU<br /> 2 : Clamp as specifiedIf clamping is active, the data value will be limited to its High clamp/EU value, when it exceeds the upper limit, and similarly with Low clamp parameter.</p>
+</td></tr><tr><td>
+<p class="text-left">HighClamp</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">1.0 (Default)</p>
+</td></tr><tr><td>
+<p class="text-left">LowClamp</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">0.0 (Default)</p>
+</td></tr><tr><td>
+<p class="text-left">HighEU</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">engineering unit (client scale) 1.0 (Default)</p>
+</td></tr><tr><td>
+<p class="text-left">LowEU</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">engineering unit (client scale) 0.0 (Default)</p>
+</td></tr><tr><td>
+<p class="text-left">HighIR</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">instrument range (device scale) 10000 (Default)</p>
+</td></tr><tr><td>
+<p class="text-left">LowIR</p>
+</td><td>
+<p class="text-left">Optional, depends on &lt;ConversionType&gt;/&lt;Clamping&gt;</p>
+</td><td>
+<p class="text-left">instrument range (device scale) 0 (Default)</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

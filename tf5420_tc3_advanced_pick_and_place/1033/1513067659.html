@@ -1,0 +1,28 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1513067659" /><meta name="releaseid" content="9007200767808651" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>MC_LREAL/Special Input Values</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="MC_LREAL/Special Input Values" /><meta name="Microsoft.Help.Id" content="beckhoff-0a53-4dab-8711-0411910dd3f1" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1912-49fc-9d24-5229ff8e344d" /><meta name="Microsoft.Help.TOCOrder" content="31385" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="MC_LREAL/Special Input Values" /><meta name="Microsoft.Help.Keywords" content="MC_LREAL/Special" /><meta name="Microsoft.Help.Keywords" content="Input" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="System.Keywords" content="MC_LREAL/Special" /><meta name="System.Keywords" content="Input" /><meta name="System.Keywords" content="Values" /><meta name="Description" content="Data type MC_LREAL, is equivalent to data type LREAL ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5420 | Motion Pick-and-Place" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1513067659" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1513067659" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-03fb-4739-b6f1-10054718f7df"><span>TF5420 | TwinCAT 3 Motion Pick-and-Place</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1513067659"><h1 class="heading" style="color:black;">MC_LREAL/Special Input Values</h1><p>Data type MC_LREAL, is equivalent to data type LREAL. However, there exist a few additional values that have a special signification.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Value</p></th><th>
+<p class="text-left">Signification</p></th><th>
+<p class="text-left">Example</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">MC_DEFAULT</p>
+</td><td>
+<p class="text-left">The input is executed with default value for this input.</p>
+</td><td>
+<p class="text-left">Acceleration, Deceleration, Jerk for all motion commands</p>
+</td></tr><tr><td>
+<p class="text-left">MC_MAXIMUM</p>
+</td><td>
+<p class="text-left">The command is executed with maximum value for this input.</p>
+</td><td>
+<p class="text-left">Generally, from software version 3.1.4.4 on for specific motion commands the value <code>MC_MAXIMUM</code> can be assigned to the inputs <code>Velocity</code>, <code>Acceleration</code>, <code>Deceleration</code> and <code>Jerk</code>. For more detailed information refer to the particular documentation of the function block the input intended to be supplied with the <code>MC_MAXIMUM</code> value belongs to.</p>
+</td></tr><tr><td>
+<p class="text-left">MC_IGNORE</p>
+</td><td>
+<p class="text-left">The input is ignored.</p>
+</td><td>
+<p class="text-left">MC_GearInPosCA.MasterStartDistance</p>
+</td></tr><tr><td>
+<p class="text-left">MC_INVALID</p>
+</td><td>
+<p class="text-left">The input must be set by the user, there exists no default or maximum value, nor can the input be ignored.</p>
+</td><td>
+<p class="text-left">MC_MoveAbsoluteCA.Position</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

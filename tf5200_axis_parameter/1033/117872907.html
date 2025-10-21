@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117872907" /><meta name="releaseid" content="117872907" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Feedforward control mode (P-AXIS-00223)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Feedforward control mode (P-AXIS-00223)" /><meta name="Microsoft.Help.Id" content="beckhoff-a877-4a33-9e7e-84181a1bf18c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4cf0-4cb9-8d0d-8d24a3575baa" /><meta name="Microsoft.Help.TOCOrder" content="27633" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00223" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00223" /><meta name="Microsoft.Help.Keywords" content="Feedforward" /><meta name="Microsoft.Help.Keywords" content="control" /><meta name="Microsoft.Help.Keywords" content="mode" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00223)" /><meta name="System.Keywords" content="Feedforward" /><meta name="System.Keywords" content="control" /><meta name="System.Keywords" content="mode" /><meta name="System.Keywords" content="(P-AXIS-00223)" /><meta name="Description" content="This parameter specifies bit-coded which reference variables (velocity, acceleration and jerk) are to be active during feedforward control ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117872907" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117872907" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-117872907"><h1 class="heading" style="color:black;">Feedforward control mode (P-AXIS-00223)</h1><div class="metalist"></div><div class="textmodule" id="132242443"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 2.06cm;"></col><col style="width: 5.09cm;"></col><col style="width: 3.66cm;"></col><col style="width: 2.49cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00223</strong></p>
+</td><td colspan="4"><p><span class="index-entry" id="ID0E5Z6R"></span><strong>Feedforward control mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="4"><p>This parameter specifies bit-coded which reference variables (velocity, acceleration and jerk) are to be active during feedforward control.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="4"><p>vorsteuer.vorsteuerung (feedforward)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="4"><p>STRING</p>
+</td></tr><tr><td rowspan="8"><p>Data range</p>
+</td><td><p><strong>Flag</strong></p>
+</td><td colspan="2"><p><strong>Meaning</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td></tr><tr><td><p>NONE</p>
+</td><td colspan="2"><p>No feedforward control</p>
+</td><td><p>0x0000</p>
+</td></tr><tr><td><p>VEL</p>
+</td><td colspan="2"><p>Velocity feedforward control</p>
+</td><td><p>0x0001</p>
+</td></tr><tr><td><p>ACC</p>
+</td><td colspan="2"><p>Acceleration feedforward control</p>
+</td><td><p>0x0002</p>
+</td></tr><tr><td><p>JERK</p>
+</td><td colspan="2"><p>Jerk feedforward control</p>
+</td><td><p>0x0004</p>
+</td></tr><tr><td><p>ADD_VEL</p>
+</td><td colspan="2"><p>Velocity feedforward control by output of an additive velocity command value ()<br /><br />PROFIdrive: In PROFIdrive telegram 5, the calculated feedforward control value is calculated as the velocity in the velocity command value (NSOLL_B - Signal No.7); as opposed to VEL, the feedforward value is calculated here as a position lag in the control deviation ((XERR - Signal No.25).</p>
+</td><td><p>0x0101</p>
+</td></tr><tr><td><p>ADD_ACC</p>
+</td><td colspan="2"><p>Acceleration feedforward control by output of an additive torque/current command value</p>
+</td><td><p>0x0202</p>
+</td></tr><tr><td><p>ADD_JERK</p>
+</td><td colspan="2"><p>Jerk feedforward control by output of an additive torque/current command value</p>
+</td><td><p>0x0804</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="4"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p>T: ----</p>
+</td><td colspan="2"><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="4"><p>NONE</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="4"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="4"><p>This function is available for all types of axes and types of drives.</p>
+<p>Jerk feedforward is only available when a jerk-limited velocity profile is used.</p>
+<p>For details on defining the acceleration profile, see P-CHAN-00071 and [PROG//Command #SLOPE [TYPE?] ].</p>
+<p class="text-left">?</p>
+<p><strong>The specification of values by codes is possible as of CNC Builds</strong> </p>
+<ul class="list-in-table"><li value="1">V2.11.2034.6</li><li value="2">V2.11.2808.03</li><li value="3">V3.1.3065.04 and</li><li value="4">V3.1.3102.00</li></ul>
+
+<p>.</p>
+<p class="text-left">?</p>
+<p><strong>Examples</strong>:</p>
+<p>Velocity and acceleration feedforward control:</p>
+<p>vorsteuer.vorsteuerung???????????VEL | ACC</p>
+<p class="text-left">?</p>
+<p>Velocity and acceleration feedforward control by additive command values:</p>
+<p>vorsteuer.vorsteuerung (feedforward)??????????? ADD_VEL | ADD_ACC</p>
+<p class="text-left">?</p>
+<p>In <strong>previous CNC Builds</strong> values had to be specified bit-coded for the UNS16 variable. Default value: 0</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a877-4a33-9e7e-84181a1bf18c"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,244 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="13081403787" /><meta name="releaseid" content="13081403787" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Jogging to the end position (advanced)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Jogging to the end position (advanced)" /><meta name="Microsoft.Help.Id" content="beckhoff-4ea3-46cc-b69f-b67090894efe" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3d09-4bf1-ae12-9a853b6cbac1" /><meta name="Microsoft.Help.TOCOrder" content="19804" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_JogAdvanced" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_JogAdvanced" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_JogAdvanced can be used to move to an end position with a linear motion or a point-to-point motion ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081403787" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081403787" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081403787"><h1 class="heading" style="color:black;">Jogging to the end position (advanced)</h1><h2 class="subheading">Description</h2><p>The function block KRC_JogAdvanced can be used to move to an end position with a linear motion or a point-to-point motion. The function is activated by means of the parameter JogAdvanced.</p><p>The following modified values are permanently transferred to the robot controller as long as the parameter JogAdvanced is activated:</p><ul class="list"><li value="1">Tool</li><li value="2">Base</li><li value="3">Interpolation mode</li><li value="4">Motion type</li></ul><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="3245294" /></td><td class="info-content"><p class="safety-consequence">The robot interpreter cannot perform any other calculations if the output “Busy” has the value TRUE.
+</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="29207646" /></td><td class="info-content"><p class="safety-consequence">This function block cannot be used with conveyor systems.
+</p></td></tr></tbody></table><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="430" height="665" viewBox="25 0 430 665"><defs><filter id="fbshadow" height="660" width="355"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_49336210" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_movetype" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_velocity" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_acceleration" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_coordinatesystem" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_jogadvanced" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_b_a1_ja_p" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_b_a1_ja_m" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_b_a2_ja_p" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_b_a2_ja_m" x1="25" y1="165" x2="50" y2="165" stroke="#000000" stroke-width="1" /><line id="l_b_a3_ja_p" x1="25" y1="180" x2="50" y2="180" stroke="#000000" stroke-width="1" /><line id="l_b_a3_ja_m" x1="25" y1="195" x2="50" y2="195" stroke="#000000" stroke-width="1" /><line id="l_b_a4_ja_p" x1="25" y1="210" x2="50" y2="210" stroke="#000000" stroke-width="1" /><line id="l_b_a4_ja_m" x1="25" y1="225" x2="50" y2="225" stroke="#000000" stroke-width="1" /><line id="l_b_a5_ja_p" x1="25" y1="240" x2="50" y2="240" stroke="#000000" stroke-width="1" /><line id="l_b_a5_ja_m" x1="25" y1="255" x2="50" y2="255" stroke="#000000" stroke-width="1" /><line id="l_b_a6_ja_p" x1="25" y1="270" x2="50" y2="270" stroke="#000000" stroke-width="1" /><line id="l_b_a6_ja_m" x1="25" y1="285" x2="50" y2="285" stroke="#000000" stroke-width="1" /><line id="l_b_e1_ja_p" x1="25" y1="300" x2="50" y2="300" stroke="#000000" stroke-width="1" /><line id="l_b_e1_ja_m" x1="25" y1="315" x2="50" y2="315" stroke="#000000" stroke-width="1" /><line id="l_b_e2_ja_p" x1="25" y1="330" x2="50" y2="330" stroke="#000000" stroke-width="1" /><line id="l_b_e2_ja_m" x1="25" y1="345" x2="50" y2="345" stroke="#000000" stroke-width="1" /><line id="l_b_e3_ja_p" x1="25" y1="360" x2="50" y2="360" stroke="#000000" stroke-width="1" /><line id="l_b_e3_ja_m" x1="25" y1="375" x2="50" y2="375" stroke="#000000" stroke-width="1" /><line id="l_b_e4_ja_p" x1="25" y1="390" x2="50" y2="390" stroke="#000000" stroke-width="1" /><line id="l_b_e4_ja_m" x1="25" y1="405" x2="50" y2="405" stroke="#000000" stroke-width="1" /><line id="l_b_e5_ja_p" x1="25" y1="420" x2="50" y2="420" stroke="#000000" stroke-width="1" /><line id="l_b_e5_ja_m" x1="25" y1="435" x2="50" y2="435" stroke="#000000" stroke-width="1" /><line id="l_b_e6_ja_p" x1="25" y1="450" x2="50" y2="450" stroke="#000000" stroke-width="1" /><line id="l_b_e6_ja_m" x1="25" y1="465" x2="50" y2="465" stroke="#000000" stroke-width="1" /><line id="l_b_x_ja_p" x1="25" y1="480" x2="50" y2="480" stroke="#000000" stroke-width="1" /><line id="l_b_x_ja_m" x1="25" y1="495" x2="50" y2="495" stroke="#000000" stroke-width="1" /><line id="l_b_y_ja_p" x1="25" y1="510" x2="50" y2="510" stroke="#000000" stroke-width="1" /><line id="l_b_y_ja_m" x1="25" y1="525" x2="50" y2="525" stroke="#000000" stroke-width="1" /><line id="l_b_z_ja_p" x1="25" y1="540" x2="50" y2="540" stroke="#000000" stroke-width="1" /><line id="l_b_z_ja_m" x1="25" y1="555" x2="50" y2="555" stroke="#000000" stroke-width="1" /><line id="l_b_a_ja_p" x1="25" y1="570" x2="50" y2="570" stroke="#000000" stroke-width="1" /><line id="l_b_a_ja_m" x1="25" y1="585" x2="50" y2="585" stroke="#000000" stroke-width="1" /><line id="l_b_b_ja_p" x1="25" y1="600" x2="50" y2="600" stroke="#000000" stroke-width="1" /><line id="l_b_b_ja_m" x1="25" y1="615" x2="50" y2="615" stroke="#000000" stroke-width="1" /><line id="l_b_c_ja_p" x1="25" y1="630" x2="50" y2="630" stroke="#000000" stroke-width="1" /><line id="l_b_c_ja_m" x1="25" y1="645" x2="50" y2="645" stroke="#000000" stroke-width="1" /><line id="l_busy" x1="405" y1="30" x2="430" y2="30" stroke="#000000" stroke-width="1" /><line id="l_active" x1="405" y1="45" x2="430" y2="45" stroke="#000000" stroke-width="1" /><line id="l_error" x1="405" y1="60" x2="430" y2="60" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="405" y1="75" x2="430" y2="75" stroke="#000000" stroke-width="1" /><rect id="r__krc_jogadvanced_" x="50" y="0" width="355" height="660" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_jogadvanced_" x="227" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_JogAdvanced </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="movetype" x="55" y="50" text-anchor="start" fill="#000000">MoveType<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="velocity" x="55" y="65" text-anchor="start" fill="#000000">Velocity<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="acceleration" x="55" y="80" text-anchor="start" fill="#000000">Acceleration<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="coordinatesystem" x="55" y="95" text-anchor="start" fill="#000000">CoordinateSystem<tspan fill="#A9A9A9" font-style="italic">  COORDSYS</tspan></text><text id="jogadvanced" x="55" y="110" text-anchor="start" fill="#000000">JogAdvanced<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a1_ja_p" x="55" y="125" text-anchor="start" fill="#000000">B_A1_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a1_ja_m" x="55" y="140" text-anchor="start" fill="#000000">B_A1_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a2_ja_p" x="55" y="155" text-anchor="start" fill="#000000">B_A2_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a2_ja_m" x="55" y="170" text-anchor="start" fill="#000000">B_A2_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a3_ja_p" x="55" y="185" text-anchor="start" fill="#000000">B_A3_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a3_ja_m" x="55" y="200" text-anchor="start" fill="#000000">B_A3_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a4_ja_p" x="55" y="215" text-anchor="start" fill="#000000">B_A4_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a4_ja_m" x="55" y="230" text-anchor="start" fill="#000000">B_A4_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a5_ja_p" x="55" y="245" text-anchor="start" fill="#000000">B_A5_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a5_ja_m" x="55" y="260" text-anchor="start" fill="#000000">B_A5_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a6_ja_p" x="55" y="275" text-anchor="start" fill="#000000">B_A6_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a6_ja_m" x="55" y="290" text-anchor="start" fill="#000000">B_A6_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e1_ja_p" x="55" y="305" text-anchor="start" fill="#000000">B_E1_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e1_ja_m" x="55" y="320" text-anchor="start" fill="#000000">B_E1_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e2_ja_p" x="55" y="335" text-anchor="start" fill="#000000">B_E2_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e2_ja_m" x="55" y="350" text-anchor="start" fill="#000000">B_E2_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e3_ja_p" x="55" y="365" text-anchor="start" fill="#000000">B_E3_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e3_ja_m" x="55" y="380" text-anchor="start" fill="#000000">B_E3_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e4_ja_p" x="55" y="395" text-anchor="start" fill="#000000">B_E4_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e4_ja_m" x="55" y="410" text-anchor="start" fill="#000000">B_E4_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e5_ja_p" x="55" y="425" text-anchor="start" fill="#000000">B_E5_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e5_ja_m" x="55" y="440" text-anchor="start" fill="#000000">B_E5_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e6_ja_p" x="55" y="455" text-anchor="start" fill="#000000">B_E6_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_e6_ja_m" x="55" y="470" text-anchor="start" fill="#000000">B_E6_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_x_ja_p" x="55" y="485" text-anchor="start" fill="#000000">B_X_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_x_ja_m" x="55" y="500" text-anchor="start" fill="#000000">B_X_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_y_ja_p" x="55" y="515" text-anchor="start" fill="#000000">B_Y_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_y_ja_m" x="55" y="530" text-anchor="start" fill="#000000">B_Y_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_z_ja_p" x="55" y="545" text-anchor="start" fill="#000000">B_Z_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_z_ja_m" x="55" y="560" text-anchor="start" fill="#000000">B_Z_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a_ja_p" x="55" y="575" text-anchor="start" fill="#000000">B_A_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_a_ja_m" x="55" y="590" text-anchor="start" fill="#000000">B_A_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_b_ja_p" x="55" y="605" text-anchor="start" fill="#000000">B_B_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_b_ja_m" x="55" y="620" text-anchor="start" fill="#000000">B_B_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_c_ja_p" x="55" y="635" text-anchor="start" fill="#000000">B_C_JA_P<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="b_c_ja_m" x="55" y="650" text-anchor="start" fill="#000000">B_C_JA_M<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="busy" x="400" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Busy</text><text id="active" x="400" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Active</text><text id="error" x="400" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="400" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID</text></g></svg><figcaption>Function block KRC_JogAdvanced</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23%;"></col><col style="width: 15%;"></col><col style="width: 62%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">MoveType</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Motion type for Cartesian or axis-specific jogging</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1</strong>: Axis-specific as a spline motion and Cartesian as a spline motion in the BASE coordinate system</li><li value="2">
+                        <strong>2</strong>: Axis-specific and Cartesian as a spline motion in the TOOL coordinate system</li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">Velocity</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Velocity</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0 … 100%</strong>
+                      </li></ul>
+                  <p class="text-left">Refers to the maximum value specified in the machine data. The maximum value is dependent on the robot type.</p>
+                  <p class="text-left">Default value: <strong>0%</strong> (= velocity is not changed)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Acceleration</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Acceleration</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0 … 100%</strong>
+                      </li></ul>
+                  <p class="text-left">Refers to the maximum value specified in the machine data. The maximum value is dependent on the robot type.</p>
+                  <p class="text-left">Default value: <strong>0%</strong> (= acceleration is not changed)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">CoordinateSystem</p>
+                </td><td>
+                  <p class="text-left">COORDSYS</p>
+                </td><td>
+                  <p class="text-left">Coordinate system to which the coordinates of the end position refer.</p>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-783c-4b92-bd8f-2daaebdcc40e">COORDSYS</a>)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">JogAdvanced</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">The JogAdvanced function is activated at a rising edge of the signal and deactivated at a falling edge of the signal.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A1_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td rowspan="36">
+                  <p class="text-left">Motion instruction</p>
+                  <p class="text-left">The motion instruction is only executed if the parameter JogAdvanced is activated.</p>
+                  <p class="text-left">The motion is started at a rising edge of the signal and stopped at a falling edge of the signal.</p>
+                  <p class="text-left">In the case of axis-specific motion, the robot axes can be moved as far as 0.1 mm/° before the software limit switches. For this, the software limit switch values are read once when the PLC is started.</p>
+                  <p class="text-left">The TCP can be moved along the axes of several coordinate systems.</p>
+                  <p class="text-left">If the input signals are changed, the motion is stopped and then resumed with the modified configuration. If the positive and negative motion directions are activated simultaneously, an error number is displayed.</p>
+                  <p class="text-left">The inputs that end in "P" (e.g. <strong>B_A2_JA_P</strong>) move in the positive direction. The inputs that end in "M" (e.g. <strong>B_A3_JA_M</strong>) move in the negative direction.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A1_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A2_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A2_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A3_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A3_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A4_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A4_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A5_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A5_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A6_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A6_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E1_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E1_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E2_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E2_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E3_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E3_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E4_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E4_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E5_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E5_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E6_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_E6_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_X_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_X_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_Y_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_Y_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_Z_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_Z_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_A_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_B_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_B_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_C_JA_P</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr><tr><td>
+                  <p class="text-left">B_C_JA_M</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21%;"></col><col style="width: 14%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Busy</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = function block is active and waiting for a motion instruction</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Active</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = motion is currently being executed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

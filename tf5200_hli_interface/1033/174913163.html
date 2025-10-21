@@ -1,0 +1,29 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174913163" /><meta name="releaseid" content="174913163" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Error message PLC -&gt; CNC</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Error message PLC -&gt; CNC" /><meta name="Microsoft.Help.Id" content="beckhoff-52fd-483e-9e62-2ea5ed508124" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-cd37-4631-b75f-6d0ac9e1fb8c" /><meta name="Microsoft.Help.TOCOrder" content="28410" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Error message PLC -&gt; CNC" /><meta name="Microsoft.Help.Keywords" content="Error" /><meta name="Microsoft.Help.Keywords" content="message" /><meta name="Microsoft.Help.Keywords" content="PLC" /><meta name="Microsoft.Help.Keywords" content="-&gt;" /><meta name="Microsoft.Help.Keywords" content="CNC" /><meta name="System.Keywords" content="Error" /><meta name="System.Keywords" content="message" /><meta name="System.Keywords" content="PLC" /><meta name="System.Keywords" content="-&gt;" /><meta name="System.Keywords" content="CNC" /><meta name="Description" content="Error message PLC -&gt; CNC" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174913163" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174913163" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174913163"><h1 class="heading" style="color:black;">Error message PLC -&gt; CNC</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Error message PLC </strong>→<strong> CNC management data</strong><span class="index-entry" id="ID0EMGIQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This structure contains user data and data for flow control of an error message.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>LC_ERROR</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.<strong>lc_error</strong></p>
+</td></tr><tr><td colspan="2"><p>User data</p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>User data of an error message.</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.satz_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>HLI_ERROR_SATZ</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC writes</p>
+</td></tr><tr><td colspan="2"><p>Flow control of user data</p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Validity flag of an error message.</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.semaphor_rw</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = User data is valid, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC sets this value to TRUE if the user data of an error message is written and therefore the error message is valid.</p>
+<p>CNC sets the value of this element to FALSE when the CNC has accepted the error message.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

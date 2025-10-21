@@ -1,0 +1,109 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="291166219" /><meta name="releaseid" content="291166219" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Cylindrical control areas “CIRC”</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Cylindrical control areas “CIRC”" /><meta name="Microsoft.Help.Id" content="beckhoff-63ae-490a-aaf9-8e46513ea003" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-91d7-4072-92ad-3d68ac376750" /><meta name="Microsoft.Help.TOCOrder" content="29031" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Cylindrical control areas “CIRC”" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Cylindrical control areas “CIRC”" /><meta name="Microsoft.Help.Keywords" content="Defining a cylindrical protection space:" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Defining a cylindrical protection space:" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="When cylindrical control areas are defined, two NC motion commands according to DIN 66025 are required ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic access on variables Workspace/ protection space monitoring" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="291166219" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="291166219" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-27a2-44bb-8325-972e38adafad">TF5200 | Dynamic access on variables Workspace/ protection space monitoring</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-291166219"><h1 class="heading" style="color:black;">Cylindrical control areas “CIRC”</h1><p>When cylindrical control areas are defined, two NC motion commands according to DIN 66025 are required. </p><p>The 1st motion command defines the starting point of the full circle and thus the absolute position of the control area. </p><p>A circular NC motion command (G02/G03) is expected as mandatory as the 2nd motion command. For the 3rd dimension (3rd main axis), the minimum and maximum limits are defined in the start command.</p><div class="p"></div><h2 class="subheading">Defining a cylindrical protection space:</h2><h2 class="subheading">Programming Example</h2><p>Cylindrical protection area </p><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 #CONTROL AREA BEGIN [ID4 PROT CIRC MIN_EXCUR=-70 MAX_EXCUR=70]</div><div class="cnc-codeblock">N20 G01 X0 Y0 F10000    (Start point for cyl. protection space)</div><div class="cnc-codeblock">N30 G02 G162 I0 J75     (Definition of the full circle)</div><div class="cnc-codeblock">N40 #CONTROL AREA END</div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="514.658" height="423.027" viewBox="0 0 514.658 423.027"><defs><style>
+      .a2d6142c-04bb-4f50-8250-dba0287493b5, .e4ceee3c-9a6c-4eaf-ac8b-26fb88ec763f {
+        opacity: 0.5;
+      }
+
+      .e4ceee3c-9a6c-4eaf-ac8b-26fb88ec763f {
+        fill: url(#b46db54d-ac18-4468-9ed6-6718cffaa74b);
+      }
+
+      .a2d6142c-04bb-4f50-8250-dba0287493b5, .b9c15029-6e77-426b-929f-0b76728a94ce, .fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1 {
+        fill: none;
+      }
+
+      .a2d6142c-04bb-4f50-8250-dba0287493b5, .b9c15029-6e77-426b-929f-0b76728a94ce {
+        stroke: #00133f;
+      }
+
+      .a2d6142c-04bb-4f50-8250-dba0287493b5 {
+        stroke-linejoin: round;
+      }
+
+      .a2d6142c-04bb-4f50-8250-dba0287493b5, .fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1 {
+        stroke-width: 0.75px;
+      }
+
+      .b1428d00-6f9a-4296-9e8e-3656d2eec7f6, .bb7d57fa-7c5b-4256-a875-1628cbb23fed, .be186c52-cb97-44fd-a171-b423482472d3 {
+        font-size: 16px;
+        font-family: ArialMT, Arial;
+      }
+
+      .bb7d57fa-7c5b-4256-a875-1628cbb23fed {
+        letter-spacing: -0.018em;
+      }
+
+      .fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1 {
+        stroke: #000;
+      }
+
+      .b9c15029-6e77-426b-929f-0b76728a94ce, .fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1 {
+        stroke-miterlimit: 1;
+      }
+
+      .b9c15029-6e77-426b-929f-0b76728a94ce {
+        stroke-width: 0.5px;
+        stroke-dasharray: 5 5;
+      }
+
+      .be186c52-cb97-44fd-a171-b423482472d3 {
+        fill: #00133f;
+      }
+    </style><linearGradient id="b46db54d-ac18-4468-9ed6-6718cffaa74b" data-name="Neues Verlaufsfeld 27" x1="122.449" y1="348.541" x2="371.154" y2="99.836" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0488b5" /><stop offset="0.517" stop-color="#c1eaf4" /><stop offset="1" stop-color="#0488b5" /><stop offset="1" /></linearGradient><image id="aa268e33-643f-4c8c-931a-44656c31a666" width="28" height="19" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAPCAYAAAAYjcSfAAAACXBIWXMAAAicAAAInAFgyRpVAAABjklEQVQ4T7WUa27CQAyEP8KGAH0geoje/z69Q1soBEII6Q97tA5KI/50pVEea8+sH+tZ3/fvwBp4dqwcFVA6CmAOzBxx9Y7O0QINcAZ+gEPAB0ACXoCNY8tQfAksMEGJFgzXjSzaAhfghIl8Ad/kgwMmqiglugFegSdyxMkxJXrFBBvg6L4z39NhwImWmMAr8MZQWKkueUy0IUdZ+V6LpfokB4musGiV6i3DaBduWzAuesNERV76ng6gjAGZSOkrMYGFG1XYoWJD/SXahu/KOeQnHQgfSts8PNMIpkTVTPMA2Q/Kksgtf7tDFyBn2cY1Zn/PNfBLWFrUXapJ7XsiVZqmGkn3s8a6t3a+i+9d5ZDIXXd2Q93NglyrWJepRro4xwETPjlvQ645yX/EEyqizv8vGdZ0bCJF0TMmuvdnjBicaO/vctphV2VN7sJHJ1K8q0dsGn06504OCZuPHXl8afxp9iZyJ07NXkUbyxXn7lEOCROSU4ulY0xQEY6JwrC2aswa41dtjaDv72/A/69fmqmzx6Cg1IwAAAAASUVORK5CYII=" /></defs><g id="aae5d8a7-ceb8-489f-aaf0-c8d0a0f84637" data-name="grafik"><ellipse class="e4ceee3c-9a6c-4eaf-ac8b-26fb88ec763f" cx="246.802" cy="224.188" rx="195.231" ry="154.058" /><ellipse class="a2d6142c-04bb-4f50-8250-dba0287493b5" cx="246.802" cy="224.188" rx="195.231" ry="154.058" /><text id="e9e56531-cbde-4ec4-b6ee-bb210287c844" data-name="p9" class="bb7d57fa-7c5b-4256-a875-1628cbb23fed" transform="translate(241.173 26.948)">Y</text><g><line class="fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1" x1="15.169" y1="378.207" x2="469.558" y2="378.207" /><polygon points="467.807 384.19 478.169 378.207 467.807 372.223 467.807 384.19" /></g><polyline class="b9c15029-6e77-426b-929f-0b76728a94ce" points="51.417 69.952 442.038 70.312 441.986 378.207" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="51.39" y1="172.653" x2="442.038" y2="172.962" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="442.334" y1="275.612" x2="51.279" y2="275.6" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="115.693" y1="377.966" x2="115.693" y2="70.015" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="51.58" y1="377.966" x2="51.58" y2="70.015" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="180.417" y1="70.074" x2="181.042" y2="378.207" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="311.514" y1="70.074" x2="311.67" y2="378.05" /><line class="b9c15029-6e77-426b-929f-0b76728a94ce" x1="376.134" y1="378.127" x2="377.065" y2="70.312" /><text id="b884aaa9-e228-4a26-983e-11d29c007324" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(35.74 407.786)">-150</text><text id="bea2392c-8eea-4da2-848c-13933fb11a1a" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(99.385 407.688)">-100</text><text id="e0b4bb7f-15cc-435f-a25f-8c9c335abbdf" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(169.633 407.632)">-50</text><text id="a475e992-fa0a-46eb-8341-8da82c028df5" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(302.548 407.551)">50</text><text id="b18c3c7e-e61d-463f-982c-fffd7eefc38a" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(362.919 407.732)">100</text><text id="becaa962-2f41-4b80-8441-32308843b85a" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(428.628 407.734)">150</text><text id="b0f9746e-5b53-449d-b8b5-a06c5b0ec670" data-name="p9" class="b1428d00-6f9a-4296-9e8e-3656d2eec7f6" transform="translate(490.706 384.22)">X</text><text id="a3d31688-fa76-4d0f-b332-56ad1b2479d0" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(241.913 407.563)">0</text><g><polyline class="fb349e2a-c1e8-4e02-b5ea-7f3dd86a37d1" points="246.383 49.308 246.375 222.946 246.381 378.188" /><polygon points="240.399 51.059 246.383 40.697 252.367 51.059 240.399 51.059" /></g><use transform="translate(200.304 60.485) scale(1.294 1)" xlink:href="#aa268e33-643f-4c8c-931a-44656c31a666" /><use transform="translate(200.357 163.11) scale(1.294 1)" xlink:href="#aa268e33-643f-4c8c-931a-44656c31a666" /><image width="28" height="19" transform="translate(208.99 265.786) scale(0.975 1)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAUCAYAAACeXl35AAAACXBIWXMAAAthAAALYQFbeSumAAABxklEQVRIS72VW3KjQAxFjzF+23FlC7P/PWUHqXkQMMGG+ZCuJTwUzs+kq1S81DpS91WzGIbhB7AD9sAB2LqtgRVQAoXbwi2Pwa0HbsAV+AQuwIdb7de30oMfgJPbAUsgQ5duc0DBOgzW+HzN68Gy3wFH4AV49fsjY2gGFoxHTwA7rLoGqBjDrmDAPQY4Y8AzBlelG/crmQdqKVts+XbuPxCJUGIVbDHwCYOd/V5Vai+/Amzcf4HBG4+zxoOssCoknCMB3vv7LJ6pPdSStR648HeqdMMDUNAtAZZqlV1Wax49AZTPDYM/qv3uoD1aucMaS0BJKKk5YJeeVZHmiTNapgJTla7lhM0BpdRlsty/BROT//soiQzVuLmBZRpzosn+VyLWjWBQpo/qlYub1AaxF3Nt0RFt0HiMlkjgBgFs3aEmlCVpd/x7puaRVfrpMSqsJR7BlP7QEgesKsnSzqKZ60OtUAX89mvt7+4nTQP88fsllonOQlWrb185S5V8BbwDPwnwHSgJkyao4R8P72d/C1VZA7/cKoxzBypIT/zHNsTeKaFn/0MJUJqoko2AWdo10zCtwBQQxuKR4mvGqv3+xl8Mw8B3jr9k7sk6GMsVXQAAAABJRU5ErkJggg==" /><text id="e4e73192-8350-407a-ad0e-2873c3a37500" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(204.749 75.665)">150</text><text id="a80848a5-1ec4-411a-9af2-40b998ce990e" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(204.63 178.579)">100</text><text id="a0abc2b3-921b-40bc-b0dc-3fa94fe82120" data-name="p9" class="be186c52-cb97-44fd-a171-b423482472d3" transform="translate(213.582 281.064)">50</text></g></svg><figcaption>2D view of the programmed cylindrical workspace</figcaption></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.407" height="385.389" viewBox="0 0 349.407 385.389"><defs><style>
+      .ffcda116-ecfb-4114-8de8-9b2f5715658a {
+        font-size: 16px;
+      }
+
+      .a7504c8c-b4f5-47c8-8a95-32e9bf5ddb9a, .ffcda116-ecfb-4114-8de8-9b2f5715658a {
+        fill: #00133f;
+      }
+
+      .b0ad76c0-d072-4379-abb5-77283f2216ae, .ffcda116-ecfb-4114-8de8-9b2f5715658a {
+        font-family: ArialMT, Arial;
+      }
+
+      .b0ad76c0-d072-4379-abb5-77283f2216ae {
+        font-size: 14px;
+      }
+
+      .bc58d9e6-befe-46cd-9c6e-aaecfbc899dd {
+        font-size: 12px;
+      }
+
+      .b30bd32b-8235-4ad1-97d7-1eee6a560c5e, .be666118-7c65-4ff8-b733-ab6c6b8aafee, .f6f02c84-8dc0-4f5b-998c-103bd5523224 {
+        fill: none;
+      }
+
+      .acdce63e-b1fd-4f2b-b793-a1eb562a7804, .b30bd32b-8235-4ad1-97d7-1eee6a560c5e, .b745c76d-75be-40ce-9381-8950764e64f4, .be666118-7c65-4ff8-b733-ab6c6b8aafee, .f6f02c84-8dc0-4f5b-998c-103bd5523224, .f8591671-8b18-4b74-a2a2-5d37037085d5 {
+        stroke: #00133f;
+      }
+
+      .be666118-7c65-4ff8-b733-ab6c6b8aafee {
+        stroke-linejoin: round;
+        stroke-dasharray: 5 5;
+      }
+
+      .be666118-7c65-4ff8-b733-ab6c6b8aafee, .f6f02c84-8dc0-4f5b-998c-103bd5523224 {
+        stroke-width: 0.5px;
+      }
+
+      .acdce63e-b1fd-4f2b-b793-a1eb562a7804 {
+        fill: #015a72;
+      }
+
+      .acdce63e-b1fd-4f2b-b793-a1eb562a7804, .b30bd32b-8235-4ad1-97d7-1eee6a560c5e, .b745c76d-75be-40ce-9381-8950764e64f4, .f8591671-8b18-4b74-a2a2-5d37037085d5 {
+        stroke-width: 0.75px;
+      }
+
+      .acdce63e-b1fd-4f2b-b793-a1eb562a7804, .b30bd32b-8235-4ad1-97d7-1eee6a560c5e, .b745c76d-75be-40ce-9381-8950764e64f4 {
+        opacity: 0.5;
+      }
+
+      .b745c76d-75be-40ce-9381-8950764e64f4 {
+        fill: url(#ee3b9192-3d36-4b59-b56b-323b38f14d79);
+      }
+
+      .f8591671-8b18-4b74-a2a2-5d37037085d5 {
+        opacity: 0.7;
+        fill: url(#b2123fd4-fc89-4227-9c44-e99c59f5ac4a);
+      }
+    </style><linearGradient id="ee3b9192-3d36-4b59-b56b-323b38f14d79" data-name="Neues Verlaufsfeld 26" x1="101.285" y1="134.971" x2="331.856" y2="134.971" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0488b5" /><stop offset="0.517" stop-color="#c1eaf4" /><stop offset="1" stop-color="#0488b5" /><stop offset="1" /></linearGradient><linearGradient id="b2123fd4-fc89-4227-9c44-e99c59f5ac4a" data-name="Unbenannter Verlauf 16" x1="101.285" y1="196.91" x2="331.856" y2="196.91" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#024360" /><stop offset="0.517" stop-color="#c1eaf4" /><stop offset="1" stop-color="#024360" /></linearGradient></defs><g id="bdefb68e-e5b3-42ee-8711-aaa3ac1adc3b" data-name="grafik"><text id="aa3963f6-6d4f-4b28-bf07-7684d25c0e37" data-name="p9" class="ffcda116-ecfb-4114-8de8-9b2f5715658a" transform="translate(19.208 84.854)">70</text><text id="b9a99405-59a4-4614-8b41-4a8c936c418f" data-name="p9" class="ffcda116-ecfb-4114-8de8-9b2f5715658a" transform="translate(14.208 257.854)">-70</text><polygon points="19.834 331.272 23.41 331.272 19.436 324.389 15.461 331.272 19.037 331.272 19.037 351.035 19.834 351.035 19.834 331.272" /><polygon points="36.945 341.176 38.851 344.202 42.617 337.279 34.613 337.477 36.52 340.502 19.323 350.382 19.748 351.056 36.945 341.176" /><polygon points="36.61 360.018 35.02 363.22 42.946 362.787 38.556 356.101 36.965 359.304 19.366 350.318 19.012 351.032 36.61 360.018" /><text id="fe9cc124-6217-4e61-8ebf-83c24e3cf2c5" data-name="p9" class="b0ad76c0-d072-4379-abb5-77283f2216ae" transform="translate(50.285 373.668)">X</text><text id="b3759ad6-3fce-427f-b11e-4a8bd59ad2b9" data-name="p9" class="b0ad76c0-d072-4379-abb5-77283f2216ae" transform="translate(15.209 315.289)">Z</text><text id="b881536b-b74e-49f0-a213-df26bd318f8d" data-name="p9" class="b0ad76c0-d072-4379-abb5-77283f2216ae" transform="translate(47.064 336.717)">Y<tspan class="bc58d9e6-befe-46cd-9c6e-aaecfbc899dd" x="9.338" y="3.188" /></text><line class="be666118-7c65-4ff8-b733-ab6c6b8aafee" x1="93.665" y1="79.238" x2="47.499" y2="79.238" /><line class="be666118-7c65-4ff8-b733-ab6c6b8aafee" x1="93.711" y1="252.986" x2="47.545" y2="252.986" /><g><line class="f6f02c84-8dc0-4f5b-998c-103bd5523224" x1="66.169" y1="88.574" x2="66.169" y2="243.178" /><polygon class="a7504c8c-b4f5-47c8-8a95-32e9bf5ddb9a" points="61.183 90.033 66.169 81.398 71.156 90.033 61.183 90.033" /><polygon class="a7504c8c-b4f5-47c8-8a95-32e9bf5ddb9a" points="61.183 241.719 66.169 250.353 71.156 241.719 61.183 241.719" /></g><path class="acdce63e-b1fd-4f2b-b793-a1eb562a7804" d="M216.575,191.062c63.666,0,115.281,27.73,115.281,61.942s-51.615,61.935-115.281,61.935S101.285,287.208,101.285,253,152.9,191.062,216.575,191.062Z" /><path class="b745c76d-75be-40ce-9381-8950764e64f4" d="M216.575,16.939c-63.675,0-115.29,27.73-115.29,61.942V253c0-34.212,51.615-61.942,115.29-61.942S331.856,218.792,331.856,253V78.881C331.856,44.669,280.241,16.939,216.575,16.939Z" /><path class="b30bd32b-8235-4ad1-97d7-1eee6a560c5e" d="M216.575,16.939c-63.675,0-115.29,27.73-115.29,61.942V253c0-34.212,51.615-61.942,115.29-61.942S331.856,218.792,331.856,253V78.881C331.856,44.669,280.241,16.939,216.575,16.939Z" /><path class="f8591671-8b18-4b74-a2a2-5d37037085d5" d="M331.856,78.881V253c0,34.2-51.615,61.935-115.281,61.935S101.285,287.208,101.285,253V78.881c0,34.2,51.615,61.935,115.29,61.935S331.856,113.085,331.856,78.881Z" /></g></svg><figcaption>3D view of the programmed cylindrical workspace</figcaption></div><div class="page-break"></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

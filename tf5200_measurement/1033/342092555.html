@@ -1,0 +1,194 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="342092555" /><meta name="releaseid" content="342092555" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Axis parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Axis parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-4aa0-4d70-99b2-816e5234835c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3400-4003-a571-42d08814ef77" /><meta name="Microsoft.Help.TOCOrder" content="28837" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Axis parameters" /><meta name="Microsoft.Help.F1" content="parameters Axis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Axis parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Axis" /><meta name="Microsoft.Help.Keywords" content="Old probing signal parameters (up to version V2.11.2810.01)" /><meta name="System.Keywords" content="Old probing signal parameters (up to version V2.11.2810.01)" /><meta name="Description" content="Axis parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Measurement" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="342092555" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="342092555" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-69a2-4d33-b83d-b01c6222a8ca">TF5200 | Measurement</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-342092555"><h1 class="heading" style="color:black;">Axis parameters</h1><div class="textmodule" id="130137227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00516</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EFXBK"></span><strong>Measurement methods</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the source of the probing signal during a measuring travel, e.g. the probing position can be latched in the drive or the probing signal can be provided by the PLC. This setting can also be changed in the NC program by the #MEAS command (see [PROG//Extended programming].</p><p class="text-left"> </p><p>This parameter replaces the following old configuration parameters:</p><ul class="list-in-table"><li value="1">kenngr.mess_signal_taster (P-AXIS-00117)</li><li value="2">kenngr.mess_signal_sercos (P-AXIS-00116)</li><li value="3">kenngr.mess_signal_achs_steuer (P-AXIS-00115)</li><li value="4">kenngr.probing_signal_via_plc (P-AXIS-00257)</li><li value="5">kenngr.meas_signal_drive (P-AXIS-00269)</li><li value="6">kenngr.meas_signal_fixed_stop (P-AXIS-00330)</li></ul></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.signal</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>DRIVE_TYPE_DEFAULT</p><p>PLC</p><p>FIXED_STOP</p><p>DRIVE</p><p>PLC_EXT_LATCH_CONTROL</p><p>PLC_FIRST_EVENT</p><p>PLC_TIMESTAMP</p><p>EXT_PROBE_WITH_DRIVE (as of V3.1.3080.05)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p><span class="variable"> *</span> </p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>If the parameter P-AXIS-00516 is not defined, the measurement method resulting from previous parameters is used for backward compatibility reasons.</p><p><span class="variable">* Note: The default value of variables is a blank string.</span> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130142731"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 5.44cm;"></col><col style="width: 5.25cm;"></col><col style="width: 0.18cm;"></col><col style="width: 3.01cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00517</strong></p></td><td colspan="4"><p><span class="index-entry" id="ID0ELACK"></span><strong>Number of probing input</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="4"><p>The parameter defines the measuring channel which is used during a measurement travel. When the DRIVE measuring signal is set (see P-AXIS-00516) the selected measuring channel must also be parametrised in the drive (see <a href="ms-xhelp:///?Id=beckhoff-db3e-438d-9c4a-3b47eb9fd8a1">FCT-C4</a>]).</p><p>This parameter replaces the old setting antr.probing_input_nbr (P-AXIS-00430).</p></td></tr><tr><td><p>Parameter</p></td><td colspan="4"><p>kenngr.measure.input</p></td></tr><tr><td><p>Data type</p></td><td colspan="4"><p>UNS08</p></td></tr><tr><td rowspan="6"><p>Data range</p></td><td colspan="4"><p>Valid probing inputs dependent on drive type and probing signal source (see table below):</p></td></tr><tr><td><p><strong>Measurement methods</strong></p><p>P-AXIS-00516</p></td><td><p><strong>Drive type</strong></p><p>P-AXIS-00020</p></td><td colspan="2"><p><strong>Probing inputs</strong></p></td></tr><tr><td><p>PLC_EXT_LATCH_CONTROL</p></td><td><p>all</p></td><td colspan="2"><p>1 to 255</p></td></tr><tr><td><p>EXT_PROBE_WITH_DRIVE</p></td><td><p>all</p></td><td colspan="2"><p>1 to 2</p></td></tr><tr><td rowspan="2"><p>DRIVE</p></td><td><p>SERCOS</p><p>CANopen</p><p>PROFIDRIVE MC</p></td><td colspan="2"><p>1 to 2</p></td></tr><tr><td><p>Conventional</p><p>Beckhoff Lightbus</p><p>+-10V via Fieldbus</p><p>Real-time (RT)-Ethernet</p><p>CAN-Bus</p></td><td colspan="2"><p>1</p></td></tr><tr><td><p>Axis types</p></td><td colspan="4"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td colspan="3"><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="4"><p>0 <sup>**</sup></p></td></tr><tr><td><p>Drive types</p></td><td colspan="4"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="4"><p><sup>*</sup>All probing signals which are not listed in the table above do not use the parameter 'Input' for the probing input.</p><p><sup>**</sup>If the parameter P-AXIS-00517 is not specified, the setting in P-AXIS-00430 is used for reasons of backward compatibility.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-db3e-438d-9c4a-3b47eb9fd8a1"></a></div></div><div class="p"></div><div class="textmodule" id="130147979"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00518</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EXICK"></span><strong>Probing signal edge</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The axis parameter defines the edge of the probing signal which is used to latch the position value.</p>
+<p>The parameter replaces the setting kenngr.mess_neg_flanke (P-AXIS-00113).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.measure.edge</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>POS: Latching if positive measured signal edge</p>
+<p>NEG: Latching if negative measured signal edge</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p><span class="variable"> *</span> </p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If the parameter P-AXIS-00518 is not specified, the setting in P-AXIS-00113is output.</p>
+<p><span class="variable">* Note: The default value of variables is a blank string.</span> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130117259"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00086</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ERPCK"></span><strong>Probe stroke for measurement types 2 and 4</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Some types of mechanical measuring probes have a limited stroke. After activating the probe, the axis continues to travel by the braking distance which is dependent on the axis speed and the allowed axis deceleration. In order to avoid damage to the probe, the maximum permitted stroke can be parametrised. This parameter is only effective for measurement types 2 and 4 (see P-CHAN-00057). When using these types, the measurement speed is limited in such a way that the braking distance is less than the probe stroke. If measurement speed correction is executed, a warning is output.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.hub_messtaster</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ hub_messtaster ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>50000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>A buffer exists between the interpolator and the position controller to calculate the parameters for feedforward control of axes. This results in a dead time between calculating a command value by the interpolator and its execution in the position controller. In the worst case, an error may occur during measurement travel because the interpolator, which monitors the stroke of the measuring probe, ignores the distance components in the buffer. This can be prevented by enlarging the actual measurement probe stroke.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130131723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00467</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EJVCK"></span><strong>Measurement travel offset for all measurement types</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The measurement travel offset defines how much further the axis is allowed to move past the programmed target position if the probe was not yet actuated and the target point is already reached. The parameter is not effective in measurement type 3 (see P-CHAN-00057with optional continue to the target point!</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.probing_offset</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ probing_offset ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>As of CNC Build <strong>V2.11.2010.09 </strong>P-AXIS-00467 replaces the parameter P-AXIS-00114. For compatibility reasons, the parameter continues to be available, but it should not be used in new applications because it only has an influence on measurement travels with measurement type 2 (see P-CHAN-00057).</p>
+<p>The function of P-AXIS-00467 is more extensive; it can be used for all measurement types P-CHAN-00057 with the exception of measurement type 3 (optional continue motion up to the target point).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130099723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00118</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EN3CK"></span><strong>Define axis as measurement axis</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter must be assigned to TRUE for all axes that participate in a measurement traverse.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.messachse</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="130121995"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00215</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ETBDK"></span><strong>Measurement speed for measurement type 2</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Depending on the application, measurement travel does not take place with the programmed feed, but with the feed defined by this parameter.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.vb_messen</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ vb_messen ≤ P-AXIS-00212</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µm/s</p>
+</td><td><p>R,S: 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>16666</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>This parameter is only used for measurement type 2 [PROG], [[CHAN].</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130170507"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 3.32cm;"></col><col style="width: 3.33cm;"></col><col style="width: 0.50cm;"></col><col style="width: 2.83cm;"></col><col style="width: 3.33cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00060</strong></p>
+</td><td colspan="5"><p><span class="index-entry" id="ID0ELIDK"></span><strong>SERCOS status/define control bit for measurement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="5"><p>This entry defines the real time state/control bits used for probing.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="5"><p>kenngr.echtzeit_bit_nr</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="5"><p>UNS08</p>
+</td></tr><tr><td rowspan="6"><p>Data range</p>
+</td><td colspan="5"><p>0 ≤ echtzeit_bit_nr ≤ 2</p>
+<p>The real-time status and control bits are assigned according to the table below:</p>
+</td></tr><tr><td rowspan="2"><p><strong>P-AXIS-00060</strong></p>
+</td><td><p><strong>Control bits</strong></p>
+</td><td colspan="3"><p><strong>Status bits</strong></p>
+</td></tr><tr><td><p><strong>Measurement</strong><br /><strong>Enable</strong></p>
+</td><td colspan="2"><p><strong>measurement</strong><br /><strong>done</strong></p>
+</td><td><p><strong>Measuring probe</strong><br /><strong>activated</strong></p>
+</td></tr><tr><td><p>0,</p>
+<p>no entry</p>
+</td><td><p>1</p>
+</td><td colspan="2"><p>P-AXIS-00106</p>
+</td><td><p>2</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>1</p>
+</td><td colspan="2"><p>1</p>
+</td><td><p>2</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>2</p>
+</td><td colspan="2"><p>2</p>
+</td><td><p>1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="5"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="3"><p>T: ----</p>
+</td><td colspan="2"><p>R: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="5"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="5"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="5"><p>It is recommended to set P-AXIS-00060 to either 1 or 2. The value 0 is only for backward compatibility with older version and requires additional settings (P-AXIS-00106).</p>
+<p>If P-AXIS-00060 is assigned 1 or 2, the entry in P-AXIS-00106 is not used.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="795049739"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00774</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EHSDK"></span><strong>Position lag limit for fixed stop detection when measuring travel on fixed stop</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter defines the position lag that must be exceeded to detect a fixed stop when measuring on a fixed stop.</p><p>When set to the value 0, the system check of the position lag to detect a fixed stop is deactivated.</p><p>If this parameter has the value &lt; 0 (default assignment), a check is made whether P-AXIS-00769 has the value &gt; 0 and this is used if necessary.</p><p>If P-AXIS-00769 is also &lt; 0, the value of P-AXIS-00331 is used to detect the fixed stop.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.fixed_stop_detect.pos_lag_limit</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>SGN32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>MIN(SGN32) &lt; P-AXIS-00774 &lt; MAX(SGN32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>&lt;T, R&gt;</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1 µm</p></td><td><p>R: .1* 10- 4 °</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>-1</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>SERCOS, Terminal, Lightbus, Profidrive, CANopen*</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>*Delete axis types that do not apply!</p><p>Parameter available as of CNC Build V2.11.2810.01 and higher</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="795130763"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00775</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EQXDK"></span><strong>Minimum time for fixed stop detection when measuring travel to fixed stop</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter defines the length of time that the test conditions for detection of the fixed stop must be fulfilled when measuring to fixed stop so that the fixed stop is considered to be detected. </p><p>If this parameter has the value zero (default), the system checks whether P-AXIS-00770 has a value &gt; 0 and, if so, this is used.</p><p>If P-AXIS-00770 is also 0, the value of P-AXIS-00332 is used as the time limit for fixed stop detection.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.fixed_stop_detect.min_time</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 &lt; P-AXIS-00775 &lt; MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>&lt;T, R&gt;</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Parameter available as of CNC Build V2.11.2810.01 and higher</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="795158795"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00776</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EV3DK"></span> <strong>Minimum path to activate fixed stop detection with Measuring travel on fixed stop</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter defines how far to travel in the measuring block before fixed stop detection is activated. The value specified is a distance within the measuring block.</p><p>If the value is less than zero, a check is made to see whether the parameter P-AXIS-00771 has a value greater than or equal to zero and, if necessary, this is used; otherwise, the value zero is used for this parameter.</p><p>A value of zero activates fixed stop detection immediately at the start of the block.</p><p>If P-AXIS-00777 is parameterised at the same time, the smaller block motion path defined by the two parameters is used as the minimum path.</p><p>When measuring with several axes, the smallest block motion path of all axes involved in the measurement is used as the minimum path.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.fixed_stop_detect.start_distance</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>SGN32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>MIN(SGN32) &lt; P-AXIS-00776 &lt; MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>&lt;T, R&gt;</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1 µm</p></td><td><p>R: 10-4 °</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Parameter available as of CNC Build V2.11.2810.01</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="795169419"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00777</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E1BEK"></span><strong>Minimum path to activate fixed stop detection when measuring travel to fixed stop, specified in per mill of block length</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter defines the distance per mill of the measuring block that must be travelled before fixed stop detection is activated.</p><p>If the value is less than 0, the system checks whether P-AXIS-00772 has a value greater than or equal to zero and, if necessary, this is used; otherwise, fixed stop detection is activated at the start of the block.</p><p>A value of zero activates fixed stop detection immediately at the start of the block.</p><p>If P-AXIS-00776 is parameterised at the same time, the smaller block motion path defined by the two parameters is used as the minimum path.</p><p>When measuring with several axes, the smallest block motion path of all axes involved in the measurement is used as the minimum path.</p><p>The permitted maximum value is 1000. If this value is exceeded at controller start, the warning ID 110757 is output but the value is not automatically corrected.</p><p>If the parameter is still greater than 1000 at the start of a measuring travel, the error message ID 51026 is output and the program is aborted.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.fixed_stop_detect.start_distance_per_mille</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>SGN16</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>MIN(SGN16) &lt; P-AXIS-00777 ≤ 1000</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>&lt;T, R&gt;</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1 %</p></td><td><p>R: 0.1 %</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>-1</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>If the error message ID 51026 is output at the start of a measuring travel and this parameter has a value less than 0, the value of the parameter P-AXIS-00772 must be checked.</p><p>Parameter available as of CNC Build V2.11.2810.xx ??</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="795179275"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00778</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ERIEK"></span> <strong>Maximum permitted position change during fixed stop detection when measuring travel to fixed stop</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter defines the maximum path which may be travelled in the time defined by P-AXIS-00775 to detect the fixed stop. Together with P-AXIS-00775 , an average velocity is defined but this may not be exceeded to detect the fixed stop.</p><p>If the value is less than 0, the system checks whether P-AXIS-00773 has a value greater than or equal to zero and, if necessary, this is used; otherwise, velocity monitoring for fixed stop detection is deactivated.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.measure.fixed_stop_detect.max_delta_position_window</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>SGN32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>MIN(SGN32) &lt; P-AXIS-00778 ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>&lt;T, R&gt;</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1 µ</p></td><td><p>R: 10e-4 °</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>-1</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Parameter available as of CNC Build V2.11.2810.xx ??</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading">Old probing signal parameters (up to version V2.11.2810.01)</h2><div class="textmodule" id="130296459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00331</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E1NEK"></span><strong>Limit for position lag during movement to a fixed stop</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter specifies the limit for the position lag. After exceeding this limit, the fixed stop is detected and the measuring position is taken over.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.fixed_stop_pos_lag_limit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ fixed_stop_pos_lag_limit ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Conventional, SERCOS, Terminal, Lightbus, Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="130301195"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00332</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EATEK"></span><strong>Number of position control cycles during movement to a fixed stop</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the number of position control cycles for the waiting time after exceeding the specified position lag limit P-AXIS-00331 before the measured value is determined. If the limit is again exceeded after this time, counting starts from the beginning.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.fixed_stop_nbr_cycles</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; fixed_stop_nbr_cycles &lt; MAX(UNS16)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Number of interpolation cycles</p>
+</td><td><p>R: Number of interpolation cycles</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Conventional, SERCOS, Terminal, Lightbus, Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-4aa0-4d70-99b2-816e5234835c"></a><a href="ms-xhelp:///?Id=beckhoff-db3e-438d-9c4a-3b47eb9fd8a1"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

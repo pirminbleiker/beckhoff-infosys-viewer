@@ -1,0 +1,56 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1521726987" /><meta name="releaseid" content="18014400031208971" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>The TwinCAT ADS interface to the EAP device</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="The TwinCAT ADS interface to the EAP device" /><meta name="Microsoft.Help.Id" content="beckhoff-49e9-46aa-bd67-7f3d9f318b9a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b275-46d7-9688-00c5d276a9d8" /><meta name="Microsoft.Help.TOCOrder" content="51052" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="The TwinCAT ADS interface to the EAP device" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.The TwinCAT ADS interface to the EAP device" /><meta name="Microsoft.Help.Keywords" content="The" /><meta name="Microsoft.Help.Keywords" content="TwinCAT" /><meta name="Microsoft.Help.Keywords" content="ADS" /><meta name="Microsoft.Help.Keywords" content="interface" /><meta name="Microsoft.Help.Keywords" content="to" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="EAP" /><meta name="Microsoft.Help.Keywords" content="device" /><meta name="System.Keywords" content="The" /><meta name="System.Keywords" content="TwinCAT" /><meta name="System.Keywords" content="ADS" /><meta name="System.Keywords" content="interface" /><meta name="System.Keywords" content="to" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="EAP" /><meta name="System.Keywords" content="device" /><meta name="Description" content="The TwinCAT EAP device provides a TwinCAT ADS/AMS interface for other communication partners (e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="EAP" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1521726987" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1521726987" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e078-47a6-a1cf-2e2a17a2da9e"><span>TE1000 | TwinCAT 3 EAP </span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1521726987"><h1 class="heading" style="color:black;">The TwinCAT ADS interface to the EAP device</h1><p>The TwinCAT EAP device provides a TwinCAT <em>ADS/AMS</em> interface for other communication partners (e.g. virtual field devices or Windows programs) and acts as an <em>ADS/AMS</em> server. <em>ADS</em> stands for <em>Automation Device Specification. </em>It describes a device- and fieldbus-independent interface. <em>AMS</em> stands for <em>Automation MessageSpecification</em> and enables central and decentral systems to be addressed, such as PCs or bus controllers. <em>ADS/AMS</em> was specified by Beckhoff and is supported by the TwinCAT router. Messages that are sent in a network beyond the computer boundaries are transferred via <em>TCP/IP</em>.</p><p>The <em>CANopen</em> communication channel <em>SDO</em> (<em>Service Data Object</em>) can also be used via this interface. The primary purpose of the <em>SDOs </em>is to read and write the parameters of the <em>CANopen Object Dictionary </em>(<em>OD</em>). The transmission of the <em>SDOs</em> takes place as a confirmed data transfer in the form of a point-to-point connection between two communication partners and is embedded in ADS:</p><p>Using the <em>ADS Read</em> or <em>ADS Write </em>commands on the port 0xFFFF and the NetID of the EAP device ("Protocol" tab), the parameters, or the <em>SDO</em> description of the <em>CANopen OD</em> respectively, are read or written. As listed in the table, the communication channel <em>CANopen SDO</em> is embedded in the <em>ADS</em> protocol as follows:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 18.9%;"></col><col style="width: 12.0%;"></col><col style="width: 8.6%;"></col><col style="width: 32.7%;"></col><col style="width: 27.5%;"></col></colgroup><thead><tr><th><p class="text-left">CANopen SDO <br />communication</p></th><th><p class="text-left">ADS Command</p></th><th><p class="text-left">Index group</p></th><th><p class="text-left">Index offset</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">SDO Upload</p>
+</td><td><p class="text-left">Read</p>
+</td><td><p class="text-left">0xF302</p>
+</td><td><p class="text-left">Index and subindex of an SDO.<br />Bit 16-31: Index<br />Bit 8: Complete Access<br />Bit 0-7: Subindex</p>
+<p class="text-left">Sample:<br />0x16010001:<br />Index = 0x1601<br />Complete Access = 0<br />Subindex = 1</p>
+<p class="text-left">The subindex has no meaning if Complete Access = 1</p>
+</td><td><p class="text-left">Data Type: UINT8[n]<br /></p>
+<p class="text-left">SDO Upload Request: <br />The object is addressed on the basis of the Index Offset and its contents can be read with the help of an ADS Read.</p>
+</td></tr><tr><td><p class="text-left">SDO Download</p>
+</td><td><p class="text-left">Write</p>
+</td><td><p class="text-left">0xF302</p>
+</td><td><p class="text-left">Index and subindex of an SDO.<br />Bit 16-31: Index<br />Bit 8: Complete Access<br />Bit 0-7: Subindex</p>
+<p class="text-left">Sample:<br />0x16010001:<br />Index = 0x1601<br />Complete Access = 0<br />Subindex = 1</p>
+<p class="text-left">The subindex has no meaning if Complete Access = 1</p>
+</td><td><p class="text-left">Data Type: UINT8[n]<br /></p>
+<p class="text-left">SDO Download Request: <br />The object is addressed on the basis of the Index Offset and its contents can be written with the help of an ADS Write.</p>
+</td></tr><tr><td rowspan="3"><p class="text-left">SDO Information</p>
+<p class="text-left">Get Object List</p>
+</td><td rowspan="3"><p class="text-left">Read</p>
+</td><td rowspan="3"><p class="text-left">0xF3FC</p>
+</td><td rowspan="3"><p class="text-left">Bit 16-31: List types</p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left">Samples:</p>
+<p class="text-left">0x00000000: Returns the number of all objects existing for each list type</p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left"> </p>
+<p class="text-left">0x00010000: Returns the indices of all objects for the specified list type</p>
+</td><td><p class="text-left">Returns the indices of the objects that belong to the list type specified in the Index Offset.</p>
+<p class="text-left">Possible list types are:<br />ALL_OBJECTS = 1<br />RXPD_OBJECTS = 2<br />TXPD_OBJECTS = 3<br />BACKUP_OBJECTS = 4<br />SETTING_OBJECTS = 5</p>
+</td></tr><tr><td><p class="text-left">Data Type: UINT16[6]</p>
+<p class="text-left">If list type = 0000:<br />Element = 0 : number of list types</p>
+<p class="text-left">Element &gt; 0 : number of existing objects belonging to the nth list type</p>
+</td></tr><tr><td><p class="text-left">Data Type: UINT16[n]</p>
+<p class="text-left">If list type &gt; 0000:<br />Element n=0 : number of existing objects belonging to this list type plus one.</p>
+<p class="text-left">Element n&gt;0: the nth object index belonging to this list type</p>
+</td></tr><tr><td><p class="text-left">SDO Information</p>
+<p class="text-left">Get Object Description</p>
+</td><td><p class="text-left">Read</p>
+</td><td><p class="text-left">0xF3FD</p>
+</td><td><p class="text-left">Bit 16-31: Index</p>
+</td><td><p class="text-left">Read the SDO description of the complete object with the specified index.</p>
+</td></tr><tr><td><p class="text-left">SDO Information</p>
+<p class="text-left">Get Entry Description</p>
+</td><td><p class="text-left">Read</p>
+</td><td><p class="text-left">0xF3FE</p>
+</td><td><p class="text-left">Bit 16-31: Index</p>
+<p class="text-left">Bit 0-7: Subindex</p>
+</td><td><p class="text-left">Read the SDO description of the individual entry with the specified subindex belonging to the object with the specified index.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

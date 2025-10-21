@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5845208715" /><meta name="releaseid" content="13081592971" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Writing the software limit switches of the robot axes</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Writing the software limit switches of the robot axes" /><meta name="Microsoft.Help.Id" content="beckhoff-02a9-4ee1-8585-5c1c1c13b511" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-c36d-4421-b4b8-88c1b9be8e72" /><meta name="Microsoft.Help.TOCOrder" content="19904" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_WriteSoftEnd" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_WriteSoftEnd" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_WriteSoftEnd writes the software limit switches of the robot axes ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081592971" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081592971" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081592971"><h1 class="heading" style="color:black;">Writing the software limit switches of the robot axes</h1><h2 class="subheading">Description</h2><p>The function block KRC_WriteSoftEnd writes the software limit switches of the robot axes.</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="390" height="260" viewBox="25 0 390 260"><defs><filter id="fbshadow" height="255" width="315"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_37966223" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_executecmd" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_a1_min" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_a1_max" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_a2_min" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_a2_max" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_a3_min" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_a3_max" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_a4_min" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_a4_max" x1="25" y1="165" x2="50" y2="165" stroke="#000000" stroke-width="1" /><line id="l_a5_min" x1="25" y1="180" x2="50" y2="180" stroke="#000000" stroke-width="1" /><line id="l_a5_max" x1="25" y1="195" x2="50" y2="195" stroke="#000000" stroke-width="1" /><line id="l_a6_min" x1="25" y1="210" x2="50" y2="210" stroke="#000000" stroke-width="1" /><line id="l_a6_max" x1="25" y1="225" x2="50" y2="225" stroke="#000000" stroke-width="1" /><line id="l_buffermode" x1="25" y1="240" x2="50" y2="240" stroke="#000000" stroke-width="1" /><line id="l_busy" x1="365" y1="30" x2="390" y2="30" stroke="#000000" stroke-width="1" /><line id="l_done" x1="365" y1="45" x2="390" y2="45" stroke="#000000" stroke-width="1" /><line id="l_aborted" x1="365" y1="60" x2="390" y2="60" stroke="#000000" stroke-width="1" /><line id="l_error" x1="365" y1="75" x2="390" y2="75" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="365" y1="90" x2="390" y2="90" stroke="#000000" stroke-width="1" /><rect id="r__krc_writesoftend_" x="50" y="0" width="315" height="255" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_writesoftend_" x="207" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_WriteSoftEnd </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="executecmd" x="55" y="50" text-anchor="start" fill="#000000">ExecuteCmd<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="a1_min" x="55" y="65" text-anchor="start" fill="#000000">A1_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a1_max" x="55" y="80" text-anchor="start" fill="#000000">A1_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a2_min" x="55" y="95" text-anchor="start" fill="#000000">A2_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a2_max" x="55" y="110" text-anchor="start" fill="#000000">A2_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a3_min" x="55" y="125" text-anchor="start" fill="#000000">A3_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a3_max" x="55" y="140" text-anchor="start" fill="#000000">A3_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a4_min" x="55" y="155" text-anchor="start" fill="#000000">A4_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a4_max" x="55" y="170" text-anchor="start" fill="#000000">A4_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a5_min" x="55" y="185" text-anchor="start" fill="#000000">A5_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a5_max" x="55" y="200" text-anchor="start" fill="#000000">A5_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a6_min" x="55" y="215" text-anchor="start" fill="#000000">A6_Min<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="a6_max" x="55" y="230" text-anchor="start" fill="#000000">A6_Max<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="buffermode" x="55" y="245" text-anchor="start" fill="#000000">BufferMode<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="busy" x="360" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Busy</text><text id="done" x="360" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Done</text><text id="aborted" x="360" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Aborted</text><text id="error" x="360" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="360" y="95" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID</text></g></svg><figcaption>Function block KRC_WriteSoftEnd</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21%;"></col><col style="width: 14%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">ExecuteCmd</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">The statement is executed in the case of a rising edge of the signal.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">A1_Min … A6_Min</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Negative software limit switch of axis A1 … A6</p>
+                  <p class="text-left">Unit: mm or °</p>
+                </td></tr><tr><td>
+                  <p class="text-left">A1_Max … A6_Max</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Positive software limit switch of axis A1 … A6</p>
+                  <p class="text-left">Unit: mm or °</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BufferMode</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Mode in which the statement is executed</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0</strong>: DIRECT</li><li value="2">
+                        <strong>1</strong>: ABORTING</li><li value="3">
+                        <strong>2</strong>: BUFFERED</li></ul>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-6bd7-4a7e-aceb-531be6ab36e0">BufferMode</a>)</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21%;"></col><col style="width: 14%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Busy</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement is currently being transferred or has already been transferred</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Done</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement has been executed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Aborted</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement has been aborted</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,115 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1162551179" /><meta name="releaseid" content="18014399672033163" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>E_CMA_ErrorCode</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="E_CMA_ErrorCode" /><meta name="Microsoft.Help.Id" content="beckhoff-cc28-4418-b9d0-05bb2fb54a85" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b2c-4755-96a3-80371d8a099d" /><meta name="Microsoft.Help.TOCOrder" content="18254" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="E_CMA_ErrorCode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.E_CMA_ErrorCode" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="These error codes are necessary in the realtime context only ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_CM (TwinCAT v3.1.4013)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1162551179" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1162551179" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8a0f-435f-9a07-ef9874b370b0">TF3600 | TwinCAT 3 Condition Monitoring</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1162551179"><h1 class="heading" style="color:black;">E_CMA_ErrorCode</h1><div class="metalist"></div><p>These error codes are necessary in the realtime context only. Please, note that the analysis function blocks must be allocated in the PLC declaration part correctly.<br /> The configuration errors should be solved first, followed by the initialization errors.<br /> For example: If any instances throw the error eCMA_ErrConfig_InvalidOwnID this has to be solved first. Runtime errors at other function blocks can be subsequent errors.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 39.2%;"></col><col style="width: 39.2%;"></col></colgroup><thead><tr><th>
+<p class="text-left"><strong>code (HRESULT) </strong> </p></th><th>
+<p class="text-left">s<strong>ymbol </strong></p></th><th>
+<p class="text-left"><strong>description / solution </strong> </p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">eCMA_OK</p>
+</td><td>
+<p class="text-left">No Error, everything is OK</p>
+</td></tr><tr><td colspan="3">
+<p class="text-left"><strong>configuration errors </strong> </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0101 </p>
+</td><td>
+<p class="text-left">eCMA_ErrConfig_InvalidOwnID </p>
+</td><td>
+<p class="text-left">invalid transfer own ID was allocated </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0102 </p>
+</td><td>
+<p class="text-left">eCMA_ErrConfig_InvalidDestID </p>
+</td><td>
+<p class="text-left">invalid transfer destination IDs were allocated </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0103 </p>
+</td><td>
+<p class="text-left">eCMA_ErrConfig_InvalidBufferNumber </p>
+</td><td>
+<p class="text-left">invalid number of MultiArrays which should be initialized for results </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0104 </p>
+</td><td>
+<p class="text-left">eCMA_ErrConfig_InvalidTimeout </p>
+</td><td>
+<p class="text-left">invalid timeout. condition: 0us &lt;&lt; tTransferTimeout &lt;&lt; task cycle time </p>
+</td></tr><tr><td colspan="3">
+<p class="text-left"><strong>initialization errors </strong> </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0201 </p>
+</td><td>
+<p class="text-left">eCMA_ErrInit_IllegalInitContext </p>
+</td><td>
+<p class="text-left">initialization not possible. Illegal initialization context or internal members uninitialized. </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0202 </p>
+</td><td>
+<p class="text-left">eCMA_ErrInit_InitTransferTrayFailed </p>
+</td><td>
+<p class="text-left">Initialization of transfer tray has been failed. Check TcCOM object states and router memory (see <a href="ms-xhelp:///?Id=beckhoff-937f-4972-8cc3-a5b58c82000f">Memory management</a> ). Check installed TwinCAT version (see <a href="ms-xhelp:///?Id=beckhoff-7519-4e03-979f-b386f04cb1e2">System requirements</a> ).</p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0203 </p>
+</td><td>
+<p class="text-left">eCMA_ErrInit_NoStreamAllocated </p>
+</td><td>
+<p class="text-left">The analysis chain is incorrect. Check all OwnIDs and DestIDs. </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0204 </p>
+</td><td>
+<p class="text-left">eCMA_ErrInit_StreamOverrun </p>
+</td><td>
+<p class="text-left">Not enough streams available. Adjust ST_CM_TransferTray_InitPars </p>
+</td></tr><tr><td colspan="3">
+<p class="text-left"><strong>runtime errors </strong> </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0301 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_InvalidPointer </p>
+</td><td>
+<p class="text-left">NULL pointer was allocated </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0302 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_InvalidDataBufferSize </p>
+</td><td>
+<p class="text-left">invalid size of data buffer was allocated </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0303 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_InvalidElementType </p>
+</td><td>
+<p class="text-left">invalid element type was allocated </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0304 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_InvalidElementCnt </p>
+</td><td>
+<p class="text-left">element count does not match. (check number of elements, MultiArray buffer size and start index) </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0305 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_InvalidStartIndex </p>
+</td><td>
+<p class="text-left">invalid pStartIndex was allocated (check buffer sizes) </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0311 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_MissingConfiguration </p>
+</td><td>
+<p class="text-left">Argument not configured. Call method Configure() first. </p>
+</td></tr><tr><td>
+<p class="text-left">16#9852_0321 </p>
+</td><td>
+<p class="text-left">eCMA_ErrRTime_NoMultiArrayAvailable </p>
+</td><td>
+<p class="text-left">no multiarray available for result. Check analysis chain, task cycle times and the number of MultiArrays (usually at least 3 in each ring) </p>
+</td></tr></tbody></table><div class="p"></div><div class="p"></div><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Development environment</p></th><th>
+<p class="text-left">Target system type</p></th><th>
+<p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">TwinCAT v3.1.4013</p>
+</td><td>
+<p class="text-left">PC or CX (x86, x64)</p>
+</td><td>
+<p class="text-left">Tc3_CM</p>
+</td></tr></tbody></table><h2 class="subheading"></h2></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

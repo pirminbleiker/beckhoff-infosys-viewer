@@ -1,0 +1,35 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4346716299" /><meta name="releaseid" content="27021602110939275" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Part 202 (emergency lighting)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Part 202 (emergency lighting)" /><meta name="Microsoft.Help.Id" content="beckhoff-5cdb-4dee-a07f-6ab7330daa8f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ff4f-498b-ad65-28f062956fb3" /><meta name="Microsoft.Help.TOCOrder" content="2109" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Part 202 (emergency lighting)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Part 202 (emergency lighting)" /><meta name="Microsoft.Help.Keywords" content="Function blocks" /><meta name="System.Keywords" content="Function blocks" /><meta name="Description" content="Part 202 (emergency lighting)" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_DALI" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4346716299" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4346716299" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b1d0-43e9-9a15-b7e2996cbf07"><span>TwinCAT 3 | PLC Library: Tc2_DALI</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-4346716299"><h1 class="heading" style="color:black;">Part 202 (emergency lighting)</h1><h2 class="subheading">Function blocks</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 40%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Name</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-9731-4674-8ee7-7d6b9f4ddba1">FB_DALIV2EmergencyLightingDT</a>
+            </p>
+          </td><td>
+            <p class="text-left">This function block is for the duration test of a DALI emergency lighting device. At the end of the test the results are written over a FIFO buffer (IN-OUT variable <em>fbStringRingBuffer</em>), which in turn is read by the function block <em>FB_DALIV2FileLogging</em> into a file.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-9213-4fe8-a3a3-d4823f54df9e">FB_DALIV2EmergencyLightingFT</a>
+            </p>
+          </td><td>
+            <p class="text-left">This function block is for the function test of a DALI emergency lighting device. At the end of the test the results are written over a FIFO buffer (IN-OUT variable <em>fbStringRingBuffer</em>), which in turn is read by the function block <em>FB_DALIV2FileLogging</em> into a file.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-3b1b-4a97-a66b-ef93dcfef595">FB_DALIV2FileLogging</a>
+            </p>
+          </td><td>
+            <p class="text-left">This function block reads the FIFO buffers (IN-OUT variable <em>fbStringRingBuffer</em>) described in function blocks <em>FB_DALIV2EmergencyLightingFT </em>and <em>FB_DALIV2EmergencyLightingDT </em>and writes the contents to a log file.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-219e-4f18-a4d7-f334c7197a25">FB_DALIV2GetSettingsType01</a>
+            </p>
+          </td><td>
+            <p class="text-left">This function block reads the variables (BATTERY CHARGE, DURATION TEST RESULT, LAMP EMERGENCY TIME…) from all emergency lighting control gears in a DALI line and stores them in a structure.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-2e8b-4df5-9767-d2469d79a33f">FB_DALIV2SetSettingsType01</a>
+            </p>
+          </td><td>
+            <p class="text-left">This function block initializes the variables (EMERGENCY LEVEL, FUNCTION TEST DELAY TIME, DURATION TEST DELAY TIME…) of all emergency lighting control gears in a DALI line with the values that are stored in a structure.</p>
+          </td></tr></tbody></table><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-9731-4674-8ee7-7d6b9f4ddba1">FB_DALIV2EmergencyLightingDT</a></li><li><a href="ms-xhelp:///?Id=beckhoff-9213-4fe8-a3a3-d4823f54df9e">FB_DALIV2EmergencyLightingFT</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3b1b-4a97-a66b-ef93dcfef595">FB_DALIV2FileLogging</a></li><li><a href="ms-xhelp:///?Id=beckhoff-219e-4f18-a4d7-f334c7197a25">FB_DALIV2GetSettingsType01</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2e8b-4df5-9767-d2469d79a33f">FB_DALIV2SetSettingsType01</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,106 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174840331" /><meta name="releaseid" content="174840331" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Data of the S function</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Data of the S function" /><meta name="Microsoft.Help.Id" content="beckhoff-1b8c-49f0-ab92-1f233e7a9c0a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d5dd-40ea-8fcb-63a7fa23babe" /><meta name="Microsoft.Help.TOCOrder" content="28363" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Data of the S function" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Data of the S function" /><meta name="Microsoft.Help.Keywords" content="Data" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="S" /><meta name="Microsoft.Help.Keywords" content="function" /><meta name="System.Keywords" content="Data" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="S" /><meta name="System.Keywords" content="function" /><meta name="Description" content="When M functions (M03, M04, M05, M19) are programmed in the NC program that refers to a spindle, the technology function data is saved as an S function in the associated axis-specific HLI area ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174840331" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174840331" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174840331"><h1 class="heading" style="color:black;">Data of the S function</h1><div class="metalist"></div><p>When M functions (M03, M04, M05, M19) are programmed in the NC program that refers to a spindle, the technology function data is saved as an S function in the associated <strong>axis-specific</strong> HLI area.</p><div class="textmodule" id="477880971"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Data of the S function </strong><span class="index-entry" id="ID0E6R1O"></span><span class="index-entry" id="ID0EES1O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The parameters of an S function are contained in the SProzess structure.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>HLI_S_PROZESS</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p>pSProcess      : POINTER TO HLI_S_PROZESS;</p>
+<p class="text-left"> </p>
+<p><strong>Axis-specific, default synchronisation:</strong></p>
+<p><strong>pSProcess</strong> := ADR(gpAx[<em>axis_idx</em>]^.techno_unit_std_sync[<em>tech_unit_idx</em>].attribut_r.data[0]);<br /></p>
+<p><strong>Axis-specific, cross-block synchronisation:</strong></p>
+<p><strong>pSProcess</strong> := ADR(gpAx[<em>axis_idx</em>]^.techno_unit_late_sync[<em>tech_unit_idx</em>].attribut_r.data[0]);</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC is reading</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477882507"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Command position of spindle with M19</strong><span class="index-entry" id="ID0E5V1O"></span><span class="index-entry" id="ID0EDW1O"></span><span class="index-entry" id="ID0EIW1O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Command position for spindle position with M19</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.pos</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>10<sup>-4</sup> °</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>ActivePosition: DINT;</p>
+<p>ActivePosition := pSProcess^.<strong>pos</strong>;</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477884043"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Programmed spindle speed</strong><span class="index-entry" id="ID0EZZ1O"></span><span class="index-entry" id="ID0E5Z1O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Programmed spindle speed</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.rev</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>10<sup>-3</sup>°/s</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PrgRevolution: DINT;</p>
+<p>PrgRevolution: = pSProcess^.<strong>rev</strong>;</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477885579"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Probable execution time</strong><span class="index-entry" id="ID0EP41O"></span><span class="index-entry" id="ID0EU41O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Time probably required to process an S function.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p>assigns the definition of the main spindle.<strong>time</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>1 μs</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>ExpectedTime     : UDINT;</p>
+<p>ExpectedTime:= pSProcess^.<strong>time</strong>;</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477887115"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 39.8%;"></col><col style="width: 39.8%;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Number of the M function of the spindle indexing function</strong><span class="index-entry" id="ID0EDB2O"></span><span class="index-entry" id="ID0EIB2O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Number of the spindle indexing function (M03, M04, M05)</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td colspan="2"><p><strong>.move_cmd</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td rowspan="4"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>M function</strong></p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>M03</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>M04</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>M05</p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>MoveCmdNum     : UINT;</p>
+<p>MoveCmdNum := pSProcess^.<strong>move_cmd</strong>;</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477888651"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number of the M function of the spindle positioning function</strong><span class="index-entry" id="ID0EDG2O"></span><span class="index-entry" id="ID0EIG2O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the spindle positioning function (M19)</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.pos_cmd</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>0   no M function specified</p>
+<p>19   stands for M19</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PosCmdNum: UINT;</p>
+<p>PosCmdNum := pSProcess^.<strong>pos_cmd</strong>;</p>
+</td></tr></tbody></table></div><div class="textmodule" id="477890187"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Axis number</strong><span class="index-entry" id="ID0EZJ2O"></span><span class="index-entry" id="ID0E5J2O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Unique system-wide number of a logical axis/spindle</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.log_achs_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[1, MAX_UNS16]</p>
+<p><span class="variable">In TwinCAT normally [1, gNrAX]</span></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>LogAxisNum: UINT;</p>
+<p>LogAxisNum := pSProcess^.<strong>log_achs_nr</strong>;</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="477891211"><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.2%;"></col><col style="width: 79.7%;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number of cross-block synchronised technology functions not acknowledged by the PLC</strong><span class="index-entry" id="ID0E5N2O"></span><span class="index-entry" id="ID0EDO2O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of technology functions not yet acknowledged by the PLC but with cross-block synchronisation and waiting at the interface. The number contains all types of technology functions.</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.nr_late_sync</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>NrLateSync     : UINT;</p>
+<p>NrLateSync := pSProcess^.<strong>nr_late_sync</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

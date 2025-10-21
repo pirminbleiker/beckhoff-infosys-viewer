@@ -1,0 +1,49 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174744587" /><meta name="releaseid" content="174744587" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Position offsets in the PCS</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Position offsets in the PCS" /><meta name="Microsoft.Help.Id" content="beckhoff-aa63-42e8-ab3c-0fa9d48d1b13" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-538e-4ed4-aeaf-559b1c93e60e" /><meta name="Microsoft.Help.TOCOrder" content="28298" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Position offsets in the PCS" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Position offsets in the PCS" /><meta name="Microsoft.Help.Keywords" content="Position" /><meta name="Microsoft.Help.Keywords" content="offsets" /><meta name="Microsoft.Help.Keywords" content="in" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="PCS" /><meta name="System.Keywords" content="Position" /><meta name="System.Keywords" content="offsets" /><meta name="System.Keywords" content="in" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="PCS" /><meta name="Description" content="gpCh[channel_idx]^ ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174744587" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174744587" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174744587"><h1 class="heading" style="color:black;">Position offsets in the PCS</h1><div class="textmodule" id="204349195"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.30cm;"></col><col style="width: 12.83cm;"></col></colgroup><tbody><tr><td colspan="2"><p><span class="index-entry" id="ID0EQTAI"></span><strong>Manual mode offset (PCS)</strong><span class="index-entry" id="ID0EWTAI"></span><span class="index-entry" id="ID0E2TAI"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Current manual mode offset.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].<strong>man_offset_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0,1 µm</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="204350731"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.31cm;"></col><col style="width: 12.82cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Total offset (PCS)</strong><span class="index-entry" id="ID0EWXAI"></span><span class="index-entry" id="ID0E2XAI"></span><span class="index-entry" id="ID0EAYAI"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Sum of all active offsets</p>
+<p>TotalOffset = - Offsets + Tool</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].<strong>total_offset_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0,1 µm</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>Offsets are included in the total as negative values.</p>
+<p class="text-left"> </p>
+<p>For 2.5 D machining:</p>
+<p>TotalOffset = - Offset_G92 - Offset_NP -    + WZ_Achsversätze</p>
+<p class="text-left"> </p>
+<p>Calculation of PCS coordinates based on ACS coordinates:</p>
+<p>PCS = ACS + TotalOffset</p>
+<p class="text-left"> </p>
+<p>Example program:</p>
+<p class="text-left"> </p>
+<div class="cnc-codeblock">%total_offset</div>
+<div class="cnc-codeblock">N00 X100               (ACS = 100mm)</div>
+<div class="cnc-codeblock">N10 G92 X11            (total_offset = -11mm)</div>
+<div class="cnc-codeblock">N20 X200               (ACS = 211mm)</div>
+<div class="cnc-codeblock">N30 D1                 (total_offset = 64mm,)</div>
+<div class="cnc-codeblock">     ( bei wz[1].ax_versatz[0] 750000[0.1μm])</div>
+<div class="cnc-codeblock">N40 V.G.WZ_AKT.V[0]=55 (total_offset = 44mm)</div>
+<div class="cnc-codeblock">N30 X300               (-&gt; ACS coordinate = 256 mm)</div>
+<div class="cnc-codeblock">M30</div>
+<p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aa63-42e8-ab3c-0fa9d48d1b13"></a><a href="ms-xhelp:///?Id=beckhoff-aa63-42e8-ab3c-0fa9d48d1b13"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

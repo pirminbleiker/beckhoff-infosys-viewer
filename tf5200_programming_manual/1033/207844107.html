@@ -1,0 +1,184 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="207844107" /><meta name="releaseid" content="207844107" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Limits of TRC</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Limits of TRC" /><meta name="Microsoft.Help.Id" content="beckhoff-8227-479f-b738-066589dcde95" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6fd4-417f-98a1-fa2e3bc9eba9" /><meta name="Microsoft.Help.TOCOrder" content="20318" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Limits of TRC" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Limits of TRC" /><meta name="Microsoft.Help.Keywords" content="Limits" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="TRC" /><meta name="System.Keywords" content="Limits" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="TRC" /><meta name="Description" content="The TRC takes into account the current and two further relevant NC blocks to calculate interim blocks ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Programming manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="207844107" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="207844107" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9afa-4829-bb5f-56e3dc6b99d1">TF5200 | Programming manual</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-207844107"><h1 class="heading" style="color:black;">Limits of TRC</h1><p>The TRC takes into account the current and two further relevant NC blocks to calculate interim blocks. "Relevant” here means: motion blocks in the selected main plane in which tool radius compensation takes place. "Non-relevant" would refer to techno blocks, time delays (G04) or path motions with one axis perpendicular to the main plane. If an interim block running in the opposite direction to the programmed contour is calculated within these three blocks, a contour violation is detected. The figure below shows an example of this.</p><p>If a bottleneck position is caused by one or more blocks which are more than 3 blocks away from current block, this contour violation is not detected by the TRC. The figure on the next page shows an example of this.</p><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 861.827 591.8694"><defs><style>
+      .u {
+        stroke-dasharray: 8 8;
+      }
+
+      .u, .v, .w, .x, .y, .z, .aa {
+        fill: none;
+      }
+
+      .u, .x, .y {
+        stroke: #45a09c;
+      }
+
+      .u, .x, .y, .z, .aa {
+        stroke-linejoin: round;
+        stroke-width: 1.5px;
+      }
+
+      .v {
+        stroke: #b2b2b2;
+      }
+
+      .v, .ab, .ac {
+        stroke-width: .75px;
+      }
+
+      .ad {
+        fill: #fcce7d;
+      }
+
+      .ae, .af, .ag {
+        font-family: ArialMT, Arial;
+        font-size: 24px;
+      }
+
+      .ae, .ah {
+        fill: #af5d5d;
+      }
+
+      .ai {
+        fill: url(#c);
+      }
+
+      .w {
+        stroke: #ba8d4a;
+        stroke-dasharray: 6 6;
+      }
+
+      .aj {
+        fill: #fff;
+        opacity: .18;
+      }
+
+      .ak {
+        fill: #ba8c3f;
+      }
+
+      .al, .ag {
+        fill: #666;
+      }
+
+      .ab {
+        fill: url(#q);
+      }
+
+      .ab, .aa {
+        stroke: #666;
+      }
+
+      .am {
+        fill: #8c8c8c;
+      }
+
+      .ac {
+        fill: url(#r);
+        stroke: #fff;
+      }
+
+      .an, .af {
+        fill: #45a09c;
+      }
+
+      .ao {
+        fill: #815b29;
+      }
+
+      .y {
+        stroke-dasharray: 7.8581 7.8581;
+      }
+
+      .z, .ap {
+        stroke: #af5d5d;
+      }
+
+      .ap {
+        fill: rgba(175, 93, 93, .6);
+      }
+    </style><linearGradient id="c" data-name="Unbenannter Verlauf 97" x1="141.9092" y1="695.3869" x2="719.539" y2="117.7571" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9c9c9c" /><stop offset=".1684" stop-color="#d1d1d1" /><stop offset=".5073" stop-color="#a8a8a8" /><stop offset=".7664" stop-color="#dbdbdb" /><stop offset=".8541" stop-color="silver" /><stop offset=".9406" stop-color="#acacac" /><stop offset="1" stop-color="#a6a6a6" /></linearGradient><radialGradient id="q" data-name="Unbenannter Verlauf 19" cx="152.6588" cy="129.2719" fx="152.6588" fy="129.2719" r="109.7379" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafafa" /><stop offset=".1747" stop-color="#f6f6f6" /><stop offset=".341" stop-color="#ecebea" /><stop offset=".504" stop-color="#dcdad7" /><stop offset=".6649" stop-color="#c5c1bc" /><stop offset=".8244" stop-color="#a7a199" /><stop offset=".9808" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></radialGradient><linearGradient id="r" data-name="Unbenannter Verlauf 99" x1="92.6393" y1="164.2019" x2="214.384" y2="93.9129" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7f756a" /><stop offset=".0675" stop-color="#9c948c" /><stop offset=".1578" stop-color="#bdb8b3" /><stop offset=".247" stop-color="#d8d5d2" /><stop offset=".3338" stop-color="#eae9e8" /><stop offset=".417" stop-color="#f6f5f5" /><stop offset=".4927" stop-color="#fafafa" /><stop offset=".5813" stop-color="#f6f6f6" /><stop offset=".6657" stop-color="#ecebea" /><stop offset=".7484" stop-color="#dcdad7" /><stop offset=".83" stop-color="#c5c1bc" /><stop offset=".9109" stop-color="#a7a199" /><stop offset=".9902" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></linearGradient></defs><g id="b" data-name="form1"><g><polygon class="ai" points="19.3105 572.7883 19.3105 240.3557 291.7861 240.3557 401.6894 516.9641 459.9834 516.9748 569.6572 240.3557 842.1377 240.3557 842.1377 572.7883 19.3105 572.7883" /><path class="am" d="M841.6373,240.8556v331.4324H19.8106V240.8556h271.636l109.6536,275.9777.2505.6306h.6786s57.614.0106,57.614.0106h.6794s.2504-.6315.2504-.6315l109.4234-275.9874h271.6408M842.6373,239.8556h-273.32l-109.6738,276.6189-57.614-.0105-109.9042-276.6084H18.8106v333.4324h823.8267V239.8556h0Z" /></g><polygon class="aj" points="569.3173 239.8556 459.6435 516.4745 402.0294 516.464 292.1253 239.8556 18.8106 239.8556 18.8106 573.288 842.6372 573.288 842.6372 239.8556 569.3173 239.8556" /><line class="x" x1="430.9034" y1="332.8033" x2="349.9897" y2="129.1547" /><g><line class="x" x1="459.9713" y1="405.9632" x2="458.4943" y2="402.2459" /><line class="y" x1="455.5928" y1="394.9431" x2="433.8311" y2="340.172" /><line class="x" x1="432.3804" y1="336.5206" x2="430.9034" y2="332.8033" /></g><g><line class="x" x1="401.8812" y1="405.9632" x2="403.3582" y2="402.2459" /><line class="y" x1="406.2598" y1="394.9431" x2="428.0214" y2="340.172" /><line class="x" x1="429.4722" y1="336.5206" x2="430.9492" y2="332.8033" /></g><line class="x" x1="430.9034" y1="332.8033" x2="509.9685" y2="133.946" /></g><g id="d" data-name="Werkzeug"><g id="e" data-name="p9"><text class="ae" transform="translate(586.6445 429.1377)"><tspan x="0" y="0">Contour damage</tspan></text></g><g id="f" data-name="p9"><text class="ag" transform="translate(408.9259 554.2128)"><tspan x="0" y="0">N30</tspan></text></g><g id="g" data-name="p9"><text class="ae" transform="translate(404.9308 443.4422)"><tspan x="0" y="0">N30´</tspan></text></g><g id="h" data-name="p9"><text class="ag" transform="translate(567.508 304.3602)"><tspan x="0" y="0">N40</tspan></text></g><g id="i" data-name="p9"><text class="ag" transform="translate(250.7384 304.3602)"><tspan x="0" y="0">N20</tspan></text></g><g id="j" data-name="p9"><text class="ag" transform="translate(130.4466 274.3602)"><tspan x="0" y="0">N10</tspan></text></g><g id="k" data-name="p9"><text class="ag" transform="translate(682.9824 274.3602)"><tspan x="0" y="0">N50</tspan></text></g><g id="l" data-name="p9"><text class="af" transform="translate(287.0408 109.4098)"><tspan x="0" y="0">N10´</tspan></text></g><g id="m" data-name="p9"><text class="af" transform="translate(331.0543 257.0535)"><tspan x="0" y="0">N20´</tspan></text></g><g id="n" data-name="p9"><text class="af" transform="translate(481.0492 257.0535)"><tspan x="0" y="0">N40´</tspan></text></g><g id="o" data-name="p9"><text class="af" transform="translate(651.2455 109.4098)"><tspan x="0" y="0">N50´</tspan></text></g></g><g id="p" data-name="Werkzeug2"><path class="ab" d="M246.3333,133.1593l15.7895-4.7982s-.5331-13.269-7.8044-19.4876c-7.2713-6.218-26.4705-10.6111-33.2916-23.5737-4.2143-8.0085,9.6424-33.4083,9.6424-33.4083,0,0-9.4438-6.1717-18.3118-6.1717-9.0609,0-27.3396,9.1217-41.3454,4.5449-11.7232-3.8309-17.508-31.0039-17.508-31.0039,0,0-15.8087,2.5383-21.0638,8.1561-10.2437,10.95-9.9688,26.7202-23.079,33.481-8.1512,4.2036-34.356-9.8903-34.356-9.8903,0,0-8.3711,14.0267-7.5348,22.6096.7171,7.361,10.661,24.2191,6.2866,37.861-3.0155,9.4043-16.2177,14.8642-16.2177,14.8642l-14.3445,2.8598s4.1616,16.0427,9.6616,20.9832c7.6987,6.9154,25.063,10.1794,32.8697,24.6603,5.4512,10.1117-1.1415,18.9786-1.1415,18.9786l-9.2576,13.4093s13.3681,6.3435,21.4311,6.4121c8.8709.0756,25.5008-9.1566,38.0941-5.185,8.0716,2.5455,14.3258,14.5094,14.3258,14.5094l4.326,16.3129s13.4779-2.335,19.8005-9.8777c6.3227-7.5426,11.2672-25.345,24.0128-32.1589,8.3426-4.46,22.2308,2.3545,22.2308,2.3545l12.2076,7.0108s5.4222-4.6054,5.8396-17.1828c.4174-12.577-9.5367-29.4907-5.2551-43.5656,2.8523-9.376,13.9931-12.704,13.9931-12.704ZM153.504,150.5251c-11.8067,0-21.3783-9.5714-21.3783-21.3783s9.5716-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><rect class="ak" x="218.0483" y="48.4698" width="14.9646" height="16.9632" transform="translate(344.1125 257.0659) rotate(-134.8219)" /><rect class="ad" x="206.4125" y="60.0332" width="14.9648" height="16.9632" transform="translate(316.0681 268.5298) rotate(-134.8205)" /><rect class="ao" x="196.04" y="72.4837" width="14.9645" height="12.6793" transform="translate(291.0775 278.7445) rotate(-134.8221)" /><rect class="ak" x="146.0216" y="18.69" width="14.9645" height="16.9633" transform="translate(307.0078 54.3432) rotate(180)" /><rect class="ad" x="146.0217" y="35.0942" width="14.9646" height="16.9632" transform="translate(307.0071 87.1547) rotate(-179.9989)" /><rect class="ao" x="145.8398" y="51.7674" width="14.9646" height="12.6791" transform="translate(306.6445 116.2129) rotate(179.9996)" /><rect class="ak" x="73.6317" y="47.7969" width="14.9645" height="16.9633" transform="translate(178.3196 39.0217) rotate(135.1795)" /><rect class="ad" x="85.195" y="59.4328" width="14.9645" height="16.9631" transform="translate(206.2865 50.7569) rotate(135.1779)" /><rect class="ao" x="95.6848" y="72.0407" width="14.9647" height="12.6792" transform="translate(231.5945 61.2531) rotate(135.1784)" /><rect class="ak" x="42.8986" y="120.6856" width="14.9646" height="16.9632" transform="translate(179.5484 78.7873) rotate(90.0004)" /><rect class="ad" x="59.4978" y="120.6932" width="14.9646" height="16.9633" transform="translate(196.1558 62.1965) rotate(90.0008)" /><rect class="ao" x="74.1216" y="122.8352" width="14.9646" height="12.6793" transform="translate(210.7787 47.5709) rotate(90)" /><rect class="ak" x="73.4867" y="193.6916" width="14.9648" height="16.9631" transform="translate(163.9789 .8293) rotate(44.2311)" /><rect class="ak" x="146.1387" y="223.5218" width="14.9647" height="16.9631" /><rect class="ad" x="84.9299" y="181.9373" width="14.9645" height="16.9632" transform="translate(159.0243 -10.4846) rotate(44.2314)" /><rect class="ao" x="94.9401" y="173.5279" width="14.9647" height="12.6791" transform="translate(154.5016 -20.4584) rotate(44.2314)" /><rect class="ad" x="146.1719" y="207.2777" width="14.9647" height="16.9633" /><rect class="ao" x="146.1616" y="194.7959" width="14.9647" height="12.6793" /><rect class="ak" x="218.2122" y="192.9206" width="14.9644" height="16.9631" transform="translate(-76.3576 217.6931) rotate(-44.8319)" /><rect class="ad" x="206.6464" y="181.287" width="14.9645" height="16.9632" transform="translate(-71.5192 206.1543) rotate(-44.8316)" /><rect class="ao" x="196.3362" y="173.0583" width="14.9645" height="12.6792" transform="translate(-67.206 195.8693) rotate(-44.8316)" /><rect class="ak" x="247.7301" y="120.6653" width="14.9645" height="16.9631" transform="translate(126.0655 384.3592) rotate(-90)" /><rect class="ad" x="231.3257" y="120.6652" width="14.9647" height="16.9633" transform="translate(109.6596 367.954) rotate(-89.9996)" /><rect class="ao" x="216.7019" y="122.8072" width="14.9645" height="12.6792" transform="translate(95.0374 353.331) rotate(-90)" /><circle class="w" cx="152.9009" cy="129.3556" r="110.5" /><path class="ac" d="M178.7001,63.4391c-36.2401-13.9114-76.8958,4.1896-90.8069,40.4295-13.9114,36.2404,4.1897,76.896,40.4299,90.8072,36.2402,13.9113,76.8958-4.1896,90.8071-40.43,13.9112-36.2399-4.1898-76.8955-40.4301-90.8067ZM153.504,150.5251c-11.8068,0-21.3783-9.5714-21.3783-21.3783s9.5715-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><circle class="v" cx="153.504" cy="129.1468" r="21.3783" transform="translate(-.4511 .5381) rotate(-.2006)" /><path class="ap" d="M401.8792,516.4632c.0492,0,.098-.0018.1472-.0018l-75.8733-190.9626c-21.4052,20.1523-34.7739,48.7453-34.7739,80.4644,0,61.0275,49.4725,110.5,110.5,110.5Z" /><path class="ap" d="M535.4537,325.2719l-75.7969,191.1873c.1051.0003.2094.004.3145.004,61.0274,0,110.5-49.4725,110.5-110.5,0-31.8388-13.4707-60.527-35.0176-80.6913Z" /></g><g id="s" data-name="Text"><g><line class="x" x1="152.9009" y1="129.3556" x2="330.0814" y2="129.17" /><polygon class="an" points="327.4646 138.1482 342.9977 129.1565 327.4458 120.1974 327.4646 138.1482" /></g><circle class="al" cx="292.1305" cy="239.87" r="7" /><circle class="al" cx="569.316" cy="239.87" r="7" /><circle class="an" cx="511.8722" cy="129.1602" r="7" /><circle class="an" cx="842.6372" cy="129.1602" r="7" /><circle class="an" cx="349.9977" cy="129.1582" r="7" /><g><line class="u" x1="511.8722" y1="129.1547" x2="512.5069" y2="129.1731" /><line class="x" x1="518.1941" y1="129.1711" x2="842.6372" y2="129.1602" /></g><circle class="al" cx="402.0294" cy="516.464" r="7" /><circle class="al" cx="459.6435" cy="516.4745" r="7" /><circle class="an" cx="459.9713" cy="405.9632" r="7" /><circle class="an" cx="430.9257" cy="332.8718" r="7" transform="translate(33.7613 705.3783) rotate(-80.8496)" /><circle class="an" cx="401.8792" cy="405.9632" r="7" /></g><g id="t" data-name="Ebene 5"><g><line class="aa" x1="409.1087" y1="516.464" x2="439.7272" y2="516.464" /><polygon class="al" points="437.101 525.4394 452.6435 516.464 437.101 507.4886 437.101 525.4394" /></g><g><line class="z" x1="452.9713" y1="405.9632" x2="421.7955" y2="405.9632" /><polygon class="ah" points="424.4217 396.9878 408.8792 405.9632 424.4217 414.9386 424.4217 396.9878" /></g><g><line class="aa" x1="576.316" y1="239.87" x2="829.7209" y2="239.8563" /><polygon class="al" points="827.0952 248.8318 842.6372 239.8556 827.0943 230.881 827.0952 248.8318" /></g><g><line class="aa" x1="18.8106" y1="239.87" x2="272.2156" y2="239.8563" /><polygon class="al" points="269.5899 248.8318 285.1319 239.8556 269.5889 230.881 269.5899 248.8318" /></g><g><line class="aa" x1="294.7159" y1="246.3758" x2="394.6727" y2="497.953" /><polygon class="al" points="385.3618 498.8265 399.4419 509.9566 402.0441 492.1983 385.3618 498.8265" /></g><g><line class="aa" x1="462.2305" y1="509.9672" x2="561.9482" y2="258.443" /><polygon class="al" points="569.3239 264.1922 566.7085 246.4359 552.6367 257.5765 569.3239 264.1922" /></g></g></svg><figcaption>Example of detected contour violation</figcaption></div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 865.7699 785.4689"><defs><style>
+      .y {
+        stroke: #b2b2b2;
+      }
+
+      .y, .z, .aa, .ab {
+        fill: none;
+      }
+
+      .y, .ac, .ad {
+        stroke-width: .75px;
+      }
+
+      .ae {
+        fill: #fcce7d;
+      }
+
+      .af {
+        fill: #af5d5d;
+      }
+
+      .af, .ag, .ah {
+        font-family: ArialMT, Arial;
+        font-size: 24px;
+      }
+
+      .ai {
+        fill: url(#c);
+      }
+
+      .z {
+        stroke: #ba8d4a;
+        stroke-dasharray: 6 6;
+      }
+
+      .aa {
+        stroke: #45a09c;
+      }
+
+      .aa, .ab {
+        stroke-linejoin: round;
+        stroke-width: 1.5px;
+      }
+
+      .ac {
+        fill: url(#m);
+      }
+
+      .ac, .ab {
+        stroke: #666;
+      }
+
+      .aj {
+        fill: #fff;
+        opacity: .18;
+      }
+
+      .ak {
+        fill: #ba8c3f;
+      }
+
+      .al, .ah {
+        fill: #666;
+      }
+
+      .am {
+        fill: #8c8c8c;
+      }
+
+      .an, .ag {
+        fill: #45a09c;
+      }
+
+      .ao {
+        fill: #815b29;
+      }
+
+      .ad {
+        fill: url(#n);
+        stroke: #fff;
+      }
+
+      .ap {
+        fill: rgba(175, 93, 93, .6);
+        stroke: #af5d5d;
+      }
+    </style><linearGradient id="c" data-name="Unbenannter Verlauf 97" x1="112.2719" y1="836.6831" x2="768.1597" y2="180.7954" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9c9c9c" /><stop offset=".1684" stop-color="#d1d1d1" /><stop offset=".5073" stop-color="#a8a8a8" /><stop offset=".7664" stop-color="#dbdbdb" /><stop offset=".8541" stop-color="silver" /><stop offset=".9406" stop-color="#acacac" /><stop offset="1" stop-color="#a6a6a6" /></linearGradient><radialGradient id="m" data-name="Unbenannter Verlauf 19" cx="127.9193" cy="129.2719" fx="127.9193" fy="129.2719" r="109.7379" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafafa" /><stop offset=".1747" stop-color="#f6f6f6" /><stop offset=".341" stop-color="#ecebea" /><stop offset=".504" stop-color="#dcdad7" /><stop offset=".6649" stop-color="#c5c1bc" /><stop offset=".8244" stop-color="#a7a199" /><stop offset=".9808" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></radialGradient><linearGradient id="n" data-name="Unbenannter Verlauf 99" x1="67.8998" y1="164.2019" x2="189.6445" y2="93.9129" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7f756a" /><stop offset=".0675" stop-color="#9c948c" /><stop offset=".1578" stop-color="#bdb8b3" /><stop offset=".247" stop-color="#d8d5d2" /><stop offset=".3338" stop-color="#eae9e8" /><stop offset=".417" stop-color="#f6f5f5" /><stop offset=".4927" stop-color="#fafafa" /><stop offset=".5813" stop-color="#f6f6f6" /><stop offset=".6657" stop-color="#ecebea" /><stop offset=".7484" stop-color="#dcdad7" /><stop offset=".83" stop-color="#c5c1bc" /><stop offset=".9109" stop-color="#a7a199" /><stop offset=".9902" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></linearGradient></defs><g id="b" data-name="form1"><g><line class="aa" x1="339.264" y1="292.2708" x2="339.2674" y2="149.0822" /><line class="aa" x1="339.2606" y1="450.9968" x2="339.2631" y2="331.402" /><polygon class="an" points="348.2427 171.7086 339.2677 156.1659 330.292 171.7081 348.2427 171.7086" /></g><g><polygon class="ai" points="42.7392 767.1504 42.7392 240.3701 309.9497 240.3701 309.9497 672.3154 688.1582 672.3154 688.1582 347.1104 452.7949 347.1104 452.7949 260.4131 847.6504 260.2861 847.6504 767.1504 42.7392 767.1504" /><path class="am" d="M309.4495,240.87v431.9458h379.2084v-326.2057h-235.3634v-85.6974l393.8558-.126v505.8634H43.2391V240.87h266.2104M310.4495,239.87H42.2391v527.7801h805.9112v-507.8638l-395.8558.1267v87.6971h235.3634v324.2057h-377.2084V239.87h0Z" /></g><polygon class="aj" points="452.2945 259.913 452.2945 347.6102 687.6579 347.6102 687.6579 671.8159 442.3191 671.8159 310.4495 671.8159 310.4495 239.87 42.2391 239.87 42.2391 670.2825 42.2391 767.6501 310.4495 767.6501 447.2945 767.6501 848.1503 767.6501 848.1503 670.2825 848.1503 259.7863 452.2945 259.913" /><g><line class="aa" x1="453.6208" y1="457.9968" x2="359.1769" y2="457.9968" /><line class="aa" x1="572.9525" y1="457.9968" x2="516.6841" y2="457.9968" /><polygon class="an" points="361.8031 449.0214 346.2606 457.9968 361.8031 466.9722 361.8031 449.0214" /></g><g><line class="aa" x1="423.4437" y1="367.0682" x2="423.5053" y2="541.5431" /><polygon class="an" points="414.5292 538.9193 423.5088 554.4594 432.48 538.9145 414.5292 538.9193" /></g><line class="aa" x1="423.3957" y1="136.1621" x2="423.4332" y2="328.0328" /><g><line class="aa" x1="528.0678" y1="561.5351" x2="557.263" y2="561.5465" /><line class="aa" x1="430.4998" y1="561.4968" x2="464.9586" y2="561.5107" /><polygon class="an" points="554.6333 570.5209 570.1793 561.5516 554.6404 552.5701 554.6333 570.5209" /></g><line class="aa" x1="577.1652" y1="499.0747" x2="577.1611" y2="480.612" /><line class="aa" x1="577.1793" y1="554.5128" x2="577.1748" y2="533.1101" /><polygon class="an" points="586.1371 480.6104 577.158 465.0701 568.1864 480.6147 586.1371 480.6104" /><g><line class="aa" x1="339.2677" y1="149.1659" x2="835.234" y2="149.1567" /><polygon class="an" points="832.6079 158.1322 848.1503 149.1565 832.6076 140.1814 832.6079 158.1322" /></g></g><g id="d" data-name="Werkzeug"><g id="e" data-name="p9"><text class="af" transform="translate(549.778 311.9374)"><tspan x="0" y="0">Contour damage</tspan></text></g><g id="f" data-name="p9"><text class="ah" transform="translate(154.3282 274.3602)"><tspan x="0" y="0">N10</tspan></text></g><g id="g" data-name="p9"><text class="ah" transform="translate(628.2387 243.3602)"><tspan x="0" y="0">N70</tspan></text></g><g id="h" data-name="p9"><text class="ah" transform="translate(548.0044 382.1415)"><tspan x="0" y="0">N50</tspan></text></g><g id="i" data-name="p9"><text class="ah" transform="translate(477.0982 655.0078)"><tspan x="0" y="0">N30</tspan></text></g><g id="j" data-name="p9"><text class="ag" transform="translate(249.9386 112.6207)"><tspan x="0" y="0">N10´</tspan></text></g><g id="k" data-name="p9"><text class="ag" transform="translate(567.696 132.6208)"><tspan x="0" y="0">N70´</tspan></text></g></g><g id="l" data-name="Werkzeug2"><path class="ac" d="M221.5938,133.1593l15.7895-4.7982s-.5331-13.269-7.8044-19.4876c-7.2713-6.218-26.4705-10.6111-33.2916-23.5737-4.2143-8.0085,9.6424-33.4083,9.6424-33.4083,0,0-9.4438-6.1717-18.3118-6.1717-9.0609,0-27.3396,9.1217-41.3454,4.5449-11.7232-3.8309-17.508-31.0039-17.508-31.0039,0,0-15.8087,2.5383-21.0638,8.1561-10.2437,10.95-9.9688,26.7202-23.079,33.481-8.1512,4.2036-34.356-9.8903-34.356-9.8903,0,0-8.3711,14.0267-7.5348,22.6096.7171,7.361,10.661,24.2191,6.2866,37.861-3.0155,9.4043-16.2177,14.8642-16.2177,14.8642l-14.3445,2.8598s4.1616,16.0427,9.6616,20.9832c7.6987,6.9154,25.063,10.1794,32.8697,24.6603,5.4512,10.1117-1.1415,18.9786-1.1415,18.9786l-9.2576,13.4093s13.3681,6.3435,21.4311,6.4121c8.8709.0756,25.5008-9.1566,38.0941-5.185,8.0716,2.5455,14.3258,14.5094,14.3258,14.5094l4.326,16.3129s13.4779-2.335,19.8005-9.8777c6.3227-7.5426,11.2672-25.345,24.0128-32.1589,8.3426-4.46,22.2308,2.3545,22.2308,2.3545l12.2076,7.0108s5.4222-4.6054,5.8396-17.1828c.4174-12.577-9.5367-29.4907-5.2551-43.5656,2.8523-9.376,13.9931-12.704,13.9931-12.704ZM128.7645,150.5251c-11.8067,0-21.3783-9.5714-21.3783-21.3783s9.5716-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><rect class="ak" x="193.3088" y="48.4698" width="14.9646" height="16.9632" transform="translate(301.934 239.5181) rotate(-134.8219)" /><rect class="ae" x="181.673" y="60.0332" width="14.9648" height="16.9632" transform="translate(273.89 250.9816) rotate(-134.8205)" /><rect class="ao" x="171.3005" y="72.4837" width="14.9645" height="12.6793" transform="translate(248.8989 261.1968) rotate(-134.8221)" /><rect class="ak" x="121.2821" y="18.69" width="14.9645" height="16.9633" transform="translate(257.5288 54.3432) rotate(180)" /><rect class="ae" x="121.2822" y="35.0942" width="14.9646" height="16.9632" transform="translate(257.5281 87.1542) rotate(-179.9989)" /><rect class="ao" x="121.1003" y="51.7674" width="14.9646" height="12.6791" transform="translate(257.1655 116.2131) rotate(179.9996)" /><rect class="ak" x="48.8922" y="47.7969" width="14.9645" height="16.9633" transform="translate(136.0319 56.4603) rotate(135.1795)" /><rect class="ae" x="60.4555" y="59.4328" width="14.9645" height="16.9631" transform="translate(163.9993 68.196) rotate(135.1779)" /><rect class="ao" x="70.9453" y="72.0407" width="14.9647" height="12.6792" transform="translate(189.3072 78.692) rotate(135.1784)" /><rect class="ak" x="18.1591" y="120.6856" width="14.9646" height="16.9632" transform="translate(154.8088 103.5268) rotate(90.0004)" /><rect class="ae" x="34.7583" y="120.6932" width="14.9646" height="16.9633" transform="translate(171.416 86.936) rotate(90.0008)" /><rect class="ao" x="49.3821" y="122.8352" width="14.9646" height="12.6793" transform="translate(186.0392 72.3104) rotate(90)" /><rect class="ak" x="48.7472" y="193.6916" width="14.9648" height="16.9631" transform="translate(156.966 18.0864) rotate(44.2311)" /><rect class="ak" x="121.3992" y="223.5218" width="14.9647" height="16.9631" /><rect class="ae" x="60.1904" y="181.9373" width="14.9645" height="16.9632" transform="translate(152.0113 6.7726) rotate(44.2314)" /><rect class="ao" x="70.2006" y="173.5279" width="14.9647" height="12.6791" transform="translate(147.4887 -3.2011) rotate(44.2314)" /><rect class="ae" x="121.4324" y="207.2777" width="14.9647" height="16.9633" /><rect class="ao" x="121.4221" y="194.7959" width="14.9647" height="12.6793" /><rect class="ak" x="193.4727" y="192.9206" width="14.9644" height="16.9631" transform="translate(-83.5524 200.251) rotate(-44.8319)" /><rect class="ae" x="181.9069" y="181.287" width="14.9645" height="16.9632" transform="translate(-78.7139 188.7123) rotate(-44.8316)" /><rect class="ao" x="171.5967" y="173.0583" width="14.9645" height="12.6792" transform="translate(-74.4007 178.4274) rotate(-44.8316)" /><rect class="ak" x="222.9906" y="120.6653" width="14.9645" height="16.9631" transform="translate(101.326 359.6197) rotate(-90)" /><rect class="ae" x="206.5862" y="120.6652" width="14.9647" height="16.9633" transform="translate(84.9202 343.2145) rotate(-89.9996)" /><rect class="ao" x="191.9624" y="122.8072" width="14.9645" height="12.6792" transform="translate(70.2979 328.5915) rotate(-90)" /><circle class="z" cx="128.1614" cy="129.3556" r="110.5" /><path class="ad" d="M153.9606,63.4391c-36.2401-13.9114-76.8958,4.1896-90.8069,40.4295-13.9114,36.2404,4.1897,76.896,40.4299,90.8072,36.2402,13.9113,76.8958-4.1896,90.8071-40.43,13.9112-36.2399-4.1898-76.8955-40.4301-90.8067ZM128.7645,150.5251c-11.8068,0-21.3783-9.5714-21.3783-21.3783s9.5715-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><circle class="y" cx="128.7645" cy="129.1468" r="21.3783" transform="translate(-.4513 .4515) rotate(-.2006)" /><path class="ap" d="M310.4495,351.301v-111.431h-81.6818v218.1268c0,51.0568,34.6306,94.018,81.6818,106.6958v-213.3916Z" /><polygon class="ap" points="533.9764 347.5505 533.9764 332.5962 533.9764 259.8568 452.2945 259.827 452.2945 347.5505 533.9764 347.5505" /><g id="o" data-name="p9"><text class="ah" transform="translate(468.3939 312.2009)"><tspan x="0" y="0">N60</tspan></text></g><g id="p" data-name="p9"><text class="ag" transform="translate(383.9545 356.586)"><tspan x="0" y="0">N20´</tspan></text></g><g id="q" data-name="p9"><text class="ag" transform="translate(462.4475 466.5571)"><tspan x="0" y="0">N50´</tspan></text></g><g id="r" data-name="p9"><text class="ag" transform="translate(473.8277 569.9998)"><tspan x="0" y="0">N30´</tspan></text></g><g id="s" data-name="p9"><text class="ag" transform="translate(551.1481 525.0406)"><tspan x="0" y="0">N40´</tspan></text></g><g id="t" data-name="p9"><text class="ag" transform="translate(324.4785 320.1413)"><tspan x="0" y="0">N60´</tspan></text></g><g id="u" data-name="p9"><text class="ah" transform="translate(251.0464 466.5566)"><tspan x="0" y="0">N20</tspan></text></g><g id="v" data-name="p9"><text class="ah" transform="translate(628.0311 518.2003)"><tspan x="0" y="0">N40</tspan></text></g></g><g id="w" data-name="Text"><g><line class="aa" x1="128.1614" y1="129.3556" x2="403.4794" y2="129.1817" /><polygon class="an" points="400.8614 138.1595 416.3957 129.17 400.845 120.2087 400.8614 138.1595" /></g><circle class="an" cx="339.2677" cy="149.1659" r="7" /><circle class="an" cx="423.3957" cy="129.1621" r="7" /><circle class="an" cx="339.2606" cy="457.9968" r="7" /><circle class="an" cx="577.158" cy="458.1089" r="7" /><circle class="al" cx="310.446" cy="239.87" r="7" /><circle class="al" cx="310.4771" cy="671.8424" r="7" /><circle class="al" cx="687.7128" cy="671.8315" r="7" /><circle class="al" cx="687.7105" cy="347.6737" r="7" /><circle class="al" cx="452.3549" cy="347.6365" r="7" /><circle class="al" cx="452.2945" cy="259.87" r="7" /><circle class="an" cx="423.4998" cy="561.4968" r="7" /><circle class="an" cx="577.1794" cy="561.5516" r="7" /></g><g id="x" data-name="Ebene 5"><g><line class="ab" x1="42.2391" y1="239.87" x2="290.5297" y2="239.857" /><polygon class="al" points="287.904 248.8325 303.446 239.8563 287.903 230.8817 287.904 248.8325" /></g><g><line class="ab" x1="459.3538" y1="259.87" x2="835.234" y2="259.8568" /><polygon class="al" points="832.6081 268.8322 848.1503 259.8563 832.6075 250.8815 832.6081 268.8322" /></g><g><line class="ab" x1="680.7105" y1="347.6365" x2="472.2712" y2="347.6715" /><polygon class="al" points="474.8959 338.6957 459.3549 347.6737 474.8989 356.6464 474.8959 338.6957" /></g><g><line class="ab" x1="452.2945" y1="340.6364" x2="452.3466" y2="259.7863" /><polygon class="al" points="461.3203 282.4182 452.3549 266.87 443.3695 282.4067 461.3203 282.4182" /></g><g><line class="ab" x1="310.446" y1="246.87" x2="310.5079" y2="651.9152" /><polygon class="al" points="301.5321 649.2904 310.5099 664.8315 319.4829 649.2876 301.5321 649.2904" /></g><g><line class="ab" x1="687.7105" y1="367.59" x2="687.7128" y2="664.8315" /><polygon class="al" points="678.7352 370.2162 687.7105 354.6737 696.6859 370.2161 678.7352 370.2162" /></g><g><line class="ab" x1="317.4771" y1="671.8424" x2="667.7965" y2="671.8319" /><polygon class="al" points="665.1706 680.8074 680.7128 671.8315 665.1701 662.8566 665.1706 680.8074" /></g></g></svg><figcaption>Example of undetected contour violation</figcaption></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

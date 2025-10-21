@@ -1,0 +1,51 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="360255115" /><meta name="releaseid" content="360255115" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Program example with BV configuration:</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Program example with BV configuration:" /><meta name="Microsoft.Help.Id" content="beckhoff-777b-483b-b9d0-2637ed8e4102" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0626-4a11-be3e-070bab52d8ce" /><meta name="Microsoft.Help.TOCOrder" content="30824" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Program example with BV configuration:" /><meta name="Microsoft.Help.Keywords" content="Program" /><meta name="Microsoft.Help.Keywords" content="example" /><meta name="Microsoft.Help.Keywords" content="with" /><meta name="Microsoft.Help.Keywords" content="BV" /><meta name="Microsoft.Help.Keywords" content="configuration:" /><meta name="System.Keywords" content="Program" /><meta name="System.Keywords" content="example" /><meta name="System.Keywords" content="with" /><meta name="System.Keywords" content="BV" /><meta name="System.Keywords" content="configuration:" /><meta name="Description" content="This configuration contains 5 real axes ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5290 | Cutting Plus" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="360255115" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="360255115" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fc0c-4d0e-812c-fb838f1f601f">TF5290 | Cutting Plus</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-360255115"><h1 class="heading" style="color:black;">Program example with BV configuration:</h1><p>This configuration contains 5 real axes. The A axis included is a virtual simulation axis.</p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 18.25cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock">%L SUB_GEOM</div>
+<div class="cnc-codeblock">N570 G261</div>
+<div class="cnc-codeblock">N575          B=15 F200</div>
+<div class="cnc-codeblock">N580  G01 G90 X50 F5000</div>
+<div class="cnc-codeblock">N590          G91 U100</div>
+<div class="cnc-codeblock">N600          G90 X0</div>
+<div class="cnc-codeblock">N610          G91 U-100  </div>
+<div class="cnc-codeblock">N620          G90 X-100</div>
+<div class="cnc-codeblock">N630          G91 U-100</div>
+<div class="cnc-codeblock">N640          G91 U100</div>
+<div class="cnc-codeblock">N650          G90 X0  </div>
+<div class="cnc-codeblock">N660          G90 B=0 </div>
+<div class="cnc-codeblock">N620 G260</div>
+<div class="cnc-codeblock">M29  </div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">%t_edge_prof_5ax_BV.nc</div>
+<div class="cnc-codeblock">N9  ; </div>
+<div class="cnc-codeblock">N10  V.G.KIN[93].PARAM[0]  = 1000000</div>
+<div class="cnc-codeblock">N11  V.G.KIN[93].PARAM[1]  = 0</div>
+<div class="cnc-codeblock">N12  V.G.KIN[93].PARAM[2]  = 0</div>
+<div class="cnc-codeblock">N13  V.G.KIN[93].PARAM[3]  = 0</div>
+<div class="cnc-codeblock">N14  V.G.KIN[93].PARAM[4]  = 0</div>
+<div class="cnc-codeblock">N15  V.G.KIN[93].PARAM[5]  = 0</div>
+<div class="cnc-codeblock">N16  V.G.KIN[93].PARAM[6]  = 0</div>
+<div class="cnc-codeblock">N17  V.G.KIN[93].PARAM[7]  = -942000</div>
+<div class="cnc-codeblock">N18  V.G.KIN[93].PARAM[8]  = 0</div>
+<div class="cnc-codeblock">N21  V.G.KIN[93].PARAM[11]  = 0</div>
+<div class="cnc-codeblock">N22  V.G.KIN[93].PARAM[12] = 10  (* 10: B WZ, V *)</div>
+<div class="cnc-codeblock">N23  V.G.KIN[93].PARAM[13]  = 0 </div>
+<div class="cnc-codeblock">N24  V.G.KIN[93].PARAM[14]  = 0</div>
+<div class="cnc-codeblock">N25  V.G.KIN[93].PARAM[15]  = 0</div>
+<div class="cnc-codeblock">N26  V.G.KIN[93].PARAM[16]  = 0</div>
+<div class="cnc-codeblock">N27  V.G.KIN[93].PARAM[17]  = 0</div>
+<div class="cnc-codeblock">N33  V.G.KIN[93].PARAM[23]  = 0</div>
+<div class="cnc-codeblock">N34  V.G.KIN[93].PARAM[24]  = 0</div>
+<div class="cnc-codeblock">N35  V.G.KIN[93].PARAM[25]  = 0</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N10 #SET SLOPE PROFIL[1]</div>
+<div class="cnc-codeblock">N20 G00 X0 Y0 Z250  </div>
+<div class="cnc-codeblock">N30 #CONTOUR MODE[DEV PATH_DEV 0.1 TRACK_DEV 1]</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N40 #SET AX[X,1,0][Y,2,1][Z,3,2][A,4,3][B,5,4][U,6,5]</div>
+<div class="cnc-codeblock">N50 G00 X0 Y94.2 Z250 A0 B0 U0</div>
+<div class="cnc-codeblock">N60 #CYL ORI PROFILE[EDGES=4 ROUNDING=5 LENGTH1=50 LENGTH2=50]</div>
+<div class="cnc-codeblock">(* Profile circumference approx. 231.41592 mm  *)</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N70 LL SUB_GEOM</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N90 #CYL OFF</div>
+<div class="cnc-codeblock">M30</div>
+</td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

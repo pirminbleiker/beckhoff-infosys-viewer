@@ -1,0 +1,39 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="983992843" /><meta name="releaseid" content="27021598748215819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Quick start</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Quick start" /><meta name="Microsoft.Help.Id" content="beckhoff-ae32-4d45-94c2-eaf6726df1b9" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4044-4c97-8b6d-f609831dad13" /><meta name="Microsoft.Help.TOCOrder" content="34439" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Quick start" /><meta name="Microsoft.Help.F1" content="start Quick" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Quick start" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.start Quick" /><meta name="Microsoft.Help.Keywords" content="Short quide" /><meta name="Microsoft.Help.Keywords" content="Application object database" /><meta name="Microsoft.Help.Keywords" content="Protocol parameters" /><meta name="Microsoft.Help.Keywords" content="System parameters" /><meta name="Microsoft.Help.Keywords" content="Parameters for cyclic data acquisition" /><meta name="System.Keywords" content="Short quide" /><meta name="System.Keywords" content="Application object database" /><meta name="System.Keywords" content="Protocol parameters" /><meta name="System.Keywords" content="System parameters" /><meta name="System.Keywords" content="Parameters for cyclic data acquisition" /><meta name="Description" content="Simple project with complete sources can be found here: IEC60870-5-101 control station ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6500 | IEC 60870-5-10x" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="983992843" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="983992843" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4b10-4798-a442-871dcb262c49"><span>TF6500 | TwinCAT 3 IEC 60870-5-10x</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-983992843"><h1 class="heading" style="color:black;">Quick start</h1><p>Simple project with complete sources can be found here:
+	<a href="ms-xhelp:///?Id=beckhoff-4c75-4398-8829-0ea67406bd1b">IEC60870-5-101
+control station</a>.</p><p>Interoperability check list can be found here: 
+	<a href="ms-xhelp:///?Id=beckhoff-0586-42b2-bdec-34e75ecdc949">Interoperability
+check list</a></p><p>Communication- and/or device error code overview can be found
+here: <a href="ms-xhelp:///?Id=beckhoff-792d-43ac-a9ea-d2c90d5883df">Error
+codes</a></p><p>
+        </p><h2 class="subheading">Short quide</h2><div class="textmodule" id="985812875"><h2 class="subheading">Application object database</h2><p>The application object database of the central station must be
+configured as hash table with the function 
+	<a href="ms-xhelp:///?Id=beckhoff-1498-411a-99b5-c0cbe4433006">F_iecCreateTableHnd</a>. The individual array elements are linked
+with each other in the form of a hash table. This enables faster
+access to the individual data points, but also has certain
+disadvantages that have to be taken into account:</p><ul class="list"><li value="1">The size of the application database (array size) must not
+modified at runtime (e.g. through online change). The central
+station stops execution immediately and reports an error. The
+reason: The hash table links no longer match. When the program is
+modified it is best to load the complete project into the runtime
+system.</li><li value="2">The individual array elements must not be accessed via the
+index but via the special functions (e.g. 
+	  <a href="ms-xhelp:///?Id=beckhoff-5ff7-4d9e-bd58-eb3b0f838fb0">F_iecAddTableEntry</a> etc. ).</li><li value="3">With indexed table element access the internal configuration
+parameters must not be overwritten or modified. If the type, the
+ASDU address or the object address is changed the data point can no
+longer be found. To reconfigure a data point it should first be
+removed from the table via function call 
+	  <a href="ms-xhelp:///?Id=beckhoff-b2d9-4a47-94cc-72eefc6d761a">F_iecRemoveTableEntry</a>. The new data point can then be
+added.</li></ul><p>An implementation in the form of linear table would mean that
+for each received ASDU (data unit) the central station would have
+to search the complete array for a suitable element. With a large
+number of data points this would lead to long execution times.</p><p>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1498-411a-99b5-c0cbe4433006"></a><a href="ms-xhelp:///?Id=beckhoff-5ff7-4d9e-bd58-eb3b0f838fb0"></a><a href="ms-xhelp:///?Id=beckhoff-b2d9-4a47-94cc-72eefc6d761a"></a></div></div><div class="textmodule" id="985814411"><h2 class="subheading">Protocol parameters</h2><p>Most protocol parameters are preconfigured with default values
+and do not have to be set explicitly.</p></div><div class="textmodule" id="985816971"><h2 class="subheading">System parameters</h2><p>The system parameters are also preconfigured with default
+values. During commissioning it is useful to activate debugging
+output (<em>dbgMode</em>) in order to be able to locate any
+errors.</p><p>
+        </p></div><div class="textmodule" id="985819531"><h2 class="subheading">Parameters for cyclic data acquisition</h2><p>The following parameters are preconfigured with default
+values:</p><ul class="list"><li value="1">Initialisation sequence (consisting of a test command, time
+synchronisation, station query and counter query);</li><li value="2">Cyclic commands:
+</li><ul class="list"><li value="1">Test command every 60 s;</li><li value="2">Time synchronisation every 60 s;</li><li value="3">Group station query: generally every 60 s;</li><li value="4">Group counter query: generally every 60 s;</li></ul></ul><p>
+        </p></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-4c75-4398-8829-0ea67406bd1b">Download: Central station Minimal (master, unbalanced mode)</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

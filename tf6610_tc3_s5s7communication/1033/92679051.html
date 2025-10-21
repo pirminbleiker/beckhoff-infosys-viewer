@@ -1,0 +1,116 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="92679051" /><meta name="releaseid" content="9007199347420043" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description of the PLC data area parameter values</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description of the PLC data area parameter values" /><meta name="Microsoft.Help.Id" content="beckhoff-9a96-49ce-a851-4acf16229e9f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2ea2-4afa-8b35-0ba6a523e92b" /><meta name="Microsoft.Help.TOCOrder" content="35602" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description of the PLC data area parameter values" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description of the PLC data area parameter values" /><meta name="Microsoft.Help.Keywords" content="IBH S5 LAN link protocol = FETCH/WRITE telegrams " /><meta name="Microsoft.Help.Keywords" content="NetLink MPI protocol (NL-MPI) from Hilscher" /><meta name="System.Keywords" content="IBH S5 LAN link protocol = FETCH/WRITE telegrams " /><meta name="System.Keywords" content="NetLink MPI protocol (NL-MPI) from Hilscher" /><meta name="Description" content="The parameter values to be used for the write/read command differ depending on the type of external control used, the adapter or the communication protocol ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6610 | S5/S7 Communication" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="92679051" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="92679051" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2ea2-4afa-8b35-0ba6a523e92b">TF6610 | TwinCAT 3 S5/S7 Communication</a></li></ol></header><article role="main" aria-labelledby="heading-92679051"><h1 class="heading" style="color:black;">Description of the PLC data area parameter values</h1><p>The parameter values to be used for the write/read command differ depending on the type of external control used, the adapter or the communication protocol. Some data areas may not be available, or the data have to be read/written word by word instead of byte by byte. Further information can be found in the documentation for the external control.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf6610_tc3_s5s7communication/1033/safety/notice_bk_infosymbol.png" alt="48083075" /></td><td class="info-content"><p class="safety-cause">Data type</p><p class="safety-consequence">Read access to word variables in the S5/S7 controller returns data in Motorola format (Hi and Lo bytes interchanged). For the evaluation the read data first have to be converted to the common Intel format used in the TwinCAT system. Data to be written from the TwinCAT system to the S5/S7 controller must be converted to the Motorola format before the write access.</p></td></tr></tbody></table><p>The BCD number system is used in the S5/S7 controller for representing the counter/timer variables. The data may have to be converted, if necessary.</p><p>The TwinCAT PLC library: TcUtilities.Lib offers functions for conversion between Motorola and Intel format (e.g. BE16_TO_host, host_TO_BE16...).</p><div class="p"></div><p>The following table provides an overview of the available communication routes:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 9.3%;"></col><col style="width: 15.6%;"></col><col style="width: 12.5%;"></col><col style="width: 30.3%;"></col><col style="width: 32.1%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Control</p></th><th>
+<p class="text-left">LAN adapter</p></th><th>
+<p class="text-left">Transport protocol</p></th><th>
+<p class="text-left">LAN adapter communication protocol</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">S5</p>
+</td><td>
+<p class="text-left">IBH Link S5++</p>
+</td><td>
+<p class="text-left">TCP/IP</p>
+</td><td>
+<p class="text-left">IBH S5 LAN link protocol = FETCH/WRITE telegrams</p>
+</td><td>
+<p class="text-left">No connection parameterisation required in the external controller.</p>
+</td></tr><tr><td>
+<p class="text-left">S7</p>
+</td><td>
+<p class="text-left">IBH Link S7++</p>
+</td><td>
+<p class="text-left">TCP/IP</p>
+</td><td>
+<p class="text-left">NetLink MPI protocol (NL-MPI) from Hilscher</p>
+</td><td>
+<p class="text-left">No connection parameterisation required in the external controller.</p>
+</td></tr></tbody></table><div class="p"></div><div class="textmodule" id="92776331"><h2 class="subheading">IBH S5 LAN link protocol = FETCH/WRITE telegrams </h2><ul class="list"><li value="1">Currently this protocol can only be used with S5 controllers.</li><li value="2">The TCP/IP port number has the default value 2002;</li><li value="3">The parameter devAddr is not evaluated.</li><li value="4">The data block number (nDB) is only evaluated when the areas data blocks (DB) and extended data blocks (DX) are accessed. Permitted range: 1..255;</li><li value="5">The areas P (periphery) and OS (operating state) are not supported.</li></ul><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 37.5%;"></col><col style="width: 39.2%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data area (eArea)</p></th><th>
+<p class="text-left">Start address (nOffset)</p></th><th>
+<p class="text-left">Permitted data length (cbBuffer)</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">DB</p>
+</td><td>
+<p class="text-left">Data word offset: 0..2047</p>
+</td><td>
+<p class="text-left">read/write 1..2048 words</p>
+</td></tr><tr><td>
+<p class="text-left">M</p>
+</td><td>
+<p class="text-left">Flag byte offset: 0..255</p>
+</td><td>
+<p class="text-left">read/write 1..256 bytes</p>
+</td></tr><tr><td>
+<p class="text-left">I</p>
+</td><td>
+<p class="text-left">Input byte offset: 0..127</p>
+</td><td>
+<p class="text-left">read 1..128 bytes</p>
+</td></tr><tr><td>
+<p class="text-left">Q</p>
+</td><td>
+<p class="text-left">Output byte offset: 0..127</p>
+</td><td>
+<p class="text-left">write 1..128 bytes</p>
+</td></tr><tr><td>
+<p class="text-left">P</p>
+</td><td>
+<p class="text-left">I/O periphery byte offset: 0..127 (digital I/Os), 128..255 (analog I/Os)</p>
+</td><td>
+<p class="text-left">read/write 1..256 bytes</p>
+</td></tr><tr><td>
+<p class="text-left">C</p>
+</td><td>
+<p class="text-left">Counter start offset: 0..255</p>
+</td><td>
+<p class="text-left">read/write 1 word</p>
+</td></tr><tr><td>
+<p class="text-left">T</p>
+</td><td>
+<p class="text-left">Timer start offset: 0..255</p>
+</td><td>
+<p class="text-left">read/write 1 word</p>
+</td></tr><tr><td>
+<p class="text-left">DX</p>
+</td><td>
+<p class="text-left">Data word offset:</p>
+</td><td>
+<p class="text-left">read/write 1..2048 words</p>
+</td></tr></tbody></table></div><div class="textmodule" id="92778891"><h2 class="subheading">NetLink MPI protocol (NL-MPI) from Hilscher</h2><ul class="list"><li value="1">This protocol can only be used with S7 controllers.</li><li value="2">The TCP/IP port number has the default value 1099</li><li value="3">The MPI address (devAddr) has the default value 2. Permissible values: 1..126;</li><li value="4">The data block number (nDB) is only evaluated when the data blocks (DB) data area is accessed. Permissible values: 0..65534;</li><li value="5">The areas P (periphery) and DX (extended data block) are not supported.</li><li value="6">The byte length has to be specified for the data length parameter (cbBuffer).</li><li value="7">The OS area (operating state) is only available for read access.</li></ul><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 37.5%;"></col><col style="width: 39.2%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data area (eArea)</p></th><th>
+<p class="text-left">Start address (nOffset)</p></th><th>
+<p class="text-left">Permitted data length (cbBuffer)</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">DB</p>
+</td><td>
+<p class="text-left">Data byte offset: 0..65534</p>
+</td><td rowspan="4">
+<p class="text-left">Read: max. 222 bytes, write: max. 216 bytes</p>
+</td></tr><tr><td>
+<p class="text-left">M</p>
+</td><td>
+<p class="text-left">Flag byte offset: 0..65534</p>
+</td></tr><tr><td>
+<p class="text-left">I</p>
+</td><td>
+<p class="text-left">Input byte offset: 0..65534</p>
+</td></tr><tr><td>
+<p class="text-left">Q</p>
+</td><td>
+<p class="text-left">Output byte offset: 0..65534</p>
+</td></tr><tr><td>
+<p class="text-left">C</p>
+</td><td>
+<p class="text-left">Counter start offset: 0..65534</p>
+</td><td>
+<p class="text-left">Read: max. 111 word counters, write: max. 108 counters</p>
+</td></tr><tr><td>
+<p class="text-left">T</p>
+</td><td>
+<p class="text-left">Timer start offset: 0..65534</p>
+</td><td>
+<p class="text-left">Read: max. 111 word timers, write: max. 108 timers</p>
+</td></tr><tr><td>
+<p class="text-left">OS</p>
+</td><td>
+<p class="text-left">Operating state: Irrelevant</p>
+</td><td>
+<p class="text-left">1 word (0=STOP, 1=START, 2=RUN, 3=UNKNOWN)</p>
+</td></tr></tbody></table><div class="p"></div><p><br /></p></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

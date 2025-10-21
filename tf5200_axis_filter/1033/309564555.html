@@ -1,0 +1,179 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="309564555" /><meta name="releaseid" content="309564555" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Additional interface parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Additional interface parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-dfd3-45bf-9912-26240b5c2c11" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a52d-4e58-8fb5-e97c7a71ea62" /><meta name="Microsoft.Help.TOCOrder" content="28630" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Additional interface parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Additional interface parameters" /><meta name="Microsoft.Help.Keywords" content="Additional" /><meta name="Microsoft.Help.Keywords" content="interface" /><meta name="Microsoft.Help.Keywords" content="parameters" /><meta name="System.Keywords" content="Additional" /><meta name="System.Keywords" content="interface" /><meta name="System.Keywords" content="parameters" /><meta name="Description" content="Additional interface parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis filter" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="309564555" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="309564555" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7a3f-4fab-93b6-a4a500a46168">TF5200 | Axis filter</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-309564555"><h1 class="heading" style="color:black;">Additional interface parameters</h1><div class="textmodule" id="523491339"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00735</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EHUCI"></span><strong>Enable the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter controls the general enabling/disabling of the filter function.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].enable</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: Filter is disabled</p>
+<p>1: Filter is enabled</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T:----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The filter function is only enabled for filter order &gt; 0 (filter[i].order).</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523497867"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00739</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EWZCI"></span><strong>Frequency range of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the frequency range for:</p>
+<ul class="list-in-table"><li value="1">Low-pass: Beginning of cut-off frequency range (ideal filter)</li><li value="2">High-pass: Beginning of cut-off frequency range (ideal filter)</li><li value="3">Band-pass and band-stop filters: middle frequency</li></ul>
+
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].fg_f0</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; FG_F= &gt; 0.5/T<sub>fall</sub> (where T<sub>fall</sub> is the NC cycle time)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Hz</p>
+</td><td><p>R,S: Hz</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>30</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523536011"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00740</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EW6CI"></span><strong>Bandwidth of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Definition of reciprocal of bandwidth for band-pass and band-stop filter types.</p>
+<p>The behaviour is similar to parameter P-AXIS-00080.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].guete</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 &lt; guete &lt; 10</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1.0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="523528331"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00736</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EXFDI"></span><strong>Order of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the filter order. In addition, this parameter is a value which expresses the fall of frequency response (fall = -order x 20 dB/decade).</p>
+<p>The value order = 0 means: no filter connected.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].order</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; order &lt; 6 for low-pass, high-pass and all-pass filters</p>
+<p>0 &lt; order &lt; 3 for band-pass and band-stop filters</p>
+<p>order = 0 or &lt;= 1 for PT1 filters</p>
+<p>order = 0 or &lt;= 1 for PT2 filters</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T:----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>2</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>An order of &lt; 1 need only be specified for filters types PT1, PT2 and TIME_DELAY to activate the filter. The corresponding order is calculated internally.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523393419"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00737</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EPLDI"></span><strong>Characteristic of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the filter characteristic.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].prototype</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>CRIT_DAMPING: ‘Critical damping’ filter characteristic</p>
+<p>BUTTERWORTH: ‘Butterworth’ filter characteristic</p>
+<p>BESSEL: ‘Bessel’ filter characteristic</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T </p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T:----</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>CRIT_DAMPING</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523541387"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00741</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EBRDI"></span><strong>Signal share of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the signal share in percent which is processed by the filter.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.add_interface.filter[i].share_percent</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; share_percent &lt; 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T </p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T:----</p>
+</td><td><p>R, S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1.000000e+002</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523516427"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 3.56cm;"></col><col style="width: 3.59cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00738</strong></p>
+</td><td colspan="3"><p><span class="index-entry" id="ID0ENWDI"></span><strong>Type of the additional interface filter</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>This parameter defines the filter type.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="3"><p>lr_param.add_interface.filter[i].type</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>STRING</p>
+</td></tr><tr><td rowspan="11"><p>Data range</p>
+</td><td><p>LOWPASS</p>
+</td><td colspan="2"><p>Low-pass filter</p>
+</td></tr><tr><td><p>HIGHPASS</p>
+</td><td colspan="2"><p>High-pass filter</p>
+</td></tr><tr><td><p>BANDPASS</p>
+</td><td colspan="2"><p>Band-pass filter</p>
+</td></tr><tr><td><p>BANDSTOP</p>
+</td><td colspan="2"><p>Band-stop filter</p>
+</td></tr><tr><td><p>ALLPASS</p>
+</td><td colspan="2"><p>All-pass filter</p>
+</td></tr><tr><td><p>PT1</p>
+</td><td colspan="2"><p>PT1 filter</p>
+</td></tr><tr><td><p>HSC_SINE</p>
+</td><td colspan="2"><p>HSC Sine</p>
+</td></tr><tr><td><p>HSC_MEAN</p>
+</td><td colspan="2"><p>HSC mean</p>
+</td></tr><tr><td><p>HSC_GAUSS</p>
+</td><td colspan="2"><p>HSC Gauss</p>
+</td></tr><tr><td><p>PT2</p>
+</td><td colspan="2"><p>PT2 filter</p>
+</td></tr><tr><td><p>TIME_DELAY</p>
+</td><td colspan="2"><p>Time delay filter (as of CNC Build 3013 and higher)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="3"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p>T:----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="3"><p>PT2</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="3"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="3"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="523547147"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00742</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EV6DI"></span><strong>Time constant of the additional interface filter</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the time constants of the PT1, PT2 and time delay filters.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>lr_param.add_interface.filter[i].time_constant</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>For PT1 / PT2 filters: TAb ≤ filter[i].time_constant ≤ MAX(UNS32)</p><p>(with TAb -&gt;NC cycle time)</p><p>For time-delay filter: 0 ≤ filter[i].time_constant &lt; 6 * TAb</p><p>(Where TAb -&gt;NC cycle time)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S </p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a><a href="ms-xhelp:///?Id=beckhoff-dfd3-45bf-9912-26240b5c2c11"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

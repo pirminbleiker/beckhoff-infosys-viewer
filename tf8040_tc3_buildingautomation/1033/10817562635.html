@@ -1,0 +1,233 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="10817562635" /><meta name="releaseid" content="36028807836526603" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Events</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Events" /><meta name="Microsoft.Help.Id" content="beckhoff-562a-4558-b7e9-fa6d3b541c42" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-88e9-4685-99fc-692e2712796b" /><meta name="Microsoft.Help.TOCOrder" content="40907" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Events" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Events" /><meta name="Microsoft.Help.Keywords" content="Event controllers" /><meta name="Microsoft.Help.Keywords" content="Parameterizing events" /><meta name="Microsoft.Help.Keywords" content="Acknowledging and resetting" /><meta name="Microsoft.Help.Keywords" content="Lock priorities" /><meta name="System.Keywords" content="Event controllers" /><meta name="System.Keywords" content="Parameterizing events" /><meta name="System.Keywords" content="Acknowledging and resetting" /><meta name="System.Keywords" content="Lock priorities" /><meta name="Description" content="The base framework of TwinCAT 3 Building Automation and the objects it contains offer extensive functions for processing events ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF8040 | Building Automation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="10817562635" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="10817562635" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b70f-4570-83eb-d29e4b53084d"><span>TF8040 | TwinCAT 3 Building Automation</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-10817562635"><h1 class="heading" style="color:black;">Events</h1><p>The base framework of TwinCAT 3 Building Automation and the objects it contains offer extensive functions for processing events.</p><p>In TF8040, an event always refers to an object. Events occur when an object assumes an abnormal or faulty state. Event-capable objects in TwinCAT 3 Building Automation have the <em>bEvent</em> output for further processing of the event within the TwinCAT program.</p><p>Example:FB_BA_AI</p><figure class="img_original"><img src="/tf8040_tc3_buildingautomation/1033/Images/png/14959620491__Web.png" width="196" height="86" alt="66526021" /></figure><p>The state of an object is described with the <em>EventState</em>.</p><p>Possible event states are:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 40.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">State</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">eNormal</p>
+          </td><td>
+            <p class="text-left">The state of the object is normal.</p>
+          </td></tr><tr><td>
+            <p class="text-left">eFault</p>
+          </td><td>
+            <p class="text-left">The state of the object is faulty.</p>
+          </td></tr><tr><td>
+            <p class="text-left">eOffnormal</p>
+          </td><td>
+            <p class="text-left">The state of the object is abnormal.</p>
+          </td></tr><tr><td>
+            <p class="text-left">eLowLimit</p>
+          </td><td>
+            <p class="text-left">The upper limit value of an analog object has been exceeded.</p>
+          </td></tr><tr><td>
+            <p class="text-left">eHighLimit</p>
+          </td><td>
+            <p class="text-left">The value has fallen below the lower limit of an analog object.</p>
+          </td></tr></tbody></table><p>Display of events</p><p>Events are displayed in the event list of the <a href="ms-xhelp:///?Id=beckhoff-d795-49ac-8941-f7bc600d7b47">Site Explorer</a> and the <a href="ms-xhelp:///?Id=beckhoff-3cb7-4177-9333-ac16d09cb9d9">TcHmiBa</a>. The events are also transmitted to BACnet clients via the BACnet server if required.</p><p>The display of an event depends on the following properties:</p><ul class="list"><li value="1">Event type</li><li value="2">Alarm mode</li><li value="3">Acknowledge and reset state</li></ul><p>This results in the following possibilities for displaying an event (illustration using the example of an alarm event):</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Designation</p>
+          </th><th>
+            <p class="text-left">Figure</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">
+              <strong>Hidden</strong>
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816588299__Web.png" alt="61863277" />
+            </p>
+          </td><td>
+            <p class="text-left">No event is pending.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <strong>Indicated</strong>*</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10815531659__Web.png" alt="19898581" />
+            </p>
+          </td><td>
+            <p class="text-left">The event is not (no longer) pending, but is indicated for information purposes until it is acknowledged.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <strong>Past</strong> and <strong>acknowledged</strong>**</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816611083__Web.png" alt="44869502" />
+            </p>
+          </td><td>
+            <p class="text-left">The event is not (no longer) pending. However, it has already been acknowledged but not yet reset.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <strong>Past</strong>**</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816605323__Web.png" alt="1172337" />
+            </p>
+          </td><td>
+            <p class="text-left">The event is not (no longer) pending. However, it was neither acknowledged nor reset.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <strong>Pending</strong> and <strong>acknowledged</strong></p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816590219__Web.png" alt="10551040" />
+            </p>
+          </td><td>
+            <p class="text-left">An event is pending and has been acknowledged.</p>
+          </td></tr><tr><td>
+            <p class="text-left">
+              <strong>Pending</strong>
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816567179__Web.png" alt="27850498" />
+            </p>
+          </td><td>
+            <p class="text-left">The event is pending.</p>
+          </td></tr></tbody></table><p>* Only possible with alarm mode <em>standard</em>!<br />** Only possible with <em>extended</em> alarm mode!</p><p>The following representations result for each event type:</p><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col><col style="width: 16.6%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">State</p>
+          </th><th>
+            <p class="text-left">Alarm</p>
+          </th><th>
+            <p class="text-left">Fault</p>
+          </th><th>
+            <p class="text-left">Maintenance</p>
+          </th><th>
+            <p class="text-left">Notification</p>
+          </th><th>
+            <p class="text-left">Miscellaneous</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">Hidden</p>
+          </td><td>
+            <p class="text-center">-</p>
+          </td><td>
+            <p class="text-center">-</p>
+          </td><td>
+            <p class="text-center">-</p>
+          </td><td>
+            <p class="text-center">-</p>
+          </td><td>
+            <p class="text-center">-</p>
+          </td></tr><tr><td>
+            <p class="text-left">Indicated</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10815533579__Web.png" alt="49327898" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816563339__Web.png" alt="41297904" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816565259__Web.png" alt="36136821" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816559499__Web.png" alt="56795938" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816561419__Web.png" alt="41401401" />
+            </p>
+          </td></tr><tr><td>
+            <p class="text-left">Past, Acknowledged</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816613003__Web.png" alt="37068289" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816618763__Web.png" alt="65179148" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816620683__Web.png" alt="49741428" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816614923__Web.png" alt="45019673" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816616843__Web.png" alt="2523876" />
+            </p>
+          </td></tr><tr><td>
+            <p class="text-left">Past</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816607243__Web.png" alt="22714886" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816624523__Web.png" alt="3107384" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816626443__Web.png" alt="27966459" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816609163__Web.png" alt="50371545" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816622603__Web.png" alt="50690721" />
+            </p>
+          </td></tr><tr><td>
+            <p class="text-left">Pending, Acknowledged</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816572939__Web.png" alt="53563310" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816578699__Web.png" alt="12307743" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816580619__Web.png" alt="43660831" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816574859__Web.png" alt="57403166" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816576779__Web.png" alt="46866454" />
+            </p>
+          </td></tr><tr><td>
+            <p class="text-left">Pending</p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816569099__Web.png" alt="19144902" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816584459__Web.png" alt="38086392" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816586379__Web.png" alt="7233214" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816571019__Web.png" alt="65098927" />
+            </p>
+          </td><td>
+            <p class="text-left">
+              <img style="vertical-align: baseline;" src="/tf8040_tc3_buildingautomation/1033/Images/png/10816582539__Web.png" alt="49019438" />
+            </p>
+          </td></tr></tbody></table><h2 class="subheading">Event controllers</h2><p>Critical events often require a control response, such as shutting down a ventilation system after a fire damper fails.</p><p>The desired control functionality is parameterized with the lock functionalities of the event-enabled objects.</p><p>For this purpose, the events within the levels in the <a href="ms-xhelp:///?Id=beckhoff-ae1c-44fb-b860-a1d17b2349ed">project structure</a> are summarized and evaluated using the function block <a href="ms-xhelp:///?Id=beckhoff-f23e-4dc1-8e0c-63992fda965e">FB_BA_PlantLock</a>.</p><h2 class="subheading">Parameterizing events</h2><p>An event can have different requirements with regard to its display, its control processing and its acknowledgement and resetting. Most of these properties are not parameterized on the object itself, but with the event class <a href="ms-xhelp:///?Id=beckhoff-4497-4823-b189-c4835cddb61a">FB_BA_EC</a> assigned to the object.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf8040_tc3_buildingautomation/1033/safety/notice_bk_infosymbol.png" alt="38521763" /></td><td class="info-content"><p class="safety-consequence">An event is called active as soon as it is no longer in the Normal state (Hidden).</p></td></tr></tbody></table><h2 class="subheading">Acknowledging and resetting</h2><p>The user can interact with active events. He has the following options (depending on the configured alarm mode):</p><p>With the function block <a href="ms-xhelp:///?Id=beckhoff-629c-44cd-a405-cd3c7f250cb8">FB_BA_EventObserver</a> it is possible to carry out a collective acknowledgement or reset of all events within the project structure. Which objects are acknowledged or reset depends on the position of the <a href="ms-xhelp:///?Id=beckhoff-629c-44cd-a405-cd3c7f250cb8">FB_BA_EventObserver</a> in the project structure. In general, all objects that are located in the same folder or a subfolder in the project structure are acknowledged or reset.</p><ul class="list"><li value="1">
+        <strong>Acknowledging</strong>
+        <br />Signals (e.g. to maintenance staff) a perceived event.<br />In terms of understanding, it should be possible to deduce that a corresponding action is now required.<br />The acknowledgement is therefore for information purposes.</li><li value="2">
+        <strong>Reset</strong>
+       <br />In extended alarm mode, an event (or an object) must not only be acknowledged, but also reset in order to restore an already passed event to the normal state.<br />Resetting therefore prevents the occurrence of undefined states (e.g. uncontrolled restarting of systems) and thus provides additional safety.</li></ul><h2 class="subheading">Lock priorities</h2><p>Define the priority for disabling events that, for example, have the desired effect on the <a href="ms-xhelp:///?Id=beckhoff-f23e-4dc1-8e0c-63992fda965e">FB_BA_PlantLock</a>.</p><ul class="list"><li value="1">
+        <strong>Local medium</strong>
+        <br />Enables a local shutdown of medium* priority.</li><li value="2">
+        <strong>Local high</strong>
+        <br />Enables a local shutdown of higher** priority.</li><li value="3">
+        <strong>Medium</strong>
+        <br />Enables a higher-level shutdown* of medium priority.</li><li value="4">
+        <strong>High</strong>
+        <br />Enables a higher-level shutdown** of higher priority.</li></ul><p>* Used for system-safe program sections.</p><p>** Used for personnel-safe program sections.</p></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

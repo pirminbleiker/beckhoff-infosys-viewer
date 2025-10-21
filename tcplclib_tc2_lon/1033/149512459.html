@@ -1,0 +1,95 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="149512459" /><meta name="releaseid" content="63050394932699403" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>FB_LON_KL6401</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FB_LON_KL6401" /><meta name="Microsoft.Help.Id" content="beckhoff-c9dc-48be-8fe4-f87fcdd6330b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-bc62-4f0d-83ab-8956f99f19fe" /><meta name="Microsoft.Help.TOCOrder" content="3110" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FB_LON_KL6401" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FB_LON_KL6401" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;     Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;     Inputs/outputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;     Outputs" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="&#xD;&#xA;     Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;     Inputs/outputs" /><meta name="System.Keywords" content="&#xD;&#xA;     Outputs" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="This function block is used for sending / receiving LON SNVTs via Bus Terminal KL6401 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_LON (TwinCAT from v3.1.4020.14)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="149512459" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="149512459" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-46ad-4c4e-a9d2-83134d2f68a5"><span>TwinCAT 3 | PLC Library: Tc2_LON</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-149512459"><h1 class="heading" style="color:black;">FB_LON_KL6401</h1><p><img style="vertical-align: baseline;" src="/tcplclib_tc2_lon/1033/Images/gif/150495371__en-US__Web.gif" alt="25735763" /> </p><div class="textmodule" id="151800331"><p>This function block is used for sending / receiving LON SNVTs via Bus Terminal KL6401. An instance of this block is required for each terminal. One instance can send or receive up to 62 SNVTs.
+
+</p><p>The FB must be tied to the send/receive blocks via the VAR_IN_OUT structure stLON_Com <a href="ms-xhelp:///?Id=beckhoff-dfd8-4665-8b53-7d8c6cc0411e">stLON_Com</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-dfd8-4665-8b53-7d8c6cc0411e"></a></div></div><div class="textmodule" id="14685479691"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tcplclib_tc2_lon/1033/safety/notice_bk_infosymbol.png" alt="30295276" /></td><td class="info-content"><p class="safety-cause">Restrictions</p><ul><li class="safety-instruction" value="1">Only one call per instance</li><li class="safety-instruction" value="2">Call must be made once per PLC cycle</li><li class="safety-instruction" value="3">Instance must be called in the same PLC task as the send and receive blocks assigned to it</li></ul></td></tr></tbody></table></div><div class="textmodule" id="151801867"><div class="metalist"></div><h2 class="subheading">
+    <img style="vertical-align: baseline;" src="/tcplclib_tc2_lon/1033/Images/jpg/12879958155__Web.jpg" alt="4222036" /> Inputs</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('151801867-3cc')" id="151801867-3cc_b"></button><code id="151801867-3cc">VAR_INPUT<br />  bResetMaxBuffer : BOOL;<br />  bDisabled       : BOOL := FALSE;;<br />END_VAR</code></pre><table class="table tabletype-header table-fixed" id="15644238731"><colgroup><col style="width: 20%;"></col><col style="width: 25%;"></col><col style="width: 55%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td id="15667411083"><p class="text-left">bResetMaxBuffer</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Deletes the value <em>rMaxBuffer</em> for the maximum utilization of the transmit buffer.</p></td></tr><tr><td><p class="text-left">bDisabled</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">TRUE = deselection of the function block.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a></div></div><div class="textmodule" id="151805963"><div class="metalist"></div><h2 class="subheading">
+    <img style="vertical-align: baseline;" src="/tcplclib_tc2_lon/1033/Images/jpg/12846795787__Web.jpg" alt="37998331" /> Inputs/outputs</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('151805963-3cc')" id="151805963-3cc_b"></button><code id="151805963-3cc">VAR_IN_OUT<br />  stParameter_IN         : ST_LON_Parameter_IN_36B;<br />  stParameter_OUT        : ST_LON_Parameter_OUT_36B;<br />  stLON_Com              : ST_LON_Communication;<br />END_VAR</code></pre><table class="table tabletype-header table-fixed" id="15644238731"><colgroup><col style="width: 20%;"></col><col style="width: 25%;"></col><col style="width: 55%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td id="15667536907"><p class="text-left">stParameter_IN</p></td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-f44c-4b72-a411-6ff1cfe026bd">ST_LON_Parameter_IN_36B</a></p></td><td><p class="text-left">Input variable of the hardware.</p></td></tr><tr><td><p class="text-left">stParameter_OUT</p></td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4e26-45ef-a3a7-54adbe7fc832">ST_LON_Parameter_OUT_36B</a></p></td><td><p class="text-left">Output variable of the hardware.</p></td></tr><tr><td><p class="text-left">stLON_Com</p></td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dfd8-4665-8b53-7d8c6cc0411e">ST_LON_Communication</a></p></td><td><p class="text-left">This structure is used to link the function block with the send/receive blocks. The actual sending and receiving is realized in this function block. The transmit/receive blocks only deal with preparation/evaluation of the data.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f44c-4b72-a411-6ff1cfe026bd"></a><a href="ms-xhelp:///?Id=beckhoff-4e26-45ef-a3a7-54adbe7fc832"></a><a href="ms-xhelp:///?Id=beckhoff-dfd8-4665-8b53-7d8c6cc0411e"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a></div></div><div class="textmodule" id="151804427"><div class="metalist"></div><h2 class="subheading">
+    <img style="vertical-align: baseline;" src="/tcplclib_tc2_lon/1033/Images/jpg/12879956235__Web.jpg" alt="6440667" /> Outputs</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('151804427-3cc')" id="151804427-3cc_b"></button><code id="151804427-3cc">VAR_OUTPUT<br />  bReady      : BOOL;<br />  bBusy       : BOOL;<br />  bTimeOut    : BOOL;<br />  bError      : BOOL;<br />  eError      : E_LON_ERROR;<br />  dwErrorKL   : DWORD;<br />  byLONState  : BYTE;<br />  stKL6401    : ST_KL6401;<br />  arrNeuronID : ARRAY [0..5] OF BYTE;<br />  arrProgID   : ARRAY [0..7] OF BYTE;<br />  wFW         : WORD;<br />  byActBuffer : BYTE;<br />  rActBuffer  : REAL;<br />  rMaxBuffer  : REAL;<br />END_VAR</code></pre><table class="table tabletype-header table-fixed" id="15644238731"><colgroup><col style="width: 20%;"></col><col style="width: 25%;"></col><col style="width: 55%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td id="15667487115">
+            <p class="text-left">bReady</p>
+          </td><td>
+            <p class="text-left">BOOL</p>
+          </td><td>
+            <p class="text-left">The initialization is complete.</p>
+          </td></tr><tr><td>
+            <p class="text-left">bBusy</p>
+          </td><td>
+            <p class="text-left">BOOL</p>
+          </td><td>
+            <p class="text-left">The output is TRUE as long as values are sent.</p>
+          </td></tr><tr><td>
+            <p class="text-left">bTimeOut</p>
+          </td><td>
+            <p class="text-left">BOOL</p>
+          </td><td>
+            <p class="text-left">Timeout during initialization.</p>
+          </td></tr><tr><td>
+            <p class="text-left">bError</p>
+          </td><td>
+            <p class="text-left">BOOL</p>
+          </td><td>
+            <p class="text-left">This output goes TRUE as soon as an error occurs. This error is described via the <em>eError</em> variable.</p>
+          </td></tr><tr><td>
+            <p class="text-left">eError</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-fffd-43fb-82e0-344f3c7f977d">E_LON_ERROR</a>
+            </p>
+          </td><td>
+            <p class="text-left">In the event of an error, the output issues an error code and <em>bError</em> becomes TRUE at the same time.</p>
+          </td></tr><tr><td>
+            <p class="text-left">dwErrorKL</p>
+          </td><td>
+            <p class="text-left">DWORD</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-013c-4b25-a3c5-d979b3ae7a4d">Error ID</a> of the function block. In this case the variable <em>eError</em> has the value "eKL6401_Error". bError goes TRUE at the same time.</p>
+          </td></tr><tr><td>
+            <p class="text-left">byLONState</p>
+          </td><td>
+            <p class="text-left">BYTE</p>
+          </td><td>
+            <p class="text-left">LON state.</p>
+          </td></tr><tr><td>
+            <p class="text-left">stKL6401</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-12ed-417d-8da7-29eea1f57079">ST_KL6401</a>
+            </p>
+          </td><td>
+            <p class="text-left">Structure for the configuration (for future applications).</p>
+          </td></tr><tr><td>
+            <p class="text-left">arrNeuronID</p>
+          </td><td>
+            <p class="text-left">ARRAY OF BYTE</p>
+          </td><td>
+            <p class="text-left">Neuron ID of the terminal (supported since firmware 4C).</p>
+          </td></tr><tr><td>
+            <p class="text-left">arrProgID</p>
+          </td><td>
+            <p class="text-left">ARRAY OF BYTE</p>
+          </td><td>
+            <p class="text-left">Program ID of the terminal (supported since firmware 4C).</p>
+          </td></tr><tr><td>
+            <p class="text-left">wFW</p>
+          </td><td>
+            <p class="text-left">WORD</p>
+          </td><td>
+            <p class="text-left">Terminal firmware (supported since firmware 4C).</p>
+          </td></tr><tr><td>
+            <p class="text-left">byActBuffer</p>
+          </td><td>
+            <p class="text-left">BYTE</p>
+          </td><td>
+            <p class="text-left">Number of instructions in the transmit buffer.</p>
+          </td></tr><tr><td>
+            <p class="text-left">rActBuffer</p>
+          </td><td>
+            <p class="text-left">REAL</p>
+          </td><td>
+            <p class="text-left">Current utilization of the transmit buffer in percent.</p>
+          </td></tr><tr><td>
+            <p class="text-left">rMaxBuffer</p>
+          </td><td>
+            <p class="text-left">REAL</p>
+          </td><td>
+            <p class="text-left">Maximum utilization of the transmit buffer in percent. The value can be reset with the input variable <em>bResetMaxBuffer</em>.</p>
+          </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-fffd-43fb-82e0-344f3c7f977d"></a><a href="ms-xhelp:///?Id=beckhoff-013c-4b25-a3c5-d979b3ae7a4d"></a><a href="ms-xhelp:///?Id=beckhoff-12ed-417d-8da7-29eea1f57079"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a><a href="ms-xhelp:///?Id=beckhoff-c9dc-48be-8fe4-f87fcdd6330b"></a></div></div><div class="textmodule" id="151807499"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Development Environment</p></th><th><p class="text-left">PLC library to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT from v3.1.4020.14</p></td><td><p class="text-left">Tc2_LON from 3.3.4.0</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

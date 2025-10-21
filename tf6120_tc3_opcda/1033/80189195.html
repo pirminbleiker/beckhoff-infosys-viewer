@@ -1,0 +1,83 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="80189195" /><meta name="releaseid" content="80189195" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Configuration of Item Properties</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Configuration of Item Properties" /><meta name="Microsoft.Help.Id" content="beckhoff-41a1-422a-b8d4-27035ce03058" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-502a-4bd6-9b05-80eb315598ff" /><meta name="Microsoft.Help.TOCOrder" content="32769" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Configuration of Item Properties" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Configuration of Item Properties" /><meta name="Microsoft.Help.Keywords" content="Configuration" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="Item" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="System.Keywords" content="Configuration" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="Item" /><meta name="System.Keywords" content="Properties" /><meta name="Description" content="OPC-spezification allows to add additional information to single OPC-items (opc-item means : a TwinCAT variable) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6120 | OPC DA" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="80189195" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="80189195" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-48e3-4359-b494-1733043a6e59">TF6120 | TwinCAT 3 OPC DA</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-80189195"><h1 class="heading" style="color:black;">Configuration of Item Properties</h1><p>OPC-spezification allows to add additional information to single OPC-items (opc-item means : a TwinCAT variable). These optional functionality is named <strong>"OPC-Item-Properties"</strong> in the OPC-spec and allows an opc-client to browse and read these additional properties.</p><p>The configuration of these properties occurs in the PLC program by adding comments behind a symbol. These comments will be interepreted by the OPC-Server.</p><p><strong>Sample: </strong> </p><pre class="codeblock"><code>lTemperatur : DWORD;<br />         (* ~<br />            (OPC : 1 : Make variable visible for<br />OPC-Server)<br />            (OPC_PROP[0005] : 3         :<br />OPC_PROP_RIGHTS, here Read AND Write Access)<br />            (OPC_PROP[0100] : Grad F     :<br />OPC_PROP_UNIT)<br />            (OPC_PROP[0101] : Demovariable     :<br />OPC_PROP_DESC)<br />            (OPC_PROP[0205] : We are the champions :<br />OPC_PROP_SND)<br />            (OPC_PROP[0206] : ..\..\info.html :<br />OPC_PROP_HTML)<br />            (OPC_PROP[0207] : ..\..\service.avi :<br />OPC_PROP_AVI)<br />         *)</code> </pre><p>Each time compiling the PLC-project the PLC-Control will create the file &lt;PLC-projectname&gt;.tpy. This XML based file contains information about PLC-variables and their link to the OPC-server.<br /> The OPC server will analyze this information of the TPY file., so configure the OPC-Server to know the file &lt;PLC-projectname&gt;.tpy.</p><p>The following table shows a list of all Item Properties:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Property ID laut OPC Spezifikation</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">OPC_PROP[0005]</p>
+</td><td>
+<p class="text-left">OPC_PROP_RIGHTS<br /><br /> 1 : OPC-Server will publish this variable with access : OPC_READABLE<br /> 2 : OPC-Server will publish this variable with access : OPC_WRITEABLE<br /> 3 : OPC-Server will publish this variable with access : OPC_READABLE AND OPC_WRITEABLE<br /><br /> Default : 3 : ReadWrite Zugriff</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0100]</p>
+</td><td>
+<p class="text-left">OPC_PROP_UNIT : Unit</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0101]</p>
+</td><td>
+<p class="text-left">OPC_PROP_DESC : Description</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0102]</p>
+</td><td>
+<p class="text-left">OPC_PROP_HIEU</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0103]</p>
+</td><td>
+<p class="text-left">OPC_PROP_LOEU</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0106]</p>
+</td><td>
+<p class="text-left">OPC_PROP_CLOSE</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0107]</p>
+</td><td>
+<p class="text-left">OPC_PROP_OPEN</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0200]</p>
+</td><td>
+<p class="text-left">OPC_PROP_DSP</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0201]</p>
+</td><td>
+<p class="text-left">OPC_PROP_FGC</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0202]</p>
+</td><td>
+<p class="text-left">OPC_PROP_BGC</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0203]</p>
+</td><td>
+<p class="text-left">OPC_PROP_BLINK</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0204]</p>
+</td><td>
+<p class="text-left">OPC_PROP_BMP</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0205]</p>
+</td><td>
+<p class="text-left">OPC_PROP_SND</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0206]</p>
+</td><td>
+<p class="text-left">OPC_PROP_HTML</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[0207]</p>
+</td><td>
+<p class="text-left">OPC_PROP_AVI</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[6007]</p>
+</td><td>
+<p class="text-left">BECKHOFF Defined : Simulation ID</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[6008]</p>
+</td><td>
+<p class="text-left">BECKHOFF Defined : Alarm enabled</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[6009]</p>
+</td><td>
+<p class="text-left">BECKHOFF Defined : Alarm ID</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[6010]</p>
+</td><td>
+<p class="text-left">BECKHOFF Defined : Conversion enabled</p>
+</td></tr><tr><td>
+<p class="text-left">OPC_PROP[6011]</p>
+</td><td>
+<p class="text-left">BECKHOFF Defined : Conversion ID</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="565978635" /><meta name="releaseid" content="565978635" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 110647</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 110647" /><meta name="Microsoft.Help.Id" content="beckhoff-d515-4065-aefa-cbd6f05b2236" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2637-498f-8e9d-e7e16ef5a4c2" /><meta name="Microsoft.Help.TOCOrder" content="24862" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id110647" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id110647" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="110647" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="110647" /><meta name="Description" content="The table of plane compensation is not big enough ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="565978635" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="565978635" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-565978635"><h1 class="heading" style="color:black;">ID 110647</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.83cm;"></col><col style="width: 1.06cm;"></col><col style="width: 0.42cm;"></col><col style="width: 0.48cm;"></col><col style="width: 11.45cm;"></col></colgroup><tbody><tr><td colspan="5"><p><span class="index-entry" id="ID0EFKHLB"></span>
+                    <strong>The table of plane compensation is not big enough.</strong>
+                  </p>
+                </td></tr><tr><td><p>Description</p>
+                </td><td colspan="4"><p>The number of inputs defined by max_points (P-COMP-00061) is available for the plane compensation table.</p>
+                  <p>The two parameters last_index_master1 (P-COMP-00010) and last_index_master2 (P-COMP-00011) describe the dimensions of the compensation table.</p>
+                  <p>The following must apply to the table:</p>
+                  <p><em>(last_index_master1 + 1) * (last_index_master2 + 1) &lt;= max_points</em>
+                  </p>
+                  <p class="text-left">?</p>
+                  <p>This warning is output if max_points is not large enough to fit the entire compensation table, i.e. if</p>
+                  <p><em>(last_index_master1 + 1) * (last_index_master2 + 1) is &gt; max_points</em>
+                  </p>
+                  <p>.</p>
+                </td></tr><tr><td><p>Response</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>1</p>
+                </td><td><p><span class="variable">Warning, no reaction.</span> </p>
+                </td></tr><tr><td><p>Solution</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>1</p>
+                </td><td><p>Either:</p>
+                  <ul class="list-in-table"><li value="1">increase max_points and reboot the controller, or</li><li value="2">reduce last_index_master1 and/or last_index_master2 and reload the compensation value lists.</li></ul>
+                </td></tr><tr><td rowspan="6"><p>Parameter</p>
+                </td><td rowspan="2"><p>%1:</p>
+                </td><td colspan="3"><p><span class="variable">Current value</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Dimension of the compensation table in the first master axis, last_index_master1 + 1 (P-COMP-00010)</p>
+                </td></tr><tr><td rowspan="2"><p>%2:</p>
+                </td><td colspan="3"><p><span class="variable">Current value</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Dimension of the compensation table in the second master axis, last_index_master2 + 1 (P-COMP-00011)</p>
+                </td></tr><tr><td rowspan="2"><p>%3:</p>
+                </td><td colspan="3"><p><span class="variable">Error value</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Parameterised value for max_points (P-COMP-00061)</p>
+                </td></tr><tr><td rowspan="2"><p>Error type</p>
+                </td><td colspan="4"><p><span class="variable"> - </span> </p>
+                </td></tr><tr><td colspan="4"><p class="text-left">?</p>
+                </td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

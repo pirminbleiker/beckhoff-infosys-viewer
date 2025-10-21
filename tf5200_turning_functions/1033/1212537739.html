@@ -1,0 +1,75 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1212537739" /><meta name="releaseid" content="1212537739" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Thread chain</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Thread chain" /><meta name="Microsoft.Help.Id" content="beckhoff-2b02-4c54-916f-445255d942bf" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-13c9-4d7d-bbe9-3697905ed2a4" /><meta name="Microsoft.Help.TOCOrder" content="29700" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Thread chain" /><meta name="Microsoft.Help.F1" content="chain Thread" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Thread chain" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.chain Thread" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="Before a thread cutting block, synchronisation normally takes place with the spindle axis involved in the cutting process ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Any (Any override changes in a thread chain are ineffective.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1212537739" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1212537739" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e649-4da9-8c7a-c0334a5a5374">TF5200 | Turning functions</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1212537739"><h1 class="heading" style="color:black;">Thread chain</h1><p>Before a thread cutting block, synchronisation normally takes place with the spindle axis involved in the cutting process. The thread chain function allows multiple thread cutting blocks to be strung together. They are then processed together on the path without motion stop.</p><div class="img_original"><svg id="h" data-name="bemassung2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 748.5344 397.9633"><defs><style>
+      .l {
+        stroke: #00133f;
+        stroke-dasharray: 6;
+      }
+
+      .l, .m {
+        stroke-width: .75px;
+      }
+
+      .l, .n {
+        fill: none;
+      }
+
+      .m {
+        fill: url(#k);
+        stroke-linejoin: round;
+      }
+
+      .m, .n {
+        stroke: #666;
+      }
+
+      .o, .p {
+        fill: #666;
+      }
+
+      .p {
+        font-family: ArialMT, Arial;
+        font-size: 28px;
+      }
+    </style><linearGradient id="k" data-name="Unbenannter Verlauf 60" x1="158.2951" y1="485.742" x2="572.0285" y2="63.4494" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#adadad" /><stop offset=".2186" stop-color="#dbdbdb" /><stop offset=".3854" stop-color="#b8b8b8" /><stop offset=".7075" stop-color="#fff" /><stop offset="1" stop-color="#b8b8b8" /></linearGradient></defs><g id="i" data-name="p9"><text class="p" transform="translate(18.9945 38.1914)"><tspan x="0" y="0">X</tspan></text></g><g><polyline class="n" points="682.9806 358.4131 28.3321 358.4131 28.3321 71.495" /><polygon class="o" points="680.0625 348.4404 697.3321 358.4131 680.0625 368.3858 680.0625 348.4404" /><polygon class="o" points="38.3048 74.4131 28.3321 57.1436 18.3594 74.4131 38.3048 74.4131" /></g><g id="j" data-name="p9"><text class="p" transform="translate(713.9828 368.5894)"><tspan x="0" y="0">Z</tspan></text></g><polygon class="m" points="615.4845 358.4131 28.3321 358.4131 28.3301 286.0301 35.4303 271.8298 49.6306 271.8298 56.7307 286.0301 63.8309 271.8298 78.0312 271.8298 85.1313 286.0301 92.2315 271.8298 106.4318 271.8298 113.532 286.0301 113.5314 286.0299 114.0357 268.9214 130.6305 273.1127 131.1347 256.0043 147.7295 260.1955 148.2338 243.0871 164.8286 247.2783 165.3329 230.1699 181.9277 234.3612 182.4319 217.2527 199.0267 221.444 199.0228 221.4428 207.0186 205.4514 215.0143 205.4514 223.01 221.4428 231.0057 221.4428 239.0014 205.4514 246.9971 205.4514 254.9928 221.4428 262.9885 221.4428 270.9842 205.4514 278.9799 205.4514 286.9756 221.4428 294.9713 221.4428 302.9671 205.4514 310.9628 205.4514 318.9585 221.4428 318.9571 221.436 315.9745 202.5809 333.3102 210.5738 330.3276 191.7186 347.6633 199.7115 344.6807 180.8564 362.0164 188.8493 359.0338 169.9941 376.3695 177.987 373.3869 159.1319 390.7226 167.1248 390.7228 167.1242 387.7402 148.269 405.0759 156.2619 402.0933 137.4068 419.429 145.3997 416.4464 126.5445 433.7821 134.5374 430.7995 115.6823 448.1352 123.6752 445.1526 104.82 462.4883 112.8129 462.4845 112.8116 469.1367 99.5072 475.7888 99.5072 482.441 112.8116 489.0932 112.8116 495.7454 99.5072 502.3975 99.5072 509.0497 112.8116 515.7019 112.8116 522.3541 99.5072 529.0062 99.5072 535.6584 112.8116 542.3106 112.8116 548.9628 99.5072 555.6149 99.5072 562.2671 112.8116 568.9193 112.8116 575.5715 99.5072 582.2236 99.5072 588.8758 112.8116 595.528 112.8116 602.1802 99.5072 608.8323 99.5072 615.4845 112.8116 615.4845 358.4131" /><line class="l" x1="113.5285" y1="379.5523" x2="113.5285" y2="74.3674" /><line class="l" x1="199.0281" y1="379.5523" x2="199.0281" y2="74.3674" /><line class="l" x1="318.9376" y1="379.5523" x2="318.9376" y2="74.3674" /><line class="l" x1="462.4447" y1="379.5707" x2="462.4447" y2="74.3859" /></svg><figcaption>Thread chain</figcaption></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_turning_functions/1033/Images/bk_infosymbol.png" alt="52985582" /></td><td class="info-content"><p class="safety-cause">This function is available as of V3.1.3081.11 or V3.1.3118.0</p></td></tr></tbody></table><p>The function is activated either by <a href="ms-xhelp:///?Id=beckhoff-a4d3-4fb0-9cc0-9f27ca747cb1">P-CHAN-00837</a> or by the NC command <a href="ms-xhelp:///?Id=beckhoff-dd83-4d00-b9fb-20f8a9d964cb">#TURN</a>[THREAD_CHAIN=1].</p><div class="p"></div><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">Any override changes in a thread chain are ineffective.</p></td></tr></tbody></table><div class="p"></div><div class="page-break"></div><h2 class="subheading">Programming Example</h2><p>Thread chain with 5 thread cutting blocks</p><div class="cnc-codeblock">%Thread_chain</div><div class="cnc-codeblock">N010 G74 S1</div><div class="cnc-codeblock">N020 M03 S2000</div><div class="cnc-codeblock">N030 G90 G51</div><div class="cnc-codeblock">N040 #TURN [THREAD_CHAIN = 1]</div><div class="cnc-codeblock">N050 G0 X100 Z0 Z500</div><div class="cnc-codeblock">N060 G33 Z100  K5</div><div class="cnc-codeblock">N070 G33 Z200 X140</div><div class="cnc-codeblock">N080 G33 Z300 </div><div class="cnc-codeblock">N090 G33 Z350 X100</div><div class="cnc-codeblock">N100 G33 Z450  K7.5</div><div class="cnc-codeblock">N110 G0 Z500</div><div class="cnc-codeblock">N120 M05</div><div class="cnc-codeblock">N130 M30</div><div class="p"></div><div class="img_original"><svg id="h" data-name="bemassung2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 767.0308 386.4326"><defs><style>
+      .q {
+        stroke: #00133f;
+        stroke-dasharray: 6;
+      }
+
+      .q, .r, .s {
+        stroke-width: .75px;
+      }
+
+      .q, .s, .t {
+        fill: none;
+      }
+
+      .r {
+        fill: url(#k);
+        stroke-linejoin: round;
+      }
+
+      .r, .t {
+        stroke: #666;
+      }
+
+      .u, .v {
+        fill: #666;
+      }
+
+      .s {
+        stroke: #bababa;
+      }
+
+      .v {
+        font-size: 28px;
+      }
+
+      .v, .w {
+        font-family: ArialMT, Arial;
+      }
+
+      .w {
+        fill: #00133f;
+        font-size: 18px;
+      }
+    </style><linearGradient id="k" data-name="Unbenannter Verlauf 60" x1="160.7027" y1="466.397" x2="530.9252" y2="88.5155" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#adadad" /><stop offset=".2186" stop-color="#dbdbdb" /><stop offset=".3854" stop-color="#b8b8b8" /><stop offset=".7075" stop-color="#fff" /><stop offset="1" stop-color="#b8b8b8" /></linearGradient></defs><g id="i" data-name="p9"><text class="v" transform="translate(18.9945 37.4876)"><tspan x="0" y="0">X</tspan></text></g><g><polyline class="t" points="701.9806 336.7093 28.3321 336.7093 28.3321 70.7912" /><polygon class="u" points="699.0625 326.7366 716.3321 336.7093 699.0625 346.682 699.0625 326.7366" /><polygon class="u" points="38.3048 73.7093 28.3321 56.4398 18.3594 73.7093 38.3048 73.7093" /></g><g id="j" data-name="p9"><text class="v" transform="translate(732.9828 346.8856)"><tspan x="0" y="0">Z</tspan></text></g><polyline class="s" points="28.8308 236.4065 118.1316 236.4065 203.303 172.0652 317.7405 172.0652 461.9707 236.4065 640.0973 236.4065" /><polygon class="r" points="664.7887 223.1941 654.8104 209.8898 644.8321 209.8898 634.8539 223.1941 624.8756 223.1941 614.8974 209.8898 604.9191 209.8898 594.9408 223.1941 584.9626 223.1941 574.9843 209.8898 565.0061 209.8898 555.0278 223.1941 545.0495 223.1941 535.0713 209.8898 525.093 209.8898 515.1148 223.1941 505.1365 223.1941 495.1582 209.8898 485.18 209.8898 475.2017 223.1941 465.2234 223.1941 455.2452 209.8898 445.2669 209.8898 435.2887 223.1941 435.2899 223.1894 436.1047 208.337 430.3267 205.0406 417.9559 213.3003 412.1779 210.0039 412.9927 195.1515 407.2147 191.8551 394.8439 200.1148 389.0659 196.8184 389.8807 181.966 384.1027 178.6696 371.7319 186.9293 365.9539 183.6329 366.7686 168.7805 360.9906 165.4841 348.6199 173.7438 342.8419 170.4474 343.6566 155.595 337.8786 152.2986 325.5079 160.5583 319.7299 157.2619 320.5446 142.4095 314.7666 139.1131 302.3959 147.3728 302.4007 147.3714 295.7485 134.0671 289.0963 134.0671 282.4442 147.3714 275.792 147.3714 269.1398 134.0671 262.4876 134.0671 255.8355 147.3714 249.1833 147.3714 242.5311 134.0671 235.8789 134.0671 229.2268 147.3714 222.5746 147.3714 215.9224 134.0671 209.2703 134.0671 202.6181 147.3714 189.3181 140.7155 183.9959 144.7062 186.6553 159.3413 181.3331 163.332 168.0295 156.6784 162.7073 160.6692 165.3666 175.3042 160.0445 179.295 146.7408 172.6414 141.4187 176.6322 144.078 191.2672 138.7558 195.258 125.4522 188.6044 120.13 192.5951 122.7893 207.2302 117.4672 211.2209 104.1635 204.5674 98.8414 208.5581 101.5007 223.1932 101.506 223.1941 94.8538 209.8898 88.2016 209.8898 81.5495 223.1941 74.8973 223.1941 68.2451 209.8898 61.5929 209.8898 54.9408 223.1941 48.2886 223.1941 41.6364 209.8898 34.9842 209.8898 28.3321 223.1941 28.3321 336.7093 664.7887 336.7093 664.7887 223.1941" /><line class="q" x1="101.5159" y1="357.347" x2="101.5159" y2="96.4289" /><line class="q" x1="202.6016" y1="357.347" x2="202.6016" y2="96.4289" /><line class="q" x1="302.4029" y1="357.347" x2="302.4029" y2="96.4289" /><line class="q" x1="435.2588" y1="357.3628" x2="435.2588" y2="96.4447" /><text id="l" data-name="p9" class="w" transform="translate(48.4134 367.8108)"><tspan x="0" y="0">N60</tspan></text><text id="m" data-name="p9" class="w" transform="translate(135.5587 367.8108)"><tspan x="0" y="0">N70</tspan></text><text id="n" data-name="p9" class="w" transform="translate(235.9525 367.8108)"><tspan x="0" y="0">N80</tspan></text><text id="o" data-name="p9" class="w" transform="translate(352.3221 367.8108)"><tspan x="0" y="0">N90</tspan></text><text id="p" data-name="p9" class="w" transform="translate(528.4701 367.8108)"><tspan x="0" y="0">N100</tspan></text></svg><figcaption>Thread chain with 5 thread cutting blocks</figcaption></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a4d3-4fb0-9cc0-9f27ca747cb1"></a><a href="ms-xhelp:///?Id=beckhoff-dd83-4d00-b9fb-20f8a9d964cb"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

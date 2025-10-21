@@ -1,0 +1,30 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1224160651" /><meta name="releaseid" content="1224160651" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameterisation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameterisation" /><meta name="Microsoft.Help.Id" content="beckhoff-ec66-475e-8915-62c579a8eadf" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6981-4729-bc18-f49b2574dfcc" /><meta name="Microsoft.Help.TOCOrder" content="31045" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameterisation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameterisation" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="For more information on cycle behaviour depending on the parameterised reference cycle, see section Process ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5293 | Milling Base" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1224160651" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1224160651" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1224160651"><h1 class="heading" style="color:black;">Parameterisation</h1><p>For more information on cycle behaviour depending on the parameterised reference cycle, see section <a href="ms-xhelp:///?Id=beckhoff-7c93-4eec-af5d-4e18139e615f">Process</a>.</p><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 17.6%;"></col><col style="width: 82.4%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P4</p>
+</td><td><p>Return distance (relative to current Z position)</p>
+</td></tr><tr><td><p>@P100</p>
+</td><td><p>Reference cycle as character string</p>
+<p>"SysDrillTapping" or 0: Thread tapping</p>
+<p>"SysDrillThreadMilling" or 1: Drill thread milling</p>
+<p>"SysDrill" or 2: General drilling cycle</p>
+</td></tr><tr><td><p>@P132</p>
+</td><td><p>Feed rate for retraction in Z (values in mm/min, inch/mm) (not required for thread tapping)</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 26.5%;"></col><col style="width: 73.5%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P7</p>
+</td><td><p>Pitch (required for thread tapping)</p>
+</td></tr><tr><td><p>@P18</p>
+</td><td><p>Thread type</p>
+<p>-1: left-hand thread</p>
+<p>1: right-hand thread (default)</p>
+</td></tr><tr><td><p>@P24</p>
+</td><td><p>Spindle speed (required for thread tapping)</p>
+</td></tr><tr><td><p>@P40</p>
+</td><td><p>Position of centre in X (required for drill thread milling)</p>
+</td></tr><tr><td><p>@P41</p>
+</td><td><p>Position of centre in Y (required for drill thread milling)</p>
+</td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7c93-4eec-af5d-4e18139e615f"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

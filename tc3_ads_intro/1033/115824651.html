@@ -1,0 +1,25 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="115824651" /><meta name="releaseid" content="45035996389529611" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ADS connection through a firewall</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ADS connection through a firewall" /><meta name="Microsoft.Help.Id" content="beckhoff-5734-4295-b615-1f8e62701680" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8003-4e57-9205-b8bf50694203" /><meta name="Microsoft.Help.TOCOrder" content="43634" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ADS connection through a firewall" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ADS connection through a firewall" /><meta name="Microsoft.Help.Keywords" content="Firewallrules/Portfilter settings" /><meta name="System.Keywords" content="Firewallrules/Portfilter settings" /><meta name="Description" content="This example is used to describe how an ADS device (e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="115824651" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="115824651" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8003-4e57-9205-b8bf50694203"><span>TwinCAT 3 | ADS Basics</span></a></li></ol></header><article role="main" aria-labelledby="heading-115824651"><h1 class="heading" style="color:black;">ADS connection through a firewall</h1><p>This example is used to describe how an ADS device (e.g. TwinCAT Engineering PC, third-party Scada systems etc...) can communicate with a TwinCAT Runtime through a firewall.</p><figure class="img_original"><img src="/tc3_ads_intro/1033/Images/png/9007199370572043__Web.png" width="560" height="164" alt="64513080" /></figure><div class="p"></div><div class="textmodule" id="115836555"><h2 class="subheading">Firewallrules/Portfilter settings</h2><p>You have to configure following rules for incoming connections to your TwinCAT Runtime to establish the ADS communication:</p></div><div class="textmodule" id="8401524747"><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 3.20cm;"></col><col style="width: 3.20cm;"></col><col style="width: 3.20cm;"></col><col style="width: 3.20cm;"></col><col style="width: 3.20cm;"></col><col style="width: 3.20cm;"></col></colgroup><tbody><tr><td><p class="text-left"><strong>Direction</strong> </p>
+</td><td><p class="text-left"><strong>Local Port</strong> </p>
+</td><td><p class="text-left"><strong>Remote Port</strong></p>
+</td><td><p class="text-left"><strong>Protocol</strong> </p>
+</td><td><p class="text-left"><strong>Action</strong> </p>
+</td><td><p class="text-left"><strong>Usage</strong></p>
+</td></tr><tr><td><p class="text-left">Incoming</p>
+</td><td><p class="text-left">48898</p>
+</td><td><p class="text-left">*</p>
+</td><td><p class="text-left">TCP</p>
+</td><td><p class="text-left">Allow</p>
+</td><td><p class="text-left">Communication</p>
+</td></tr><tr><td><p class="text-left">Incoming</p>
+</td><td><p class="text-left">48899</p>
+</td><td><p class="text-left">*</p>
+</td><td><p class="text-left">UDP</p>
+</td><td><p class="text-left">Allow</p>
+</td><td><p class="text-left">Broadcast search</p>
+</td></tr><tr><td><p class="text-left">Incoming</p>
+</td><td><p class="text-left">8016</p>
+</td><td><p class="text-left">*</p>
+</td><td><p class="text-left">TCP</p>
+</td><td><p class="text-left">Allow</p>
+</td><td><p class="text-left">Secure ADS</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,73 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="887938187" /><meta name="releaseid" content="887938187" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Cycle for calculation of a circle in 3D</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Cycle for calculation of a circle in 3D" /><meta name="Microsoft.Help.Id" content="beckhoff-9b13-4dae-9d1e-db3aac71ba24" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a6a9-4280-bae0-6d23364eb1ca" /><meta name="Microsoft.Help.TOCOrder" content="31203" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Cycle for calculation of a circle in 3D" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Cycle for calculation of a circle in 3D" /><meta name="Microsoft.Help.Keywords" content="Cycle" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="calculation" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="a" /><meta name="Microsoft.Help.Keywords" content="circle" /><meta name="Microsoft.Help.Keywords" content="in" /><meta name="Microsoft.Help.Keywords" content="3D" /><meta name="System.Keywords" content="Cycle" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="calculation" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="a" /><meta name="System.Keywords" content="circle" /><meta name="System.Keywords" content="in" /><meta name="System.Keywords" content="3D" /><meta name="Description" content="Cycle for calculation of a circle in 3D" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF52xx | Additional Cycles" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="887938187" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="887938187" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fd4f-4e3c-8968-28d1b90f58d8">TF52xx | Additional Cycles</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-887938187"><h1 class="heading" style="color:black;">Cycle for calculation of a circle in 3D</h1><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" width="1286" height="1216" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1286 1216"><defs><style>
+      .uuid-edb7f470-94f1-4809-9889-76706a5d74c6 {
+        fill: url(#uuid-06fcc121-0604-416f-8e56-588f7a960522);
+      }
+
+      .uuid-edb7f470-94f1-4809-9889-76706a5d74c6, .uuid-a3f18e24-208c-47e7-9ed0-50b8fff5b6cf, .uuid-c4972b0b-223c-4666-a9ef-d3625ebaa024, .uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61 {
+        stroke: #666;
+        stroke-linejoin: round;
+      }
+
+      .uuid-17a18442-0b6d-45d7-8852-92b5cb1fc96b {
+        fill: url(#uuid-c8f81b95-4214-46b6-add2-7b0f1640db30);
+        opacity: .42;
+        stroke: #175102;
+      }
+
+      .uuid-17a18442-0b6d-45d7-8852-92b5cb1fc96b, .uuid-fe56b211-7d69-4dc2-b23d-37d109d50faf, .uuid-416adfb0-8f3b-4ee3-8bdc-b1e8cbe8e5fb {
+        stroke-width: 2px;
+      }
+
+      .uuid-bf639820-6582-4d72-b7f1-fffa80536d88 {
+        fill: #8f0000;
+      }
+
+      .uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207 {
+        font-size: 40px;
+      }
+
+      .uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207, .uuid-f16d30f1-7694-481a-b4e3-0b5765a14ce7, .uuid-d66207e7-562f-4319-9850-dbfae45413d3, .uuid-54f7cf6d-8d25-4aca-967f-bf6e884f51ef {
+        fill: #01436b;
+      }
+
+      .uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207, .uuid-f16d30f1-7694-481a-b4e3-0b5765a14ce7, .uuid-54f7cf6d-8d25-4aca-967f-bf6e884f51ef {
+        font-family: ArialMT, Arial;
+      }
+
+      .uuid-a3f18e24-208c-47e7-9ed0-50b8fff5b6cf {
+        fill: url(#uuid-31121136-f9c4-4bd9-9979-7cdb227b78cb);
+      }
+
+      .uuid-b56a1de4-bc56-4a1c-b6f6-68383af0afc7 {
+        font-family: Myriad-Roman, Myriad Roman;
+        font-size: 12px;
+      }
+
+      .uuid-f16d30f1-7694-481a-b4e3-0b5765a14ce7, .uuid-54f7cf6d-8d25-4aca-967f-bf6e884f51ef {
+        font-size: 60px;
+      }
+
+      .uuid-fe56b211-7d69-4dc2-b23d-37d109d50faf {
+        stroke: #8f0000;
+      }
+
+      .uuid-fe56b211-7d69-4dc2-b23d-37d109d50faf, .uuid-416adfb0-8f3b-4ee3-8bdc-b1e8cbe8e5fb, .uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61 {
+        fill: none;
+      }
+
+      .uuid-c4972b0b-223c-4666-a9ef-d3625ebaa024 {
+        fill: url(#uuid-6f01ebd8-2986-47bb-b0ad-a5d1038f49ad);
+      }
+
+      .uuid-416adfb0-8f3b-4ee3-8bdc-b1e8cbe8e5fb {
+        stroke: #5e6301;
+      }
+
+      .uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61 {
+        stroke-width: .5px;
+      }
+
+      .uuid-54f7cf6d-8d25-4aca-967f-bf6e884f51ef {
+        letter-spacing: -.01807em;
+      }
+    </style><linearGradient id="uuid-6f01ebd8-2986-47bb-b0ad-a5d1038f49ad" data-name="Unbenannter Verlauf 11" x1="83.45011" y1="461.89506" x2="658.1706" y2="461.89506" gradientTransform="matrix(1, 0, 0, 1, 0, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="1" stop-color="#f2f2ee" /></linearGradient><linearGradient id="uuid-06fcc121-0604-416f-8e56-588f7a960522" data-name="Unbenannter Verlauf 22" x1="658.061" y1="460.12121" x2="1239.52988" y2="460.12121" gradientTransform="matrix(1, 0, 0, 1, 0, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e0e0dc" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="uuid-31121136-f9c4-4bd9-9979-7cdb227b78cb" data-name="Unbenannter Verlauf 24" x1="660.86765" y1="1173.1127" x2="660.86765" y2="670.9607" gradientTransform="matrix(1, 0, 0, 1, 0, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f5f5f5" /><stop offset="1" stop-color="#e0e0dc" /></linearGradient><linearGradient id="uuid-c8f81b95-4214-46b6-add2-7b0f1640db30" data-name="Unbenannter Verlauf 2" x1="630.64558" y1="-552.50693" x2="582.11519" y2="-1245.55029" gradientTransform="translate(-354.66292 27.97996) rotate(89.99887) scale(.92069 1.14449)" gradientUnits="userSpaceOnUse"><stop offset=".00265" stop-color="#b2b200" /><stop offset=".19015" stop-color="#d0d066" /><stop offset=".35325" stop-color="#e9e9b8" /><stop offset=".46774" stop-color="#f9f9eb" /><stop offset=".52381" stop-color="#fff" /><stop offset=".64459" stop-color="#eaeabb" /><stop offset=".89159" stop-color="#c2c235" /><stop offset="1" stop-color="#b2b200" /></linearGradient></defs><g id="uuid-ab80c3ac-9c4e-41b1-ac96-dd8d8a8a3272" data-name="bild" /><g id="uuid-fcd48b2a-440a-4cfb-9bb2-daffea6a5fdd" data-name="koordinatenkreuz"><polygon class="uuid-c4972b0b-223c-4666-a9ef-d3625ebaa024" points="658.061 670.9607 137.82771 875.5385 83.45011 139.66452 658.1706 48.25162 658.061 670.9607" /><text id="uuid-5af5ff91-2497-4be3-b41e-4daf318ae82d" data-name="p9" class="uuid-54f7cf6d-8d25-4aca-967f-bf6e884f51ef" transform="translate(288.90152 1076.56766)"><tspan x="0" y="0">Y</tspan></text><text id="uuid-9d78d751-7158-4d1b-ae8d-10489ff94deb" data-name="p9" class="uuid-f16d30f1-7694-481a-b4e3-0b5765a14ce7" transform="translate(998.27582 1076.56671)"><tspan x="0" y="0">X</tspan></text><polygon class="uuid-edb7f470-94f1-4809-9889-76706a5d74c6" points="658.1706 48.25162 1239.52988 138.79432 1183.90759 871.9908 658.061 670.9607 658.1706 48.25162" /><polygon class="uuid-a3f18e24-208c-47e7-9ed0-50b8fff5b6cf" points="137.82771 875.5385 667.0187 1173.1127 1183.90759 871.9908 658.061 670.9607 137.82771 875.5385" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="247.99131 113.65432 285.72361 817.3745 818.2865 1084.8468" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="398.48031 89.48652 421.19391 763.92768 952.88619 1006.5624" /><text class="uuid-b56a1de4-bc56-4a1c-b6f6-68383af0afc7" transform="translate(952.42142 885.02051) rotate(22.59432)"><tspan x="0" y="0">v</tspan></text><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="1072.62119 112.81312 1034.32149 814.7107 512.1805 1085.9799" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="922.12759 89.42632 897.76939 762.56081 374.52711 1008.6463" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="783.3066 67.72212 772.8554 714.828 250.08861 938.6894" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="98.01411 337.30621 658.0304 213.32531 1224.29511 335.96251" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="111.94521 526.15191 658.1086 372.85581 1210.28119 523.51021" /><polyline class="uuid-a96907e0-bb8f-4c28-8f94-2fbd4ae07f61" points="125.21921 705.0304 658.05811 524.50831 1196.58019 701.9882" /><text id="uuid-6f4715fc-3d2f-44e1-9cce-7e1329effb3e" data-name="p9" class="uuid-f16d30f1-7694-481a-b4e3-0b5765a14ce7" transform="translate(30.44104 565.26642)"><tspan x="0" y="0">Z</tspan></text></g><g id="uuid-713ed782-ae12-4f9a-b52b-387afe17328d" data-name="plane"><ellipse class="uuid-17a18442-0b6d-45d7-8852-92b5cb1fc96b" cx="674.28175" cy="586.25526" rx="397.75324" ry="284.55176" transform="translate(-219.14237 598.27368) rotate(-41.77608)" /><ellipse class="uuid-416adfb0-8f3b-4ee3-8bdc-b1e8cbe8e5fb" cx="674.28175" cy="586.25526" rx="397.75324" ry="284.55176" transform="translate(-219.14237 598.27368) rotate(-41.77608)" /><polyline class="uuid-d66207e7-562f-4319-9850-dbfae45413d3" points="467.4917 408.20111 440.78411 415.30611 442.39981 390.71331 434.98431 392.68231 433.36791 417.285 406.65441 424.39641 406.21081 431.22551 432.91921 424.11061 431.30271 448.71331 438.71891 446.74361 440.33531 422.14091 467.0487 415.02951 467.4917 408.20111" /><polyline class="uuid-d66207e7-562f-4319-9850-dbfae45413d3" points="678.3513 902.6643 651.6436 909.7694 653.2593 885.1766 645.8438 887.1456 644.2274 911.7483 617.514 918.8597 617.0704 925.6888 643.7787 918.5738 642.1623 943.1766 649.5784 941.2069 651.1948 916.6041 677.9083 909.4927 678.3513 902.6643" /><polyline class="uuid-d66207e7-562f-4319-9850-dbfae45413d3" points="1032.62729 587.1917 1005.91959 594.2967 1007.53539 569.7039 1000.11989 571.6729 998.50349 596.2756 971.79011 603.387 971.34639 610.2162 998.05469 603.1012 996.43829 627.7039 1003.85449 625.7342 1005.47089 601.1315 1032.18429 594.0201 1032.62729 587.1917" /><g><line class="uuid-fe56b211-7d69-4dc2-b23d-37d109d50faf" x1="674.2817" y1="586.2552" x2="573.1015" y2="474.13321" /><polygon class="uuid-bf639820-6582-4d72-b7f1-fffa80536d88" points="595.5623 463.29751 550.026 448.56231 560.0243 495.36731 595.5623 463.29751" /></g><line class="uuid-fe56b211-7d69-4dc2-b23d-37d109d50faf" x1="674.2817" y1="586.2552" x2="970.90789" y2="321.26361" /><polyline class="uuid-bf639820-6582-4d72-b7f1-fffa80536d88" points="710.1779 572.381 678.8655 580.711 680.7597 551.87811 672.0658 554.18651 670.1707 583.0311 638.8514 591.3686 638.3313 599.3751 669.6446 591.0335 667.7495 619.8781 676.4443 617.5688 678.3394 588.7242 709.6585 580.3867 710.1779 572.381" /><text id="uuid-33d12d44-d6a8-49d4-b23a-4184471fd6fc" data-name="p9" class="uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207" transform="translate(444.97635 1013.86777)"><tspan x="0" y="0">(@P50, @P60, @P70)</tspan></text><text id="uuid-b1c9c977-2df4-4503-b2b3-b7069648bbf7" data-name="p9" class="uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207" transform="translate(797.8736 527.71817)"><tspan x="0" y="0">(@P51, @P61, @P71)</tspan></text><text id="uuid-e38d818c-b051-418b-8f5e-a6c4037d665c" data-name="p9" class="uuid-8375016f-d6d6-41f6-95a7-c4bc36f03207" transform="translate(232.04605 348.29327)"><tspan x="0" y="0">(@P52, @P62, @P72)</tspan></text></g></svg><figcaption>Calculation of a circle in 3D</figcaption></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b222-42bf-94fd-40cf8c5e3d68"></a><a href="ms-xhelp:///?Id=beckhoff-0b75-4de9-98e6-362032cc8213"></a><a href="ms-xhelp:///?Id=beckhoff-faa6-49d7-ae4b-f1e3f1aabf67"></a><a href="ms-xhelp:///?Id=beckhoff-9c5b-4e50-b6c1-a5af08d4eb03"></a><a href="ms-xhelp:///?Id=beckhoff-b908-4d09-9750-63862b853502"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

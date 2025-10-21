@@ -1,0 +1,220 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="984304395" /><meta name="releaseid" content="984304395" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>IEC 60870-5-103 telegram structure</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="IEC 60870-5-103 telegram structure" /><meta name="Microsoft.Help.Id" content="beckhoff-7698-4852-9bd7-06e2c68dbd2a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a062-4e4c-b9da-352612f22d5a" /><meta name="Microsoft.Help.TOCOrder" content="34101" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="IEC 60870-5-103 telegram structure" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.IEC 60870-5-103 telegram structure" /><meta name="Microsoft.Help.Keywords" content="Frame with variable length" /><meta name="Microsoft.Help.Keywords" content="Frame with fixed length" /><meta name="Microsoft.Help.Keywords" content="Single character data" /><meta name="System.Keywords" content="Frame with variable length" /><meta name="System.Keywords" content="Frame with fixed length" /><meta name="System.Keywords" content="Single character data" /><meta name="Description" content="This frame type is used to transmit user data between controlling and controlled ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6500 | IEC 60870-5-10x" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="984304395" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="984304395" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4b10-4798-a442-871dcb262c49"><span>TF6500 | TwinCAT 3 IEC 60870-5-10x</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-984304395"><h1 class="heading" style="color:black;">IEC 60870-5-103 telegram structure</h1><ul class="list"><li value="1">FT 1.2 frame format is used;</li><li value="2">Frames with fixed and variable block length and single control
+characters are used;</li><li value="3">Hamming distance = 4;</li></ul><div class="textmodule" id="985887115"><h2 class="subheading">Frame with variable length</h2><p>This frame type is used to transmit user data between
+controlling and controlled station</p><p>
+        </p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col><col style="width: 7.1%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-center">
+byte\bit</p>
+                </td><td>
+                  <p class="text-center">
+7</p>
+                </td><td>
+                  <p class="text-center">
+6</p>
+                </td><td>
+                  <p class="text-center">
+5</p>
+                </td><td>
+                  <p class="text-center">
+4</p>
+                </td><td>
+                  <p class="text-center">
+3</p>
+                </td><td>
+                  <p class="text-center">
+2</p>
+                </td><td>
+                  <p class="text-center">
+1</p>
+                </td><td>
+                  <p class="text-center">
+0</p>
+                </td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+0</p>
+                </td><td colspan="8">
+                  <p class="text-center">Start byte 1 (0x68)</p>
+                </td><td>
+                  <p class="text-center">
+Header</p>
+                </td><td></td><td rowspan="6">
+                  <p class="text-center">LPCI</p>
+                </td><td rowspan="6"></td><td rowspan="17">
+                  <p class="text-center">LPDU</p>
+                </td></tr><tr><td>
+                  <p class="text-center">
+1</p>
+                </td><td colspan="8">
+                  <p class="text-center">Block length</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+2</p>
+                </td><td colspan="8">
+                  <p class="text-center">Block length (copy)</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+3</p>
+                </td><td colspan="8">
+                  <p class="text-center">Start byte 2 (0x68)</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+4</p>
+                </td><td>
+                  <p class="text-center">
+RES</p>
+                </td><td>
+                  <p class="text-center">
+PRM</p>
+                </td><td>
+                  <p class="text-center">
+FCB / ACD</p>
+                </td><td>
+                  <p class="text-center">
+FCV / DFC</p>
+                </td><td colspan="4">
+                  <p class="text-center">Function code</p>
+                </td><td>
+                  <p class="text-center">
+Control field</p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-center">
+5</p>
+                </td><td colspan="8">
+                  <p class="text-center">Link address</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+6</p>
+                </td><td colspan="8">
+                  <p class="text-center">Type identification (<a href="ms-xhelp:///?Id=beckhoff-7399-48b6-9c49-fc08382d72b7">monitoring-direction</a>,
+		<a href="ms-xhelp:///?Id=beckhoff-2133-4153-a7c3-9b80d3f03fe6">control-direction</a>)</p>
+                </td><td>
+                  <p class="text-center">
+DATA UNIT IDENTIFIER</p>
+                </td><td></td><td rowspan="9">
+                  <p class="text-center">ASDU</p>
+                </td><td rowspan="9"></td></tr><tr><td>
+                  <p class="text-center">
+7</p>
+                </td><td>
+                  <p class="text-center">
+SQ</p>
+                </td><td colspan="7">
+                  <p class="text-center">Number of object</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+8</p>
+                </td><td colspan="8">
+                  <p class="text-center">Cause of transmission (<a href="ms-xhelp:///?Id=beckhoff-168f-4e2a-a58f-acaed1fff9bc">monitoring-direction</a>,
+		<a href="ms-xhelp:///?Id=beckhoff-6bba-4bc9-b00e-24115f72dc22">control-direction</a>)</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+9</p>
+                </td><td colspan="8">
+                  <p class="text-center">ASDU address</p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+10</p>
+                </td><td colspan="8">
+                  <p class="text-center">
+                    <a href="ms-xhelp:///?Id=beckhoff-d987-4f2c-8922-db38095a5ac9">Function type</a>
+                  </p>
+                </td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+11</p>
+                </td><td colspan="8">
+                  <p class="text-center">
+                    <a href="ms-xhelp:///?Id=beckhoff-d94c-4a41-8323-d1dd74a29417">Information
+number</a>
+                  </p>
+                </td><td>
+                  <p class="text-center">
+Info-object</p>
+                </td><td></td></tr><tr><td></td><td colspan="8"></td><td></td><td></td></tr><tr><td></td><td colspan="8">
+                  <p class="text-center">Information elements</p>
+                </td><td></td><td></td></tr><tr><td></td><td colspan="8"></td><td></td><td></td></tr><tr><td>
+                  <p class="text-center">
+n-1</p>
+                </td><td colspan="8">
+                  <p class="text-center">Checksum</p>
+                </td><td>
+                  <p class="text-center">
+Tail</p>
+                </td><td></td><td rowspan="2">
+                  <p class="text-center">LPCI</p>
+                </td><td rowspan="2"></td></tr><tr><td>
+                  <p class="text-center">
+n</p>
+                </td><td colspan="8">
+                  <p class="text-center">Stop byte (0x16)</p>
+                </td><td></td><td></td></tr></tbody></table><p>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7399-48b6-9c49-fc08382d72b7"></a><a href="ms-xhelp:///?Id=beckhoff-2133-4153-a7c3-9b80d3f03fe6"></a><a href="ms-xhelp:///?Id=beckhoff-168f-4e2a-a58f-acaed1fff9bc"></a><a href="ms-xhelp:///?Id=beckhoff-6bba-4bc9-b00e-24115f72dc22"></a><a href="ms-xhelp:///?Id=beckhoff-d987-4f2c-8922-db38095a5ac9"></a><a href="ms-xhelp:///?Id=beckhoff-d94c-4a41-8323-d1dd74a29417"></a></div></div><div class="textmodule" id="985888651"><h2 class="subheading">Frame with fixed length</h2><p>This frame type is used for link layer services. Sometimes used
+as an confirmation.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col><col style="width: 10.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-center">
+byte\bit</p>
+                </td><td>
+                  <p class="text-center">
+7</p>
+                </td><td>
+                  <p class="text-center">
+6</p>
+                </td><td>
+                  <p class="text-center">
+5</p>
+                </td><td>
+                  <p class="text-center">
+4</p>
+                </td><td>
+                  <p class="text-center">
+3</p>
+                </td><td>
+                  <p class="text-center">
+2</p>
+                </td><td>
+                  <p class="text-center">
+1</p>
+                </td><td>
+                  <p class="text-center">
+0</p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-center">
+0</p>
+                </td><td colspan="8">
+                  <p class="text-center">Start byte 1 (0x10)</p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-center">
+1</p>
+                </td><td>
+                  <p class="text-center">
+RES</p>
+                </td><td>
+                  <p class="text-center">
+PRM</p>
+                </td><td>
+                  <p class="text-center">
+FCB / ACD</p>
+                </td><td>
+                  <p class="text-center">
+FCV / DFC</p>
+                </td><td colspan="4">
+                  <p class="text-center">Function code</p>
+                </td><td>
+                  <p class="text-center">
+Control field</p>
+                </td></tr><tr><td>
+                  <p class="text-center">
+2</p>
+                </td><td colspan="8">
+                  <p class="text-center">Link address</p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-center">
+3</p>
+                </td><td colspan="8">
+                  <p class="text-center">Checksum</p>
+                </td><td></td></tr><tr><td>
+                  <p class="text-center">
+4</p>
+                </td><td colspan="8">
+                  <p class="text-center">Stop byte (0x16)</p>
+                </td><td></td></tr></tbody></table><p>
+        </p><p>
+        </p></div><div class="textmodule" id="985891211"><h2 class="subheading">Single character data</h2><p>Single characters are used to confirm link layer and user data
+transmissions.</p><ul class="list"><li value="1">    0xE5 (positive acknowledge);</li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

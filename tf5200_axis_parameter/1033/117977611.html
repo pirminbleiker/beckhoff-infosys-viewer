@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117977611" /><meta name="releaseid" content="117977611" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Assignment of control and status bits for CNC based homing (P-AXIS-00387)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Assignment of control and status bits for CNC based homing (P-AXIS-00387)" /><meta name="Microsoft.Help.Id" content="beckhoff-4727-4721-ba18-ce937bc8a6da" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4d4a-40f2-922a-f0013ba50147" /><meta name="Microsoft.Help.TOCOrder" content="27705" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00387" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00387" /><meta name="Microsoft.Help.Keywords" content="Assignment" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="control" /><meta name="Microsoft.Help.Keywords" content="and" /><meta name="Microsoft.Help.Keywords" content="status" /><meta name="Microsoft.Help.Keywords" content="bits" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="CNC" /><meta name="Microsoft.Help.Keywords" content="based" /><meta name="Microsoft.Help.Keywords" content="homing" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00387)" /><meta name="System.Keywords" content="Assignment" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="control" /><meta name="System.Keywords" content="and" /><meta name="System.Keywords" content="status" /><meta name="System.Keywords" content="bits" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="CNC" /><meta name="System.Keywords" content="based" /><meta name="System.Keywords" content="homing" /><meta name="System.Keywords" content="(P-AXIS-00387)" /><meta name="Description" content="To execute CNC-controlled homing with drive support, two control bits and two status bits are required ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117977611" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117977611" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117977611"><h1 class="heading" style="color:black;">Assignment of control and status bits for CNC based homing (P-AXIS-00387)</h1><div class="metalist"></div><div class="textmodule" id="137430795"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00387</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EOBTS"></span><strong>Assignment of control and status bits for CNC based homing (SERCOS)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>To execute CNC-controlled homing with drive support, two control bits and two status bits are required. The real-time control and status bits can be used in the drive control and status word or alternatively as bits in the signal status and signal control word.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>antr.sercos.cnc_homing_rt_bit_layout</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>1 = cnc_homing_rt_bit_layout = 16</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>SERCOS</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>When the status and control bits are transferred in the signal status and control words, they must be configured in the cyclic process data, otherwise the error message P-ERR-70295 is output.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><p>The table below shows the assignment of the values in P-AXIS-00387 to the possible bit combinations.</p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 1.37cm;"></col><col style="width: 3.38cm;"></col><col style="width: 4.25cm;"></col><col style="width: 5.00cm;"></col><col style="width: 2.12cm;"></col></colgroup><tbody><tr><td><p><strong>Value</strong></p>
+</td><td><p><strong>Process data</strong></p>
+</td><td><p><strong>Bit number</strong></p>
+</td><td><p><strong>Meaning </strong></p>
+</td><td><p><strong>Ident</strong></p>
+</td></tr><tr><td rowspan="4"><p>1</p>
+</td><td><p>Control word</p>
+</td><td><p>Real-time bit 1 (S-0-301)</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Real-time bit 2 (S-0-303)</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Status word</p>
+</td><td><p>Real-time bit 1 (S-0-305)</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Real-time bit 2 (S-0-307)</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>2</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 0 (S-0-27[0])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 1 (S-0-27[1])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 0 (S-0-26[0])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 1 (S-0-26[1])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>3</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 1 (S-0-27[1])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 2 (S-0-27[2])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 1 (S-0-26[1])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 2 (S-0-26[2])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>4</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 2 (S-0-27[2])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 3 (S-0-27[3])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 2 (S-0-26[2])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 3 (S-0-26[3])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>5</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 3 (S-0-27[3])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 4 (S-0-27[4])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 3 (S-0-26[3])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 4 (S-0-26[4])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>6</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 4 (S-0-27[4])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 5 (S-0-27[5])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 4 (S-0-26[4])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 5 (S-0-26[5])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>7</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 5 (S-0-27[5])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 6 (S-0-27[6])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 5 (S-0-26[5])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 6 (S-0-26[6])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>8</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 6 (S-0-27[6])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 7 (S-0-27[7])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 6 (S-0-26[6])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 7 (S-0-26[7])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>9</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 7 (S-0-27[7])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 8 (S-0-27[8])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 7 (S-0-26[7])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 8 (S-0-26[8])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>10</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 8 (S-0-27[8])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 9 (S-0-27[9])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 8 (S-0-26[8])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 9 (S-0-26[9])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>11</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 9 (S-0-27[9])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 10 (S-0-27[10])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 9 (S-0-26[9])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 10 (S-0-26[10])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>12</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 10 (S-0-27[10])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 11 (S-0-27[11])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 10 (S-0-26[10])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 11 (S-0-26[11])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>13</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 11 (S-0-27[11])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 12 (S-0-27[1]2)</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 11 (S-0-26[11])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 12 (S-0-26[1]2)</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>14</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 12 (S-0-27[12])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 13 (S-0-27[13])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 12 (S-0-26[12])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 13 (S-0-26[13])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>15</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 13 (S-0-27[13])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 14 (S-0-27[1]4)</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 13 (S-0-26[13])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 14 (S-0-26[14])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr><tr><td rowspan="4"><p>16</p>
+</td><td><p>Signal control word</p>
+</td><td><p>Bit 14 (S-0-27[14])</p>
+</td><td><p>Homing enable</p>
+</td><td><p>S-0-407</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 15 (S-0-27[15])</p>
+</td><td><p>Position setpoint referenced </p>
+</td><td><p>S-0-404</p>
+</td></tr><tr><td><p>Signal status word</p>
+</td><td><p>Bit 14 (S-0-26[14])</p>
+</td><td><p>Position marker pulse registered</p>
+</td><td><p>S-0-408</p>
+</td></tr><tr><td><p class="text-left">?</p>
+</td><td><p>Bit 15 (S-0-26[15])</p>
+</td><td><p>Actual value referenced</p>
+</td><td><p>S-0-403</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4727-4721-ba18-ce937bc8a6da"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

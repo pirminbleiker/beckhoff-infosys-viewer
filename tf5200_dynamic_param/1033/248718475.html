@@ -1,0 +1,173 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="248718475" /><meta name="releaseid" content="248718475" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Non-linear slope</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Non-linear slope" /><meta name="Microsoft.Help.Id" content="beckhoff-1458-486d-b523-00813b3df9c9" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-953e-4fe6-811a-1e7fc1447892" /><meta name="Microsoft.Help.TOCOrder" content="29378" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Non-linear slope" /><meta name="Microsoft.Help.F1" content="slope Non-linear" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Non-linear slope" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.slope Non-linear" /><meta name="Microsoft.Help.Keywords" content="Non-linear" /><meta name="Microsoft.Help.Keywords" content="slope" /><meta name="System.Keywords" content="Non-linear" /><meta name="System.Keywords" content="slope" /><meta name="Description" content="Non-linear slope" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic characteristics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="248718475" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="248718475" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3969-4745-9dd8-33ce28e004cb">TF5200 | Dynamic characteristics</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-248718475"><h1 class="heading" style="color:black;">Non-linear slope</h1><div class="textmodule" id="131176459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00001</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EW6GK"></span><strong>Acceleration at machining feed (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter represents the axis acceleration with increasing velocity.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.a_beschl</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ a_beschl ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R,S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The acceleration ramps can be changed in the NC program. The appropriate NC commands are described in [PROG//G130/G131] in greater detail.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131185035"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00002</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E6FHK"></span><strong>Deceleration at machining feed (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter represents the axis deceleration with decreasing velocity.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.a_brems</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ a_brems ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R,S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The acceleration ramps can be changed in the NC program. The appropriate NC commands are described in [PROG//G130/G131] in greater detail.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131222795"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00004</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EIMHK"></span><strong>Acceleration at rapid movement (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This acceleration parameter is active for deceleration and acceleration with rapid traverse movements (G00).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.a_grenz</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ a_grenz ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R,S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The acceleration ramps can be changed in the NC program. The appropriate NC commands are described in [PROG//G231] in greater detail.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151566219"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00013</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EOSHK"></span><strong>Weighting of acceleration at motion block transition</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter weights the permissible acceleration at a motion block transition.</p><p>If the value 0 is not specified in the parameter list, the weighting of the permissible acceleration with the cycle time/ramp time factor is valid (default setting).</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].dynamik.a_trans_weight</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>1 ≤ a_trans_weight ≤ 1000</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1%</p></td><td><p>R,S: 0.1%</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>This parameter is only considered if the non-linear slope is used as soon as the contour has a kink angle. To define the slope type, see</p><ul class="list-in-table"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00071</a></li><li value="2">program command #SLOPE [ TYPE=…]</li></ul></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></div><div class="textmodule" id="131233035"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00053</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ESXHK"></span><strong>Deceleration at feedhold (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>When feedhold is active because of user reaction, measurement travel or homing, ramps are often chosen steeper than for positioning (G00) or workpiece machining (e.g. G01, G02, G03). The parameter defines the deceleration value for these cases.</p>
+<p>If an entry is not made, the same deceleration as for G00 is used (P-AXIS-00005, P-AXIS-00006 or P-AXIS-00280, P-AXIS-00281).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.a_feedh</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ a_feedh ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>P-AXIS-00053 is only used if parameter P-CHAN-00097 in the channel parameter list is assigned the value 1.</p>
+<p>When the parameter has the value 0, it is assigned the value of P-AXIS-00004 (a_grenz).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131238539"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00081</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EUAAM"></span><strong>Ramp time at feedhold (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>When feedhold is active, ramps are often chosen steeper than for positioning and for workpiece machining (e.g. G01, G02, G03). The parameter defines the ramp time value for these cases.</p>
+<p>If the entry is missing, acceleration is set up and cancelled using the rapid motion ramp time (P-AXIS-00005, P-AXIS-00006 or P-AXIS-00280, P-AXIS-00281).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.tr_feedh</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>P-AXIS-00201 ≤ tr_feedh ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>P-AXIS-00081 is only used if parameter P-CHAN-00097 in the channel parameter list is assigned the value 1.</p>
+<p>When the parameter has the value 0, it is assigned the value of P-AXIS-00200 (tr_grenz).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156245771"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00154</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ESJAM"></span><strong>Weighting of jerk at block transition</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>At the block transition from linear to circular block or vice versa, a jump in acceleration occurs, even if there is a tangential transition.</p><p>The parameter weights the permissible jerk at these types of movement transitions. Jerk is only considered if <a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00009</a> is set.</p><p>If P-AXIS-00154 is not set in the parameter list, the velocity is reduced to such an extent that the permissible jerk at the block transition is maintained.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].dynamik.r_trans_weight</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 ≤ r_trans_weight ≤ 1000</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.1%</p></td><td><p>R,S: 0.1%</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>1000</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>This parameter is only considered if the non-linear slope is used and for circular - linear, circular - circular or linear - circular transitions.</p><p>To define the slope type, see</p><ul class="list-in-table"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00071</a></li><li value="2">program command #SLOPE [ TYPE=…]</li></ul></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></div><div class="p"></div><div class="textmodule" id="131194891"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00195</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EKPAM"></span><strong>Ramp time for acceleration down-gradation (non-linear slope)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the acceleration ramp time for the down-gradation of acceleration P-AXIS-00001.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].slope_profil.tr_beschl_ab</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>P-AXIS-00201 ≤ tr_beschl_ab ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>50000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//Ramp time weighting (G132/G133/G134/G233/G338/G339) ] in greater detail.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131189899"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00196</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E2UAM"></span><strong>Ramp time for acceleration up-gradation (non-linear slope)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the acceleration ramp time for the up-gradation of the acceleration P-AXIS-00001.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].slope_profil.tr_beschl_zu</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>P-AXIS-00201 ≤ tr_beschl_zu ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>50000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//Ramp time weighting (G132/G133/G134/G233/G338/G339) ] in greater detail. The default value for ramp time weighting can be defined in <a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565">P-CHAN-00073</a>.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></div><div class="p"></div><div class="textmodule" id="131204875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00197</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E31AM"></span><strong>Ramp time for deceleration down-gradation (non-linear slope)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the acceleration ramp time for the down-gradation of deceleration P-AXIS-00002.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].slope_profil.tr_brems_ab</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>P-AXIS-00201 ≤ tr_brems_ab ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>50000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//Ramp time weighting (G132/G133/G134/G233/G338/G339) ] in greater detail.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131199883"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00198</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ENABM"></span><strong>Ramp time for deceleration up-gradation (non-linear slope)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the acceleration ramp time for the up-gradation of deceleration P-AXIS-00002.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].slope_profil.tr_brems_zu</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>P-AXIS-00201 ≤ tr_brems_zu ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>50000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//Ramp time weighting (G132/G133/G134/G233/G338/G339) ] in greater detail.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151561483"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00199</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E5FBM"></span><strong>Geometric ramp time</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the permissible geometric ramp time. This parameter limits axis jerk caused by the programmed contour.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].dynamik.tr_geom</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 (Preset of minimum ramp time, application-specific) ≤ tr_geom ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: µs</p></td><td><p>R,S: µs</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>10000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//Ramp time weighting (G132/G133/G134/G233/G338/G339)] in greater detail.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131227659"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00200</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ERKBM"></span><strong>Ramp time at rapid movement (non-linear slope)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This ramp time parameter is active at programmed rapid traverse (G00) for acceleration and deceleration. In this case, it replaces the 2 ramp times for acceleration (P-AXIS-00195, P-AXIS-00196) or the 2 ramp times for deceleration (P-AXIS-00197, P-AXIS-00198).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].slope_profil.tr_grenz</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>P-AXIS-00201 ≤ tr_grenz ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R,S: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>10000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The ramp time can be changed in the NC program. The appropriate NC commands are described in [PROG//G233] in greater detail.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151543947"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00201</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E2SBM"></span><strong>Minimum permissible ramp time</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the minimum permissible ramp time of the drive. This parameter limits the axis jerk arising due to velocity profile.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].dynamik.tr_min</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 (Preset of minimum ramp time, application-specific) ≤ tr_min ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R,S: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>10000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129925259"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00286</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ECYBM"></span><strong>Ramp time during homing</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter includes the ramp time during CNC-controlled homing and active non-linear slope profile (see P-AXIS-00270). If the parameter is 0 or too small, the value of P-AXIS-00201(tr_min) is adopted.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].tr_ref</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>P-AXIS-00201 ≤ tr_ref ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If the parameter is assigned the value 0, the value in P-AXIS-00201(tr_min) is adopted.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a><a href="ms-xhelp:///?Id=beckhoff-613b-401b-98c3-56577a6e6565"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,829 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16923755275" /><meta name="releaseid" content="16923755275" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVnColorSpaceTransform</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVnColorSpaceTransform" /><meta name="Microsoft.Help.Id" content="beckhoff-ad06-467e-b460-3c4816491307" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07a1-4c3c-b9b6-44d3652049ba" /><meta name="Microsoft.Help.TOCOrder" content="37211" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVnColorSpaceTransform" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVnColorSpaceTransform" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="Microsoft.Help.Keywords" content="Related functions" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="System.Keywords" content="Related functions" /><meta name="Description" content="Offers color space transformations ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16923755275" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16923755275" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16923755275"><h1 class="heading" style="color:black;">ETcVnColorSpaceTransform</h1><div class="textmodule" id="8096743435"></div><p>Offers color space transformations.</p><div class="textmodule" id="16923756299"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16923756299-4cc')" id="16923756299-4cc_b"></button><code id="16923756299-4cc">TYPE ETcVnColorSpaceTransform :<br />(<br />    TCVN_CST_BGR_TO_BGRA                   := 0,<br />    TCVN_CST_RGB_TO_RGBA                   := 0,<br />    TCVN_CST_BGRA_TO_BGR                   := 1,<br />    TCVN_CST_RGBA_TO_RGB                   := 1,<br />    TCVN_CST_BGR_TO_RGBA                   := 2,<br />    TCVN_CST_RGB_TO_BGRA                   := 2,<br />    TCVN_CST_BGRA_TO_RGB                   := 3,<br />    TCVN_CST_RGBA_TO_BGR                   := 3,<br />    TCVN_CST_BGR_TO_RGB                    := 4,<br />    TCVN_CST_RGB_TO_BGR                    := 4,<br />    TCVN_CST_BGRA_TO_RGBA                  := 5,<br />    TCVN_CST_RGBA_TO_BGRA                  := 5,<br />    TCVN_CST_BGR_TO_GRAY                   := 6,<br />    TCVN_CST_RGB_TO_GRAY                   := 7,<br />    TCVN_CST_GRAY_TO_BGR                   := 8,<br />    TCVN_CST_GRAY_TO_RGB                   := 8,<br />    TCVN_CST_GRAY_TO_BGRA                  := 9,<br />    TCVN_CST_GRAY_TO_RGBA                  := 9,<br />    TCVN_CST_BGRA_TO_GRAY                  := 10,<br />    TCVN_CST_RGBA_TO_GRAY                  := 11,<br />    TCVN_CST_RGB_TO_BGR_565                := 12,<br />    TCVN_CST_BGR_TO_BGR_565                := 13,<br />    TCVN_CST_BGR_565_TO_RGB                := 14,<br />    TCVN_CST_BGR_565_TO_BGR                := 15,<br />    TCVN_CST_RGBA_TO_BGR_565               := 16,<br />    TCVN_CST_BGRA_TO_BGR_565               := 17,<br />    TCVN_CST_BGR_565_TO_RGBA               := 18,<br />    TCVN_CST_BGR_565_TO_BGRA               := 19,<br />    TCVN_CST_GRAY_TO_BGR_565               := 20,<br />    TCVN_CST_BGR_565_TO_GRAY               := 21,<br />    TCVN_CST_RGB_TO_BGR_555                := 22,<br />    TCVN_CST_BGR_TO_BGR_555                := 23,<br />    TCVN_CST_BGR_555_TO_RGB                := 24,<br />    TCVN_CST_BGR_555_TO_BGR                := 25,<br />    TCVN_CST_RGBA_TO_BGR_555               := 26,<br />    TCVN_CST_BGRA_TO_BGR_555               := 27,<br />    TCVN_CST_BGR_555_TO_RGBA               := 28,<br />    TCVN_CST_BGR_555_TO_BGRA               := 29,<br />    TCVN_CST_GRAY_TO_BGR_555               := 30,<br />    TCVN_CST_BGR_555_TO_GRAY               := 31,<br />    TCVN_CST_BGR_TO_XYZ                    := 32,<br />    TCVN_CST_RGB_TO_XYZ                    := 33,<br />    TCVN_CST_XYZ_TO_BGR                    := 34,<br />    TCVN_CST_XYZ_TO_RGB                    := 35,<br />    TCVN_CST_BGR_TO_YCRCB                  := 36,<br />    TCVN_CST_RGB_TO_YCRCB                  := 37,<br />    TCVN_CST_YCRCB_TO_BGR                  := 38,<br />    TCVN_CST_YCRCB_TO_RGB                  := 39,<br />    TCVN_CST_BGR_TO_HSV                    := 40,<br />    TCVN_CST_RGB_TO_HSV                    := 41,<br />    TCVN_CST_BGR_TO_LAB                    := 44,<br />    TCVN_CST_RGB_TO_LAB                    := 45,<br />    TCVN_CST_BAYER_RG_TO_BGR               := 46,<br />    TCVN_CST_BAYER_BG_TO_RGB               := 46,<br />    TCVN_CST_BAYER_GR_TO_BGR               := 47,<br />    TCVN_CST_BAYER_GB_TO_RGB               := 47,<br />    TCVN_CST_BAYER_BG_TO_BGR               := 48,<br />    TCVN_CST_BAYER_RG_TO_RGB               := 48,<br />    TCVN_CST_BAYER_GB_TO_BGR               := 49,<br />    TCVN_CST_BAYER_GR_TO_RGB               := 49,<br />    TCVN_CST_BGR_TO_LUV                    := 50,<br />    TCVN_CST_RGB_TO_LUV                    := 51,<br />    TCVN_CST_BGR_TO_HLS                    := 52,<br />    TCVN_CST_RGB_TO_HLS                    := 53,<br />    TCVN_CST_HSV_TO_BGR                    := 54,<br />    TCVN_CST_HSV_TO_RGB                    := 55,<br />    TCVN_CST_LAB_TO_BGR                    := 56,<br />    TCVN_CST_LAB_TO_RGB                    := 57,<br />    TCVN_CST_LUV_TO_BGR                    := 58,<br />    TCVN_CST_LUV_TO_RGB                    := 59,<br />    TCVN_CST_HLS_TO_BGR                    := 60,<br />    TCVN_CST_HLS_TO_RGB                    := 61,<br />    TCVN_CST_BAYER_RG_TO_BGR_VNG           := 62,<br />    TCVN_CST_BAYER_GR_TO_BGR_VNG           := 63,<br />    TCVN_CST_BAYER_BG_TO_BGR_VNG           := 64,<br />    TCVN_CST_BAYER_GB_TO_BGR_VNG           := 65,<br />    TCVN_CST_BAYER_RG_TO_RGB_VNG           := 64,<br />    TCVN_CST_BAYER_GR_TO_RGB_VNG           := 65,<br />    TCVN_CST_BAYER_BG_TO_RGB_VNG           := 62,<br />    TCVN_CST_BAYER_GB_TO_RGB_VNG           := 63,<br />    TCVN_CST_BGR_TO_HSV_FULL               := 66,<br />    TCVN_CST_RGB_TO_HSV_FULL               := 67,<br />    TCVN_CST_BGR_TO_HLS_FULL               := 68,<br />    TCVN_CST_RGB_TO_HLS_FULL               := 69,<br />    TCVN_CST_HSV_TO_BGR_FULL               := 70,<br />    TCVN_CST_HSV_TO_RGB_FULL               := 71,<br />    TCVN_CST_HLS_TO_BGR_FULL               := 72,<br />    TCVN_CST_HLS_TO_RGB_FULL               := 73,<br />    TCVN_CST_LBGR_TO_LAB                   := 74,<br />    TCVN_CST_LRGB_TO_LAB                   := 75,<br />    TCVN_CST_LBGR_TO_LUV                   := 76,<br />    TCVN_CST_LRGB_TO_LUV                   := 77,<br />    TCVN_CST_LAB_TO_LBGR                   := 78,<br />    TCVN_CST_LAB_TO_LRGB                   := 79,<br />    TCVN_CST_LUV_TO_LBGR                   := 80,<br />    TCVN_CST_LUV_TO_LRGB                   := 81,<br />    TCVN_CST_BGR_TO_YUV                    := 82,<br />    TCVN_CST_RGB_TO_YUV                    := 83,<br />    TCVN_CST_YUV_TO_BGR                    := 84,<br />    TCVN_CST_YUV_TO_RGB                    := 85,<br />    TCVN_CST_BAYER_RG_TO_GRAY              := 86,<br />    TCVN_CST_BAYER_GR_TO_GRAY              := 87,<br />    TCVN_CST_BAYER_BG_TO_GRAY              := 88,<br />    TCVN_CST_BAYER_GB_TO_GRAY              := 89,<br />    TCVN_CST_YUV_420_NV12_TO_RGB           := 90,<br />    TCVN_CST_YUV_420_NV12_TO_BGR           := 91,<br />    TCVN_CST_YUV_420_NV21_TO_RGB           := 92,<br />    TCVN_CST_YUV_420_NV21_TO_BGR           := 93,<br />    TCVN_CST_YUV_420_SP_TO_RGB             := 92,<br />    TCVN_CST_YUV_420_SP_TO_BGR             := 93,<br />    TCVN_CST_YUV_420_NV12_TO_RGBA          := 94,<br />    TCVN_CST_YUV_420_NV12_TO_BGRA          := 95,<br />    TCVN_CST_YUV_420_NV21_TO_RGBA          := 96,<br />    TCVN_CST_YUV_420_NV21_TO_BGRA          := 97,<br />    TCVN_CST_YUV_420_SP_TO_RGBA            := 96,<br />    TCVN_CST_YUV_420_SP_TO_BGRA            := 97,<br />    TCVN_CST_YUV_420_YV12_TO_RGB           := 98,<br />    TCVN_CST_YUV_420_YV12_TO_BGR           := 99,<br />    TCVN_CST_YUV_420_IYUV_TO_RGB           := 100,<br />    TCVN_CST_YUV_420_IYUV_TO_BGR           := 101,<br />    TCVN_CST_YUV_420_I420_TO_RGB           := 100,<br />    TCVN_CST_YUV_420_I420_TO_BGR           := 101,<br />    TCVN_CST_YUV_420_P_TO_RGB              := 98,<br />    TCVN_CST_YUV_420_P_TO_BGR              := 99,<br />    TCVN_CST_YUV_420_YV12_TO_RGBA          := 102,<br />    TCVN_CST_YUV_420_YV12_TO_BGRA          := 103,<br />    TCVN_CST_YUV_420_IYUV_TO_RGBA          := 104,<br />    TCVN_CST_YUV_420_IYUV_TO_BGRA          := 105,<br />    TCVN_CST_YUV_420_I420_TO_RGBA          := 104,<br />    TCVN_CST_YUV_420_I420_TO_BGRA          := 105,<br />    TCVN_CST_YUV_420_P_TO_RGBA             := 102,<br />    TCVN_CST_YUV_420_P_TO_BGRA             := 103,<br />    TCVN_CST_YUV_420_TO_GRAY               := 106,<br />    TCVN_CST_YUV_420_NV21_TO_GRAY          := 106,<br />    TCVN_CST_YUV_420_NV12_TO_GRAY          := 106,<br />    TCVN_CST_YUV_420_YV12_TO_GRAY          := 106,<br />    TCVN_CST_YUV_420_IYUV_TO_GRAY          := 106,<br />    TCVN_CST_YUV_420_I420_TO_GRAY          := 106,<br />    TCVN_CST_YUV_420_SP_TO_GRAY            := 106,<br />    TCVN_CST_YUV_420_P_TO_GRAY             := 106,<br />    TCVN_CST_YUV_422_UYVY_TO_RGB           := 107,<br />    TCVN_CST_YUV_422_UYVY_TO_BGR           := 108,<br />    TCVN_CST_YUV_422_Y422_TO_RGB           := 107,<br />    TCVN_CST_YUV_422_Y422_TO_BGR           := 108,<br />    TCVN_CST_YUV_422_UYNV_TO_RGB           := 107,<br />    TCVN_CST_YUV_422_UYNV_TO_BGR           := 108,<br />    TCVN_CST_YUV_422_UYVY_TO_RGBA          := 111,<br />    TCVN_CST_YUV_422_UYVY_TO_BGRA          := 112,<br />    TCVN_CST_YUV_422_Y422_TO_RGBA          := 111,<br />    TCVN_CST_YUV_422_Y422_TO_BGRA          := 112,<br />    TCVN_CST_YUV_422_UYNV_TO_RGBA          := 111,<br />    TCVN_CST_YUV_422_UYNV_TO_BGRA          := 112,<br />    TCVN_CST_YUV_422_YUY2_TO_RGB           := 115,<br />    TCVN_CST_YUV_422_YUY2_TO_BGR           := 116,<br />    TCVN_CST_YUV_422_YVYU_TO_RGB           := 117,<br />    TCVN_CST_YUV_422_YVYU_TO_BGR           := 118,<br />    TCVN_CST_YUV_422_YUYV_TO_RGB           := 115,<br />    TCVN_CST_YUV_422_YUYV_TO_BGR           := 116,<br />    TCVN_CST_YUV_422_YUNV_TO_RGB           := 115,<br />    TCVN_CST_YUV_422_YUNV_TO_BGR           := 116,<br />    TCVN_CST_YUV_422_YUY2_TO_RGBA          := 119,<br />    TCVN_CST_YUV_422_YUY2_TO_BGRA          := 120,<br />    TCVN_CST_YUV_422_YVYU_TO_RGBA          := 121,<br />    TCVN_CST_YUV_422_YVYU_TO_BGRA          := 122,<br />    TCVN_CST_YUV_422_YUYV_TO_RGBA          := 119,<br />    TCVN_CST_YUV_422_YUYV_TO_BGRA          := 120,<br />    TCVN_CST_YUV_422_YUNV_TO_RGBA          := 119,<br />    TCVN_CST_YUV_422_YUNV_TO_BGRA          := 120,<br />    TCVN_CST_YUV_422_UYVY_TO_GRAY          := 123,<br />    TCVN_CST_YUV_422_YUY2_TO_GRAY          := 124,<br />    TCVN_CST_YUV_422_Y422_TO_GRAY          := 123,<br />    TCVN_CST_YUV_422_UYNV_TO_GRAY          := 123,<br />    TCVN_CST_YUV_422_YVYU_TO_GRAY          := 124,<br />    TCVN_CST_YUV_422_YUYV_TO_GRAY          := 124,<br />    TCVN_CST_YUV_422_YUNV_TO_GRAY          := 124,<br />    TCVN_CST_RGBA_TO_PREMULTIPLICATED_RGBA := 125,<br />    TCVN_CST_PREMULTIPLICATED_RGBA_TO_RGBA := 126,<br />    TCVN_CST_RGB_TO_YUV_420_I420           := 127,<br />    TCVN_CST_BGR_TO_YUV_420_I420           := 128,<br />    TCVN_CST_RGB_TO_YUV_420_IYUV           := 127,<br />    TCVN_CST_BGR_TO_YUV_420_IYUV           := 128,<br />    TCVN_CST_RGBA_TO_YUV_420_I420          := 129,<br />    TCVN_CST_BGRA_TO_YUV_420_I420          := 130,<br />    TCVN_CST_RGBA_TO_YUV_420_IYUV          := 129,<br />    TCVN_CST_BGRA_TO_YUV_420_IYUV          := 130,<br />    TCVN_CST_RGB_TO_YUV_420_YV12           := 131,<br />    TCVN_CST_BGR_TO_YUV_420_YV12           := 132,<br />    TCVN_CST_RGBA_TO_YUV_420_YV12          := 133,<br />    TCVN_CST_BGRA_TO_YUV_420_YV12          := 134,<br />    TCVN_CST_BAYER_RG_TO_BGR_EA            := 135,<br />    TCVN_CST_BAYER_GR_TO_BGR_EA            := 136,<br />    TCVN_CST_BAYER_BG_TO_BGR_EA            := 137,<br />    TCVN_CST_BAYER_GB_TO_BGR_EA            := 138,<br />    TCVN_CST_BAYER_RG_TO_RGB_EA            := 137,<br />    TCVN_CST_BAYER_GR_TO_RGB_EA            := 138,<br />    TCVN_CST_BAYER_BG_TO_RGB_EA            := 135,<br />    TCVN_CST_BAYER_GB_TO_RGB_EA            := 136,<br />    TCVN_CST_BAYER_RG_TO_BGRA              := 139,<br />    TCVN_CST_BAYER_GR_TO_BGRA              := 140,<br />    TCVN_CST_BAYER_BG_TO_BGRA              := 141,<br />    TCVN_CST_BAYER_GB_TO_BGRA              := 142,<br />    TCVN_CST_BAYER_RG_TO_RGBA              := 141,<br />    TCVN_CST_BAYER_GR_TO_RGBA              := 142,<br />    TCVN_CST_BAYER_BG_TO_RGBA              := 139,<br />    TCVN_CST_BAYER_GB_TO_RGBA              := 140,<br />    TCVN_CST_MAX                           := 143<br />)DINT;<br />END_TYPE</code></pre></div><div class="textmodule" id="16923758091"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_BGR_565</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB(24 bit 888) to BGR(16 bit 565).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_BGR_565</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(24 bit 888) to BGR(16 bit 565).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_565_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 565) to RGB(24 bit 888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_565_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 565) to BGR(24 bit 888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_BGR_565</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA(32 bit 8888) to BGR(16 bit 565).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_BGR_565</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA(32 bit 8888) to BGR(16 bit 565).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_565_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 565) to RGBA(32 bit 8888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_565_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 565) to BGRA(32 bit 8888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_BGR_565</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to BGR(16 bit 565).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_565_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 565) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_BGR_555</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB(24 bit 888) to BGR(16 bit 555).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_BGR_555</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(24 bit 888) to BGR(16 bit 555).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_555_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 555) to RGB(24 bit 888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_555_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 555) to BGR(24 bit 888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_BGR_555</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA(32 bit 8888) to BGR(16 bit 555).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_BGR_555</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA(32 bit 8888) to BGR(16 bit 555).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_555_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 555) to RGBA(32 bit 8888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_555_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 555) to BGRA(32 bit 8888).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_GRAY_TO_BGR_555</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from Gray to BGR(16 bit 555).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_555_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR(16 bit 555) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_XYZ</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to CIE XYZ (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_XYZ</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to CIE XYZ (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_XYZ_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE XYZ (scaled to the full value range of the image) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_XYZ_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE XYZ (scaled to the full value range of the image) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_YCRCB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to YCrCb (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_YCRCB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to YCrCb (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YCRCB_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YCrCb (scaled to the full value range of the image) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YCRCB_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YCrCb (scaled to the full value range of the image) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_HSV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to HSV (for images of type USINT, H is scaled to a range from 0 to 180 and S,V from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_HSV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to HSV (for images of type USINT, H is scaled to a range from 0 to 180 and S,V from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_LAB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_LAB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_LUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_LUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_HLS</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to HLS (for images of type USINT, H is scaled to a range from 0 to 180 and L,S from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_HLS</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to HLS (for images of type USINT, H is scaled to a range from 0 to 180 and L,S from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HSV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HSV (for images of type USINT, H is scaled to a range from 0 to 180 and S,V from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HSV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HSV (for images of type USINT, H is scaled to a range from 0 to 180 and S,V from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LAB_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LAB_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LUV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LUV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HLS_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HLS (for images of type USINT, H is scaled to a range from 0 to 180 and L,S from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HLS_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HLS (for images of type USINT, H is scaled to a range from 0 to 180 and L,S from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_BGR_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to BGR, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_BGR_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to BGR, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_BGR_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to BGR, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_BGR_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to BGR, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_RGB_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to RGB, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_RGB_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to RGB, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_RGB_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to RGB, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_RGB_VNG</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to RGB, using Variable Number of Gradients.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_HSV_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to HSV (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_HSV_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to HSV (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_HLS_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to HLS (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_HLS_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to HLS (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HSV_TO_BGR_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HSV (for images of type USINT, all channels are scaled to a range from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HSV_TO_RGB_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HSV (for images of type USINT, all channels are scaled to a range from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HLS_TO_BGR_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HLS (for images of type USINT, all channels are scaled to a range from 0 to 255) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_HLS_TO_RGB_FULL</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from HLS (for images of type USINT, all channels are scaled to a range from 0 to 255) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LBGR_TO_LAB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from LBGR to CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LRGB_TO_LAB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from LRGB to CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LBGR_TO_LUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from LBGR to CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LRGB_TO_LUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from LRGB to CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LAB_TO_LBGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255) to LBGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LAB_TO_LRGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*a*b* (for images of type USINT, all channels are scaled to a range from 0 to 255) to LRGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LUV_TO_LBGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255) to LBGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_LUV_TO_LRGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from CIE L*u*v* (for images of type USINT, all channels are scaled to a range from 0 to 255) to LRGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_YUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to YUV (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_YUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to YUV (scaled to the full value range of the image).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV (scaled to the full value range of the image) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV (scaled to the full value range of the image) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV12_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV12 to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV12_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV12 to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV21_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV21_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_SP_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_SP_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV12_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV12 to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV12_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV12 to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV21_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV21_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_SP_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_SP_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 NV21 (SP) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_YV12_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_YV12_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_IYUV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_IYUV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_I420_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_I420_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_P_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_P_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_YV12_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_YV12_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_IYUV_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_IYUV_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_I420_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_I420_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 IYUV (I420) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_P_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_P_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 YV12 (P) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV21_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_NV12_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_YV12_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_IYUV_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_I420_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_SP_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_420_P_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV420 to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYVY_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYVY_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_Y422_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_Y422_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYNV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYNV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYVY_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYVY_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_Y422_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_Y422_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYNV_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYNV_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUY2_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUY2_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YVYU_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YVYU to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YVYU_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YVYU to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUYV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUYV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUNV_TO_RGB</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGB.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUNV_TO_BGR</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGR.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUY2_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUY2_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YVYU_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YVYU to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YVYU_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YVYU to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUYV_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUYV_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUNV_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUNV_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYVY_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUY2_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_Y422_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_UYNV_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 UYVY (Y422, UYNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YVYU_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YVYU to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUYV_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_YUV_422_YUNV_TO_GRAY</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from YUV422 YUYV (YUY2, YUNV) to Gray.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_PREMULTIPLICATED_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to premultiplicated RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_PREMULTIPLICATED_RGBA_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from premultiplicated RGBA to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_YUV_420_I420</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_YUV_420_I420</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_YUV_420_IYUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_YUV_420_IYUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_YUV_420_I420</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_YUV_420_I420</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_YUV_420_IYUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_YUV_420_IYUV</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to YUV420 IYUV (I420).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGB_TO_YUV_420_YV12</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGB to YUV420 YV12 (P).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGR_TO_YUV_420_YV12</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGR to YUV420 YV12 (P).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_RGBA_TO_YUV_420_YV12</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from RGBA to YUV420 YV12 (P).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BGRA_TO_YUV_420_YV12</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BGRA to YUV420 YV12 (P).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_BGR_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to BGR, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_BGR_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to BGR, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_BGR_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to BGR, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_BGR_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to BGR, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_RGB_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to RGB, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_RGB_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to RGB, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_RGB_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to RGB, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_RGB_EA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to RGB, using an Edge Aware algorithm.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_BGRA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to BGRA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_RG_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerRG to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GR_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGR to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_BG_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerBG to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_BAYER_GB_TO_RGBA</p>
+                </td><td>
+                  <p class="text-left">Transform the color space from BayerGB to RGBA.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CST_MAX</p>
+                </td><td>
+                  <p class="text-left">For internal use only, adapted when adding new values.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="8096745099"><h2 class="subheading">Related functions</h2><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-1cd8-4e49-bfc2-db7549509421">F_VN_ConvertColorSpace</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1cd8-4e49-bfc2-db7549509421"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

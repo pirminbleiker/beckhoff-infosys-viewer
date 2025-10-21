@@ -1,0 +1,51 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174842891" /><meta name="releaseid" content="174842891" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>User data of tool identification</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="User data of tool identification" /><meta name="Microsoft.Help.Id" content="beckhoff-9ca9-479d-9563-711432b7595f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b4ca-4902-ba77-38a7b49ee016" /><meta name="Microsoft.Help.TOCOrder" content="28365" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="User data of tool identification" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.User data of tool identification" /><meta name="Microsoft.Help.Keywords" content="User" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="tool" /><meta name="Microsoft.Help.Keywords" content="identification" /><meta name="System.Keywords" content="User" /><meta name="System.Keywords" content="data" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="tool" /><meta name="System.Keywords" content="identification" /><meta name="Description" content="With the definition of pTProcess from the previous section and the definition ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174842891" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174842891" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174842891"><h1 class="heading" style="color:black;">User data of tool identification</h1><p>With the definition of <a href="ms-xhelp:///?Id=beckhoff-b4ca-4902-ba77-38a7b49ee016">pTProcess</a> from the previous section and the definition </p><p>pHLIToolId: POINTER TO HLI_TOOL_ID gilt:</p><p><strong>pHLIToolId</strong> := ADR(pTProcess^.id);</p><p>and is used as shown in the table below.</p><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.12cm;"></col><col style="width: 13.13cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Number of the tool to be replaced</strong><span class="index-entry" id="ID0EU52O"></span><span class="index-entry" id="ID0EZ52O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the tool to be replaced</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.basic</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>ToChangeToolNum : DINT;</p>
+<p>ToChangeToolNum := pHLIToolId^.<strong>basic</strong>;</p>
+</td></tr><tr><td colspan="2"><p><strong>Number of a sister tool</strong><span class="index-entry" id="ID0EZA3O"></span><span class="index-entry" id="ID0E5A3O"></span><span class="index-entry" id="ID0EDB3O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of an identical sister tool</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.sister</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>SisterToolNum     : DINT;</p>
+<p>SisterToolNum := pHLIToolId^.<strong>sister</strong>;</p>
+</td></tr><tr><td colspan="2"><p><strong>Number of a variant tool</strong><span class="index-entry" id="ID0EDD3O"></span><span class="index-entry" id="ID0EID3O"></span><span class="index-entry" id="ID0END3O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of a similar variant tool</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.variant</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>VariantToolNum: DINT;</p>
+<p>VariantToolNum:= pHLIToolId^.<strong>variant</strong>;</p>
+</td></tr><tr><td colspan="2"><p><strong>Sister tool valid</strong><span class="index-entry" id="ID0ENF3O"></span><span class="index-entry" id="ID0ESF3O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Validity identifier for the sister tool.</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.sister_valid</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>SisterToolValid     : BOOL;</p>
+<p>SisterToolValid := pHLIToolId^.<strong>sister_valid</strong>;</p>
+</td></tr><tr><td colspan="2"><p><strong>Variant tool valid</strong><span class="index-entry" id="ID0ESH3O"></span><span class="index-entry" id="ID0EXH3O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Validity identifier for the variant tool.</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.variant_valid</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>VariantToolValid     : BOOL;</p>
+<p>SisterToolValid := pHLIToolId^.<strong>variant_valid</strong>;</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b4ca-4902-ba77-38a7b49ee016"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

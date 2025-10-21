@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117539083" /><meta name="releaseid" content="117539083" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Interpolation of tracked axes in inserted TRC blocks (P-AXIS-00427)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Interpolation of tracked axes in inserted TRC blocks (P-AXIS-00427)" /><meta name="Microsoft.Help.Id" content="beckhoff-efc3-4fd3-9e0e-72f429c71954" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ec61-4d8a-a331-f97b33ac38d9" /><meta name="Microsoft.Help.TOCOrder" content="27410" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00427" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00427" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="The active TRC generates new additional motion blocks in the NC program for motion in corner areas ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117539083" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117539083" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-117539083"><h1 class="heading" style="color:black;">Interpolation of tracked axes in inserted TRC blocks (P-AXIS-00427)</h1><div class="metalist"></div><div class="textmodule" id="130948619"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00427</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EHGOQ"></span><strong>Interpolation of tracked axes in inserted TRC blocks</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The active TRC generates new additional motion blocks in the NC program for motion in corner areas. If motions of (several) tracked axes are also programmed in the corners, the motions of these tracked axes can be executed in combination with new inserted motion blocks when the parameter P-AXIS-00427 is active.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.cax_output_with_generated_nc_block</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><div class="cnc-codeblock"></div>
+</td></tr></tbody></table></div><div class="page-break"></div><p><strong>Excerpt from NC program:</strong></p><div class="cnc-codeblock">N10 <strong>G26</strong></div><div class="cnc-codeblock">N20 G41 (TRC selection)</div><div class="cnc-codeblock">?</div><div class="cnc-codeblock">N110 G01 X100</div><div class="cnc-codeblock">N120 G01 C90</div><div class="cnc-codeblock">N130 G01 Y0</div><div class="cnc-codeblock">?</div><div class="cnc-codeblock">N200 G40 (TRC deselection)</div><div class="cnc-codeblock"></div><figure class="img_original"><img src="/tf5200_axis_parameter/1033/Images/png/125610635__en__Web.png" width="931" height="797" alt="45838379" /><figcaption>Principle motion sequence of a C axis with G26</figcaption></figure><div class="page-break"></div><p><strong>Excerpt from NC program:</strong></p><div class="cnc-codeblock">N10 <strong>G25</strong></div><div class="cnc-codeblock">N20 G41 (TRC selection)</div><div class="cnc-codeblock">?</div><div class="cnc-codeblock">N110 G01 X100</div><div class="cnc-codeblock">N120 G01 C90</div><div class="cnc-codeblock">N130 G01 Y0</div><div class="cnc-codeblock">?</div><div class="cnc-codeblock">N200 G40 (TRC deselection)</div><div class="p"></div><figure class="img_original"><img src="/tf5200_axis_parameter/1033/Images/png/117542283__en__Web.png" width="931" height="797" alt="9892228" /><figcaption>Principle motion sequence of a C axis with G25</figcaption></figure><div class="p"></div><div class="page-break"></div><h2 class="subheading">Programming Example</h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 6.88cm;"></col><col style="width: 7.37cm;"></col></colgroup><tbody><tr><td><p><span class="emphasis-underline">Case 1:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N110 C90</div>
+<div class="cnc-codeblock">N120 B50</div>
+<div class="cnc-codeblock">N130 C180</div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117543947__Web.png" alt="21921196" /></p>
+</td></tr><tr><td><p><span class="emphasis-underline">Case 2:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N110 C90 B100 A23</div>
+<div class="cnc-codeblock">N150 Y0</div>
+<div class="cnc-codeblock"></div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117546123__Web.png" alt="63073043" /></p>
+</td></tr><tr><td><p><span class="emphasis-underline">Case 3:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N120 B50</div>
+<div class="cnc-codeblock">N130 C90</div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117548299__Web.png" alt="30786483" /></p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 6.88cm;"></col><col style="width: 7.37cm;"></col></colgroup><tbody><tr><td><p><span class="emphasis-underline">Case 4:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N110 C90</div>
+<div class="cnc-codeblock">N120 B50</div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117550475__Web.png" alt="8642891" /></p>
+</td></tr><tr><td><p><span class="emphasis-underline">Case 5:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N90 Z0</div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N110 C90</div>
+<div class="cnc-codeblock"><strong>N120 Z50 (relevant motion)</strong></div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117552651__Web.png" alt="10677157" /></p>
+</td></tr><tr><td><p><span class="emphasis-underline">Case 6:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N90 <strong>Z50</strong></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock">N110 C90</div>
+<div class="cnc-codeblock"><strong>N120 Z50 (non relevant)</strong></div>
+<div class="cnc-codeblock"><strong>(motion)</strong></div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117554827__Web.png" alt="28985555" /></p>
+</td></tr><tr><td><p><span class="emphasis-underline">Case 7:</span></p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N90 <strong>Z0</strong></div>
+<div class="cnc-codeblock">N100 X100</div>
+<div class="cnc-codeblock"><strong>N110 Z50 (relevant motion)</strong></div>
+<div class="cnc-codeblock">N120 C90</div>
+<div class="cnc-codeblock">N150 Y0</div>
+<p class="text-left">?</p>
+</td><td><p><img style="vertical-align: baseline;" src="/tf5200_axis_parameter/1033/Images/png/117557003__Web.png" alt="59543404" /></p>
+</td></tr></tbody></table><div class="page-break"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-efc3-4fd3-9e0e-72f429c71954"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

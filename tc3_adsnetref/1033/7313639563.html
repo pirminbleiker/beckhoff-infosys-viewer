@@ -1,0 +1,51 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7313639563" /><meta name="releaseid" content="7313639563" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AnyTypeExtensions.PollValues Method (IAdsConnection, String, Type, .Int32., IObservable.Unit., Func.Exception, Object.)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AnyTypeExtensions.PollValues Method (IAdsConnection, String, Type, .Int32., IObservable.Unit., Func.Exception, Object.)" /><meta name="Microsoft.Help.Id" content="beckhoff-42c0-4811-81e3-172475973c41" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-360a-40b6-841b-ceca18c8f2fd" /><meta name="Microsoft.Help.TOCOrder" content="49158" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AnyTypeExtensions.PollValues Method (IAdsConnection" /><meta name="Microsoft.Help.F1" content="String" /><meta name="Microsoft.Help.F1" content="Type" /><meta name="Microsoft.Help.F1" content=".Int32." /><meta name="Microsoft.Help.F1" content="IObservable.Unit." /><meta name="Microsoft.Help.F1" content="Func.Exception" /><meta name="Microsoft.Help.F1" content="Object.)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AnyTypeExtensions.PollValues Method (IAdsConnection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.String" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Type" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace..Int32." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.IObservable.Unit." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Func.Exception" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Object.)" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Usage Note" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Usage Note" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Namespace: TwinCAT ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7313639563" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7313639563" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7313639563"><h1 class="heading" style="color:black;">AnyTypeExtensions.PollValues Method (IAdsConnection, String, Type, .Int32., IObservable.Unit., Func.Exception, Object.)</h1><p>Polls the symbol values on time points where
+the polling observable streams data / triggers</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-356c-47d9-8845-adc1c648b94e">TwinCAT.Ads.Reactive</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Reactive (in
+TwinCAT.Ads.Reactive.dll) Version: 4.3.0.0 (4.3.7.0)
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="7321496843"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public static IObservable&lt;Object&gt; PollValues(<br />    this IAdsConnection connection,<br />    string instancePath,<br />    Type type,<br />    int[] args,<br />    IObservable&lt;Unit&gt; trigger,<br />    Func&lt;Exception, Object&gt; errorHandler<br />)</pre></div><div class="textmodule" id="7321498635"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">&lt;ExtensionAttribute&gt;<br />Public Shared Function PollValues ( <br />    connection As IAdsConnection,<br />    instancePath As String,<br />    type As Type,<br />    args As Integer(),<br />    trigger As IObservable(Of Unit),<br />    errorHandler As Func(Of Exception, Object)<br />) As IObservable(Of Object)</pre></div><div class="textmodule" id="7321500427"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">connection</p>
+                </td><td>
+                  <p class="text-left">Type: <a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788">TwinCAT.Ads.IAdsConnection</a><br />
+The connection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">instancePath</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf">System.String</a><br />
+The instance path.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">type</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">System.Type</a><br />
+The data type of the symbol (ANY_TYPE)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">args</p>
+                </td><td>
+                  <p class="text-left">Type: .<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/td2s409d">System.Int32</a>.<br />
+The ANY_TYPE arguments.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">trigger</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd990377">System.IObservable</a>.<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/hh211727">Unit</a>.<br />
+The Polling trigger</p>
+                </td></tr><tr><td>
+                  <p class="text-left">errorHandler</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/bb549151">System.Func</a>.<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/c18k6c59">Exception</a>, <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.<br />
+The error handler.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788"></a></div></div><div class="textmodule" id="7321501451"><h2 class="subheading">Return Value</h2><p>
+Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd990377">IObservable</a>.<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.<br />
+IObservable&lt;System.Object&gt;.
+</p></div><div class="textmodule" id="7321502987"><h2 class="subheading">Usage Note</h2><p>
+In Visual Basic and C#, you can call this method as an instance
+method on any object of type <a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788">IAdsConnection</a>. When
+you use instance method syntax to call this method, omit the first
+parameter. For more information, see <a target="_blank" href="http://msdn.microsoft.com/en-us/library/bb384936.aspx">Extension Methods (Visual Basic)</a> or <a target="_blank" href="http://msdn.microsoft.com/en-us/library/bb383977.aspx">Extension Methods (C# Programming Guide)</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788"></a></div></div><div class="textmodule" id="7321504011"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-360a-40b6-841b-ceca18c8f2fd">PollValues
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-356c-47d9-8845-adc1c648b94e">TwinCAT.Ads.Reactive
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3"></a><a href="ms-xhelp:///?Id=beckhoff-360a-40b6-841b-ceca18c8f2fd"></a><a href="ms-xhelp:///?Id=beckhoff-356c-47d9-8845-adc1c648b94e"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="260646539" /><meta name="releaseid" content="260646539" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 70304</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 70304" /><meta name="Microsoft.Help.Id" content="beckhoff-35bb-4bc0-99de-02f11fa82acf" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d9ef-40a9-a532-40c6b21cc1b5" /><meta name="Microsoft.Help.TOCOrder" content="23939" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id70304" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id70304" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="70304" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="70304" /><meta name="Description" content="Axis command positions inconsistent after abortion ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="260646539" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="260646539" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-260646539"><h1 class="heading" style="color:black;">ID 70304</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.83cm;"></col><col style="width: 1.06cm;"></col><col style="width: 0.42cm;"></col><col style="width: 0.41cm;"></col><col style="width: 11.52cm;"></col></colgroup><tbody><tr><td colspan="5"><p><span class="index-entry" id="ID0EEF1DB"></span>
+                    <strong>Axis command positions inconsistent after abortion of a correction movement</strong>
+                  </p>
+                </td></tr><tr><td><p>Description</p>
+                </td><td colspan="4"><p>A correction movement of the axis which was triggered by enabling the controller was aborted during an active program and then the axis was to be moved by the interpolator.</p>
+                  <p>If an axis correction movement is active at program start, the target position of this motion is used as a command position in order to initialise the axis positions. Due to the aborted correction movement, this target position is not reached and this leads to a permanent offset in the axis position.</p>
+                  <p>To prevent this position offset, an error message is output if the axis is to be moved to this state by the interpolator.</p>
+                  <p>An abort of a correction movement is triggered by:</p>
+                  <ul class="list-in-table"><li value="1">PLC activates tracking mode</li><li value="2">PLC resets the ?feed enable? drive control command</li></ul>
+                  <p class="text-left">?</p>
+                  <p>PLC activates tracking mode by the PLC with the control unit </p>
+                  <ul class="list-in-table"><li value="1">MCControlBoolUnit_FollowUp (CNC Version &lt; 2800)</li><li value="2">lr_mc_control.follow_up (CNC Version &gt; 2800</li></ul>
+                  <p class="text-left">?</p>
+                  <p>PLC resets the drive control command release feedhold signal with the control unit</p>
+                  <ul class="list-in-table"><li value="1">MCControlBoolUnit_ReleaseFeedhold (CNC Builds &lt; 2800)</li><li value="2">lr_mc_control.release_feedhold (CNC Version &gt; 2800</li></ul>
+                </td></tr><tr><td><p>Response</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>7</p>
+                </td><td><p>Axis stop</p>
+                </td></tr><tr><td><p>Solution</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>6</p>
+                </td><td><p>Prevent abort of the correction movement, eventually start NC program when the correction movement has ended.</p>
+                </td></tr><tr><td rowspan="4"><p>Parameter</p>
+                </td><td rowspan="2"><p>%1:</p>
+                </td><td colspan="3"><p><span class="variable">Logical axis number</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Logical axis number of affected axis, see P-AXIS-00016</p>
+                </td></tr><tr><td rowspan="2"><p>%2:</p>
+                </td><td colspan="3"><p><span class="variable">Block number</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Block number in the NC program.</p>
+                </td></tr><tr><td rowspan="2"><p>Error type</p>
+                </td><td colspan="4"><p><span class="variable">[-]</span>
+                  </p>
+                </td></tr><tr><td colspan="4"><p class="text-left">?</p>
+                </td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

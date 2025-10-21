@@ -1,0 +1,35 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174884875" /><meta name="releaseid" content="174884875" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>User data</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="User data" /><meta name="Microsoft.Help.Id" content="beckhoff-7d3f-4687-9f9d-4a78debbc7d5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4db8-4e3c-ac34-935e170c4801" /><meta name="Microsoft.Help.TOCOrder" content="28392" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="User data" /><meta name="Microsoft.Help.F1" content="data User" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.User data" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.data User" /><meta name="Microsoft.Help.Keywords" content="User" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="System.Keywords" content="User" /><meta name="System.Keywords" content="data" /><meta name="Description" content="User data" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174884875" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174884875" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174884875"><h1 class="heading" style="color:black;">User data</h1><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Axis number</strong><span class="index-entry" id="ID0EHHDQ"></span><span class="index-entry" id="ID0EMHDQ"></span><span class="index-entry" id="ID0ERHDQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Unique system-wide number of a logical axis.</p>
+<p>The specified logical axis is assigned the handwheel resolution which is the basis for moving the axis in manual mode handwheel mode.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.hr_parameter.command_w.<strong>log_achs_nr</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.hr_parameter.request_r.<strong>log_achs_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[1, MAX_UNS16]</p>
+<p><span class="variable">In TwinCAT normally [1, gNrAX]</span>  </p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Handwheel resolution</strong><span class="index-entry" id="ID0ESKDQ"></span><span class="index-entry" id="ID0EXKDQ"></span><span class="index-entry" id="ID0E3KDQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Resolution of axis motion path for one handwheel revolution.</p>
+<p>The internally used total resolution of the axis in 0.1 µm per applied handwheel increment results from the current handwheel resolution in 0.1 µm/increment divided by the physical handwheel resolution in increment/revolution of the handwheel specified.</p>
+<p class="text-left"> </p>
+<p>Manual parameter list:</p>
+<div class="cnc-codeblock">hr_data[0].hr_aufl_z   1000  # incr./rev. - denominator</div>
+<div class="cnc-codeblock">hr_data[0].hr_aufl_n   14    # incr./rev.. - denominator</div>
+<p>Programming command (specified here in mm/revolution):</p>
+<p>#HANDWHEEL [AX=X RES1=0.1 RES2=90.2 RES3=0.5] or</p>
+<p>#SET HR [0.1, 90.2, 0.5] X (old syntax)</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.hr_parameter.command_w.<strong>resolution </strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.hr_parameter.request_r.<strong>resolution</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0,1 µm / handwheel revolution</p>
+</td></tr></tbody></table><div class="page-break"></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

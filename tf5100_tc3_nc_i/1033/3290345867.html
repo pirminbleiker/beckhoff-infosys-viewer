@@ -1,0 +1,41 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3290345867" /><meta name="releaseid" content="9007202545086859" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Altering the Motion Dynamics</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Altering the Motion Dynamics" /><meta name="Microsoft.Help.Id" content="beckhoff-c95e-4d30-a400-b070e84e612a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e892-4ed6-94ef-57304f709eba" /><meta name="Microsoft.Help.TOCOrder" content="19552" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Altering the Motion Dynamics" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Altering the Motion Dynamics" /><meta name="Microsoft.Help.Keywords" content="Change in axis dynamics" /><meta name="System.Keywords" content="Change in axis dynamics" /><meta name="Description" content="Value of the maximum permitted path acceleration in mm/s^2 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5100 | NC I" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3290345867" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3290345867" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-3290345867"><h1 class="heading" style="color:black;">Altering the Motion Dynamics</h1><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td><p class="text-left">Command</p>
+</td><td><p class="text-left">#set paramPathDynamics</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;acc&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted path acceleration in mm/s^2.</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;dec&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted deceleration in mm/s^2.</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;jerk&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted jerk in mm/s^3.</p>
+</td></tr></tbody></table><p><em>Sample:</em> </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290345867-4cc')" id="3290345867-4cc_b"></button><code id="3290345867-4cc">N10 G01 X100 Y200 F6000<br />N15 R4=3000<br />N20 #set paramPathDynamics( 700; 700; R4 )#<br />N30 G01 X500 </code></pre><div class="p"></div><p>The 'paramPathDynamics' command can be used to alter the motion dynamics as the NC program is running. The new dynamic values become effective as from the line in which they are programmed. For the example illustrated, this means that the whole of block 10 is still treated with the default values. The new parameters are used for block 30 from the start of the segment.</p><p>This command limits all path axes to the parameterized dynamic values, although the path itself can have higher dynamics, depending on its orientation. The dynamics of auxiliary axes remains unchanged.</p><p>See also <a href="ms-xhelp:///?Id=beckhoff-ca00-4ec3-8cab-3e1ae9364a06">dynamic override</a>.</p><p><span class="embedded-safety"><span class="emb-safety-sig-notice">Notice</span> The dynamic values changed via the NC program remain active until the interpreter is next reset and/or TwinCAT has been restarted. </span></p><p><span class="embedded-safety"><span class="emb-safety-sig-notice">Notice</span> The old command 'paramGroupDynamics' continues to be valid. However, it cannot be used to transfer R parameters.</span></p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td><p class="text-left">Command</p>
+</td><td><p class="text-left">#set paramGroupDynamics(&lt;grp&gt;,&lt;acc&gt;,&lt;dec&gt;,&lt;jerk&gt;)#</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;grp&gt;</p>
+</td><td><p class="text-left">Group for which the alteration of the motion dynamics is to be effective. Presently always 1.</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;acc&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted path acceleration in mm/s^2.</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;dec&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted deceleration in mm/s^2.</p>
+</td></tr><tr><td><p class="text-left">Parameter &lt;jerk&gt;</p>
+</td><td><p class="text-left">Value of the maximum permitted jerk in mm/s^3.</p>
+</td></tr></tbody></table><p><em>Sample:</em> </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290345867-13cc')" id="3290345867-13cc_b"></button><code id="3290345867-13cc">N10 G01 X100 Y200 F6000<br />N20 #set paramGroupDynamics( 1, 700, 700, 3000 )#<br />N30 G01 X500 </code></pre><div class="textmodule" id="3290357899"><h2 class="subheading">Change in axis dynamics</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">Command</p>
+                </td><td>
+                  <p class="text-left">#set paramAxisDynamics</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;axis&gt;</p>
+                </td><td>
+                  <p class="text-left">Axis in the interpolation group:<br /> X: 0<br /> Y: 1<br /> Z: 2<br /> Q1: 3<br /> ...<br /> Q5: 7</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;acc&gt;</p>
+                </td><td>
+                  <p class="text-left">Value of the maximum permitted acceleration in mm/s^2</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;dec&gt;</p>
+                </td><td>
+                  <p class="text-left">Value of the maximum permitted deceleration in mm/s^2.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;jerk&gt;</p>
+                </td><td>
+                  <p class="text-left">Value of the maximum permitted jerk in mm/s^3.</p>
+                </td></tr></tbody></table><p>
+          <em>Sample:</em>
+        </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290357899-4cc')" id="3290357899-4cc_b"></button><code id="3290357899-4cc">N10 G01 X100 Y200 F6000<br />N15 R4=30000<br />N20 #set paramAxisDynamics( 0; 1500; 1400; R4 )#<br />N30 G01 X500 </code></pre><div class="p"></div><p>'paramAxisDynamics' can be used to change the axis dynamics at runtime. Generally the behavior is the same as for 'paramPathDynamics', except that here the dynamics can be specified individually for each axis.</p></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

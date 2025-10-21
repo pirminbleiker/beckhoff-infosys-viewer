@@ -1,0 +1,83 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1475001483" /><meta name="releaseid" content="27021599239224459" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Error codes overview</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Error codes overview" /><meta name="Microsoft.Help.Id" content="beckhoff-12d4-4d46-becf-02db4afcdfe5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b40-427b-b7de-94650eff4397" /><meta name="Microsoft.Help.TOCOrder" content="6141" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Error codes overview" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Error codes overview" /><meta name="Microsoft.Help.Keywords" content="Error codes of the Tc3_IPCDiag PLC library" /><meta name="Microsoft.Help.Keywords" content="General IPC diagnosis error codes" /><meta name="Microsoft.Help.Keywords" content="Module specific error codes" /><meta name="Microsoft.Help.Keywords" content="Examples:" /><meta name="Microsoft.Help.Keywords" content="ADS error codes" /><meta name="Microsoft.Help.Keywords" content="API error codes" /><meta name="System.Keywords" content="Error codes of the Tc3_IPCDiag PLC library" /><meta name="System.Keywords" content="General IPC diagnosis error codes" /><meta name="System.Keywords" content="Module specific error codes" /><meta name="System.Keywords" content="Examples:" /><meta name="System.Keywords" content="ADS error codes" /><meta name="System.Keywords" content="API error codes" /><meta name="Description" content="The function blocks in the Tc3_IPCDiag PLC library feature an output hrErrorCode ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="The (0xECA7xxxx)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1475001483" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1475001483" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5a35-44d9-be16-e57c43a0b85d">TwinCAT 3 | PLC Library: Tc3_IPCDiag</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1475001483"><h1 class="heading" style="color:black;">Error codes overview</h1><div class="metalist"></div><p>The function blocks in the Tc3_IPCDiag PLC library feature an output <code>hrErrorCode</code>. This value is 4 bytes in size and returns the error code in the event of an error.</p><div class="textmodule" id="8804835979"><p>An error code is made up of two parts. The error code group, which is represented by the upper two bytes, describes the type of error that has occurred.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.9%;"></col><col style="width: 66.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error code group</p></th><th><p class="text-left">Type of error</p></th></tr></thead><tbody><tr><td><p class="text-left">0x EC81 xxxx</p></td><td><p class="text-left">Error codes of the Tc3_IPCDiag PLC library</p></td></tr><tr><td><p class="text-left">0x ECA6 xxxx</p></td><td><p class="text-left">General IPC diagnostic error codes</p></td></tr><tr><td><p class="text-left">0x ECA7 xxxx</p></td><td><p class="text-left">API error codes (Win32, TwinCAT/BSD, TC/RTOS error codes)</p></td></tr><tr><td><p class="text-left">0x ECA8 xxxx</p></td><td><p class="text-left">ADS error codes (TwinCAT ADS error codes)</p></td></tr><tr><td><p class="text-left">0x ECAF xxxx</p></td><td><p class="text-left">Module-dependent error numbers</p></td></tr></tbody></table></div><div class="textmodule" id="8804840715"><h2 class="subheading">Error codes of the Tc3_IPCDiag PLC library</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 34.1%;"></col><col style="width: 65.8%;"></col></colgroup><thead><tr><th><p class="text-left">Code</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0xEC810001</p>
+</td><td><p class="text-left">invalid module list (initialization of IPCDiag required)<br />Probably the instance of FB_IPCDiag_Register was not called successfully or it is still pending.</p>
+</td></tr><tr><td><p class="text-left">0xEC810002</p>
+</td><td><p class="text-left">module of parameter is unavailable (not existing)</p>
+</td></tr><tr><td><p class="text-left">0xEC810003</p>
+</td><td><p class="text-left">parameter is unavailable (not existing)</p>
+</td></tr><tr><td><p class="text-left">0xEC810004</p>
+</td><td><p class="text-left">no valid value available (reading is probably pending)</p>
+</td></tr><tr><td><p class="text-left">0xEC810005</p>
+</td><td><p class="text-left">allocated buffer is invalid (pointer is zero or buffer size is too small)</p>
+</td></tr><tr><td><p class="text-left">0xEC810006</p>
+</td><td><p class="text-left">allocated index is invalid</p>
+</td></tr></tbody></table></div><div class="textmodule" id="263277835"><h2 class="subheading">General IPC diagnosis error codes</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Code</p></th><th>
+<p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x00000000</p>
+</td><td>
+<p class="text-left">Success - No Error</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60001</p>
+</td><td>
+<p class="text-left">Fail - Unspecified error</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60100</p>
+</td><td>
+<p class="text-left">Invalid index</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60101</p>
+</td><td>
+<p class="text-left">Invalid access</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60102</p>
+</td><td>
+<p class="text-left">Buffer too small</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60103</p>
+</td><td>
+<p class="text-left">Type not supported</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60104</p>
+</td><td>
+<p class="text-left">Out of memory</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60105</p>
+</td><td>
+<p class="text-left">No data available</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60106</p>
+</td><td>
+<p class="text-left">Invalid data</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60107</p>
+</td><td>
+<p class="text-left">Invalid arg</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60108</p>
+</td><td>
+<p class="text-left">Value out of range</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60200</p>
+</td><td>
+<p class="text-left">Server is busy</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60201</p>
+</td><td>
+<p class="text-left">MDP API not initialized</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60F00</p>
+</td><td>
+<p class="text-left">Not implemented</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA61000</p>
+</td><td>
+<p class="text-left">Not supported</p>
+</td></tr><tr><td>
+<p class="text-left">0xECA60FFF</p>
+</td><td>
+<p class="text-left">Unexpected error</p>
+</td></tr></tbody></table></div><div class="textmodule" id="263285515"><h2 class="subheading">Module specific error codes</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Code</p></th><th><p class="text-left">Module</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0xECAF0401</p></td><td><p class="text-left">User Mgmt</p></td><td><p class="text-left">User already exists</p></td></tr><tr><td><p class="text-left">0xECAF0402</p></td><td><p class="text-left">User Mgmt</p></td><td><p class="text-left">User does not exist</p></td></tr><tr><td><p class="text-left">0xECAF0403</p></td><td><p class="text-left">User Mgmt</p></td><td><p class="text-left">Group already exists</p></td></tr><tr><td><p class="text-left">0xECAF0404</p></td><td><p class="text-left">User Mgmt</p></td><td><p class="text-left">Group does not exist</p></td></tr><tr><td><p class="text-left">0xECAF0410</p></td><td><p class="text-left">SMB</p></td><td><p class="text-left">Server is not installed</p></td></tr><tr><td><p class="text-left">0xECAF0411</p></td><td><p class="text-left">SMB</p></td><td><p class="text-left">Share already exists</p></td></tr><tr><td><p class="text-left">0xECAF0412</p></td><td><p class="text-left">SMB</p></td><td><p class="text-left">Share does not exist</p></td></tr><tr><td><p class="text-left">0xECAF0420</p></td><td><p class="text-left">TwinCAT</p></td><td><p class="text-left">Ads route already exists</p></td></tr><tr><td><p class="text-left">0xECAF0421</p></td><td><p class="text-left">TwinCAT</p></td><td><p class="text-left">Ads port could not be opened</p></td></tr><tr><td><p class="text-left">0xECAF0430</p></td><td><p class="text-left">Datastore</p></td><td><p class="text-left">A variable with this name already exists</p></td></tr><tr><td><p class="text-left">0xECAF0431</p></td><td><p class="text-left">Datastore</p></td><td><p class="text-left">Variable with requested name does not exist</p></td></tr><tr><td><p class="text-left">0xECAF0432</p></td><td><p class="text-left">Datastore</p></td><td><p class="text-left">Section with specified name does not exist</p></td></tr><tr><td><p class="text-left">0xECAF0433</p></td><td><p class="text-left">Datastore</p></td><td><p class="text-left">The name of the variable was invalid</p></td></tr><tr><td><p class="text-left">0xECAF0440</p></td><td><p class="text-left">Registry</p></td><td><p class="text-left">The name of the key (e.g. "HKLM") was invalid</p></td></tr><tr><td><p class="text-left">0xECAF0601</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">RESTART/ computer must be restarted for the graphics mode to work</p></td></tr><tr><td><p class="text-left">0xECAF0602</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">FAILED/ display driver failed specified graphics mode</p></td></tr><tr><td><p class="text-left">0xECAF0603</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">BADMODE/ graphics mode is not supported</p></td></tr><tr><td><p class="text-left">0xECAF0604</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">NOTUPDATED/ unable to write settings to the registry</p></td></tr><tr><td><p class="text-left">0xECAF0605</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">BADFLAGS/ invalid set of flags</p></td></tr><tr><td><p class="text-left">0xECAF0606</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">BADPARAM/ Invalid parameter or invalid combination of flags</p></td></tr><tr><td><p class="text-left">0xECAF0607</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">BADDUALVIEW/ System is DualView capable</p></td></tr><tr><td><p class="text-left">0xECAF0608</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">Com Port not set</p></td></tr><tr><td><p class="text-left">0xECAF0609</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">Invalid Value</p></td></tr><tr><td><p class="text-left">0xECAF0610</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">Invalid Command</p></td></tr><tr><td><p class="text-left">0xECAF0611</p></td><td><p class="text-left">Display</p></td><td><p class="text-left">Invalid Com Port</p></td></tr><tr><td><p class="text-left">0xECAF0701</p></td><td><p class="text-left">Mass Storage Monitoring</p></td><td><p class="text-left">Flashdrive data not available</p></td></tr><tr><td><p class="text-left">0xECAF0702</p></td><td><p class="text-left">Mass Storage Monitoring</p></td><td><p class="text-left">Hard disk data not available</p></td></tr></tbody></table></div><div class="p"></div><h2 class="subheading">Examples:</h2><pre class="prettyprint lang-st">hrErrorCode = 16#ECA8_0745</pre><p>The error code group is 0xECA8, therefore it is a TwinCAT Ads error.<br />With 0x0745 it is therefore a timeout error.</p><div class="p"></div><pre class="prettyprint lang-st">hrErrorCode = 16#ECA6_0105</pre><p>The error code group is 0xECA6, therefore it is a general IPC diagnostic error.<br />The error 0xECA60105 means "No data available". The selected parameter is not available.</p><div class="p"></div><pre class="prettyprint lang-st">hrErrorCode = 16#ECA8_0701</pre><p>The error code group is 0xECA8, therefore it is a TwinCAT Ads error.<br />The error 0x0701 means that a service is not supported. The TwinCAT minimal version described in the system requirements is probably not being used.</p><div class="p"></div><div class="textmodule" id="263282955"><h2 class="subheading">ADS error codes</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Code</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0xECA8xxxx</p>
+</td><td><p class="text-left">The low word contains a ADS result code</p>
+</td></tr></tbody></table><p>See also: <a href="ms-xhelp:///?Id=beckhoff-f770-4bea-adfe-81dc127ca2fd">ADS Return Codes</a></p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f770-4bea-adfe-81dc127ca2fd"></a></div></div><div class="textmodule" id="263280395"><h2 class="subheading">API error codes</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Code</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0xECA7xxxx</p>
+</td><td><p class="text-left">The low word contains an error code from a system call.</p>
+</td></tr></tbody></table><p>See also: <a href="ms-xhelp:///?Id=beckhoff-a214-4a16-bc31-fabee493e8c4">Win32 Error Codes</a></p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a214-4a16-bc31-fabee493e8c4"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

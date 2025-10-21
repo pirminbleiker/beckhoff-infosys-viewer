@@ -1,0 +1,73 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953639819" /><meta name="releaseid" content="16953639819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnCodeGradesQR</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnCodeGradesQR" /><meta name="Microsoft.Help.Id" content="beckhoff-c373-4237-880a-cf0849141368" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38896" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnCodeGradesQR" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnCodeGradesQR" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Describes code quality grades for QR codes according to ISO / IEC 15415:2011 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953639819" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953639819" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953639819"><h1 class="heading" style="color:black;">TcVnCodeGradesQR</h1><p>Describes code quality grades for QR codes according to ISO / IEC 15415:2011. The grades range from 0 (very bad) to 4 (very good).</p><div class="textmodule" id="16953640843"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953640843-4cc')" id="16953640843-4cc_b"></button><code id="16953640843-4cc">struct TcVnCodeGradesQR<br />{<br />    unsigned char nDecode;<br />    unsigned char nSymbolContrast;<br />    unsigned char nModulation;<br />    unsigned char nReflectanceMargin;<br />    unsigned char nFixedPatternDamage;<br />    unsigned char nAxialNonuniformity;<br />    unsigned char nGridNonuniformity;<br />    unsigned char nUnusedErrorCorrection;<br />    unsigned char nFormatInfo;<br />    unsigned char nVersionInfo;<br />    unsigned char nOverall;<br />};</code></pre></div><div class="textmodule" id="16953642635"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nDecode</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Decode grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSymbolContrast</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Symbol contrast grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nModulation</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Modulation grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nReflectanceMargin</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Reflectance margin grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nFixedPatternDamage</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Fixed pattern damage grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nAxialNonuniformity</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Axial nonuniformity grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nGridNonuniformity</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Grid nonuniformity grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nUnusedErrorCorrection</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Unused error correction grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nFormatInfo</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Format information grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nVersionInfo</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Version information grade</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nOverall</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">Overall code grade, i.e. the minimum achieved individual grade</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

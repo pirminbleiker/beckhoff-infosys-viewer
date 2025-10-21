@@ -1,0 +1,198 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="286125323" /><meta name="releaseid" content="286125323" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Limitations, special cases</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Limitations, special cases" /><meta name="Microsoft.Help.Id" content="beckhoff-f57a-4b50-a952-dc2f05b54a91" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-016c-46c2-b6b6-f587b3411241" /><meta name="Microsoft.Help.TOCOrder" content="30767" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Limitations" /><meta name="Microsoft.Help.F1" content="special cases" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Limitations" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.special cases" /><meta name="Microsoft.Help.Keywords" content="Limitation of the look-ahead range" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="Microsoft.Help.Keywords" content="Explicit cancellation of the look-ahead range, #FLUSH, Read synchronous V.E. variable" /><meta name="Microsoft.Help.Keywords" content="&quot;Overlapping&quot; path-related pre-output" /><meta name="Microsoft.Help.Keywords" content="Combination of MNS_SNS with and without pre-output path" /><meta name="Microsoft.Help.Keywords" content="Pre-output between output and synchronisation points of an MVS_SNS" /><meta name="System.Keywords" content="Limitation of the look-ahead range" /><meta name="System.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Explicit cancellation of the look-ahead range, #FLUSH, Read synchronous V.E. variable" /><meta name="System.Keywords" content="&quot;Overlapping&quot; path-related pre-output" /><meta name="System.Keywords" content="Combination of MNS_SNS with and without pre-output path" /><meta name="System.Keywords" content="Pre-output between output and synchronisation points of an MVS_SNS" /><meta name="Description" content="The described look-ahead range is limited due to resource limitation and the requirement for the NC program to run up as soon as possible after start ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5290 | Cutting Plus" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="286125323" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="286125323" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fc0c-4d0e-812c-fb838f1f601f">TF5290 | Cutting Plus</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-286125323"><h1 class="heading" style="color:black;">Limitations, special cases</h1><h2 class="subheading"><strong>Limitation of the look-ahead range</strong></h2><p>The described look-ahead range is limited due to resource limitation and the requirement for the NC program to run up as soon as possible after start. </p><p>The default limits the maximum number of blocks considered for pre-output to 10 blocks; this can be set in P-CHAN-00603 (or in P-STUP-00061). Depending on the block length, this results in a maximum joint width.</p><p>If an M/H function is brought forward beyond the look-ahead range, the M/H function is only brought forward automatically as far as the look-ahead range permits.</p><div class="p"></div><h2 class="subheading">Programming Example</h2><p><strong>Limitation of the look-ahead range</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">%microjoint4</div><div class="cnc-codeblock">N01 G00 G90 X0 Y0</div><div class="cnc-codeblock">N02 G01  F10000</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N03 V.G.M_FCT[100].PRE_OUTP_PATH = 28.6; in mm</div><div class="cnc-codeblock">N20 G91 Y1</div><div class="cnc-codeblock">N21 Y1  ; -&gt; planned MicroJoint at Y1.4 mm</div><div class="cnc-codeblock">N22 Y1</div><div class="cnc-codeblock">N23 Y1</div><div class="cnc-codeblock">N24 Y1</div><div class="cnc-codeblock">N25 Y1</div><div class="cnc-codeblock">…</div><div class="cnc-codeblock">N37 Y1</div><div class="cnc-codeblock">N38 Y1</div><div class="cnc-codeblock">N39 Y1   ; -&gt; real MicroJoint caused by block number limitation</div><div class="cnc-codeblock">N40 Y1</div><div class="cnc-codeblock">N41 Y1</div><div class="cnc-codeblock">N42 Y1</div><div class="cnc-codeblock">N43 Y1</div><div class="cnc-codeblock">N44 Y1</div><div class="cnc-codeblock">N45 Y1</div><div class="cnc-codeblock">N46 Y1</div><div class="cnc-codeblock">N47 Y1</div><div class="cnc-codeblock">N48 Y1</div><div class="cnc-codeblock">N49 Y1</div><div class="cnc-codeblock">N50 <strong>M100</strong> M26</div><div class="cnc-codeblock">N99 M30</div><div class="p"></div><figure class="img_fixed_column"><img src="/tf5290_cnc_cutting_plus/1033/Images/png/286397963__en__Web.png" width="608" height="192" alt="9399593" /><figcaption>Limitation of the pre-output path of the M function to 10 blocks</figcaption></figure><div class="p"></div><h2 class="subheading"><strong>Explicit cancellation of the look-ahead range, #FLUSH, Read synchronous V.E. variable</strong></h2><p>The look-ahead range of M functions is reset by flushing the channel (#FLUSH or #FLUSH WAIT). In other words, the pre-output of M functions cannot be reversed beyond the #FLUSH point.</p><p>An implicit #FLUSH WAIT, i.e. the channel is flushed, can also be executed when a synchronous V.E variable (see [EXTV]) is read. A pre-output via the read access of a synchronous V.E. variable is therefore not possible either.</p><p>If an M/H function is brought forward beyond the look-ahead range, the M/H function is only brought forward automatically as far as the look-ahead range permits.</p><div class="p"></div><h2 class="subheading">Programming Example</h2><p><strong>Explicit cancellation of the look-ahead range, #FLUSH, Read synchronous V.E. variable</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">%microjoint6</div><div class="cnc-codeblock">N01 G00 G90 X0 Y0</div><div class="cnc-codeblock">N02 G01  F10000</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 V.G.M_FCT[100].PRE_OUTP_PATH = 28.6; in mm</div><div class="cnc-codeblock">N20 G91 Y1</div><div class="cnc-codeblock">N21 Y1 ; -&gt; planned MicroJoint at Y1.4 mm</div><div class="cnc-codeblock">N22 Y1</div><div class="cnc-codeblock">N23 Y1</div><div class="cnc-codeblock">…</div><div class="cnc-codeblock">N38 Y1</div><div class="cnc-codeblock">N39 Y1</div><div class="cnc-codeblock">N40 Y1</div><div class="cnc-codeblock">N41 Y1</div><div class="cnc-codeblock">N42 Y1</div><div class="cnc-codeblock">N43 Y1</div><div class="cnc-codeblock">N44 Y1</div><div class="cnc-codeblock">N400#FLUSH   ; -&gt; MicroJoint inserted at Y24</div><div class="cnc-codeblock">N45 Y1</div><div class="cnc-codeblock">N46 Y1</div><div class="cnc-codeblock">N47 Y1</div><div class="cnc-codeblock">N48 Y1</div><div class="cnc-codeblock">N49 Y1</div><div class="cnc-codeblock">N50 <strong>M100</strong> M26</div><div class="cnc-codeblock">N99 M30</div><div class="p"></div><figure class="img_fixed_column"><img src="/tf5290_cnc_cutting_plus/1033/Images/png/286407691__en__Web.png" width="608" height="192" alt="17487481" /><figcaption>Explicit limitation of the lead distance of the M function</figcaption></figure><div class="p"></div><h2 class="subheading"><strong>"Overlapping" path-related pre-output</strong></h2><p>After a path-related pre-output of the M function is detected, all previously stored motion blocks are output. This corresponds to explicit flushing of the channel (see #FLUSH), thus avoiding delayed processing of the motion blocks. </p><p>As a result, it is not possible to overlap the path range of several M functions.</p><p>If pre-outputs of M/H functions overlap, the individual M/H functions are only brought forward automatically up to the originally programmed position.</p><div class="p"></div><h2 class="subheading">Programming Example</h2><p><strong>"Overlapping" path-related pre-output</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">%microjoint5</div><div class="cnc-codeblock">(* M100 – Laser off, M26 – Laser on *)</div><div class="cnc-codeblock">N01 G00 G90 X0 Y0</div><div class="cnc-codeblock">N02 G01  F10000</div><div class="cnc-codeblock">N03 V.G.M_FCT[101].PRE_OUTP_PATH = 5   ;in mm</div><div class="cnc-codeblock">N04 V.G.M_FCT[102].PRE_OUTP_PATH = 23</div><div class="cnc-codeblock">N05 V.G.M_FCT[103].PRE_OUTP_PATH = 31</div><div class="cnc-codeblock">N20 X10</div><div class="cnc-codeblock">N30 M101 M26</div><div class="cnc-codeblock">N40 X30</div><div class="cnc-codeblock">N50 M102 M26</div><div class="cnc-codeblock">N60 X40</div><div class="cnc-codeblock">N70 M103 M26</div><div class="cnc-codeblock">N80 M30</div><div class="p"></div><figure class="img_fixed_column"><img src="/tf5290_cnc_cutting_plus/1033/Images/png/286417419__en__Web.png" width="646" height="249" alt="23169603" /><figcaption>Theoretical overlapping of MicroJoints in the part</figcaption></figure><div class="p"></div><figure class="img_fixed_column"><img src="/tf5290_cnc_cutting_plus/1033/Images/png/286427147__en__Web.png" width="646" height="249" alt="7199842" /><figcaption>Limitation of overlapping of MicroJoints in the part</figcaption></figure><div class="page-break"></div><h2 class="subheading"><strong>Combination of MNS_SNS with and without pre-output path</strong></h2><div class="p"></div><h2 class="subheading">Programming Example</h2><p><strong>Combination of MNS_SNS with and without pre-output path</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">%microjoint9</div><div class="cnc-codeblock">N01 G01 G90 X0 Y0 F10000</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N02 V.G.M_FCT[100].PRE_OUTP_PATH = 35.6; in mm</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N04 V.G.M_FCT[100].SYNCH = 8 ;MNS_SNS</div><div class="cnc-codeblock">N04 V.G.M_FCT[200].SYNCH = 8 ;MNS_SNS</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N20 X10</div><div class="cnc-codeblock">N40 X30 M100 M200</div><div class="cnc-codeblock">N60 X40</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N99 M30</div><div class="p"></div><h2 class="subheading">Pre-output between output and synchronisation points of an MVS_SNS</h2><p>It is not possible to insert an M/H function of synchronisation type MVS_SNS between output and synchronisation points. The pre-output of the M/H function is then only brought forward up to synchronisation point of the MCS_SNS at the most.</p><div class="p"></div><h2 class="subheading">Programming Example</h2><p>Pre-output of another M/H function of the MVS_SNS type</p><p>The example below shows an attemptyto move M100 between the output and synchronisation points of the M200 (an MVS_SNS with motion). In this case, M100 is not output as required at X9 but at the end of N10, i.e. at X10.</p><div class="cnc-codeblock">N01 G01 G90 X0 Y0 F1000</div><div class="cnc-codeblock">(Definitions of M functions)</div><div class="cnc-codeblock">N02 V.G.M_FCT[100].PRE_OUTP_PATH = 21.0</div><div class="cnc-codeblock">N03 V.G.M_FCT[100].SYNCH = 2  ; MVS_SVS </div><div class="cnc-codeblock">N04 V.G.M_FCT[200].SYNCH = 4  ; MVS_SNS </div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 X10 M200</div><div class="cnc-codeblock">N20 X30</div><div class="cnc-codeblock">N30 X40 M100</div><div class="cnc-codeblock">N40 X0 Y0</div><div class="cnc-codeblock">N50 M30</div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="9.13679in" height="1.29342in" viewBox="0 0 657.849 93.126" xml:space="preserve" color-interpolation-filters="sRGB" class="st18">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvConvertTheme" />
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {marker-end:url(#mrkr13-7);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st3 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st4 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st5 {marker-end:url(#mrkr10-25);marker-start:url(#mrkr10-23);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st6 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st7 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st8 {fill:#0070c0;font-family:Calibri;font-size:1.00001em}
+		.st9 {marker-end:url(#mrkr10-25);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st10 {stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st11 {marker-end:url(#mrkr1-77);stroke:#0070c0;stroke-dasharray:1,2;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st12 {fill:#0070c0;fill-opacity:1;stroke:#0070c0;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st13 {stroke:#0070c0;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st14 {marker-end:url(#mrkr13-89);stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st15 {fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-opacity:1;stroke-width:0.28409090909091}
+		.st16 {stroke:#0070c0;stroke-dasharray:1,2;stroke-linecap:round;stroke-linejoin:round;stroke-width:1}
+		.st17 {stroke:#0070c0;stroke-dasharray:3.5,2.5,0,2.5;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st18 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-7" class="st2" v:arrowType="13" v:arrowSize="2" v:setback="13.08" refX="-13.08" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-4.36,-4.36) " />
+		</marker>
+		<g id="lend10">
+			<path d="M 0 0.75 C -0.414214 0.75 -0.75 0.414214 -0.75 0 -0.75 -0.414214 -0.414214 -0.75 0 -0.75 0.414214 -0.75 0.75 -0.414214 0.75 0 0.75 0.414214 0.414214 0.75 0 0.75 Z " style="stroke:none" />
+		</g>
+		<marker id="mrkr10-23" class="st6" v:arrowType="10" v:arrowSize="2" v:setback="1.77" refX="1.77" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend10" transform="scale(2.68) " />
+		</marker>
+		<marker id="mrkr10-25" class="st6" v:arrowType="10" v:arrowSize="2" v:setback="2.01" refX="-2.01" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend10" transform="scale(-2.68,-2.68) " />
+		</marker>
+		<g id="lend1">
+			<path d="M 1 -1 L 0 0 L 1 1 " style="stroke-linecap:round;stroke-linejoin:round;fill:none" />
+		</g>
+		<marker id="mrkr1-77" class="st12" v:arrowType="1" v:arrowSize="2" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend1" transform="scale(-3.52,-3.52) " />
+		</marker>
+		<marker id="mrkr13-89" class="st15" v:arrowType="13" v:arrowSize="2" v:setback="10.56" refX="-10.56" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-3.52,-3.52) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="group59-1" transform="translate(0.5,-0.5)" v:mID="59" v:groupContext="group">
+			<title>Tabelle.59</title>
+			<g id="shape3-2" v:mID="3" v:groupContext="shape" transform="translate(583.228,-28.3465)">
+				<title>Tabelle.3</title>
+				<path d="M0 93.13 L53.97 93.13" class="st1" />
+			</g>
+			<g id="shape9-8" v:mID="9" v:groupContext="shape" transform="translate(70.8661,-28.3464)">
+				<title>Tabelle.9</title>
+				<desc>N10</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="6.34" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N10</text>			</g>
+			<g id="shape12-11" v:mID="12" v:groupContext="shape" transform="translate(283.465,-28.3465)">
+				<title>Tabelle.12</title>
+				<desc>N20</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="6.34" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N20</text>			</g>
+			<g id="shape13-14" v:mID="13" v:groupContext="shape" transform="translate(496.063,-28.3465)">
+				<title>Tabelle.13</title>
+				<desc>N30</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="6.34" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N30</text>			</g>
+			<g id="shape26-17" v:mID="26" v:groupContext="shape" transform="translate(16.2992,-28.3465)">
+				<title>Tabelle.26</title>
+				<path d="M2.65 93.13 L3.01 93.13 L138.72 93.13" class="st5" />
+			</g>
+			<g id="shape32-26" v:mID="32" v:groupContext="shape" transform="translate(251.157,67.5636) rotate(90)">
+				<title>Tabelle.32</title>
+				<path d="M0 93.13 L11.9 93.13" class="st7" />
+			</g>
+			<g id="shape35-29" v:mID="35" v:groupContext="shape" transform="translate(141.732,-1.42109E-14)">
+				<title>Tabelle.35</title>
+				<desc>10</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="10.22" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />10</text>			</g>
+			<g id="shape36-32" v:mID="36" v:groupContext="shape" transform="translate(425.197,2.84217E-14)">
+				<title>Tabelle.36</title>
+				<desc>30</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="10.22" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />30</text>			</g>
+			<g id="shape37-35" v:mID="37" v:groupContext="shape" transform="translate(566.929,2.84217E-14)">
+				<title>Tabelle.37</title>
+				<desc>40</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="10.22" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />40</text>			</g>
+			<g id="shape38-38" v:mID="38" v:groupContext="shape" transform="translate(563.492,-77.9528)">
+				<title>Tabelle.38</title>
+				<desc>M100</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="19.7362" cy="86.0394" width="39.48" height="14.1732" />
+				<rect x="0" y="78.9528" width="39.4724" height="14.1732" class="st3" />
+				<text x="5.48" y="89.64" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />M100</text>			</g>
+			<g id="shape39-41" v:mID="39" v:groupContext="shape" transform="translate(138.295,-77.9528)">
+				<title>Tabelle.39</title>
+				<desc>M200</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="19.7362" cy="86.0394" width="39.48" height="14.1732" />
+				<rect x="0" y="78.9528" width="39.4724" height="14.1732" class="st3" />
+				<text x="5.48" y="89.64" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />M200</text>			</g>
+			<g id="shape43-44" v:mID="43" v:groupContext="shape" transform="translate(158.031,-28.3465)">
+				<title>Tabelle.43</title>
+				<path d="M0 93.13 L280.45 93.13" class="st9" />
+			</g>
+			<g id="shape44-49" v:mID="44" v:groupContext="shape" transform="translate(441.496,-28.3465)">
+				<title>Tabelle.44</title>
+				<path d="M0 93.13 L138.72 93.13" class="st9" />
+			</g>
+			<g id="shape46-54" v:mID="46" v:groupContext="shape" transform="translate(109.425,64.7795) rotate(90)">
+				<title>Tabelle.46</title>
+				<path d="M0 93.13 L11.9 93.13" class="st7" />
+			</g>
+			<g id="shape47-57" v:mID="47" v:groupContext="shape" transform="translate(534.622,67.3105) rotate(90)">
+				<title>Tabelle.47</title>
+				<path d="M0 93.13 L11.9 93.13" class="st7" />
+			</g>
+			<g id="shape48-60" v:mID="48" v:groupContext="shape" transform="translate(676.354,64.7795) rotate(90)">
+				<title>Tabelle.48</title>
+				<path d="M0 93.13 L11.9 93.13" class="st7" />
+			</g>
+			<g id="shape49-63" v:mID="49" v:groupContext="shape">
+				<title>Tabelle.49</title>
+				<desc>0</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="13.26" y="89.64" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />0</text>			</g>
+			<g id="shape50-66" v:mID="50" v:groupContext="shape" transform="translate(490.102,64.7795) rotate(-90)">
+				<title>Tabelle.50</title>
+				<path d="M0 93.13 L35.43 93.13" class="st10" />
+			</g>
+			<g id="shape51-69" v:mID="51" v:groupContext="shape" transform="translate(583.228,122.472) rotate(180)">
+				<title>Tabelle.51</title>
+				<path d="M0 93.13 L425.2 93.13" class="st10" />
+			</g>
+			<g id="shape52-72" v:mID="52" v:groupContext="shape" transform="translate(236.984,29.3465) rotate(90)">
+				<title>Tabelle.52</title>
+				<path d="M0 93.13 L35.43 93.13" class="st11" />
+			</g>
+			<g id="shape53-78" v:mID="53" v:groupContext="shape" transform="translate(127.559,-1.41731)">
+				<title>Tabelle.53</title>
+				<desc>9</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="16.2992" cy="86.0394" width="32.6" height="14.1732" />
+				<rect x="0" y="78.9528" width="32.5984" height="14.1732" class="st3" />
+				<text x="13.26" y="89.64" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />9</text>			</g>
+			<g id="shape54-81" v:mID="54" v:groupContext="shape" transform="translate(236.843,64.7795) rotate(90)">
+				<title>Tabelle.54</title>
+				<path d="M0 93.13 L11.9 93.13" class="st13" />
+			</g>
+			<g id="shape55-84" v:mID="55" v:groupContext="shape" transform="translate(251.157,29.3465) rotate(90)">
+				<title>Tabelle.55</title>
+				<path d="M0 93.13 L24.87 93.13" class="st14" />
+			</g>
+			<g id="shape56-90" v:mID="56" v:groupContext="shape" transform="translate(143.858,-63.7795)">
+				<title>Tabelle.56</title>
+				<path d="M0 93.13 L14.17 93.13" class="st16" />
+			</g>
+			<g id="shape57-93" v:mID="57" v:groupContext="shape" transform="translate(251.157,15.1732) rotate(90)">
+				<title>Tabelle.57</title>
+				<path d="M0 93.13 L14.31 93.13" class="st17" />
+			</g>
+			<g id="shape58-96" v:mID="58" v:groupContext="shape" transform="translate(676.354,15.1732) rotate(90)">
+				<title>Tabelle.58</title>
+				<path d="M0 93.13 L14.31 93.13" class="st17" />
+			</g>
+		</g>
+	</g>
+</svg><figcaption>Attempted pre-output with another M/H function of the MVS_SNS type</figcaption></div><div class="p"></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

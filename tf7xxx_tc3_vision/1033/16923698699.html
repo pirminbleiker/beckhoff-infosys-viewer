@@ -1,0 +1,41 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16923698699" /><meta name="releaseid" content="16923698699" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVn2dCodeSearchStrategy</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVn2dCodeSearchStrategy" /><meta name="Microsoft.Help.Id" content="beckhoff-45e1-416a-8c4f-f63c28271f0f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07a1-4c3c-b9b6-44d3652049ba" /><meta name="Microsoft.Help.TOCOrder" content="37198" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVn2dCodeSearchStrategy" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVn2dCodeSearchStrategy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="Microsoft.Help.Keywords" content="Further information" /><meta name="Microsoft.Help.Keywords" content="Related functions" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="System.Keywords" content="Further information" /><meta name="System.Keywords" content="Related functions" /><meta name="Description" content="Offers search strategies for 2d code reading (multiple TCVN_CSS_XXX_INVERTED or multiple TCVN_CSS_XXX_FLIPPED cannot be combined) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16923698699" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16923698699" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16923698699"><h1 class="heading" style="color:black;">ETcVn2dCodeSearchStrategy</h1><div class="textmodule" id="7135553803"></div><p>Offers search strategies for 2d code reading (multiple TCVN_CSS_XXX_INVERTED or multiple TCVN_CSS_XXX_FLIPPED cannot be combined).</p><div class="textmodule" id="16923699723"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16923699723-4cc')" id="16923699723-4cc_b"></button><code id="16923699723-4cc">TYPE ETcVn2dCodeSearchStrategy :<br />(<br />    TCVN_CSS_DEFAULT            := 1,<br />    TCVN_CSS_ONLY_NOT_INVERTED  := 8,<br />    TCVN_CSS_FIRST_NOT_INVERTED := 10,<br />    TCVN_CSS_ONLY_INVERTED      := 12,<br />    TCVN_CSS_FIRST_INVERTED     := 14,<br />    TCVN_CSS_ONLY_NOT_FLIPPED   := 64,<br />    TCVN_CSS_FIRST_NOT_FLIPPED  := 80,<br />    TCVN_CSS_ONLY_FLIPPED       := 96,<br />    TCVN_CSS_FIRST_FLIPPED      := 112<br />)UDINT;<br />END_TYPE</code></pre></div><div class="textmodule" id="16923701515"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">TCVN_CSS_DEFAULT</p>
+                </td><td>
+                  <p class="text-left">The algorithm searches for codes using the default searching strategy, all other flags are ignored (dependant on code type).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_ONLY_NOT_INVERTED</p>
+                </td><td>
+                  <p class="text-left">The algorithm searches for codes only in the non-inverted image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_FIRST_NOT_INVERTED</p>
+                </td><td>
+                  <p class="text-left">The algorithm first searches for codes in the non-inverted and then in the inverted image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_ONLY_INVERTED</p>
+                </td><td>
+                  <p class="text-left">The algorithm searches for codes only in the inverted image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_FIRST_INVERTED</p>
+                </td><td>
+                  <p class="text-left">The algorithm first searches for codes in the inverted and then in the non-inverted image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_ONLY_NOT_FLIPPED</p>
+                </td><td>
+                  <p class="text-left">The algorithm searches for codes only in the non-mirrored image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_FIRST_NOT_FLIPPED</p>
+                </td><td>
+                  <p class="text-left">The algorithm first searches for codes in the non-mirrored and then in the mirrored image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_ONLY_FLIPPED</p>
+                </td><td>
+                  <p class="text-left">The algorithm searches for codes only in the mirrored image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_CSS_FIRST_FLIPPED</p>
+                </td><td>
+                  <p class="text-left">The algorithm first searches for codes in the mirrored and then in the non-mirrored image.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="7135555467"><h2 class="subheading">Further information</h2><p>This enum provides setting options for the search strategy of code reading functions. For more information see <a href="ms-xhelp:///?Id=beckhoff-93da-4c1b-a947-606d39d010ea">Code reading search strategies</a>.</p><h2 class="subheading">Related functions</h2><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-7627-4091-a0cb-ddfe8f2baea1">F_VN_ReadDataMatrixCodeExp</a></li><li value="2"><a href="ms-xhelp:///?Id=beckhoff-b18c-46c6-a74e-5e5dc7ff269b">F_VN_ReadQRCodeExp</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7627-4091-a0cb-ddfe8f2baea1"></a><a href="ms-xhelp:///?Id=beckhoff-b18c-46c6-a74e-5e5dc7ff269b"></a><a href="ms-xhelp:///?Id=beckhoff-93da-4c1b-a947-606d39d010ea"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

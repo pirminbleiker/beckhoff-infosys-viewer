@@ -1,0 +1,101 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="356533387" /><meta name="releaseid" content="356533387" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-1dc9-4e4a-8c85-51317b7645ed" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-565a-4a01-b507-5e4826429b26" /><meta name="Microsoft.Help.TOCOrder" content="29215" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="V.G.SERVICE.UUID " /><meta name="Microsoft.Help.Keywords" content="V.G.SERVICE.REQUEST" /><meta name="Microsoft.Help.Keywords" content="V.G.SERVICE.REQUEST_STATE" /><meta name="Microsoft.Help.Keywords" content="V.G.SERVICE.RESPONSE_STATE " /><meta name="Microsoft.Help.Keywords" content="V.G.SERVICE.RESPONSE " /><meta name="Microsoft.Help.Keywords" content="Process" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="Microsoft.Help.Keywords" content="Software Development Kit (SDK)" /><meta name="System.Keywords" content="V.G.SERVICE.UUID " /><meta name="System.Keywords" content="V.G.SERVICE.REQUEST" /><meta name="System.Keywords" content="V.G.SERVICE.REQUEST_STATE" /><meta name="System.Keywords" content="V.G.SERVICE.RESPONSE_STATE " /><meta name="System.Keywords" content="V.G.SERVICE.RESPONSE " /><meta name="System.Keywords" content="Process" /><meta name="System.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Software Development Kit (SDK)" /><meta name="Description" content="The Service Interface consists of 5 V ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Service-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="356533387" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="356533387" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-565a-4a01-b507-5e4826429b26">TF5200 | Service-Interface</a></li></ol></header><article role="main" aria-labelledby="heading-356533387"><h1 class="heading" style="color:black;">Description</h1><div class="metalist"></div><p>The Service Interface consists of 5 V.G. variables. Each CNC channel has its own Service Interface.</p><div class="p"></div><h2 class="subheading"><strong>V.G.SERVICE.UUID</strong> </h2><p>The string variable "V.G.SERVICE.UUID” contains a unique identifier to identify the external service. Several services can listen on the Service Interface at the same time but only the service with the matching UUID will respond to the request.</p><div class="p"></div><h2 class="subheading"><strong>V.G.SERVICE.REQUEST</strong></h2><p>The string variable "V.G.SERVICE.REQUEST” contains the request. The Service Interface places no format restrictions on this variable. Only the CNC program and the external service can correctly assign and interpret this variable.</p><p>The length of this variable is limited to 128 bytes.</p><div class="p"></div><h2 class="subheading"><strong>V.G.SERVICE.REQUEST_STATE</strong></h2><p>For a listening external service, a value unequal to 0 in "V.G.SERVICE.REQUEST_STATE" indicates that a request was issued. The Service Interface ensures that the service only starts its task when the value of the variable is unequal to 0. The rows</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">N00110 ; send request</div><div class="cnc-codeblock">N00120 V.G.SERVICE.REQUEST_STATE = 1</div><div class="cnc-codeblock"></div><p>ensure that a listening external service with matching UUID can start its work.</p><p>The variable "V.G.SERVICE.REQUEST_STATE” in the Service Interface has no other semantic meaning. To simplify processes, this Service Interface sets this variable to 0 when the external service has finished its task.</p><div class="p"></div><h2 class="subheading"><strong>V.G.SERVICE.RESPONSE_STATE</strong> </h2><p>The variable "V.G.SERVICE.RESPONSE_STATE" is the counterpart of the "V.G.SERVICE.REQUEST_STATE” for the response. Typically, this variable is written by the external service after it has finished its task. The CNC program waits for the variable V.G.SERVICE.RESPONSE to assume a particular value before continuing its process. For example, this variable can be used to return error codes or results. In the CNC program above, the rows</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">N00140 ; wait for response</div><div class="cnc-codeblock">N00150 #WAIT FOR V.G.SERVICE.RESPONSE_STATE != 0</div><div class="cnc-codeblock"></div><p>ensure that the CNC program waits until the external service finishes its task. The external service must be implemented accordingly, i.e. it must return a value of unequal to 0 when it ends.</p><p>Otherwise, the variable V.G.SERVICE.RESPONSE_STATE has no other semantic meaning in the Service Interface. To simplify processes, the Service Interface sets this variable to 0 when the CNC program writes the variable "V.G.SERVICE.REQUEST_STATE".</p><div class="p"></div><h2 class="subheading"><strong>V.G.SERVICE.RESPONSE</strong> </h2><p>The string variable "V.G.SERVICE.RESPONSE” contains the response of the external service. In analogy to "V.G.SERVICE.REQUEST", "V.G.SERVICE.RESPONSE” is only limited in its length (128 bytes), not in its format.</p><p>The task of the CNC program is to correctly interpret the variable.</p><div class="p"></div><h2 class="subheading"><strong>Process</strong></h2><p>The typical process is as follows.</p><ol class="list"><li value="1">The external service is started and listens to the Service Interface from then on.</li><li value="2">The CNC program prepares the request.</li><li value="3">The CNC program writes the request on the Service Interface and waits for a response.</li><li value="4">After the request is received, the external service executes its task.</li><li value="5">After its task is finished, the external service prepares a response for the CNC program.</li><li value="6">The external service writes the response back to the Service Interface.</li><li value="7">The CNC program receives the response and continues its process.</li></ol><div class="p"></div><figure class="img_fixed_column"><img src="/tf5200_service_interface/1033/Images/png/356534411__en__Web.png" width="960" height="270" alt="53740974" /><figcaption>Process in Service Interface</figcaption></figure><div class="page-break"></div><h2 class="subheading">Programming Example</h2><p>Process in Service Interface</p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 17.88cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock">N00010 ; move</div>
+<div class="cnc-codeblock">N00020 G00 X10</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00040 ; wait for end of movement</div>
+<div class="cnc-codeblock">N00050 #FLUSH CONTINUE</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00070 ; prepare request for Service Interface</div>
+<div class="cnc-codeblock">N00080 V.G.SERVICE.UUID = "560AACBF-6335-44a9-895A-B27F3ED5E47"</div>
+<div class="cnc-codeblock">N00090 V.G.SERVICE.REQUEST = "3"</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00110 ; send request</div>
+<div class="cnc-codeblock">N00120 V.G.SERVICE.REQUEST_STATE = 1</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00140 ; wait for response</div>
+<div class="cnc-codeblock">N00150 #WAIT FOR V.G.SERVICE.RESPONSE_STATE != 0</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00170 ; process response</div>
+<div class="cnc-codeblock">N00180 #MSG SAVE EXCLUSIVE ["response = %s", V.G.SERVICE.RESPONSE]</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00200 ; continue processing</div>
+<div class="cnc-codeblock">N00210 G00 X20</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">N00230 ; end</div>
+<div class="cnc-codeblock">N00240 M30</div>
+<p class="text-left"> </p>
+</td></tr></tbody></table><div class="p"></div><div class="page-break"></div><h2 class="subheading">Programming Example</h2><p><strong>Square root service - define service</strong></p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 18.00cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">//</div>
+<div class="cnc-codeblock">// Service function that interprets the request as numeral</div>
+<div class="cnc-codeblock">// and returns the square root of the numeral as response.</div>
+<div class="cnc-codeblock">//</div>
+<div class="cnc-codeblock">ISG_SERVICE_CODE squareRoot<strong>(</strong>ISG_SERVICE <strong>*</strong> service<strong>,</strong> char <strong>*</strong> request<strong>,</strong> ADS_UINT32 requestState<strong>,</strong> char <strong>*</strong> response<strong>,</strong> size_t maxResponseSize<strong>,</strong> ADS_UINT32 <strong>*</strong> responseState<strong>)</strong></div>
+<div class="cnc-codeblock"><strong>{</strong></div>
+<div class="cnc-codeblock">  // interpret the request as numeral</div>
+<div class="cnc-codeblock">  double x <strong>=</strong> atof<strong>(</strong>request<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  // check whether the numeral is non-negative</div>
+<div class="cnc-codeblock"><strong>  if</strong> <strong>(</strong>x <strong>&gt;=</strong> 0<strong>)</strong></div>
+<div class="cnc-codeblock"><strong>  {</strong></div>
+<div class="cnc-codeblock">    // if yes, calculate the square root</div>
+<div class="cnc-codeblock">    double y <strong>=</strong> sqrt<strong>(</strong>x<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // convert root into string</div>
+<div class="cnc-codeblock">    // and write quotient in response buffer</div>
+<div class="cnc-codeblock">    sprintf_s<strong>(</strong>response<strong>,</strong> maxResponseSize<strong>,</strong> "%f"<strong>,</strong> y<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // set response status to 1 to signal success</div>
+<div class="cnc-codeblock"><strong>    *</strong>responseState <strong>=</strong> 1<strong>;</strong></div>
+<div class="cnc-codeblock"><strong>  }</strong></div>
+<div class="cnc-codeblock"><strong>  else</strong></div>
+<div class="cnc-codeblock"><strong>  {</strong></div>
+<div class="cnc-codeblock">    // otherwise write error message in the </div>
+<div class="cnc-codeblock">    // response buffer</div>
+<div class="cnc-codeblock">    sprintf_s<strong>(</strong>response<strong>,</strong> maxResponseSize<strong>,</strong><br />     "ERROR: cannot calc square root of negative number %f"<strong>,</strong> x<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // set response status to 99 to signal an </div>
+<div class="cnc-codeblock">    // error</div>
+<div class="cnc-codeblock"><strong>    *</strong>responseState <strong>=</strong> 99<strong>;</strong></div>
+<div class="cnc-codeblock"><strong>  }</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  // the service function itself was not finished successfully</div>
+<div class="cnc-codeblock"><strong>  return</strong> ISG_SERVICE_CODE_OK<strong>;</strong></div>
+<div class="cnc-codeblock"><strong>}</strong></div>
+</td></tr></tbody></table><div class="page-break"></div><h2 class="subheading">Programming Example</h2><p><strong>Start service, set up ADS connection and register service</strong></p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 18.00cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock">//</div>
+<div class="cnc-codeblock">// Sets up connection to ADS and defines</div>
+<div class="cnc-codeblock">// and activates the square root service.</div>
+<div class="cnc-codeblock">//</div>
+<div class="cnc-codeblock">void exampleSquareRootService<strong>()</strong></div>
+<div class="cnc-codeblock"><strong>{</strong></div>
+<div class="cnc-codeblock">  // declare connection and service</div>
+<div class="cnc-codeblock">  ISG_SERVICE_CONNECTION connection<strong>;</strong></div>
+<div class="cnc-codeblock">  ISG_SERVICE service<strong>;</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  // set up connection to ADS</div>
+<div class="cnc-codeblock">  // Assumption: SDA-Port = 552, COM-Port = 553</div>
+<div class="cnc-codeblock">  isgServiceConnectionCreateADSLocal<strong>(</strong>552<strong>, </strong>553<strong>, &amp;</strong>connection<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  // define service</div>
+<div class="cnc-codeblock">  isgServiceCreate<strong>(</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // this UUID must match with V.G.SERVICE.UUID</div>
+<div class="cnc-codeblock">    "560AACBF-6335-44a9-895A-8B27F3ED5E47"<strong>,</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // a simple description of the service</div>
+<div class="cnc-codeblock">    "a simple square root service"<strong>,</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // define actual service function</div>
+<div class="cnc-codeblock"><strong>    &amp;</strong>squareRoot<strong>,</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // define connection of service to ADS</div>
+<div class="cnc-codeblock"><strong>    &amp;</strong>connection<strong>,</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    // service to be created, result buffer</div>
+<div class="cnc-codeblock"><strong>    &amp;</strong>service</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><strong>  );</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  // poll service interface</div>
+<div class="cnc-codeblock">  isgServicePoll<strong>(&amp;</strong>service<strong>);</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><strong>};</strong></div>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Software Development Kit (SDK)</strong></h2><p>ISG provides a simple SDK to create simple services quickly in C/C++.</p><p>The SDK contains:</p><ul class="list"><li value="1">Header and library files for the Service Interface</li><li value="2">A sample project which implements the square root service</li><li value="3">A sample CNC program which invokes the service</li><li value="4">A batch service which listens to simple Windows batch files on the Service Interface; no C development is needed</li></ul><p>For more information on the required ADS headers/libraries, refer to the text file "sdk/readme.txt” in the zip archive.</p><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

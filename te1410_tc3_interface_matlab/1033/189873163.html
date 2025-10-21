@@ -1,0 +1,65 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="189873163" /><meta name="releaseid" content="189873163" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>TC ADS Async Write</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TC ADS Async Write" /><meta name="Microsoft.Help.Id" content="beckhoff-cb1c-45c6-80e0-9a07f248817f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ebca-4766-b072-a9f1fa6f3022" /><meta name="Microsoft.Help.TOCOrder" content="7808" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TC ADS Async Write" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TC ADS Async Write" /><meta name="Microsoft.Help.Keywords" content="Block input ports" /><meta name="Microsoft.Help.Keywords" content="Block output ports" /><meta name="Microsoft.Help.Keywords" content="Block parameters" /><meta name="Microsoft.Help.Keywords" content="Code generation" /><meta name="System.Keywords" content="Block input ports" /><meta name="System.Keywords" content="Block output ports" /><meta name="System.Keywords" content="Block parameters" /><meta name="System.Keywords" content="Code generation" /><meta name="Description" content="The block &quot;TC ADS Async Write&quot; provides write access to TwinCAT ADS variables ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE1410 | Interface for MATLAB®/Simulink®" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="189873163" lang="en-US" data-node-id="189873163" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3a37-4b21-913e-a7e8be29fa20">TE1410 | TwinCAT 3 Interface for MATLAB®/Simulink®</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-189873163"><h1 class="heading" style="color:black;">TC ADS Async Write</h1><p>The block "TC ADS Async Write" provides write access to TwinCAT ADS variables. You can find this block beneath the subfolder "Asynchronous" of the Beckhoff ADS Library inside the "Simulink Library Browser". </p><p><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/189981835__Web.png" alt="12210489" /> </p><div class="textmodule" id="190125067"><h2 class="subheading">Block input ports</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>NetId</strong> </p>
+</td><td>
+<p class="text-left">The target AMS NetId</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Port</strong> </p>
+</td><td>
+<p class="text-left">The target ADS Port</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>IdxGrp</strong> </p>
+</td><td>
+<p class="text-left">The target ADS Index Group</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>IdxOffs</strong> </p>
+</td><td>
+<p class="text-left">The target ADS Index Offset</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Data</strong> </p>
+</td><td>
+<p class="text-left">The value to be written to the ADS variable</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Trig</strong> </p>
+</td><td>
+<p class="text-left">Positive edge triggers the ADS request</p>
+</td></tr></tbody></table></div><div class="textmodule" id="190127627"><h2 class="subheading">Block output ports</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Busy</strong> </p>
+</td><td>
+<p class="text-left">Boolean flag signaling that the block is currently waiting for an ADS response</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Err</strong> </p>
+</td><td>
+<p class="text-left">Boolean flag signaling an actual ADS error</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>ErrId</strong> </p>
+</td><td>
+<p class="text-left">The ADS error code</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="190130187"><h2 class="subheading">Block parameters</h2><p><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/189985035__Web.png" alt="42785541" /> </p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Block sample time</strong> </p>
+</td><td>
+<p class="text-left">The Simulink block sample time, which is the ADS request interval (referred to the Simulink time but not to the real time)</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Abort simulation on ADS error</strong> </p>
+</td><td>
+<p class="text-left">Stop simulation at the first ADS error</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Data type</strong> </p>
+</td><td>
+<p class="text-left">The data type of the <em>Data</em> input signal, which should be the data type of the transmitted ADS variable</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Data width</strong> </p>
+</td><td>
+<p class="text-left">The width of the <em>Data</em> input signal. Use values greater than 1 to transmit arrays.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>ADS timeout</strong> </p>
+</td><td>
+<p class="text-left">Simulink will wait on a response of the last ADS request until this time span is exceeded (in each time step)</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Direct feed through</strong> </p>
+</td><td>
+<p class="text-left">Evaluate the input values in the output method of the block. This ensures, that the values at the output ports in the current time step belong to the ADS parameters at the input ports of the same time step. Otherwise the output values belong to the input ADS parameters of the previous time step. Activating this option can significantly slow down the simulation.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Create signal labels</strong> </p>
+</td><td>
+<p class="text-left">Signal labels are created for the signal lines, connected to the output ports</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="190131723"><h2 class="subheading">Code generation</h2><p>Code generation is supported only for the TwinCAT Target. </p></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,147 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="223650827" /><meta name="releaseid" content="223650827" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-38d3-4973-9cb8-f6ce8befd1d2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-9f93-44b5-8b20-c8ee0903594b" /><meta name="Microsoft.Help.TOCOrder" content="28916" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="System.Keywords" content="Description" /><meta name="Description" content="Description" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Forward and backward on path" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="223650827" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="223650827" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-608f-4d08-8de3-2ddc67227932">TF5200 | Forward and backward on path</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-223650827"><h1 class="heading" style="color:black;">Description</h1><div class="textmodule" id="124386059"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-STUP-00033</strong></p></td><td><p><span class="index-entry" id="ID0E3AAK"></span><strong>Memory size for backward motion</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the memory size in bytes used for backward motion on the path. During start-up, the NC checks whether the required minimum size is available. If this is not the case, a warning is output and the memory size is set to the required minimum value. If the size is set to 0, the “forward/ backward motion on the path” function is not available. The maximum size is only limited by the resources available on the PC.</p></td></tr><tr><td><p>Parameter</p></td><td><p>fb_storage_size[i] where i = 0 to 11 <br />(maximum number of channels: 12, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... MAX(UNS32)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="155641227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00041</strong></p></td><td><p><span class="index-entry" id="ID0E6DAK"></span><strong>Synchronisation types of M functions</strong></p></td></tr><tr><td><p>Description</p></td><td><p>In the array m_synch[i], the synchronization type of the corresponding M function is defined. Here, the field index 'i' defines the number of the M function. The value indicates the synchronisation type of the M function, i.e. when a check is made for presence of a PLC acknowledgement. A motion is not executed, or is stopped at the latest towards the end of the block, if no acknowledgement has arrived from the PLC. The synchronisation type is defined as a string constant or a hexadecimal value.</p></td></tr><tr><td><p>Parameter</p></td><td><p>m_synch[i] where i = 0 ... 999 (maximum number of M functions, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>See the table below.</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>NOT_VALID <strong>*</strong></p></td></tr><tr><td><p>Remarks</p></td><td><p>M functions are consumption information and must be fetched (read) by the PLC. This also applies to M functions of the type MOS, MOS_TS, MEP_MOS and MET_MOS. Otherwise, this results in a blocked interface to the HLI in the CNC and as a consequence to an unexpected processing stop.</p><p class="text-left"> </p><p><strong>*Note:</strong></p><p><strong>The default value for internal M functions (M0, M1, M2, M17, M29, M30, M3, M4, M19)<br />is NO_SYNCH.</strong></p><p class="text-left"> </p><p><strong>Caution:</strong></p><p>The following applies to synchronisation types with associated time and path-related pre-output (MET_SVS, MET_MOS, MEP_SVS, MEP_MOS):</p><p>If one of these synchronisation types is later changed into one which requires no pre-output value, P-CHAN-00070 (m_pre_outp[i]) must be assigned to 0. Otherwise, a license error is generated in case of microjoints if this function is not licensed or not enabled (P-CHAN-00600; alternatively P-STUP-00060).</p><p>The time calculation model for the pre-output time of M functions can also be defined for the synchronisation types MET_MOS and MET_SVS P-CHAN-00209.</p><p>Example:</p><p>m_synch[12]         MVS_SVS     0x00000002</p><p class="text-left"> </p><p><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </p><p>Example: m_synch[12]         0x00000002</p></td></tr></tbody></table><div class="p"></div><div class="textmodule" id="437221899"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 3.0cm;"></col><col style="width: 12.06cm;"></col></colgroup><tbody><tr><td><p><strong>Constant</strong></p></td><td><p><strong>Value</strong></p></td><td><p><strong>Meaning</strong></p></td></tr><tr><td><p>NOT_VAILD</p></td><td><p>-1</p></td><td><p>No valid M function</p></td></tr><tr><td><p>NO_SYNCH</p></td><td><p>0x00000000</p></td><td><p>No output of M function to PLC</p></td></tr><tr><td><p>MOS</p></td><td><p>0x00000001</p></td><td><p>Output of M function to PLC without synchronisation. If the M function is programmed within a motion block, the output of the M function is executed before the movement. M function must be fetched from PLC!</p></td></tr><tr><td><p>MVS_SVS</p></td><td><p>0x00000002</p></td><td><p>Output of the M function to the PLC before the motion block,<br />synchronisation before the motion block</p></td></tr><tr><td><p>MVS_SNS</p></td><td><p>0x00000004</p></td><td><p>Output of the M function to the PLC before the motion block,<br />synchronisation after the motion block</p></td></tr><tr><td><p>MNS_SNS</p></td><td><p>0x00000008</p></td><td><p>Output of the M function to the PLC after the motion block,<br />synchronisation after the motion block</p></td></tr><tr><td><p>MNE_SNS</p></td><td><p>0x00000020</p></td><td><p>Output of M function to PLC after measurement event and removal of distance to go,<br />synchronisation after motion block (for edge banding option only)</p></td></tr><tr><td><p>MVS_SLM</p></td><td><p>0x00004000</p></td><td><p>Late synchronisation, output of M function to PLC within the block, synchronisation during transition to G01/G02/G03 (implicit synchronisation)</p></td></tr><tr><td><p>MVS_SLP</p></td><td><p>0x00008000</p></td><td><p>Late synchronisation, output of M function to PLC within the block, synchronisation by NC command #EXPL SYN (explicit synchronisation)</p></td></tr><tr><td><p>MOS_TS</p></td><td><p>0x00040000</p></td><td><p>Output of the M function to the PLC before motion block without synchronisation,<br />CNC calculates sampling time offset for high-precision time output in the PLC.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>MEP_MOS</p></td><td><p>0x00100000</p></td><td><p>Pre-output of M function with specified path, without synchronisation.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>MET_MOS</p></td><td><p>0x00200000</p></td><td><p>Pre-output of M function with specified time, without synchronisation.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>BWD_SYNCH</p></td><td><p>0x00400000</p></td><td><p>Synchronisation of M function during backward motion with MVS_SVS</p></td></tr><tr><td><p>FWD_SYNCH</p></td><td><p>0x00800000</p></td><td><p>Synchronisation of M function during 'Simulated forward motion' based on the defined synchronisation type</p></td></tr><tr><td><p>MEP_SVS</p></td><td><p>0x01000000</p></td><td><p>Output of M function with specified path, synchronisation before next block</p></td></tr><tr><td><p>MET_SVS</p></td><td><p>0x02000000</p></td><td><p>Pre-output of M function with specified time, synchronisation before next block</p></td></tr><tr><td><p>FAW_SYNCH</p></td><td><p>0x10000000</p></td><td><p>Decoding stop (Flush and Wait): Output of M function to PLC and stop of program decoding at block end until program run is completed. FAW_SYNCH can be set in addition to other synchronisation types. M functions with FAW_SYNCH may not be used when tool radius compensation (TRC), polynomial contouring and HSC mode are active.</p></td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a></div></div><div class="p"></div><div class="textmodule" id="157870091"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00275</strong></p>
+</td><td><p><span class="index-entry" id="ID0ERSAK"></span><strong>Backward movement with external position offsets</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The programmed path contour can be shifted by external online influences. Subsequent synchronisation can signal this position offset to the entire NC channel (see #CHANNEL INIT[CMDPOS]). This deletes the offset, i.e. an absolute programmed position then does not include an offset.</p>
+<p>During forward/backward movement, external offsets are not moved backward like other motions defined in NC program. If there is backward movement on a program position with an external offset, there are two options:</p>
+<ol class="numlist-in-table"><li value="1">A further backward movement is not allowed since the positions specified in the NC program must also be reached in the backward direction without offset.</li><li value="2">The offset is retained and backward movement is allowed to continue. The current absolute positions defined in NC program are no longer valid since they are shifted by the currently valid offset.</li></ol>
+
+<p class="text-left"> </p>
+<p>These offsets may be caused by:</p>
+<ul class="list-in-table"><li value="1">Manual mode actions</li><li value="2">Shifting the contour with 'Jog of Path' (see [FCT-C15])</li><li value="3">Compensations executed online (see [FCT-C20]</li></ul>
+
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.with_offset</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: No backward movement is possible over the program position of an external offset. The backward movement storage is cleared automatically (as for a #BACKWARD STORAGE CLEAR).</p>
+<p>1: A backward movement is possible beyond the program position of an external offset is possible. The active offset at the time of reversal is retained.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>The backward movement is stopped when the following online influences occur:</p>
+<p>- Measurement with G100</p>
+<p>- Homing with G74</p>
+<p>- Deselection of Online Tool Compensation with #OTC OFF</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="157875467"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00276</strong></p>
+</td><td><p><span class="index-entry" id="ID0EGZAK"></span><strong>Programmed M00 stop during backward movements</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop during backward movements with M00.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_m00_backward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The process also stops in the backward direction with M00.</p>
+<p>1: Stopping with M00 is omitted in the backward direction.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157880459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00277</strong></p>
+</td><td><p><span class="index-entry" id="ID0EM4AK"></span><strong>Programmed M00 stop during next forward movements</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop in next forward movements with M00.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_m00_2nd_forward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: Motion is also stopped with M00 in the next forward motion.</p>
+<p>1: Stopping with M00 is omitted in the next forward direction.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157885451"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00278</strong></p>
+</td><td><p><span class="index-entry" id="ID0ESBBK"></span><strong>Programmed M01 stop during backward movement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop during backward movement with M01.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_m01_backward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The process also stops in backward direction with M01.</p>
+<p>1: Stopping with M01 is omitted in the backward direction.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157903627"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00279</strong></p>
+</td><td><p><span class="index-entry" id="ID0EYFBK"></span><strong>Programmed M01 stop during next forward movement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppression of stop on next forward movement with M01.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_m01_2nd_forward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The process is also stopped in next forward direction with M01.</p>
+<p>1: Stopping with M01 omitted in next forward direction.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157909003"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00308</strong></p>
+</td><td><p><span class="index-entry" id="ID0E5JBK"></span><strong>Response at STOP marks during backward movement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop at STOP during backward movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_stop_backward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The movement stops at the STOP mark during backward movement.</p>
+<p>1: The STOP mark is ignored during backward movement</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>This parameter is available as of CNC Build V3.1.3039.01.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157913995"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00309</strong></p>
+</td><td><p><span class="index-entry" id="ID0EEOBK"></span><strong>Response at STOP marks during forward movement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop at STOP during forward movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_stop_1st_forward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The motion stops at the STOP mark during forward movement.</p>
+<p>1: The STOP mark is ignored during forward movement.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>This parameter is available as of CNC Build V3.1.3039.01.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="157918731"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00310</strong></p>
+</td><td><p><span class="index-entry" id="ID0EKSBK"></span><strong>Response at STOP marks during repeated forward movement</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Suppress stop at STOP during forward movement after previous backward movement.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>forward_backward.disable_stop_2nd_forward</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: The motion always stops at the STOP mark during repeated forward movement.</p>
+<p>1: The STOP mark is ignored during forward movement after previous backward movement.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>This parameter is available as of CNC Build V3.1.3039.01.</p>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a><a href="ms-xhelp:///?Id=beckhoff-38d3-4973-9cb8-f6ce8befd1d2"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

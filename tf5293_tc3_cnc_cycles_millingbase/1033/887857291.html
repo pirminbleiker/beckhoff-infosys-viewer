@@ -1,0 +1,54 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="887857291" /><meta name="releaseid" content="887857291" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameterisation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameterisation" /><meta name="Microsoft.Help.Id" content="beckhoff-1f6a-4d02-8bfd-630bb05be7f6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-663b-459b-af94-ea43fc780cef" /><meta name="Microsoft.Help.TOCOrder" content="31102" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameterisation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameterisation" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="Microsoft.Help.Keywords" content="Machining modes:" /><meta name="Microsoft.Help.Keywords" content="Tool types" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Machining modes:" /><meta name="System.Keywords" content="Tool types" /><meta name="Description" content="Parameterisation" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5293 | Milling Base" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="887857291" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="887857291" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-887857291"><h1 class="heading" style="color:black;">Parameterisation</h1><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 28.3%;"></col><col style="width: 71.7%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P1</p>
+</td><td><p>Reference plane (absolute)</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Retraction plane (absolute)</p>
+</td></tr><tr><td><p>@P3</p>
+</td><td><p>Safety clearance (relative to the reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P4</p>
+</td><td><p>Depth in Z axis (relative to reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P7</p>
+</td><td><p>Thread pitch (unsigned)</p>
+</td></tr><tr><td><p>@P68</p>
+</td><td><p>Nominal thread diameter</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 24.8%;"></col><col style="width: 75.2%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Maximum infeed in XY plane</p>
+<p>(default = removed in an infeed)</p>
+</td></tr><tr><td><p>@P13</p>
+</td><td><p>Safety clearance to workpiece in the XY plane (relative)</p>
+<p>Default value is the tool radius</p>
+</td></tr><tr><td><p>@P16</p>
+</td><td><p>Finishing allowance</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P30</p>
+</td><td><p>Machining direction:</p>
+<p>0: clockwise (default value)</p>
+<p>1: counter-clockwise</p>
+</td></tr><tr><td><p>@P31</p>
+</td><td><p>Machining mode:</p>
+<p>"Roughing" or 1: Roughing (default value)</p>
+<p>"Finishing" or 2: Finishing</p>
+<p>"Roughing+Finishing" or 3: Roughing and finishing</p>
+</td></tr><tr><td><p>@P37</p>
+</td><td><p>Machining mode:</p>
+<p>1: inner (default value)</p>
+<p>2: outer</p>
+</td></tr><tr><td><p>@P38</p>
+</td><td><p>Machining direction:</p>
+<p>0: top to bottom (default value)</p>
+<p>1: bottom to top</p>
+</td></tr><tr><td><p>@P63</p>
+</td><td><p>Tool type</p>
+<p>1: full profile thread milling cutter (default value)</p>
+<p>2: indexable insert thread milling cutter</p>
+<p>3: Single-flute thread milling cutter</p>
+</td></tr><tr><td><p>@P64</p>
+</td><td><p>Indexable insert cutting width (when indexable insert thread milling cutter is used)</p>
+</td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><h2 class="subheading">Machining modes:</h2><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/887864843__Web.gif" width="1220" height="1220" alt="29760816" /><figcaption>Parameter for inner machining mode</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/887866763__Web.gif" width="1220" height="1220" alt="66520758" /><figcaption>Parameter for outer machining mode</figcaption></figure><h2 class="subheading">Tool types</h2><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/1075596299__Web.gif" width="716" height="500" alt="61815913" /><figcaption>Thread milling cutter types</figcaption></figure><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,74 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="781257995" /><meta name="releaseid" content="781257995" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameterisation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameterisation" /><meta name="Microsoft.Help.Id" content="beckhoff-f20a-45f0-815c-9b9251a5200a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1747-4681-b892-25e5d4601ce7" /><meta name="Microsoft.Help.TOCOrder" content="31127" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameterisation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameterisation" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="Parameterisation" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5293 | Milling Base" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="781257995" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="781257995" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-781257995"><h1 class="heading" style="color:black;">Parameterisation</h1><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 26.5%;"></col><col style="width: 73.5%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P1</p>
+</td><td><p>Reference plane (absolute)</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Retraction plane (absolute)</p>
+</td></tr><tr><td><p>@P3</p>
+</td><td><p>Safety clearance in Z (relative to reference plane/machining height)</p>
+</td></tr><tr><td><p>@P4</p>
+</td><td><p>Depth (relative to reference plane)</p>
+</td></tr><tr><td><p>@P5</p>
+</td><td><p>Maximum infeed in Z</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Maximum infeed in XY</p>
+<p>(Maximum V.G.WZ_AKT.R is recommended to avoid residual material)</p>
+</td></tr><tr><td><p>@P35</p>
+</td><td><p>Reference cycle</p>
+<p>1: SysMillContourPocket.ecy</p>
+<p>2: SysMillContourSpigot.ecy</p>
+</td></tr><tr><td><p>@P36</p>
+</td><td><p>Tool radius used in the reference cycle</p>
+</td></tr><tr><td><p>@P50</p>
+</td><td><p>Identification number of the pocket or blank contour</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.0%;"></col><col style="width: 80.0%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P7</p>
+</td><td><p>Pitch of plunge helix</p>
+<p>Default value = 10% of tool radius</p>
+</td></tr><tr><td><p>@P8</p>
+</td><td><p>Radius of plunge helix</p>
+<p>Default value = 50% of tool radius</p>
+</td></tr><tr><td><p>@P15</p>
+</td><td><p>Finishing allowance at base in reference cycle</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P16</p>
+</td><td><p>Finishing allowance at edge in reference cycle</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P20</p>
+</td><td><p>Feed rate for roughing for milling in the XY plane (specified in mm/min, inch/min)</p>
+</td></tr><tr><td><p>@P21</p>
+</td><td><p>Feed rate for roughing in Z (specified in mm/min, inch/min)</p>
+</td></tr><tr><td><p>@P30</p>
+</td><td><p>Machining direction</p>
+<p>"ClimbMilling" or 0: Down milling (default)</p>
+<p>"UpCutMilling" or 1: Up milling</p>
+</td></tr><tr><td><p>@P32</p>
+</td><td><p>Feed mode in Z</p>
+<p>1: Vertical (default value)</p>
+<p>2: Helical</p>
+</td></tr><tr><td><p>@P51</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P52</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P53</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P54</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P55</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P56</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P57</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P58</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P59</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr><tr><td><p>@P60</p>
+</td><td><p>Identification number of an island contour</p>
+</td></tr></tbody></table><p>Parameters which mainly refer to the Z axis are displayed in the graphic below:</p><p>It is recommended to use the Syntax check.to verify whether the input parameters are correctly assigned.</p><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/781194379__Web.gif" width="682" height="667" alt="45574026" /><figcaption>Parameterisation</figcaption></figure><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

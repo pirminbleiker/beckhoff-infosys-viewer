@@ -1,0 +1,952 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7314231435" /><meta name="releaseid" content="7314231435" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>DynamicStructInstance Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="DynamicStructInstance Class" /><meta name="Microsoft.Help.Id" content="beckhoff-6bde-4e2c-b644-442c4e21b91d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-fc69-4030-ae70-7c27c1ef9f89" /><meta name="Microsoft.Help.TOCOrder" content="49736" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="DynamicStructInstance Class" /><meta name="Microsoft.Help.F1" content="Class DynamicStructInstance" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.DynamicStructInstance Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class DynamicStructInstance" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Events" /><meta name="Microsoft.Help.Keywords" content="Fields" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Events" /><meta name="System.Keywords" content="Fields" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="System ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7314231435" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7314231435" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7314231435"><h1 class="heading" style="color:black;">DynamicStructInstance Class</h1><p>Dynamic struct instance</p><div class="textmodule" id="7324940555"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a>
+          <br />
+  <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">System.Dynamic.DynamicObject</a><br />
+    <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">TwinCAT.TypeSystem.DynamicSymbol</a><br />
+      TwinCAT.TypeSystem.DynamicStructInstance<br />
+        <a href="ms-xhelp:///?Id=beckhoff-9c85-4230-8543-514f85493bdb">TwinCAT.TypeSystem.DynamicRpcStructInstance</a><br />
+        <a href="ms-xhelp:///?Id=beckhoff-0dc4-4b8a-a750-357db1f8cab7">TwinCAT.TypeSystem.DynamicVirtualStructInstance</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-fc69-4030-ae70-7c27c1ef9f89">TwinCAT.TypeSystem</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2"></a><a href="ms-xhelp:///?Id=beckhoff-9c85-4230-8543-514f85493bdb"></a><a href="ms-xhelp:///?Id=beckhoff-0dc4-4b8a-a750-357db1f8cab7"></a><a href="ms-xhelp:///?Id=beckhoff-fc69-4030-ae70-7c27c1ef9f89"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="7324941579"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class DynamicStructInstance : DynamicSymbol, <br />    IStructInstance, ISymbol, IAttributedInstance, IInstance, IBitSize</pre></div><div class="textmodule" id="7324943371"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Class DynamicStructInstance<br />    Inherits DynamicSymbol<br />    Implements IStructInstance, ISymbol, IAttributedInstance, IInstance, <br />    IBitSize</pre><p>The DynamicStructInstance type
+exposes the following members.</p></div><div class="textmodule" id="7324945163"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="23841408" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e47f-4c41-b41a-ff1d49df7572">_InnerSymbol</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Inner symbol object wrapped by this <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="13246088" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bd57-4ae7-8ef8-4dc52ba0db28">AccessRights</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the access rights.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="52105928" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1cf1-4d0a-a205-ba2c28ae03ed">Attributes</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Symbol Attributes
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="66300170" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcb3-4afb-bace-e9fdb906d421">BitSize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the size of the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> in
+bits.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="59830624" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-95d0-4a17-82a5-327876f326f3">ByteSize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the (aligned) size of of the
+Type/Instance in Bytes
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="1604705" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a693-45af-82f9-a1d3b2eb7830">Category</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the category.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="14442352" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d04e-4411-adb1-501a5b084f72">Comment</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the comment of the <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="62872309" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7b53-4cf7-b647-569cd0415b1f">Connection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the connection bound to this <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="28979873" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-67e2-4c02-b65e-5fc670ec9592">ContextMask</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the context mask.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="59492269" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6179-4539-b284-4acab02776ec">DataType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> of the
+<a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="65668378" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5a5a-493b-8b50-6030fd8c56c5">HasRpcMethods</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+has RPC methods</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="54144498" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fc27-4991-b652-9219fc19fe5d">HasValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+has value (only the non VirtualInstances, what means the Symbols
+with locations).
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="17538436" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8e8b-46ae-9675-5a3a6f4ba318">InstanceName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the instance (without periods
+(.)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="23628203" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fc51-4433-8006-a910bf120e31">InstancePath</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the relative / absolute access path to
+the instance (with periods (.))
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="11327239" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-728e-47ce-b5ac-9bad4d1eb54c">IsBitType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is not basing on a full DataType but instead of some sort of bit
+mapping
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="34836289" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3746-44c7-9dcb-ec72042d41e7">IsByteAligned</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates that the Size of the Object is Byte
+aligned (BitSize % 8 == 0)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="45091146" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fbdb-4a6b-971e-68cb3d59126f">IsContainerType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this Symbol is
+acontainer type.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="3167131" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-608f-4799-88e6-7782b563e438">IsPersistent</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this <a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6">ISymbol</a> is
+persistent.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="28504181" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ec40-4deb-a9a4-fba2d5667f2c">IsPointer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates that the <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a> represents
+a Pointer type (Pointer TO)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="55211041" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3bb8-41f5-9303-729249c32f92">IsPrimitiveType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is a primitive type.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="27137329" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0315-4801-a8f5-44fe486a6117">IsReadOnly</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this <a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6">ISymbol</a> is read
+only.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="42909373" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bbd1-44cc-a4ed-d34f4c90579f">IsRecursive</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is recursive.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="50640037" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-65a1-4f81-bd08-5fdb8660e6d7">IsReference</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates that the <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a> represents
+a Reference type (REFERENCE TO)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="53107156" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4dfe-4e34-b256-2f349204269a">IsStatic</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is static.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="8202362" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9ea0-433d-9291-6d4bb3ab5a7d">MemberInstances</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the member instances of the <a href="ms-xhelp:///?Id=beckhoff-82d3-4271-bb19-20e2d7ebb730">Struct
+Instance</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="6712400" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e701-4f19-aa41-75371213f9d5">NormalizedName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the normalized instance name (fixed name
+for dynamic property access that doesn't contain invalid
+characters),
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="60411608" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7969-4494-a273-42e172d84193">NotificationSettings</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the notification settings.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="6833561" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-616d-454b-b006-697fc1933c09">Parent</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the parent Symbol
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="61502054" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ee23-4267-8457-50a77984b5b8">Size</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the size of the <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a> in
+bytes.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="16647574" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-95c4-458d-ac71-52c4b86a3c62">SubSymbols</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the SubSymbols of the <a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6">ISymbol</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="15610444" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5bcc-4919-98aa-0de212b2947e">TypeName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">DataType</a> that is
+used for this <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e47f-4c41-b41a-ff1d49df7572"></a><a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2"></a><a href="ms-xhelp:///?Id=beckhoff-bd57-4ae7-8ef8-4dc52ba0db28"></a><a href="ms-xhelp:///?Id=beckhoff-1cf1-4d0a-a205-ba2c28ae03ed"></a><a href="ms-xhelp:///?Id=beckhoff-dcb3-4afb-bace-e9fdb906d421"></a><a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5"></a><a href="ms-xhelp:///?Id=beckhoff-95d0-4a17-82a5-327876f326f3"></a><a href="ms-xhelp:///?Id=beckhoff-a693-45af-82f9-a1d3b2eb7830"></a><a href="ms-xhelp:///?Id=beckhoff-d04e-4411-adb1-501a5b084f72"></a><a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992"></a><a href="ms-xhelp:///?Id=beckhoff-7b53-4cf7-b647-569cd0415b1f"></a><a href="ms-xhelp:///?Id=beckhoff-67e2-4c02-b65e-5fc670ec9592"></a><a href="ms-xhelp:///?Id=beckhoff-6179-4539-b284-4acab02776ec"></a><a href="ms-xhelp:///?Id=beckhoff-5a5a-493b-8b50-6030fd8c56c5"></a><a href="ms-xhelp:///?Id=beckhoff-fc27-4991-b652-9219fc19fe5d"></a><a href="ms-xhelp:///?Id=beckhoff-8e8b-46ae-9675-5a3a6f4ba318"></a><a href="ms-xhelp:///?Id=beckhoff-fc51-4433-8006-a910bf120e31"></a><a href="ms-xhelp:///?Id=beckhoff-728e-47ce-b5ac-9bad4d1eb54c"></a><a href="ms-xhelp:///?Id=beckhoff-3746-44c7-9dcb-ec72042d41e7"></a><a href="ms-xhelp:///?Id=beckhoff-fbdb-4a6b-971e-68cb3d59126f"></a><a href="ms-xhelp:///?Id=beckhoff-608f-4799-88e6-7782b563e438"></a><a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6"></a><a href="ms-xhelp:///?Id=beckhoff-ec40-4deb-a9a4-fba2d5667f2c"></a><a href="ms-xhelp:///?Id=beckhoff-3bb8-41f5-9303-729249c32f92"></a><a href="ms-xhelp:///?Id=beckhoff-0315-4801-a8f5-44fe486a6117"></a><a href="ms-xhelp:///?Id=beckhoff-bbd1-44cc-a4ed-d34f4c90579f"></a><a href="ms-xhelp:///?Id=beckhoff-65a1-4f81-bd08-5fdb8660e6d7"></a><a href="ms-xhelp:///?Id=beckhoff-4dfe-4e34-b256-2f349204269a"></a><a href="ms-xhelp:///?Id=beckhoff-9ea0-433d-9291-6d4bb3ab5a7d"></a><a href="ms-xhelp:///?Id=beckhoff-82d3-4271-bb19-20e2d7ebb730"></a><a href="ms-xhelp:///?Id=beckhoff-e701-4f19-aa41-75371213f9d5"></a><a href="ms-xhelp:///?Id=beckhoff-7969-4494-a273-42e172d84193"></a><a href="ms-xhelp:///?Id=beckhoff-616d-454b-b006-697fc1933c09"></a><a href="ms-xhelp:///?Id=beckhoff-ee23-4267-8457-50a77984b5b8"></a><a href="ms-xhelp:///?Id=beckhoff-95c4-458d-ac71-52c4b86a3c62"></a><a href="ms-xhelp:///?Id=beckhoff-5bcc-4919-98aa-0de212b2947e"></a></div></div><div class="textmodule" id="7324946187"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="6276272" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0d53-4884-b993-2e025082c39a">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Equals
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="56486451" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/4k87zsw7">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="38616014" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4b30-4884-867e-b9f4e4e78bb3">GetDynamicMemberNames</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the enumeration of all dynamic member
+names.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-579f-4c8e-987c-3618b00bf32b">DynamicSymbol.GetDynamicMemberNames.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="11999810" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ca32-4583-bac3-cf0541a33de2">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the HashCode of the Address
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="40889433" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd549077">GetMetaObject</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides a <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487451">DynamicMetaObject</a> that dispatches to the dynamic
+virtual methods. The object can be encapsulated inside another
+<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487451">DynamicMetaObject</a> to provide custom behavior for
+individual actions. This method supports the Dynamic Language
+Runtime infrastructure for language implementers and it is not
+intended to be used directly from your code.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="32460578" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dfwy45w9">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">Type</a> of the current instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="23709752" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/57ctke0a">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="12061179" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bc1f-4e6a-b198-f3c60b9d429b">OnReadAnyValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading ADS 'Any'
+Values.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="41441748" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2266-48a7-bf29-b8ffdb24cc4e">OnReadRawValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading Raw symbol
+value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="37431412" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a06a-476d-9f6e-05d1ea632a2e">OnReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for the
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="1338388" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-21b5-49b5-a628-7da1cb32b5aa">OnSetInstanceName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets a new InstanceName InstancePath
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="12045493" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-641b-4e13-9cb0-fd44087dfeb3">OnTryReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for the
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="41300576" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4c6e-450d-801f-d0d587651e5a">OnTryWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler Function for writing value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="36160871" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e972-41b0-9b49-5db1c92b3471">OnWriteRawValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading symbols raw
+value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="57012385" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7ef0-44a1-97d3-31a422c935ba">OnWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler Function for writing value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="43349425" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6e60-4ef6-8e46-14c2019be6a0">ReadAnyValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into a new
+created instance of the managed type
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="54600511" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6614-4c39-a02b-70aa1994435a">ReadRawValue.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Symbols raw value
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="21642556" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d215-4f60-bc76-29496f0cab98">ReadRawValue(Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Symbols raw value
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="60565281" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8008-4258-a766-723a3946e646">ReadValue.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="8216624" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9da4-4c41-8df3-3186d4c4fc49">ReadValue(Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="6840752" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b617-4b24-b004-e39939a26424">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf">String</a> that represents this instance.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="61566771" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487513">TryBinaryOperation</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides implementation for binary operations.
+Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as addition and
+multiplication.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="17230035" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487544">TryConvert</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides implementation for type conversion
+operations. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations that convert an object from
+one type to another.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="20852592" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487491">TryCreateInstance</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that initialize a new instance of a dynamic object. This method is
+not intended for use in C# or Visual Basic.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53455603" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487417">TryDeleteIndex</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that delete an object by index. This method is not intended for use
+in C# or Visual Basic.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="11338381" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487542">TryDeleteMember</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that delete an object member. This method is not intended for use
+in C# or Visual Basic.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="34936567" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487575">TryGetIndex</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that get a value by index. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for indexing operations.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="45993650" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-43d0-4c40-ab30-3df8f768b392">TryGetMember</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that get member values. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as getting a value for
+a property.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-5d02-4f32-987c-3e6be47f098d">DynamicSymbol.TryGetMember(GetMemberBinder, Object.)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="11289672" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487539">TryInvoke</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that invoke an object. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as invoking an object
+or a delegate.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="34498184" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487395">TryInvokeMember</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that invoke a member. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as calling a
+method.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="42048205" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1d84-4ffe-89d0-a25d18bed5d8">TryReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="42889526" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487441">TrySetIndex</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that set a value by index. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations that access objects by a
+specified index.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="50461422" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9a63-4a01-8abb-330d277bf63c">TrySetMember</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides the implementation for operations
+that set member values. Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as setting a value for
+a property.
+(Overrides <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487353">DynamicObject.TrySetMember(SetMemberBinder, Object)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="51499621" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487564">TryUnaryOperation</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Provides implementation for unary operations.
+Classes derived from the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a> class can override this method to
+specify dynamic behavior for operations such as negation,
+increment, or decrement.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dd487439">DynamicObject</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="60843413" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="10719805" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c30c-42ba-acf9-9a2ef8880284">TryWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the specified value to the <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="29369383" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1a61-4623-ac38-d64ae0b0ec77">UpdateAnyValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into the
+specified managed value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="62997861" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-26e2-45c5-802b-6edef68fcf22">WriteAnyValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the value represented by the managed
+value to this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="30109838" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4c4e-471c-ae02-857c7cc9202d">WriteRawValue(.Byte.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the Symbol raw Value
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="2553093" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b268-4610-90f1-ead013c6dd97">WriteRawValue(.Byte., Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the Symbol raw Value
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="22977842" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a7cc-40fb-bc57-c282ca1dc439">WriteValue(Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the specified value to the <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="5473990" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="49265914" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f8aa-4449-9bda-4b0043d8f980">WriteValue(Object,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the specified value to the <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0d53-4884-b993-2e025082c39a"></a><a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2"></a><a href="ms-xhelp:///?Id=beckhoff-4b30-4884-867e-b9f4e4e78bb3"></a><a href="ms-xhelp:///?Id=beckhoff-579f-4c8e-987c-3618b00bf32b"></a><a href="ms-xhelp:///?Id=beckhoff-ca32-4583-bac3-cf0541a33de2"></a><a href="ms-xhelp:///?Id=beckhoff-bc1f-4e6a-b198-f3c60b9d429b"></a><a href="ms-xhelp:///?Id=beckhoff-2266-48a7-bf29-b8ffdb24cc4e"></a><a href="ms-xhelp:///?Id=beckhoff-a06a-476d-9f6e-05d1ea632a2e"></a><a href="ms-xhelp:///?Id=beckhoff-21b5-49b5-a628-7da1cb32b5aa"></a><a href="ms-xhelp:///?Id=beckhoff-641b-4e13-9cb0-fd44087dfeb3"></a><a href="ms-xhelp:///?Id=beckhoff-4c6e-450d-801f-d0d587651e5a"></a><a href="ms-xhelp:///?Id=beckhoff-e972-41b0-9b49-5db1c92b3471"></a><a href="ms-xhelp:///?Id=beckhoff-7ef0-44a1-97d3-31a422c935ba"></a><a href="ms-xhelp:///?Id=beckhoff-6e60-4ef6-8e46-14c2019be6a0"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-6614-4c39-a02b-70aa1994435a"></a><a href="ms-xhelp:///?Id=beckhoff-d215-4f60-bc76-29496f0cab98"></a><a href="ms-xhelp:///?Id=beckhoff-8008-4258-a766-723a3946e646"></a><a href="ms-xhelp:///?Id=beckhoff-9da4-4c41-8df3-3186d4c4fc49"></a><a href="ms-xhelp:///?Id=beckhoff-b617-4b24-b004-e39939a26424"></a><a href="ms-xhelp:///?Id=beckhoff-43d0-4c40-ab30-3df8f768b392"></a><a href="ms-xhelp:///?Id=beckhoff-5d02-4f32-987c-3e6be47f098d"></a><a href="ms-xhelp:///?Id=beckhoff-1d84-4ffe-89d0-a25d18bed5d8"></a><a href="ms-xhelp:///?Id=beckhoff-9a63-4a01-8abb-330d277bf63c"></a><a href="ms-xhelp:///?Id=beckhoff-c30c-42ba-acf9-9a2ef8880284"></a><a href="ms-xhelp:///?Id=beckhoff-1a61-4623-ac38-d64ae0b0ec77"></a><a href="ms-xhelp:///?Id=beckhoff-26e2-45c5-802b-6edef68fcf22"></a><a href="ms-xhelp:///?Id=beckhoff-4c4e-471c-ae02-857c7cc9202d"></a><a href="ms-xhelp:///?Id=beckhoff-b268-4610-90f1-ead013c6dd97"></a><a href="ms-xhelp:///?Id=beckhoff-a7cc-40fb-bc57-c282ca1dc439"></a><a href="ms-xhelp:///?Id=beckhoff-f8aa-4449-9bda-4b0043d8f980"></a></div></div><div class="textmodule" id="7324947211"><h2 class="subheading">Events</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="40740047" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9c8f-4f1a-8cb0-4e2151c8b45f">RawValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the RawValue of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> has
+changed.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="31116111" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4f16-4877-8014-cce6f64d19c1">ValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the (Primitive) value of the
+<a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>
+has changed.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9c8f-4f1a-8cb0-4e2151c8b45f"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2"></a><a href="ms-xhelp:///?Id=beckhoff-4f16-4877-8014-cce6f64d19c1"></a></div></div><div class="textmodule" id="7324948235"><h2 class="subheading">Fields</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="11609545" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0236-4dae-ad7b-650c593ffca8">normalizedDict</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Dictionary of normalized Instance Names</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="37377048" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a56d-42ea-81ff-6eacfd260eea">normalizedName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The normalized name of this .
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2">DynamicSymbol</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0236-4dae-ad7b-650c593ffca8"></a><a href="ms-xhelp:///?Id=beckhoff-a56d-42ea-81ff-6eacfd260eea"></a><a href="ms-xhelp:///?Id=beckhoff-3ec0-4bd1-91b8-5f4af6e644d2"></a></div></div><div class="textmodule" id="7324949259"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-fc69-4030-ae70-7c27c1ef9f89">TwinCAT.TypeSystem
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-fc69-4030-ae70-7c27c1ef9f89"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-8d11-4d2d-bc0d-1ebdeaa1ee0d">DynamicStructInstance Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-50f2-4a68-9dff-2c18e69c4cad">DynamicStructInstance Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-9c09-4afa-94ef-98c522c46026">DynamicStructInstance Events</a></li><li><a href="ms-xhelp:///?Id=beckhoff-68fa-4530-b4e4-68f5b4003542">DynamicStructInstance Fields</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

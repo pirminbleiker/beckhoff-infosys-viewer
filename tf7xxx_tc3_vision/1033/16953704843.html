@@ -1,0 +1,65 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953704843" /><meta name="releaseid" content="16953704843" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnPixelFormat</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnPixelFormat" /><meta name="Microsoft.Help.Id" content="beckhoff-520e-4251-8483-00e2bd1d8f7e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38912" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnPixelFormat" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnPixelFormat" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Contains detailed information about the pixel format ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953704843" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953704843" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953704843"><h1 class="heading" style="color:black;">TcVnPixelFormat</h1><div class="textmodule" id="8100203531"></div><p>Contains detailed information about the pixel format.</p><div class="textmodule" id="16953705867"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953705867-4cc')" id="16953705867-4cc_b"></button><code id="16953705867-4cc">struct TcVnPixelFormat<br />{<br />    UCHAR              bSupported : 1;<br />    UCHAR              bSigned : 1;<br />    UCHAR              bPlanar : 1;<br />    UCHAR              bFloat : 1;<br />    BYTE               nChannels;<br />    ETcVnPixelEncoding ePixelEncoding;<br />    ETcVnPixelPackMode ePixelPackMode;<br />    USHORT             nElementSize;<br />    USHORT             nTotalSize;<br />};</code></pre></div><div class="textmodule" id="16953707659"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bSupported</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">If false, the pixel format is not supported.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bSigned</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">If true, pixel intensities are signed values.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bPlanar</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">If true, the image channels are stored planar instead of interleaved (e.g. RRRRRGGGGGBBBBB instead of RGBRGBRGBRGBRGB).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFloat</p>
+                </td><td>
+                  <p class="text-left">UCHAR : 1</p>
+                </td><td>
+                  <p class="text-left">If true, the pixel format is floating point.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nChannels</p>
+                </td><td>
+                  <p class="text-left">BYTE</p>
+                </td><td>
+                  <p class="text-left">Number of channels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ePixelEncoding</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-00b8-4290-b1dc-008968c4b372">ETcVnPixelEncoding</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Pixel encoding</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ePixelPackMode</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-645f-4a73-8d50-dcc331b32e2f">ETcVnPixelPackMode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Pixel pack mode</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nElementSize</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">Size (bit) of a single pixel channel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nTotalSize</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">Size (bit) of all pixel channels</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-00b8-4290-b1dc-008968c4b372"></a><a href="ms-xhelp:///?Id=beckhoff-645f-4a73-8d50-dcc331b32e2f"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

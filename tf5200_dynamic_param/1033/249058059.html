@@ -1,0 +1,211 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="249058059" /><meta name="releaseid" content="249058059" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameters for manual mode</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameters for manual mode" /><meta name="Microsoft.Help.Id" content="beckhoff-8e86-4a8d-8b65-d9972a1d1914" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-953e-4fe6-811a-1e7fc1447892" /><meta name="Microsoft.Help.TOCOrder" content="29379" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameters for manual mode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameters for manual mode" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="manual" /><meta name="Microsoft.Help.Keywords" content="mode" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="manual" /><meta name="System.Keywords" content="mode" /><meta name="Description" content="Parameters for manual mode" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic characteristics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="249058059" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="249058059" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3969-4745-9dd8-33ce28e004cb">TF5200 | Dynamic characteristics</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-249058059"><h1 class="heading" style="color:black;">Parameters for manual mode</h1><div class="textmodule" id="151632779"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00009</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3UCM"></span><strong>Maximum acceleration for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the maximum acceleration for manual operation mode.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.a_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ a_max ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="151595147"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00082</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ES1CM"></span><strong>Acceleration part of manual operation with parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the acceleration part of manual operation mode at the permissible axis acceleration.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.ipo.hb_proz_a_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 … 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: %</p>
+</td><td><p>R: %</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>30</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151585419"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00083</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EZ6CM"></span><strong>Velocity part of manual operation with parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the velocity part of manual operation mode at the permissible axis velocity.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.ipo.hb_proz_v_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 … 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: %</p>
+</td><td><p>R: %</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>30</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="151612683"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00094</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EAFDM"></span><strong>Acceleration part of interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the acceleration part of interpolation at permissible axis acceleration.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.ipo.ipo_proz_a_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 … 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: %</p>
+</td><td><p>R: %</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>70</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>P-AXIS-00082 (hb_proz_a_max) and P-AXIS-00094 (ipo_proz_a_max) together must be 100%.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="151590155"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00095</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EGLDM"></span><strong>Velocity part of interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the velocity part of interpolation at the permissible axis velocity.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.ipo.ipo_proz_v_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 … 100</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: %</p>
+</td><td><p>R: %</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>70</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>P-AXIS-00083 (hb_proz_v_max) and P-AXIS-00095 (ipo_proz_v_max) together must be 100%.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151627915"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00213</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EORDM"></span><strong>Maximum velocity for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the maximum velocity for manual operation mode.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.vb_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; vb_max ≤ P-AXIS-00212</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µm/s</p>
+</td><td><p>R: 0,001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>166666</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="151650443"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00259</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EEXDM"></span><strong>Feedhold acceleration for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the acceleration with active feedhold for manual operation mode. When the parameter has the value 0, it is assigned the value of P-AXIS-00009 (handbetrieb.hb.a_max).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.a_feedh</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ a_feedh ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151655435"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00359</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EN4DM"></span><strong>Ramp time during maximum acceleration for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the ramp time in basic mode for manual operation mode. Value 0 means linear slope (default).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.tr</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>P-AXIS-00201 ≤ tr ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="151660299"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00360</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFDEM"></span><strong>Ramp time at feedhold for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the ramp time during active feedhold for manual operation mode.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.tr_feedh</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9">P-AXIS-00201</a> ≤ tr_feedh ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>P-AXIS-00259 is output and P-AXIS-00360 is only used if parameter P-CHAN-00097 in the channel parameter list is assigned the value 1.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a></div></div><div class="p"></div><div class="textmodule" id="151665291"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00541</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E4JEM"></span><strong>Maximum delay for manual operation without parallel interpolation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the maximum delay for manual operation mode. When the parameter has the value 0, it is assigned the value of P-AXIS-00009 (handbetrieb.hb.a_max).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>handbetrieb.hb.d_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; d_max ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: mm/s²</p>
+</td><td><p>R: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="151670283"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00545</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EBQEM"></span><strong>Reduced maximum acceleration for manual operation without parallel interpolation</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The parameter defines the active acceleration for manual mode with an active PLC control signal via the control unit Activation of reduced manual mode acceleration (bahn_mc_control.reduced_acceleration).</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>handbetrieb.hb.a_max_red</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 &lt; a_max_red ≤ P-AXIS-00008</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: mm/s²</p></td><td><p>R: °/s²</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>1000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-8e86-4a8d-8b65-d9972a1d1914"></a><a href="ms-xhelp:///?Id=beckhoff-1458-486d-b523-00813b3df9c9"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

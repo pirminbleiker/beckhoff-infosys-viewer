@@ -1,0 +1,39 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="123932043" /><meta name="releaseid" content="123932043" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Defining logging levels</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Defining logging levels" /><meta name="Microsoft.Help.Id" content="beckhoff-4d1d-454a-81bd-e7f52ea56b05" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f49c-4e1e-8401-cb9352ce45ef" /><meta name="Microsoft.Help.TOCOrder" content="26338" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Defining logging levels" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Defining logging levels" /><meta name="Microsoft.Help.Keywords" content="Defining" /><meta name="Microsoft.Help.Keywords" content="logging" /><meta name="Microsoft.Help.Keywords" content="levels" /><meta name="System.Keywords" content="Defining" /><meta name="System.Keywords" content="logging" /><meta name="System.Keywords" content="levels" /><meta name="Description" content="Defining logging levels" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Start-up list" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="123932043" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="123932043" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f584-4c92-a6f1-cb10df46f884">TF5200 | Start-up list</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-123932043"><h1 class="heading" style="color:black;">Defining logging levels</h1><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p><strong>Bit 31 to Bit 16 for cross-BF log level classes</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>0x00010000 BF_LOG_STD</p>
+</td><td><p>Default BF events</p>
+</td></tr><tr><td><p>0x00020000 BF_LOG_UPLOAD</p>
+</td><td><p>#COLL/SCENE RESTORE</p>
+</td></tr><tr><td><p>0x40000000 BF_LOG_HIGH</p>
+</td><td><p>High priority events</p>
+</td></tr><tr><td><p>0x80000000 BF_LOG_RESET</p>
+</td><td><p>Events at BF reset</p>
+</td></tr><tr><td><p>0xFFFFffff BF_LOG_ALL</p>
+</td><td><p>All BF log entries are logged.</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p><strong>Bit 15 to Bit 0 for BF-specific log level classes</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>0x00000001 BAHN_LOG_STD</p>
+</td><td><p>Default Interpolator</p>
+</td></tr><tr><td><p>0x00000002 BAHN_LOG_DDTG_</p>
+</td><td><p>Events at “Delete distance to go”</p>
+</td></tr><tr><td><p>0x00000004 BAHN_LOG_FBC_</p>
+</td><td><p>Forward/backward motion</p>
+</td></tr><tr><td><p>0x00000008 BAHN_LOG_BS_</p>
+</td><td><p>Block search</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p>0x00000001 BAVO_LOG_STD</p>
+</td><td><p>Default Bavo</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p>0x00000001 DEC_LOG_STD</p>
+</td><td><p>Default decoder</p>
+</td></tr><tr><td><p>0x00000002 DEC_LOG_EXAMPLE_</p>
+</td><td><p>---</p>
+</td></tr><tr><td><p>0x00000004 DEC_LOG_VI</p>
+</td><td><p>Interchannel variables</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p>0x00000001 AXV_LOG_STD</p>
+</td><td><p>Default axis exchange</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.44cm;"></col><col style="width: 8.06cm;"></col></colgroup><tbody><tr><td><p>0x00000001 LR_LOG_STD</p>
+</td><td><p>Default position controller</p>
+</td></tr><tr><td><p>0x00000002 LR_LOG_ALNK</p>
+</td><td><p>Axis link from IPO to LR during channel output</p>
+</td></tr><tr><td><p>0x00000004 LR_LOG_BODE_PLOT</p>
+</td><td><p>Bode plot logging</p>
+</td></tr></tbody></table><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,34 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="547931915" /><meta name="releaseid" content="547931915" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-b123-4537-882d-35b535c5f9ab" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5009-4a4f-ac84-3d170dbefeab" /><meta name="Microsoft.Help.TOCOrder" content="30100" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameters" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="The touch probe must be configured in addition to supplying the input parameters described here ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5225 | Measurement" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="547931915" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="547931915" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5aed-4721-ac9c-63c7f8d1c4d6">TF5225 | Measurement</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-547931915"><h1 class="heading" style="color:black;">Parameters</h1><p>The touch probe must be configured in addition to supplying the input parameters described here. For more information on this function, see the section <a href="ms-xhelp:///?Id=beckhoff-003c-4079-af0f-37b04457d685">Configuration file</a>.</p><p>The (calibrated) parameters of the touch probe (radius, length and offset in X and Y directions) are specified via the tool parameters.</p><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 17.2%;"></col><col style="width: 82.8%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Estimated drilled hole diameter. Here, an approximate parameter is sufficient. For calculating pre-positioning.</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 22.8%;"></col><col style="width: 77.2%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P7</p>
+</td><td><p>Zero offset to be described (TCS)</p>
+<p>G159=1 to G159=9 and G54 to G59</p>
+<p>Input without address "G159=" or "G"</p>
+<p>If not specified, then measurement only but no write function</p>
+<p>Only permitted when G53 is active at cycle call.</p>
+</td></tr><tr><td><p>@P9</p>
+</td><td><p>Shift the measurement result along the X axis</p>
+</td></tr><tr><td><p>@P10</p>
+</td><td><p>Shift the measurement result along the Y axis</p>
+</td></tr><tr><td><p>@P13</p>
+</td><td><p>Safety clearance for pre-positioning</p>
+<p>If @P13 is not specified, the entire measuring section is traversed at the measuring feed</p>
+</td></tr><tr><td><p>@P14</p>
+</td><td><p>Angle to measuring point 1 in relation to X+ axis [degrees]</p>
+<p>(default: 0)</p>
+</td></tr><tr><td><p>@P15</p>
+</td><td><p>Incremental angle [degrees]</p>
+<p>(default: 90)</p>
+</td></tr><tr><td><p>@P33</p>
+</td><td><p>Crossover range (unsigned) [mm, inch]</p>
+<p>Additional motion path that exceeds the expected workpiece edge/workpiece surface</p>
+<p>(default: 5)</p>
+</td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-003c-4079-af0f-37b04457d685"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

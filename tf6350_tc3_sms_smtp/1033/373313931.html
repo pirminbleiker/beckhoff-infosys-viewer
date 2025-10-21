@@ -1,0 +1,226 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="373313931" /><meta name="releaseid" content="18014398882795915" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Windows Socket Error Codes</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Windows Socket Error Codes" /><meta name="Microsoft.Help.Id" content="beckhoff-0705-49ea-a1ae-24858391216b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f0a6-4c96-8e40-b287d0b9402f" /><meta name="Microsoft.Help.TOCOrder" content="33514" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Windows Socket Error Codes" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Windows Socket Error Codes" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="The following table describes the possible error codes, returned by the WSAGetLastError function ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_Smtp (TwinCAT v3.0.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="373313931" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="373313931" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-ca19-40a2-a673-6cd3b15add42">TF6350 | TwinCAT 3 SMS/SMTP</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-373313931"><h1 class="heading" style="color:black;">Windows Socket Error Codes</h1><p>The following table describes the possible error codes, returned by the WSAGetLastError function. The errors are sorted in alphabetical order. Some error codes that are defined in Winsock2.h are not returned. They are not included in the list.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19.6%;"></col><col style="width: 80.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Return Value</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">WSAEINTR10004</p>
+</td><td>
+<p class="text-left">Interrupted function call.blocking operation was interrupted by a call to WSACancelBlockingCall.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEACCES<br /> 10013</p>
+</td><td>
+<p class="text-left">Permission denied.An attempt was made to access a socket in a way forbidden by its access permissions. An example is using a broadcast address for sendto without broadcast permission being set using setsockopt(SO_BROADCAST). Another possible reason for the WSAEACCES error is that when the bind function is called (on Windows NT 4 SP4 or later), another application, service, or kernel mode driver is bound to the same address with exclusive access. Such exclusive access is a new feature of Windows NT 4 SP4 and later, and is implemented by using the SO_EXCLUSIVEADDRUSE option.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEFAULT<br /> 10014</p>
+</td><td>
+<p class="text-left">Bad address.The system detected an invalid pointer address in attempting to use a pointer argument of a call. This error occurs if an application passes an invalid pointer value, or if the length of the buffer is too small. For instance, if the length of an argument, which is a sockaddr structure, is smaller than the sizeof(sockaddr).</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEINVAL<br /> 10022</p>
+</td><td>
+<p class="text-left">Invalid argument.Some invalid argument was supplied (for example, specifying an invalid level to the setsockopt function). In some instances, it also refers to the current state of the socket—for instance, calling accept on a socket that is not listening.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEMFILE<br /> 10024</p>
+</td><td>
+<p class="text-left">Too many open files.Too many open sockets. Each implementation may have a maximum number of socket handles available, either globally, per process, or per thread.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEWOULDBLOCK<br /> 10035</p>
+</td><td>
+<p class="text-left">Resource temporarily unavailable.This error is returned from operations on nonblocking sockets that cannot be completed immediately, for example recv when no data is queued to be read from the socket. It is a nonfatal error, and the operation should be retried later. It is normal for WSAEWOULDBLOCK to be reported as the result from calling connect on a nonblocking SOCK_STREAM socket, since some time must elapse for the connection to be established.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEINPROGRESS<br /> 10036</p>
+</td><td>
+<p class="text-left">Operation now in progress.A blocking operation is currently executing. Windows Sockets only allows a single blocking operation—per- task or thread—to be outstanding, and if any other function call is made (whether or not it references that or any other socket) the function fails with the WSAEINPROGRESS error.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEALREADY<br /> 10037</p>
+</td><td>
+<p class="text-left">Operation already in progress.An operation was attempted on a nonblocking socket with an operation already in progress—that is, calling connect a second time on a nonblocking socket that is already connecting, or canceling an asynchronous request (WSAAsyncGetXbyY) that has already been canceled or completed.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENOTSOCK<br /> 10038</p>
+</td><td>
+<p class="text-left">Socket operation on nonsocket.An operation was attempted on something that is not a socket. Either the socket handle parameter did not reference a valid socket, or for select, a member of an fd_set was not valid.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEDESTADDRREQ<br /> 10039</p>
+</td><td>
+<p class="text-left">Destination address required.A required address was omitted from an operation on a socket. For example, this error is returned if sendto is called with the remote address of ADDR_ANY.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEMSGSIZE<br /> 10040</p>
+</td><td>
+<p class="text-left">Message too long.A message sent on a datagram socket was larger than the internal message buffer or some other network limit, or the buffer used to receive a datagram was smaller than the datagram itself.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEPROTOTYPE<br /> 10041</p>
+</td><td>
+<p class="text-left">Protocol wrong type for socket.A protocol was specified in the socket function call that does not support the semantics of the socket type requested. For example, the ARPA Internet UDP protocol cannot be specified with a socket type of SOCK_STREAM.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENOPROTOOPT<br /> 10042</p>
+</td><td>
+<p class="text-left">Bad protocol option.An unknown, invalid or unsupported option or level was specified in a getsockopt or setsockopt call.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEPROTONOSUPPORT<br /> 10043</p>
+</td><td>
+<p class="text-left">Protocol not supported.The requested protocol has not been configured into the system, or no implementation for it exists. For example, a socket call requests a SOCK_DGRAM socket, but specifies a stream protocol.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAESOCKTNOSUPPORT<br /> 10044</p>
+</td><td>
+<p class="text-left">Socket type not supported.The support for the specified socket type does not exist in this address family. For example, the optional type SOCK_RAW might be selected in a socket call, and the implementation does not support SOCK_RAW sockets at all.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEOPNOTSUPP<br /> 10045</p>
+</td><td>
+<p class="text-left">Operation not supported.The attempted operation is not supported for the type of object referenced. Usually this occurs when a socket descriptor to a socket that cannot support this operation is trying to accept a connection on a datagram socket.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEPFNOSUPPORT<br /> 10046</p>
+</td><td>
+<p class="text-left">Protocol family not supported.The protocol family has not been configured into the system or no implementation for it exists. This message has a slightly different meaning from WSAEAFNOSUPPORT. However, it is interchangeable in most cases, and all Windows Sockets functions that return one of these messages also specify WSAEAFNOSUPPORT.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEAFNOSUPPORT<br /> 10047</p>
+</td><td>
+<p class="text-left">Address family not supported by protocol family.An address incompatible with the requested protocol was used. All sockets are created with an associated address family (that is, AF_INET for Internet Protocols) and a generic protocol type (that is, SOCK_STREAM). This error is returned if an incorrect protocol is explicitly requested in the socket call, or if an address of the wrong family is used for a socket, for example, in sendto.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEADDRINUSE<br /> 10048</p>
+</td><td>
+<p class="text-left">Address already in use.Typically, only one usage of each socket address (protocol/IP address/port) is permitted. This error occurs if an application attempts to bind a socket to an IP address/port that has already been used for an existing socket, or a socket that was not closed properly, or one that is still in the process of closing. For server applications that need to bind multiple sockets to the same port number, consider using setsockopt (SO_REUSEADDR). Client applications usually need not call bind at all— connect chooses an unused port automatically. When bind is called with a wildcard address (involving ADDR_ANY), a WSAEADDRINUSE error could be delayed until the specific address is committed. This could happen with a call to another function later, including connect, listen, WSAConnect, or WSAJoinLeaf.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEADDRNOTAVAIL<br /> 10049</p>
+</td><td>
+<p class="text-left">Cannot assign requested address.The requested address is not valid in its context. This normally results from an attempt to bind to an address that is not valid for the local computer. This can also result from connect, sendto, WSAConnect, WSAJoinLeaf, or WSASendTo when the remote address or port is not valid for a remote computer (for example, address or port 0).</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENETDOWN<br /> 10050</p>
+</td><td>
+<p class="text-left">Network is down.A socket operation encountered a dead network. This could indicate a serious failure of the network system (that is, the protocol stack that the Windows Sockets DLL runs over), the network interface, or the local network itself.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENETUNREACH<br /> 10051</p>
+</td><td>
+<p class="text-left">Network is unreachable.A socket operation was attempted to an unreachable network. This usually means the local software knows no route to reach the remote host.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENETRESET<br /> 10052</p>
+</td><td>
+<p class="text-left">Network dropped connection on reset.The connection has been broken due to keep-alive activity detecting a failure while the operation was in progress. It can also be returned by setsockopt if an attempt is made to set SO_KEEPALIVE on a connection that has already failed.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAECONNABORTED<br /> 10053</p>
+</td><td>
+<p class="text-left">Software caused connection abort.An established connection was aborted by the software in your host computer, possibly due to a data transmission time-out or protocol error.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAECONNRESET<br /> 10054</p>
+</td><td>
+<p class="text-left">Connection reset by peer.An existing connection was forcibly closed by the remote host. This normally results if the peer application on the remote host is suddenly stopped, the host is rebooted, the host or remote network interface is disabled, or the remote host uses a hard close (see setsockopt for more information on the SO_LINGER option on the remote socket). This error may also result if a connection was broken due to keep-alive activity detecting a failure while one or more operations are in progress. Operations that were in progress fail with WSAENETRESET. Subsequent operations fail with WSAECONNRESET.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENOBUFS<br /> 10055</p>
+</td><td>
+<p class="text-left">No buffer space available.An operation on a socket could not be performed because the system lacked sufficient buffer space or because a queue was full.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEISCONN<br /> 10056</p>
+</td><td>
+<p class="text-left">Socket is already connected.A connect request was made on an already-connected socket. Some implementations also return this error if sendto is called on a connected SOCK_DGRAM socket (for SOCK_STREAM sockets, the to parameter in sendto is ignored) although other implementations treat this as a legal occurrence.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAENOTCONN<br /> 10057</p>
+</td><td>
+<p class="text-left">Socket is not connected.A request to send or receive data was disallowed because the socket is not connected and (when sending on a datagram socket using sendto) no address was supplied. Any other type of operation might also return this error—for example, setsockopt setting SO_KEEPALIVE if the connection has been reset.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAESHUTDOWN<br /> 10058</p>
+</td><td>
+<p class="text-left">Cannot send after socket shutdown.A request to send or receive data was disallowed because the socket had already been shut down in that direction with a previous shutdown call. By calling shutdown a partial close of a socket is requested, which is a signal that sending or receiving, or both have been discontinued.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAETIMEDOUT<br /> 10060</p>
+</td><td>
+<p class="text-left">Connection timed out.A connection attempt failed because the connected party did not properly respond after a period of time, or the established connection failed because the connected host has failed to respond.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAECONNREFUSED<br /> 10061</p>
+</td><td>
+<p class="text-left">Connection refused.No connection could be made because the target computer actively refused it. This usually results from trying to connect to a service that is inactive on the foreign host—that is, one with no server application running.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEHOSTDOWN<br /> 10064</p>
+</td><td>
+<p class="text-left">Host is down.A socket operation failed because the destination host is down. A socket operation encountered a dead host. Networking activity on the local host has not been initiated. These conditions are more likely to be indicated by the error WSAETIMEDOUT.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEHOSTUNREACH<br /> 10065</p>
+</td><td>
+<p class="text-left">No route to host.A socket operation was attempted to an unreachable host. See WSAENETUNREACH.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEPROCLIM<br /> 10067</p>
+</td><td>
+<p class="text-left">Too many processes.A Windows Sockets implementation may have a limit on the number of applications that can use it simultaneously.WSAStartup may fail with this error if the limit has been reached.</p>
+</td></tr><tr><td>
+<p class="text-left">WSASYSNOTREADY<br /> 10091</p>
+</td><td>
+<p class="text-left">Network subsystem is unavailable.This error is returned by WSAStartup if the Windows Sockets implementation cannot function at this time because the underlying system it uses to provide network services is currently unavailable. Users should check:</p>
+<ul class="list-in-table"><li value="1">That the appropriate Windows Sockets DLL file is in the current path.</li><li value="2">That they are not trying to use more than one Windows Sockets implementation simultaneously. If there is more than one Winsock DLL on your system, be sure the first one in the path is appropriate for the network subsystem currently loaded.</li><li value="3">The Windows Sockets implementation documentation to be sure all necessary components are currently installed and configured correctly.</li></ul>
+
+</td></tr><tr><td>
+<p class="text-left">WSAVERNOTSUPPORTED<br /> 10092</p>
+</td><td>
+<p class="text-left">Winsock.dll version out of range.The current Windows Sockets implementation does not support the Windows Sockets specification version requested by the application. Check that no old Windows Sockets DLL files are being accessed.</p>
+</td></tr><tr><td>
+<p class="text-left">WSANOTINITIALISED<br /> 10093</p>
+</td><td>
+<p class="text-left">Successful WSAStartup not yet performed.Either the application has not called WSAStartup or WSAStartup failed. The application may be accessing a socket that the current active task does not own (that is, trying to share a socket between tasks), or WSACleanup has been called too many times.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAEDISCON<br /> 10101</p>
+</td><td>
+<p class="text-left">Graceful shutdown in progress.Returned by WSARecv and WSARecvFrom to indicate that the remote party has initiated a graceful shutdown sequence.</p>
+</td></tr><tr><td>
+<p class="text-left">WSATYPE_NOT_FOUND<br /> 10109</p>
+</td><td>
+<p class="text-left">Class type not found.The specified class was not found.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAHOST_NOT_FOUND<br /> 11001</p>
+</td><td>
+<p class="text-left">Host not found.No such host is known. The name is not an official host name or alias, or it cannot be found in the database(s) being queried. This error may also be returned for protocol and service queries, and means that the specified name could not be found in the relevant database.</p>
+</td></tr><tr><td>
+<p class="text-left">WSATRY_AGAIN<br /> 11002</p>
+</td><td>
+<p class="text-left">Nonauthoritative host not found.This is usually a temporary error during host name resolution and means that the local server did not receive a response from an authoritative server. A retry at some time later may be successful.</p>
+</td></tr><tr><td>
+<p class="text-left">WSANO_RECOVERY<br /> 11003</p>
+</td><td>
+<p class="text-left">This is a nonrecoverable error.This indicates that some sort of nonrecoverable error occurred during a database lookup. This may be because the database files (for example, BSD-compatible HOSTS, SERVICES, or PROTOCOLS files) could not be found, or a DNS request was returned by the server with a severe error.</p>
+</td></tr><tr><td>
+<p class="text-left">WSANO_DATA<br /> 11004</p>
+</td><td>
+<p class="text-left">Valid name, no data record of requested type.The requested name is valid and was found in the database, but it does not have the correct associated data being resolved for. The usual example for this is a host name-to-address translation attempt (using gethostbyname or WSAAsyncGetHostByName) which uses the DNS (Domain Name Server). An MX record is returned but no A record—indicating the host itself exists, but is not directly reachable.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_INVALID_HANDLE<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Specified event object handle is invalid.An application attempts to use an event object, but the specified handle is not valid.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_INVALID_PARAMETER<br /> OS dependent</p>
+</td><td>
+<p class="text-left">One or more parameters are invalid.An application used a Windows Sockets function which directly maps to a Windows function. The Windows function is indicating a problem with one or more parameters.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_IO_INCOMPLETE<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Overlapped I/O event object not in signaled state.The application has tried to determine the status of an overlapped operation which is not yet completed. Applications that use WSAGetOverlappedResult (with the fWait flag set to FALSE) in a polling mode to determine when an overlapped operation has completed, get this error code until the operation is complete.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_IO_PENDING<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Overlapped operations will complete later. The application has initiated an overlapped operation that cannot be completed immediately. A completion indication will be given later when the operation has been completed.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_NOT_ENOUGH_MEMORY<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Insufficient memory available.An application used a Windows Sockets function that directly maps to a Windows function. The Windows function is indicating a lack of required memory resources.</p>
+</td></tr><tr><td>
+<p class="text-left">WSA_OPERATION_ABORTED<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Overlapped operation aborted.An overlapped operation was canceled due to the closure of the socket, or the execution of the SIO_FLUSH command in WSAIoctl.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAINVALIDPROCTABLE<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Invalid procedure table from service provider.A service provider returned a bogus procedure table to Ws2_32.dll. (This is usually caused by one or more of the function pointers being null.)</p>
+</td></tr><tr><td>
+<p class="text-left">WSAINVALIDPROVIDER<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Invalid service provider version number.A service provider returned a version number other than 2.0.</p>
+</td></tr><tr><td>
+<p class="text-left">WSAPROVIDERFAILEDINIT<br /> OS dependent</p>
+</td><td>
+<p class="text-left">Unable to initialize a service provider.Either a service provider's DLL could not be loaded (LoadLibrary failed) or the provider's WSPStartup/NSPStartup function failed.</p>
+</td></tr><tr><td>
+<p class="text-left">WSASYSCALLFAILURE OS dependent</p>
+</td><td>
+<p class="text-left">System call failure.Generic error code, returned under various conditions. Returned when a system call that should never fail does fail. For example, if a call to WaitForMultipleEvents fails or one of the registry functions fails trying to manipulate the protocol/namespace catalogs.Returned when a provider does not return SUCCESS and does not provide an extended error code. Can indicate a service provider implementation error.</p>
+</td></tr></tbody></table><div class="textmodule" id="373480971"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Development environment</p></th><th>
+<p class="text-left">Target system type</p></th><th>
+<p class="text-left">PLC libraries to be linked</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">TwinCAT v3.0.0</p>
+</td><td>
+<p class="text-left">PC or CX (x86)</p>
+</td><td>
+<p class="text-left">Tc2_Smtp</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="354838283" /><meta name="releaseid" content="354838283" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Diagnosis</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Diagnosis" /><meta name="Microsoft.Help.Id" content="beckhoff-6f13-4e66-9cee-e5251cad2596" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07d1-4e95-807c-f4141c53d5fd" /><meta name="Microsoft.Help.TOCOrder" content="28461" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Diagnosis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Diagnosis" /><meta name="Microsoft.Help.Keywords" content="Activate logging" /><meta name="Microsoft.Help.Keywords" content="Example" /><meta name="System.Keywords" content="Activate logging" /><meta name="System.Keywords" content="Example" /><meta name="Description" content="When the dynamic coordinate system is calculated, the input and output values and the current dynCS can also be logged for diagnostic purposes ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic coordinate system" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="354838283" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="354838283" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2398-4cb8-8cb5-6119fc513f42">TF5200 | Dynamic coordinate system</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-354838283"><h1 class="heading" style="color:black;">Diagnosis</h1><h2 class="subheading"><strong>Activate logging</strong></h2><p>When the dynamic coordinate system is calculated, the input and output values and the current dynCS can also be logged for diagnostic purposes. Logged data is loaded from the controller when diagnostic data is uploaded and written to a file. Logging is activated in the start-up list by P-STUP-00074:</p><p>Example:</p><p>          configuration.channel[0].interpolator.dyn_cs_history_max      1000</p><div class="p"></div><h2 class="subheading">Example</h2><p>Diagnosis</p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 17.26cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock">PATH : DYNAMIC CS, CHANNEL NO.:  1</div>
+<div class="cnc-codeblock">=======================================================================</div>
+<div class="cnc-codeblock">dynCs : max entries per PDU 15</div>
+<div class="cnc-codeblock">TIME  STATE POSITION_IN CS_TRANSLATION  CS_ROTATION  POSITION_OUT</div>
+<div class="cnc-codeblock">288943  1) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">944  2) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">945  3) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">946  4) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">947  5) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">948  6) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">949  7) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">950  8) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">951  9) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">952  10) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">953  11) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">954  12) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">955  13) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">956  14) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock">957  15) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0) </div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">958  16) 2 (3200,0,0,0,0,0) (1000,-1000,0) (0,0,0) (4200,-1000,0,0,0,0)</div>
+</td></tr></tbody></table><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 17.26cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock">PATH LOGGING CHANNEL NO.: 1</div>
+<div class="cnc-codeblock">=======================================================================</div>
+<div class="cnc-codeblock">BF 8 logging : 16/40, level ffffffff, index 16</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">    time level  message</div>
+<div class="cnc-codeblock">-----------------------------------------------------------------------</div>
+<div class="cnc-codeblock">  260482 00000001 BAHN restart... start</div>
+<div class="cnc-codeblock">  260486 00000001 BAHN restart...finished</div>
+<div class="cnc-codeblock">  279043 00000010 dynCS: cmd=ON PLC=1 N0 FILTER=1000 WAIT=1</div>
+<div class="cnc-codeblock">  279044 00000010 dynCS: ON, axis positions</div>
+<div class="cnc-codeblock">  279044 00000010   a[0..2](3200, 0, 0)</div>
+<div class="cnc-codeblock">  279044 00000010   a[3..5](0, 0, 0)</div>
+<div class="cnc-codeblock">  279044 00000010 dynCS: ON, VALUE</div>
+<div class="cnc-codeblock">  279044 00000010   T(0, 0, 0)</div>
+<div class="cnc-codeblock">  279044 00000010   R(0, 0, 0)</div>
+<div class="cnc-codeblock">  280043 00000010 dynCS: is on = DYN_CS_SYNC_ACTIVE</div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">  288777 00000010 dynCS: cmd=OFF PLC=1 N0 FILTER=1000</div>
+<div class="cnc-codeblock">  288777 00000010   a[0..2](3200, 0, 0)</div>
+<div class="cnc-codeblock">  288777 00000010   a[3..5](0, 0, 0)</div>
+<div class="cnc-codeblock">  288777 00000010 dynCS: VALUE</div>
+<div class="cnc-codeblock">  288777 00000010   T(1000, -1000, 0)</div>
+<div class="cnc-codeblock">  288777 00000010   R(0, 0, 0)</div>
+</td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

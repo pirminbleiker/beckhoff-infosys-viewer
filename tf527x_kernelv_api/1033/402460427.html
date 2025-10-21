@@ -1,0 +1,27 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="402460427" /><meta name="releaseid" content="402460427" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Struct CONTOUR_DATA_TECHNO_V1</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Struct CONTOUR_DATA_TECHNO_V1" /><meta name="Microsoft.Help.Id" content="beckhoff-3dbe-407a-ac08-205fb4523350" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b671-4f5a-98d9-217ad48d40a7" /><meta name="Microsoft.Help.TOCOrder" content="30660" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Struct CONTOUR_DATA_TECHNO_V1" /><meta name="Microsoft.Help.F1" content="CONTOUR_DATA_TECHNO_V1 Struct" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Struct CONTOUR_DATA_TECHNO_V1" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CONTOUR_DATA_TECHNO_V1 Struct" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="System.Keywords" content="Description" /><meta name="Description" content="Data of the technology function output ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5270/71 | Virtual NCK" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="402460427" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="402460427" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-79bf-4a4d-be4d-c61c3c08b624">TF5270/71 | Virtual NCK</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-402460427"><h1 class="heading" style="color:black;">Struct CONTOUR_DATA_TECHNO_V1</h1><h2 class="subheading"><strong>Description</strong></h2><p>Data of the technology function output.</p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.62cm;"></col><col style="width: 4.63cm;"></col><col style="width: 9.37cm;"></col></colgroup><tbody><tr><td><p><strong>Element</strong></p>
+</td><td><p><strong>Type</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>axis_nr</p>
+</td><td><p>unsigned short int</p>
+</td><td><p>Axis number with axis-specific technology functions output, 0 for channel-specific technology functions output.</p>
+</td></tr><tr><td><p>fillup</p>
+</td><td><p>unsigned short int</p>
+</td><td><p>Fill bytes for structure alignment.</p>
+</td></tr><tr><td><p>m_h_count</p>
+</td><td><p>unsigned long int</p>
+</td><td><p>Number of assigned entries in the m_h_data[] array.</p>
+</td></tr><tr><td><p>m_h_data[ ]</p>
+</td><td><p>CONTOUR_M_H_PROCESS_V1</p>
+</td><td><p>M/H technology data.</p>
+<p>Array size: CONTOUR_MAX_M_H_DATA</p>
+</td></tr><tr><td><p>s_count</p>
+</td><td><p>signed long int</p>
+</td><td><p>Number of assigned entries in the s_procm_h_data[] array.</p>
+</td></tr><tr><td><p>s_data[CONTOUR_SPDL_COUNT]</p>
+</td><td><p>CONTOUR_S_PROCESS</p>
+</td><td><p>Data of the spindle technology functions output.</p>
+<p>Array size: CONTOUR_MAX_SPDL_DATA</p>
+</td></tr><tr><td><p>tool</p>
+</td><td><p>CONTOUR_TOOL_PROCESS</p>
+</td><td><p>Technology data of a tool.</p>
+</td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

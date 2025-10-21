@@ -1,0 +1,74 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5099892491" /><meta name="releaseid" content="36028802118856459" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>GetElementByIndex</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="GetElementByIndex" /><meta name="Microsoft.Help.Id" content="beckhoff-19a4-4471-a6c9-69b461f4d38d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a2ac-4c35-82b4-c38e1f984863" /><meta name="Microsoft.Help.TOCOrder" content="9509" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="GetElementByIndex" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.GetElementByIndex" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Return value" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Return value" /><meta name="Description" content="Version 1 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE2000 | HMI Engineering" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="5099892491" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="5099892491" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4a71-4629-a7e8-6db2231ecb8c"><span>TE2000 | TwinCAT 3 HMI Engineering</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-5099892491"><h1 class="heading" style="color:black;">GetElementByIndex</h1><div class="metalist"></div><p>
+    <strong>Version 1.8</strong>
+  </p><pre class="prettyprint lang-typescript"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('5099892491-4cc')" id="5099892491-4cc_b"></button><code id="5099892491-4cc">function GetElementByIndex&lt;T&gt;(array: T[] | string | null, arrayIndex: number | null): T | any</code></pre><p>
+    <strong>Version 1.10</strong>
+  </p><pre class="prettyprint lang-typescript"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('5099892491-6cc')" id="5099892491-6cc_b"></button><code id="5099892491-6cc"><br />function GetElementByIndex(TcHmi.SelectableRequired&lt;TcHmi.Context, 'success' | 'error'&gt;, arraySymbol: TcHmi.Symbol | null, arrayIndex: number | null): void</code></pre><p>The function GetElementByIndex returns the value of a certain array index of a binding.</p><h2 class="subheading">Parameter</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Name</p>
+          </th><th>
+            <p class="text-left">Type</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">ctx</p>
+            <p class="text-left">
+              <strong>Available from version 1.10</strong>
+            </p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-4fd8-479c-bd5d-b164f9b29f1e">TcHmi</a>.<a href="ms-xhelp:///?Id=beckhoff-39e5-4ef9-ad10-6e793e7ae0ca">SelectableRequired</a>&lt;<a href="ms-xhelp:///?Id=beckhoff-4fd8-479c-bd5d-b164f9b29f1e">TcHmi</a>.<a href="ms-xhelp:///?Id=beckhoff-f4c4-47d4-b030-9efa0c921522">Context</a>&gt;</p>
+          </td><td>
+            <p class="text-left">Context object</p>
+            <p class="text-left">Does not need to be specified by the user when it is used in a trigger or function expression. In this case the transfer and the evaluation is done by the corresponding parser.</p>
+            <p class="text-left">Is used by the caller to indicate success or failure to the framework during execution.</p>
+            <p class="text-left">If the function is used directly in JavaScript/TypeScript, the context object must be passed in the call and evaluated if necessary.</p>
+          </td></tr><tr><td>
+            <p class="text-left">arraySymbol</p>
+          </td><td>
+            <p class="text-left">
+              <strong>Version 1.8</strong>
+            </p>
+            <p class="text-left">T[] | <a href="ms-xhelp:///?Id=beckhoff-7e49-448c-9ffd-629de29a481b">string</a> | <a href="ms-xhelp:///?Id=beckhoff-8a7d-47a6-9264-d018547862a2">null</a></p>
+            <p class="text-left">
+              <strong>Version 1.10</strong>
+            </p>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-8ca0-4d3d-986b-493d9aee3e0c">Symbol</a>
+            </p>
+          </td><td>
+            <p class="text-left">A binding to the symbol of an array.</p>
+          </td></tr><tr><td>
+            <p class="text-left">index</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-c5bf-4207-aed2-3fdb067fe371">number</a> | <a href="ms-xhelp:///?Id=beckhoff-8a7d-47a6-9264-d018547862a2">null</a></p>
+          </td><td>
+            <p class="text-left">The index of the array for which the value is to be returned.</p>
+          </td></tr></tbody></table><div class="p"></div><h2 class="subheading">Return value</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50%;"></col><col style="width: 50%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Type</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">
+              <strong>Version 1.8</strong>
+            </p>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-b136-46c3-9907-83a172480b2d">any</a>
+            </p>
+            <p class="text-left">
+              <strong>Version 1.10</strong>
+            </p>
+            <p class="text-left">void</p>
+          </td><td>
+            <p class="text-left">
+              <strong>Version 1.8</strong>
+            </p>
+            <p class="text-left">The value that is stored in the position of the index in the array.</p>
+            <p class="text-left">
+              <strong>Version 1.10</strong>
+            </p>
+            <p class="text-left">No return value.</p>
+            <p class="text-left">The result or error information is communicated via corresponding callback functions in the context object. </p>
+          </td></tr></tbody></table><div class="p"></div><p>
+    <strong>NuGet package: </strong>
+    <a class="externallink" target="_blank" href="https://www.nuget.org/packages/Beckhoff.TwinCAT.HMI.Functions">Beckhoff.TwinCAT.HMI.Functions</a>
+  </p><div class="textmodule" id="14007505163"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/te2000_tc3_hmi_engineering/1033/safety/notice_bk_infosymbol.png" alt="36994449" /></td><td class="info-content"><p class="safety-consequence">NuGet packages are available from version 1.12.</p></td></tr></tbody></table></div><div class="textmodule" id="12267161227"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/te2000_tc3_hmi_engineering/1033/safety/notice_bk_infosymbol.png" alt="64514587" /></td><td class="info-content"><p class="safety-consequence">Available from 1.8</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,74 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="519370635" /><meta name="releaseid" content="519370635" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameterisation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameterisation" /><meta name="Microsoft.Help.Id" content="beckhoff-81f4-495b-adcf-dd751debfc78" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-9288-45b3-9ba1-42406ecfdb1f" /><meta name="Microsoft.Help.TOCOrder" content="30993" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameterisation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameterisation" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="Microsoft.Help.Keywords" content="Breakthrough detection" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Breakthrough detection" /><meta name="Description" content="Parameterisation" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="If (If breakthrough detection is active, measuring mode 1 is activated in the cycle.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="519370635" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="519370635" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-519370635"><h1 class="heading" style="color:black;">Parameterisation</h1><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 21.5%;"></col><col style="width: 78.5%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P1</p>
+</td><td><p>Reference plane (absolute)</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Retraction plane (absolute)</p>
+</td></tr><tr><td><p>@P3</p>
+</td><td><p>Safety clearance (relative to the reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P4</p>
+</td><td><p>Final drilling depth (relative to the reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P31</p>
+</td><td><p>Machining mode:</p>
+<p>1: chip breaking</p>
+<p>2: chip evacuation</p>
+</td></tr><tr><td><p>@P61</p>
+</td><td><p>Return clearance for chip breaking and holding distance after chip evacuation (unsigned)</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 12.6%;"></col><col style="width: 87.4%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P10</p>
+</td><td><p>First feed depth / depth infeed in mm/inch (unsigned)</p>
+<p>If the parameter "Number of infeeds" (@P11) is deactivated and the parameter “First feed depth” (@P10) is activated, @P10 specifies a depth infeed in mm/inch.</p>
+</td></tr><tr><td><p>@P11</p>
+</td><td><p>Number of infeeds (unsigned)</p>
+<p>Maximum infeed depth is calculated from [depth (@P4) / number of infeeds (@P11)]</p>
+</td></tr><tr><td><p>@P17</p>
+</td><td><p>Dwell time at final drilling depth (in seconds)</p>
+</td></tr><tr><td><p>@P87</p>
+</td><td><p>Point angle of the drilling tool</p>
+<p>If the point angle is specified, the dimension from the point to the lateral surface of the tool is calculation and added to the final drilling depth.</p>
+<p>The drill radius is read from the tool memory to calculate the new final drilling depth. The radius may not be 0.</p>
+</td></tr><tr><td><p>@P92</p>
+</td><td><p>Retraction mode:</p>
+<p>0: retract at rapid traverse (default)</p>
+<p>1: retract at feed rate</p>
+</td></tr><tr><td><p>@P132</p>
+</td><td><p>Feed rate for infeed in Z (values in mm/min, inch/min)</p>
+<p>Default value = Active feed rate at cycle call</p>
+</td></tr><tr><td><p>@P172</p>
+</td><td><p>Feed rate for first infeed in Z (specified in mm/min, inch/min)</p>
+<p>Default value = Active feed rate at cycle call</p>
+</td></tr><tr><td><p>@P173</p>
+</td><td><p>Z start position in pilot hole (relative to reference plane)</p>
+</td></tr><tr><td><p>@P174</p>
+</td><td><p>Feed rate of safety clearance to Z start position in pilot hole (specified in mm/min, inch/min)</p>
+<p>This parameter must be specified if a Z start position in the pilot hole was specified.</p>
+</td></tr><tr><td><p>@P175</p>
+</td><td><p>Spindle speed for deep hole drilling</p>
+<p>This parameter must be specified if a Z start position in the pilot hole was specified.</p>
+</td></tr><tr><td><p>@P176</p>
+</td><td><p>Dwell time to adapt spindle speed (specified in seconds, default = 2)</p>
+</td></tr><tr><td><p>@P177</p>
+</td><td><p>Feed rate reduction / feed rate increase in every Z infeed (specified as percentage)</p>
+<p>If the value is positive (e.g. 10), the feed is increased by this percentage value for each Z infeed.</p>
+<p>If the value is negative (e.g. -10), the feed is reduced by this percentage value for each Z infeed.</p>
+<p>n total, 50% of the original feed rate is not undershot or exceeded.</p>
+</td></tr><tr><td><p>@P178</p>
+</td><td><p>Reduction in the depth infeed (specified as a percentage)</p>
+<p>Reduces the depth infeed after the first infeed depth as a percentage until the ”Minimum infeed” @P179 is reached.</p>
+<p>@P11 may not be active.</p>
+</td></tr><tr><td><p>@P179</p>
+</td><td><p>Minimum infeed when depth infeed reduction is active (required if @P178 is active)</p>
+</td></tr><tr><td><p>@P180</p>
+</td><td><p>Additional through-drilling depth (is added to final drilling depth @P4)</p>
+</td></tr><tr><td><p>@P181</p>
+</td><td><p>Feed for through-drilling (required if @P180 is active)</p>
+</td></tr><tr><td><p>@P182</p>
+</td><td><p>Activate breakthrough detection. For more information, see below.</p>
+<p>0: breakthrough detection inactive (default)</p>
+<p>1: breakthrough detection active</p>
+</td></tr></tbody></table><p>For more information on pilot hole drilling and the additional through-drilling depth, see section <a href="ms-xhelp:///?Id=beckhoff-68b5-4a43-a62c-c7dd88f08263">Process</a>.</p><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><h2 class="subheading">Breakthrough detection</h2><p>The breakthrough detection (@P182) function stops drilling operations after a breakthrough is detected. Movements in the form of a measuring block (G100) are therefore executed during machining. If a probe signal occurs during the process, the drilling operation is interrupted and the tool is retracted to the retraction plane in rapid traverse after the specified dwell time.</p><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">If breakthrough detection is active, measuring mode 1 is activated in the cycle.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-68b5-4a43-a62c-c7dd88f08263"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

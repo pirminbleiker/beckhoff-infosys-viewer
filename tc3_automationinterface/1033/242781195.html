@@ -1,0 +1,552 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242781195" /><meta name="releaseid" content="18014398752263179" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSmTreeItem Item Types</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSmTreeItem Item Types" /><meta name="Microsoft.Help.Id" content="beckhoff-0b8b-4d1f-8073-f8d21ccb67a6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a9b6-40e6-9019-e8a96e31923a" /><meta name="Microsoft.Help.TOCOrder" content="50929" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSmTreeItem Item Types" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ITcSmTreeItem Item Types" /><meta name="Microsoft.Help.Keywords" content="General item types" /><meta name="Microsoft.Help.Keywords" content="I/O item types" /><meta name="Microsoft.Help.Keywords" content="PLC item types" /><meta name="Microsoft.Help.Keywords" content="NC item types" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="General item types" /><meta name="System.Keywords" content="I/O item types" /><meta name="System.Keywords" content="PLC item types" /><meta name="System.Keywords" content="NC item types" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="Every tree item in TwinCAT System Manager / TwinCAT XAE is being categorized into various groups , e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="requires (1)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242781195" lang="en-US" data-node-id="242781195" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242781195"><h1 class="heading" style="color:black;">ITcSmTreeItem Item Types</h1><p>Every tree item in TwinCAT System Manager / TwinCAT XAE is being <strong>categorized </strong> into various <strong>groups </strong>, e.g. devices, boxes, task, ... . You can check the item type of a tree item by manually adding it to TwinCAT System Manager or XAE and then exporting its XML description via the corresponding menu entry.</p><ul class="list"><li value="1"> <strong>TwinCAT System Manager: </strong> Actions --&gt; Export XML description</li><li value="2"> <strong>TwinCAT XAE: </strong> TwinCAT --&gt; Selected item --&gt; Export XML description</li></ul><p><img style="vertical-align: baseline;" src="/tc3_automationinterface/1033/Images/png/243068043__en-US__Web.png" alt="45047002" /> </p><p>In the resulting XML file, the item type is represented by the node &lt;ItemType&gt;.</p><div class="p"></div><div class="textmodule" id="243361931"><h2 class="subheading">General item types</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Item type</p></th><th>
+<p class="text-left">Tag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-center">0</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_UNKNOWN</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">1</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_TASK</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">9</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_IECPRJ</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">10</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CNCPRJ</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">11</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_GSDMOD</p>
+</td><td>
+<p class="text-left">Module of a Profibus GSD device</p>
+</td></tr><tr><td>
+<p class="text-center">12</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CDL</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">13</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_IECLZS</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">14</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_LZSGRP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">15</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_IODEF</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">16</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ADDTASKS</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">17</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_DEVICEGRP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">18</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_MAPGRP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">30</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CANPDO</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">31</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_RTIMESET</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">32</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_BCPLC_VARS</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">33</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_FILENAME</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">34</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_DNETCONNECT</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">37</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_FLBCMD</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">43</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_EIPCONNECTION</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">44</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PNIOAPI</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">45</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PNIOMOD</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">46</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PNIOSUBMOD</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">47</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ETHERNETPROTOCOL</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">200</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAMDEF</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">201</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAMGROUP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">202</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAM</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">203</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAMENCODER</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">204</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAMTOOLGRP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">205</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CAMTOOL</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">300</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_LINEDEF</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">400</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ISGDEF</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">401</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ISGCHANNEL</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">402</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ISGAGROUP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">403</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_ISGAXIS</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">500</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_RTSCONFIG</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">501</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_RTSAPP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">502</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_RTSAPPTASK</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">503</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_RTSADI</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">504</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_CPPCONFIG</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">505</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_SPLCCONFIG</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243364491"><h2 class="subheading">I/O item types</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Item type</p></th><th>
+<p class="text-left">Tag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-center">2</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_DEVICE</p>
+</td><td>
+<p class="text-left">I/O Device</p>
+</td></tr><tr><td>
+<p class="text-center">3</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_IMAGE</p>
+</td><td>
+<p class="text-left">Process Image</p>
+</td></tr><tr><td>
+<p class="text-center">4</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_MAPPING</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">5</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_BOX</p>
+</td><td>
+<p class="text-left">I/O Box (e.g. "BK2000", child of I/O Devices)</p>
+</td></tr><tr><td>
+<p class="text-center">6</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_TERM</p>
+</td><td>
+<p class="text-left">I/O Terminal (child of terminal couplers (box))</p>
+</td></tr><tr><td>
+<p class="text-center">7</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_VAR</p>
+</td><td>
+<p class="text-left">Variable</p>
+</td></tr><tr><td>
+<p class="text-center">8</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_VARGRP</p>
+</td><td>
+<p class="text-left">Variable Group (e.g. "Inputs")</p>
+</td></tr><tr><td>
+<p class="text-center">35</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NVPUBLISHERVAR</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">36</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NVSUBSCRIBERVAR</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243367051"><h2 class="subheading">PLC item types</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Item type</p></th><th>
+<p class="text-left">Tag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-center">600</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCAPP</p>
+</td><td>
+<p class="text-left">PLC application (root PLC object) <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">601</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCFOLDER</p>
+</td><td>
+<p class="text-left">PLC folder <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">602</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPOUPROG</p>
+</td><td>
+<p class="text-left">POU Program <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">603</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPOUFUNC</p>
+</td><td>
+<p class="text-left">POU Function <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">604</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPOUFB</p>
+</td><td>
+<p class="text-left">POU Function Block <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">605</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCDUTENUM</p>
+</td><td>
+<p class="text-left">DUT enum data type <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">606</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCDUTSTRUCT</p>
+</td><td>
+<p class="text-left">DUT struct data type <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">607</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCDUTUNION</p>
+</td><td>
+<p class="text-left">DUT union data type <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">608</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCACTION</p>
+</td><td>
+<p class="text-left">PLC action <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">609</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCMETHOD</p>
+</td><td>
+<p class="text-left">PLC method <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">610</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCITFMETH</p>
+</td><td>
+<p class="text-left">PLC interface method <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">611</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPROP</p>
+</td><td>
+<p class="text-left">PLC property <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">612</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCITFPROP</p>
+</td><td>
+<p class="text-left">PLC interface property <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">613</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPROPGET</p>
+</td><td>
+<p class="text-left">PLC property getter <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">614</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPROPSET</p>
+</td><td>
+<p class="text-left">PLC property setter <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">615</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCGVL</p>
+</td><td>
+<p class="text-left">GVL (Global variable list) <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">616</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCTRANS</p>
+</td><td>
+<p class="text-left">PLC Transition <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">617</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCLIBMAN</p>
+</td><td>
+<p class="text-left">PLC library manager <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">618</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCITF</p>
+</td><td>
+<p class="text-left">PLC interface <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">619</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCVISOBJ</p>
+</td><td>
+<p class="text-left">PLC visual object <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">620</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCVISMAN</p>
+</td><td>
+<p class="text-left">PLC visual manager <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">621</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCTASK</p>
+</td><td>
+<p class="text-left">PLC task object <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">622</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCPROGREF</p>
+</td><td>
+<p class="text-left">PLC program reference <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">623</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCDUTALIAS</p>
+</td><td>
+<p class="text-left">DUT Alias</p>
+</td></tr><tr><td>
+<p class="text-center">624</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCEXTDATATYPECONT</p>
+</td><td>
+<p class="text-left">PLC external data type container <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">625</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCTMCDESCRIPTION</p>
+</td><td>
+<p class="text-left">PLC TMC description file <sup>1</sup></p>
+</td></tr><tr><td>
+<p class="text-center">654</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCITFPROPGET</p>
+</td><td>
+<p class="text-left">PLC interface property getter</p>
+</td></tr><tr><td>
+<p class="text-center">655</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_PLCITFPROPSET</p>
+</td><td>
+<p class="text-left">PLC interface property setter</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243369611"><h2 class="subheading">NC item types</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Item type</p></th><th>
+<p class="text-left">Tag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-center">19</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCDEF</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">20</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCAXISES</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">21</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCCHANNEL</p>
+</td><td>
+<p class="text-left">NC Channel</p>
+</td></tr><tr><td>
+<p class="text-center">22</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCAXIS</p>
+</td><td>
+<p class="text-left">NC Axis</p>
+</td></tr><tr><td>
+<p class="text-center">23</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCENCODER</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">24</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCDRIVE</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">25</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCCONTROLLER</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">26</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCGROUP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">27</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCINTERPRETER</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">40</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCTABLEGRP</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">41</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCTABLE</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr><tr><td>
+<p class="text-center">42</p>
+</td><td>
+<p class="text-left">TREEITEMTYPE_NCTABLESLAVE</p>
+</td><td>
+<p class="text-left">---</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243372171"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th colspan="2">
+<p class="text-left">Notes</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><sup>1</sup> </p>
+</td><td>
+<p class="text-left">requires TwinCAT 3.1</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,69 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174870667" /><meta name="releaseid" content="174870667" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>User data on activation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="User data on activation" /><meta name="Microsoft.Help.Id" content="beckhoff-abf4-4df2-8ca6-13e8eb36d4fd" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-bd8b-42f2-b76e-48fbd39cb806" /><meta name="Microsoft.Help.TOCOrder" content="28382" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="User data on activation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.User data on activation" /><meta name="Microsoft.Help.Keywords" content="User" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="Microsoft.Help.Keywords" content="on" /><meta name="Microsoft.Help.Keywords" content="activation" /><meta name="System.Keywords" content="User" /><meta name="System.Keywords" content="data" /><meta name="System.Keywords" content="on" /><meta name="System.Keywords" content="activation" /><meta name="Description" content="Unique system-wide number of a logical axis ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174870667" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174870667" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174870667"><h1 class="heading" style="color:black;">User data on activation</h1><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Axis number</strong><span class="index-entry" id="ID0EXEBQ"></span><span class="index-entry" id="ID0E3EBQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Unique system-wide number of a logical axis.</p>
+<p>A control element is assigned to the specified logical axis with which the axis is to be moved in manual mode.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.command_w.<strong>log_achs_nr</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.request_r.<strong>log_achs_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[1, MAX_UNS16]</p>
+<p><span class="variable">In TwinCAT normally [1, gNrAX]</span> </p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Control element number</strong><span class="index-entry" id="ID0E4HBQ"></span><span class="index-entry" id="ID0ECIBQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Number of the logical control element to be assigned to the logical axis.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.command_w.<strong>control_element</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.request_r.<strong>control_element</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p><strong>When continuous and incremental jog mode is activated:</strong></p>
+<p>one of the values which are defined as logical button pair numbers in the configuration list hand_mds.lis for the characteristics tasten_data[<em>X</em>].log_tasten_nr.</p>
+<p class="text-left"> </p>
+<p><strong>When handwheel mode is activated:</strong></p>
+<p>one of the values which are defined as logical handwheel numbers in the configuration list hand_mds.lis for the characteristics hr_data[0].log_hr_nr.</p>
+</td></tr><tr><td><p>Peculiarities</p>
+</td><td><p>If 0 is specified as the logical number, the current operation mode of an axis is deselected.</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 3.11cm;"></col><col style="width: 9.88cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Manual operation mode</strong><span class="index-entry" id="ID0EVLBQ"></span><span class="index-entry" id="ID0E1LBQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Manual operation mode to be assigned to the logical axis.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td colspan="2"><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.command_w.<strong>operation_mode</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.request_r.<strong>operation_mode</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td rowspan="5"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Operation mode</strong></p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>no operation mode, current operation mode selected</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>Handwheel mode</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>Continuous jog mode</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>jog mode</p>
+<p class="text-left"> </p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Manual operation mode parameter set</strong><span class="index-entry" id="ID0ELQBQ"></span><span class="index-entry" id="ID0EQQBQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Specifies the index of the parameter set to be used for the manual mode.</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.command_w.<strong>parameter_index</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.activation.request_r.<strong>parameter_index</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[0; 2]</p>
+</td></tr><tr><td><p>Peculiarities</p>
+</td><td><p>The first value set in the parameter table (index = 0) is overwritten by the PLC interface when individual parameters are specified. The remaining parameter sets are not changed. This means, they correspond to the values specified in the axis-specific parameter lists.</p>
+</td></tr></tbody></table><div class="p"></div><p><strong>Note:</strong></p><p>The currently active axis can be deactivated by deselecting the operation mode or by assigning the control element 0.</p><div class="page-break"></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

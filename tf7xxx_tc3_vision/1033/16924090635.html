@@ -1,0 +1,57 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16924090635" /><meta name="releaseid" content="16924090635" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnParamsGFTT</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnParamsGFTT" /><meta name="Microsoft.Help.Id" content="beckhoff-716a-4c57-92e4-8381b818c611" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-57cb-4d3c-8a1b-346748f23812" /><meta name="Microsoft.Help.TOCOrder" content="37295" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnParamsGFTT" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnParamsGFTT" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Offers parameters for GFTT method ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16924090635" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16924090635" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16924090635"><h1 class="heading" style="color:black;">TcVnParamsGFTT</h1><p>Offers parameters for GFTT method.</p><div class="textmodule" id="16924091659"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16924091659-4cc')" id="16924091659-4cc_b"></button><code id="16924091659-4cc">TYPE TcVnParamsGFTT :<br />STRUCT<br />    nMaxCorners        : UDINT;<br />    fQualityLevel      : LREAL;<br />    fMinDistance       : LREAL;<br />    nBlockSize         : UDINT;<br />    bUseHarrisDetector : BOOL;<br />    fHarrisK           : LREAL;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="16924093451"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nMaxCorners</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">1000</p>
+                </td><td>
+                  <p class="text-left">Maximum number of corners to return (strongest ones)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fQualityLevel</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">0.01</p>
+                </td><td>
+                  <p class="text-left">Minimum accepted corner quality, relative to the strongest one</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinDistance</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Minimum euclidean distance between returned keypoints</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nBlockSize</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">3</p>
+                </td><td>
+                  <p class="text-left">Neighborhood block size</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bUseHarrisDetector</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">If true, a Harris detector is used instead of the default method.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fHarrisK</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">0.04</p>
+                </td><td>
+                  <p class="text-left">Free parameter of the Harris detector</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,181 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16957553547" /><meta name="releaseid" content="16957553547" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>FindReferenceKeyPointsInImageAKAZE</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FindReferenceKeyPointsInImageAKAZE" /><meta name="Microsoft.Help.Id" content="beckhoff-42a5-4d7a-97e9-cba20e3af809" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-02f5-4b4a-b7a6-d64e14869154" /><meta name="Microsoft.Help.TOCOrder" content="40047" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FindReferenceKeyPointsInImageAKAZE" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FindReferenceKeyPointsInImageAKAZE" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Searches a reference image, represented by its AKAZE keypoints and corresponding descriptors, in a given source image ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16957553547" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16957553547" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16957553547"><h1 class="heading" style="color:black;">FindReferenceKeyPointsInImageAKAZE</h1><div class="textmodule" id="10956740235"></div><p>Searches a reference image, represented by its AKAZE keypoints and corresponding descriptors, in a given source image. <br />Can use available TwinCAT Job Tasks for executing parallel code regions.</p><div class="textmodule" id="16957554571"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16957554571-4cc')" id="16957554571-4cc_b"></button><code id="16957554571-4cc">HRESULT FindReferenceKeyPointsInImageAKAZE(<br />    HRESULT                  hrPrev,<br />    ITcVnImage*              ipSrcImage,<br />    ITcVnContainer*          ipRefKeyPoints,<br />    ITcVnImage*              ipRefDescriptors,<br />    ULONG                    nRefImageWidth,<br />    ULONG                    nRefImageHeight,<br />    ITcVnContainer*&amp;         ipEdgePoints,<br />    float                    fMaxDist,<br />    float                    fMaxKnnRatio,<br />    TcVnMatrix3x3_LREAL&amp;     aPerspectiveTransform,<br />    ULONG&amp;                   nNumberOfGoodMatches,<br />    ULONG&amp;                   nNumberOfInliers,<br />    ETcVnNormalizationType   eNormType = NT_HAMMING,<br />    ITcVnImage*              ipSrcImageMask = nullptr,<br />    TcVnParamsAKAZE&amp;         stAkazeParams = {FDT_AKAZE_MLDB, 0, 3, 0.001f, 2, 1, DT1_KAZE_PM_G2},<br />    ETcVnEstimationAlgorithm eAlgorithm = EA_RANSAC,<br />    double                   fReprojThreshold = 3,<br />    ULONG                    nMaxIterations = 2000,<br />    double                   fConfidence = 0.995<br />)</code></pre></div><div class="textmodule" id="16957556363"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipSrcImage</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Source image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipRefKeyPoints</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4">ITcVnContainer*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">KeyPoints of the reference image, e.g. computed with F_VN_KeyPointsAndDescriptorsAKAZE (ContainerType_Vector_TcVnKeyPoint)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipRefDescriptors</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Descriptors of the reference image KeyPoints, e.g. computed with F_VN_KeyPointsAndDescriptorsAKAZE</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nRefImageWidth</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Width of the reference image in pixels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nRefImageHeight</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Height of the reference image in pixels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipEdgePoints</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4">ITcVnContainer*</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns a container with the 4 edge points of the reference image transformed into ipSrcImage coordinates (ContainerType_Vector_TcVnPoint2_REAL)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxDist</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Maximum allowed descriptor distance (-1 disables this filter criterion)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxKnnRatio</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Maximum allowed distance ratio between first and second best match ([0..1], -1 disables this filter criterion)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aPerspectiveTransform</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the perspective transformation matrix, which transforms the reference points to the source points </p>
+                </td></tr><tr><td>
+                  <p class="text-left">nNumberOfGoodMatches</p>
+                </td><td>
+                  <p class="text-left">ULONG&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Return the number of good matches</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nNumberOfInliers</p>
+                </td><td>
+                  <p class="text-left">ULONG&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Return the number of inlier matches</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eNormType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5f26-4eee-8c62-b5484957e8bb">ETcVnNormalizationType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">NT_HAMMING</p>
+                </td><td>
+                  <p class="text-left">Normalization type used for descriptor matching</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipSrcImageMask</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">nullptr</p>
+                </td><td>
+                  <p class="text-left">Mask to specify, where to look for keypoints in ipSrcImage (set to 0 if no mask required)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">stAkazeParams</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a9f9-4f26-ab52-27addcf81a4a">TcVnParamsAKAZE</a>&amp;</p>
+                </td><td>
+                  <p class="text-left">{FDT_AKAZE_MLDB, 0, 3, 0.001f, 2, 1, DT1_KAZE_PM_G2}</p>
+                </td><td>
+                  <p class="text-left">Parameters to configure the keypoint and descriptor computation for ipSrcImage (resulting descriptors must be compatible to ipRefDescriptors!)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eAlgorithm</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-04e6-4b9a-931c-628af626aaa4">ETcVnEstimationAlgorithm</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">EA_RANSAC</p>
+                </td><td>
+                  <p class="text-left">Estimation algorithm used for computing the perspective transformation between the two point sets</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fReprojThreshold</p>
+                </td><td>
+                  <p class="text-left">double</p>
+                </td><td>
+                  <p class="text-left">3</p>
+                </td><td>
+                  <p class="text-left">Maximum allowed reprojection error to treat a point pair as an inlier (only used if eAlgorithm is RANSAC, RHO)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMaxIterations</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">2000</p>
+                </td><td>
+                  <p class="text-left">Maximum number of RANSAC iterations</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fConfidence</p>
+                </td><td>
+                  <p class="text-left">double</p>
+                </td><td>
+                  <p class="text-left">0.995</p>
+                </td><td>
+                  <p class="text-left">Confidence (0..1)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a"></a><a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4"></a><a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd"></a><a href="ms-xhelp:///?Id=beckhoff-5f26-4eee-8c62-b5484957e8bb"></a><a href="ms-xhelp:///?Id=beckhoff-a9f9-4f26-ab52-27addcf81a4a"></a><a href="ms-xhelp:///?Id=beckhoff-04e6-4b9a-931c-628af626aaa4"></a></div></div><div class="textmodule" id="16957557387"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="66503447" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16957558411"><h2 class="subheading">Required License</h2><p>TC3 Vision Matching</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

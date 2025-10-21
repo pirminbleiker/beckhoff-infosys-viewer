@@ -1,0 +1,83 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1162552715" /><meta name="releaseid" content="45035997436257675" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>E_MA_ErrorCode</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="E_MA_ErrorCode" /><meta name="Microsoft.Help.Id" content="beckhoff-e85f-4d98-b0fc-759071fd79ca" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b2c-4755-96a3-80371d8a099d" /><meta name="Microsoft.Help.TOCOrder" content="18255" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="E_MA_ErrorCode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.E_MA_ErrorCode" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="E_MA_ErrorCode" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_CM_Base (TwinCAT v3.1.4022.25)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1162552715" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1162552715" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8a0f-435f-9a07-ef9874b370b0">TF3600 | TwinCAT 3 Condition Monitoring</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1162552715"><h1 class="heading" style="color:black;">E_MA_ErrorCode</h1><div class="metalist"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 39.3%;"></col><col style="width: 39.2%;"></col></colgroup><thead><tr><th><p class="text-left"><strong>code (HRESULT) </strong> </p></th><th><p class="text-left"><strong>symbol </strong> </p></th><th><p class="text-left"><strong>description / solution </strong> </p></th></tr></thead><tbody><tr><td><p class="text-left">0 </p>
+</td><td><p class="text-left">eMA_OK </p>
+</td><td><p class="text-left">No Error, everything is OK </p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>logic errors</strong> </p>
+</td></tr><tr><td><p class="text-left">16#9871_0100</p>
+</td><td><p class="text-left">eMA_ErrLogic</p>
+</td><td><p class="text-left">General logic error</p>
+</td></tr><tr><td><p class="text-left">16#9871_0102</p>
+</td><td><p class="text-left">eMA_ErrLogic_NotImplemented</p>
+</td><td><p class="text-left">Function is not yet implemented.</p>
+</td></tr><tr><td><p class="text-left">16#9871_0110</p>
+</td><td><p class="text-left">eMA_ErrLogic_LackOfInitialization</p>
+</td><td><p class="text-left">Algorithm is not initialized correctly.</p>
+</td></tr><tr><td><p class="text-left">16#9871_0126</p>
+</td><td><p class="text-left">eMA_ErrLogic_ObjectCreationFailed</p>
+</td><td><p class="text-left">Object creation failed. Probably driver is missing or out-dated.</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>configuration errors </strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_1000</p>
+</td><td><p class="text-left">eMA_ErrConfig</p>
+</td><td><p class="text-left">General configuration error</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Maps to ADSERR_DEVICE_NOMEMORY</strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_1100 </p>
+</td><td><p class="text-left">eMA_ErrConfig_OutOfMemory </p>
+</td><td><p class="text-left">Memory allocation failed. =&gt; Increase router memory (see chapter <a href="ms-xhelp:///?Id=beckhoff-937f-4972-8cc3-a5b58c82000f">Memory management</a>).<br />Equivalent to ADSERR_DEVICE_NOMEMORY</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>all of the following errors lead to an HRESULT of ADS_E_INVALIDPARM</strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_1800</p>
+</td><td><p class="text-left">eMA_ErrConfig_IllegalParameter</p>
+</td><td><p class="text-left">Configuration parameter is not valid.</p>
+</td></tr><tr><td><p class="text-left">16#9871_1900</p>
+</td><td><p class="text-left">eMA_ErrConfig_ParameterOutOfRange</p>
+</td><td><p class="text-left">Configuration parameter is out of range.</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>runtime errors (while data processing) </strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_2000</p>
+</td><td><p class="text-left">eMA_ErrRTime</p>
+</td><td><p class="text-left">General runtime error</p>
+</td></tr><tr><td><p class="text-left">16#9871_2011</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalPointer</p>
+</td><td><p class="text-left">Illegal (interface) pointer or memory address</p>
+</td></tr><tr><td><p class="text-left">16#9871_2012</p>
+</td><td><p class="text-left">eMA_ErrRTime_EmptyArray</p>
+</td><td><p class="text-left">Multiarray has no data (product of dimension sizes is zero).</p>
+</td></tr><tr><td><p class="text-left">16#9871_2013</p>
+</td><td><p class="text-left">eMA_ErrRTime_InstanceExists</p>
+</td><td><p class="text-left">There is already an allocated instance.</p>
+</td></tr><tr><td><p class="text-left">16#9871_2014</p>
+</td><td><p class="text-left">eMA_ErrRTime_NoInstanceExists</p>
+</td><td><p class="text-left">There is no allocated or initialized instance.</p>
+</td></tr><tr><td><p class="text-left">16#9871_2021</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalBuffer</p>
+</td><td><p class="text-left">Illegal data buffer</p>
+</td></tr><tr><td><p class="text-left">16#9871_2022</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalSubarraySize</p>
+</td><td><p class="text-left">Illegal size of subarray</p>
+</td></tr><tr><td><p class="text-left">16#9871_2029</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalPermutation</p>
+</td><td><p class="text-left">Requested permutation of dimensions is not valid.</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>illegal input buffer parameters</strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_2023</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalInput</p>
+</td><td><p class="text-left">Illegal input signature</p>
+</td></tr><tr><td><p class="text-left">16#9871_2025</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalInputDimensionNumber</p>
+</td><td><p class="text-left">Input data has illegal number of dimensions.</p>
+</td></tr><tr><td><p class="text-left">16#9871_2026</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalInputShape</p>
+</td><td><p class="text-left">Input data has illegal shape.</p>
+</td></tr><tr><td><p class="text-left">16#9871_2028</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalInputDataType</p>
+</td><td><p class="text-left">Illegal element type of input data stream</p>
+</td></tr><tr><td><p class="text-left">16#9871_202A</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalInputNoArray</p>
+</td><td><p class="text-left">No multiarray passed as input parameter.</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>illegal output buffer parameters</strong></p>
+</td></tr><tr><td><p class="text-left">16#9871_2030</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalOutput</p>
+</td><td><p class="text-left">Illegal output signature</p>
+</td></tr><tr><td><p class="text-left">16#9871_2035</p>
+</td><td><p class="text-left">eMA_ErrRTime_IllegalOutputNoArray</p>
+</td><td><p class="text-left">No multiarray passed as output parameter.</p>
+</td></tr></tbody></table><div class="textmodule" id="7618626571"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4022.25</p>
+</td><td><p class="text-left">PC or CX (x86, x64)</p>
+</td><td><p class="text-left">Tc3_CM_Base</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

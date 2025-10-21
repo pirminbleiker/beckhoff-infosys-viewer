@@ -1,0 +1,173 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9407676171" /><meta name="releaseid" content="9407676171" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>SessionProvider.TSession, TAddress, TSettings. Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="SessionProvider.TSession, TAddress, TSettings. Class" /><meta name="Microsoft.Help.Id" content="beckhoff-fc84-412e-8b6a-263223bd6aa3" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ea5d-4c2d-a058-a53debec6a08" /><meta name="Microsoft.Help.TOCOrder" content="43913" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="SessionProvider.TSession" /><meta name="Microsoft.Help.F1" content="TAddress" /><meta name="Microsoft.Help.F1" content="TSettings. Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.SessionProvider.TSession" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TAddress" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TSettings. Class" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Type Parameters" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Fields" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Type Parameters" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Fields" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="System ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9407676171" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9407676171" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9407676171"><h1 class="heading" style="color:black;">SessionProvider.TSession, TAddress, TSettings. Class</h1><p>Abstract base class for a Custom Session
+provider</p><div class="textmodule" id="9411695883"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">System.Object</a>
+          <br />
+  TwinCAT.SessionProvider.TSession, TAddress, TSettings.<br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-ea5d-4c2d-a058-a53debec6a08">TwinCAT</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 6.0.328+39e3229
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ea5d-4c2d-a058-a53debec6a08"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="9411696907"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public abstract class SessionProvider&lt;TSession, TAddress, TSettings&gt; : ISessionProvider&lt;TSession, TAddress, TSettings&gt;, <br />    ISessionProvider<br />where TSession : ISession<br />where TSettings : class</pre></div><div class="textmodule" id="9411698699"><h2 class="subheading">Type Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">TSession</p>
+                </td><td>
+                  <p class="text-left">SessionType</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TAddress</p>
+                </td><td>
+                  <p class="text-left">Address type</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TSettings</p>
+                </td><td>
+                  <p class="text-left">Communication settings type</p>
+                </td></tr></tbody></table><p>The SessionProvider.TSession, TAddress, TSettings. type exposes the following members.</p></div><div class="textmodule" id="9411700235"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="6330430" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-697b-4fde-b15e-dc8f1e808c04">SessionProvider.TSession, TAddress, TSettings..</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SessionProvider.TSession, TAddress, TSettings. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="56973870" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-363b-4174-b66a-316e770c8546">SessionProvider.TSession, TAddress, TSettings.(SessionProviderCapabilities)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the SessionProvider.TSession, TAddress, TSettings. class.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-697b-4fde-b15e-dc8f1e808c04"></a><a href="ms-xhelp:///?Id=beckhoff-363b-4174-b66a-316e770c8546"></a></div></div><div class="textmodule" id="9411701259"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="43002789" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1d80-4974-a4c5-e67c913185bf">Capabilities</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the capabilities.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="51480787" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b7c4-490d-b387-eabaeb30484b">Name</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the SessionProvider</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1d80-4974-a4c5-e67c913185bf"></a><a href="ms-xhelp:///?Id=beckhoff-b7c4-490d-b387-eabaeb30484b"></a></div></div><div class="textmodule" id="9411702283"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="60673905" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="9194241" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.finalize#system-object-finalize">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="15639306" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6536031" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a> of the current
+instance.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="58824279" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone#system-object-memberwiseclone">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="59656469" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.tostring#system-object-tostring">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="9411703307"><h2 class="subheading">Fields</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665736075__Web.gif" alt="37313" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="335820" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bfa8-403e-bbbd-67c98c3660f0">s_self</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Singleton Instance.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-bfa8-403e-bbbd-67c98c3660f0"></a></div></div><div class="textmodule" id="9411704331"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-ea5d-4c2d-a058-a53debec6a08">TwinCAT
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-5026-4b03-90bc-2a4239bfe351">TwinCAT.ISessionProvider.TSession, TAddress, TSettings.</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ea5d-4c2d-a058-a53debec6a08"></a><a href="ms-xhelp:///?Id=beckhoff-5026-4b03-90bc-2a4239bfe351"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-1183-4f5f-9084-7bc2b20d1856">SessionProvider.TSession, TAddress, TSettings. Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-380f-4e3f-81c5-ba4c2832deb2">SessionProvider.TSession, TAddress, TSettings. Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-722f-4643-a464-57164dc0634b">SessionProvider.TSession, TAddress, TSettings. Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-bc6e-413d-9637-f56e30517907">SessionProvider.TSession, TAddress, TSettings. Fields</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

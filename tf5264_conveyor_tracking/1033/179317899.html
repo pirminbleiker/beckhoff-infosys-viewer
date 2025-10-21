@@ -1,0 +1,62 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="179317899" /><meta name="releaseid" content="179317899" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>MC_TouchProbe</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="MC_TouchProbe" /><meta name="Microsoft.Help.Id" content="beckhoff-28e9-45c5-bc0b-f2cde8a8b6c8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7fcf-44fe-b9ee-7ff8705c9033" /><meta name="Microsoft.Help.TOCOrder" content="30457" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="MC_TouchProbe" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.MC_TouchProbe" /><meta name="Microsoft.Help.Keywords" content="MC_TouchProbe" /><meta name="System.Keywords" content="MC_TouchProbe" /><meta name="Description" content="The MC_TouchProbe FB records an axis position when a trigger event occurs ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5264 | Conveyor Tracking" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="179317899" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="179317899" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3e67-45ba-a501-36c44cec4583">TF5264 | Conveyor Tracking</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-179317899"><h1 class="heading" style="color:black;">MC_TouchProbe</h1><div class="metalist"></div><p>The MC_TouchProbe FB records an axis position when a trigger event occurs. The measurement channel and method (rising or falling edge of the trigger signal) are defined via the reference for the trigger signal source.</p><div class="p"></div><p>
+          <strong>Blockdiagramm</strong>
+        </p><figure class="img_80"><img src="/tf5264_conveyor_tracking/1033/Images/png/179318923__Web.png" width="840" height="579" alt="28262324" /></figure><p>
+          <span class="index-entry" id="ID0E4ZHK"></span>
+          <span class="index-entry" id="ID0EB1HK"></span>
+        </p><p>
+          <strong>Parameters of the FB</strong>
+        </p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.25cm;"></col><col style="width: 3.25cm;"></col><col style="width: 10.50cm;"></col></colgroup><tbody><tr><td colspan="3">
+                  <p>
+                    <strong>VAR_IN_OUT</strong>
+                  </p>
+</td></tr><tr><td><p><strong>Variable name</strong></p>
+</td><td><p><strong>Data type</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>axis</p>
+</td><td><p>AXIS_REF</p>
+</td><td><p>Axis reference</p>
+</td></tr><tr><td><p>TriggerInput</p>
+</td><td><p>TRIGGER_REF</p>
+</td><td><p>Reference for the trigger signal source<br />(see chapter entitled Data structure TRIGGER_REF).</p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.25cm;"></col><col style="width: 3.25cm;"></col><col style="width: 10.50cm;"></col></colgroup><tbody><tr><td colspan="3">
+                  <p>
+                    <strong>VAR_INPUT</strong>
+                  </p>
+</td></tr><tr><td><p><strong>Variable name</strong></p>
+</td><td><p><strong>Data type</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>Execute</p>
+</td><td><p>BOOL</p>
+</td><td><p>Starts the command on the rising edge.</p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.25cm;"></col><col style="width: 3.30cm;"></col><col style="width: 10.45cm;"></col></colgroup><tbody><tr><td colspan="3">
+                  <p>
+                    <strong>VAR_OUTPUT</strong>
+                  </p>
+</td></tr><tr><td><p><strong>Variable name</strong></p>
+</td><td><p><strong>Data type</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>Done</p>
+</td><td><p>BOOL</p>
+</td><td><p>Trigger event was detected.</p>
+</td></tr><tr><td><p>Busy</p>
+</td><td><p>BOOL</p>
+</td><td><p>Is TRUE as long as the input/output waits for the trigger event.</p>
+</td></tr><tr><td><p>Error</p>
+</td><td><p>BOOL</p>
+</td><td><p>Indicates TRUE if an error occurs in the FB.</p>
+</td></tr><tr><td><p>ErrorID</p>
+</td><td><p>WORD</p>
+</td><td><p>Error code.</p>
+</td></tr><tr><td><p>CommandAborted</p>
+</td><td><p>BOOL</p>
+</td><td><p>Command is aborted by another command of an FB MC_AbortTrigger.</p>
+</td></tr><tr><td><p>RecordedPosition</p>
+</td><td><p>LREAL</p>
+</td><td><p>Axis position when the trigger event occurred.</p>
+<p>Default unit [0.1µm or 10<sup>-4 </sup>°]</p>
+</td></tr></tbody></table><div class="p"></div><p>
+          <strong>Behaviour of the FB</strong>
+        </p><ul class="list"><li value="1">A measurement command is issued only when the axis is in the "Standstill" or "Continuous Motion" or "Discrete Motion" or "Synchronized Motion" or "Stopping" state. Moreover, no measurement command must be active in the measurement channel specified by "TriggerInput". The measurement channel must therefore be in the "TP_IDLE" state. If this is not the case, the "error" output is set to FALSE and "error_id" indicates an error value that designates the state the axis is currently in.</li><li value="2">If a measurement command in a measurement channel is active, no further measurement command in relation to this measurement channel can be sent. Therefore, the FB is not retriggerable. If a command is still sent, the “Error“ output becomes TRUE and signals the error  P-ERR-44009 (ERR_PO_AX_TPROBE_RETRIG) at the “ErrorID“ output.</li><li value="3">Errors are also generated when the axis reference, the measuring channel or the trigger event of the measurement process were changed while a measurement command is active. The following error may occur in these cases:</li><li value="4">
+              P-ERR-44001 (ERR_PO_AX_REF_CHG_WHILE_ACTIVE)</li><li value="5">
+              P-ERR-44011 (ERR_PO_AX_INPREF_TPCH_CHW_ACTIVE)</li><li value="6">
+              P-ERR-44012 (ERR_PO_AX_INPREF_TPMD_CHW_ACTIVE).</li></ul><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,83 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953696651" /><meta name="releaseid" content="16953696651" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnParamsORB</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnParamsORB" /><meta name="Microsoft.Help.Id" content="beckhoff-38d5-4ed1-8e90-125f1b80e0c4" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38910" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnParamsORB" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnParamsORB" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Offers parameters for ORB method ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953696651" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953696651" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953696651"><h1 class="heading" style="color:black;">TcVnParamsORB</h1><div class="textmodule" id="8100019083"></div><p>Offers parameters for ORB method.</p><div class="textmodule" id="16953697675"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953697675-4cc')" id="16953697675-4cc_b"></button><code id="16953697675-4cc">struct TcVnParamsORB<br />{<br />    ULONG                    nMaxPoints;<br />    float                    fPyramidScale;<br />    ULONG                    nPyramidLevels;<br />    ULONG                    nEdgeThreshold;<br />    ULONG                    nFirstLevel;<br />    ULONG                    nBriefPoints;<br />    ETcVnFeatureScoreTypeORB eScoreType;<br />    ULONG                    nPatchSize;<br />    LONG                     nFastThreshold;<br />};</code></pre></div><div class="textmodule" id="16953699467"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nMaxPoints</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">500</p>
+                </td><td>
+                  <p class="text-left">Maximum number of returned keypoints</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fPyramidScale</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">1.2f</p>
+                </td><td>
+                  <p class="text-left">Pyramid decimation ratio (must be greater than 1, should be smaller than 2)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nPyramidLevels</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">8</p>
+                </td><td>
+                  <p class="text-left">Number of pyramid levels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nEdgeThreshold</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">31</p>
+                </td><td>
+                  <p class="text-left">Size of the border, where no features are detected (should match nPatchSize)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nFirstLevel</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">First pyramid level (currently, only 0 is supported)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nBriefPoints</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">2</p>
+                </td><td>
+                  <p class="text-left">Number of points to produce each BRIEF descriptor element (2, 3, 4)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eScoreType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bf32-4584-94bd-99fb3b33e2ad">ETcVnFeatureScoreTypeORB</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">FST_ORB_HARRIS</p>
+                </td><td>
+                  <p class="text-left">Score type (HARRIS is more stable but slightly slower than FAST)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nPatchSize</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">31</p>
+                </td><td>
+                  <p class="text-left">Patch size of the BRIEF descriptor</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nFastThreshold</p>
+                </td><td>
+                  <p class="text-left">LONG</p>
+                </td><td>
+                  <p class="text-left">20</p>
+                </td><td>
+                  <p class="text-left">Threshold for the FAST keypoint detection</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-bf32-4584-94bd-99fb3b33e2ad"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

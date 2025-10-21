@@ -1,0 +1,58 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6096898571" /><meta name="releaseid" content="36028803115862539" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>FB_PMA_Scaling_EL3773</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FB_PMA_Scaling_EL3773" /><meta name="Microsoft.Help.Id" content="beckhoff-76ba-4a00-9906-fef9da568348" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-55a3-48e8-b35e-9c6a94aad584" /><meta name="Microsoft.Help.TOCOrder" content="18352" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FB_PMA_Scaling_EL3773" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FB_PMA_Scaling_EL3773" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content=" Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Methods" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content=" Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Outputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Methods" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="The function block FB_PMA_Scaling_EL3773 is a special version of the function block FB_PMA_Scaling ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_PowerMonitoring (TwinCAT v3.1.4024.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6096898571" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6096898571" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-d8bc-44f4-bd44-18ceb3af0225">TF3650 | TwinCAT 3 Power Monitoring</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6096898571"><h1 class="heading" style="color:black;">FB_PMA_Scaling_EL3773</h1><div class="textmodule" id="6097134091"><p>The function block FB_PMA_Scaling_EL3773 is a special version of the function block <a href="ms-xhelp:///?Id=beckhoff-e71e-45f6-a26d-21e9daae061d">FB_PMA_Scaling</a>. It is used for scaling raw values provided by the EL3773 EtherCAT Terminal. The raw values can be scaled individually or as an array, for example as oversampling values. In addition, it is possible to use single-phase and three-phase input signals.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e71e-45f6-a26d-21e9daae061d"></a></div></div><div class="textmodule" id="6097174411"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st">FUNCTION BLOCK FB_PMA_Scaling_EL3773<br />VAR_INPUT<br />    stInitPars       : ST_PMA_Scaling_EL3773_InitPars;<br />END_VAR<br />VAR_OUTPUT<br />    bError           : BOOL;<br />    ipResultMessage  : I_TcMessage;<br />    bNewResult       : BOOL;<br />END_VAR</pre></div><div class="textmodule" id="6097145099"><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199090059__Web.bmp" alt="54670712" /> Inputs</h2><p>The input parameters of this function block represent initialization parameters and have to be assigned during the declaration of the function block instance (alternatively: <a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b">Init</a> method). They may only be assigned once. A change at runtime is possible by calling the <a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b">Init</a> method again.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 30.3%;"></col><col style="width: 46.4%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">stInitPars</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8b1a-4648-925b-613fba136e02">ST_PMA_Scaling_EL3773_InitPars</a></p>
+</td><td><p class="text-left">Function block-specific structure with initialization parameters</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8b1a-4648-925b-613fba136e02"></a><a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b"></a></div></div><div class="textmodule" id="6097187211"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199093771__Web.bmp" alt="22274368" /> Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bError</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE if an error occurs.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipResultMessage</p>
+                </td><td>
+                  <p class="text-left">I_TcMessage</p>
+                </td><td>
+                  <p class="text-left">The interface offers detailed information about the return value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bNewResult</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE when new results were calculated.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6097160331"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/gif/4199082635__Web.gif" alt="66251590" /> Methods</h2><p>Methods can be used to scale different systems (single-phase or three-phase).</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 76.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2770-4af4-aeeb-87ec7c378435">Call_1Ph</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The method is called to scale the input data in a single-phase system of type INT according to the configured parameters.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8119-4222-8203-56be6d7eb085">Call_3Ph</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The method is called to scale the input data in a three-phase system of type INT according to the configured parameters.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b">Init</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Alternative to the function block initialization</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6d58-4c93-8acd-c2782534e720">Reconfigure</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The method is called in order to reconfigure the function block during the runtime.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6d58-4c93-8acd-c2782534e720"></a><a href="ms-xhelp:///?Id=beckhoff-2770-4af4-aeeb-87ec7c378435"></a><a href="ms-xhelp:///?Id=beckhoff-8119-4222-8203-56be6d7eb085"></a><a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b"></a></div></div><div class="textmodule" id="1538066955"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4024.0</p></td><td><p class="text-left">PC or CX (x86, x64)</p></td><td><p class="text-left">Tc3_PowerMonitoring</p></td></tr></tbody></table></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-2770-4af4-aeeb-87ec7c378435">Call_1Ph</a></li><li><a href="ms-xhelp:///?Id=beckhoff-8119-4222-8203-56be6d7eb085">Call_3Ph</a></li><li><a href="ms-xhelp:///?Id=beckhoff-359b-4434-ae42-eb568e8fd02b">Init</a></li><li><a href="ms-xhelp:///?Id=beckhoff-6d58-4c93-8acd-c2782534e720">Reconfigure</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

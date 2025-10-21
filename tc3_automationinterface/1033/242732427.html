@@ -1,0 +1,205 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242732427" /><meta name="releaseid" content="117093590554365323" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Accessing, creating and handling PLC POUs</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Accessing, creating and handling PLC POUs" /><meta name="Microsoft.Help.Id" content="beckhoff-1665-4f0f-ac4e-d8a1e4596726" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7449-415d-89ef-50384be33215" /><meta name="Microsoft.Help.TOCOrder" content="50880" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Accessing" /><meta name="Microsoft.Help.F1" content="creating and handling PLC POUs" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Accessing" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.creating and handling PLC POUs" /><meta name="Microsoft.Help.Keywords" content="General information about PLC objects" /><meta name="Microsoft.Help.Keywords" content="Accessing the implementation / declaration area of a POU" /><meta name="Microsoft.Help.Keywords" content="Accessing Sub-POUs (Actions, Properties, ...)" /><meta name="Microsoft.Help.Keywords" content="Creating PLC-Objects" /><meta name="Microsoft.Help.Keywords" content="PLC access modifier" /><meta name="Microsoft.Help.Keywords" content="Importing / Exporting PLCopen XML" /><meta name="Microsoft.Help.Keywords" content="Import existing POUs (templates)" /><meta name="System.Keywords" content="General information about PLC objects" /><meta name="System.Keywords" content="Accessing the implementation / declaration area of a POU" /><meta name="System.Keywords" content="Accessing Sub-POUs (Actions, Properties, ...)" /><meta name="System.Keywords" content="Creating PLC-Objects" /><meta name="System.Keywords" content="PLC access modifier" /><meta name="System.Keywords" content="Importing / Exporting PLCopen XML" /><meta name="System.Keywords" content="Import existing POUs (templates)" /><meta name="Description" content="This chapter explains in-depth how to access PLC objects, for example POUs, Methods, Transitions, Properties, and how to access their corresponding implementation and declaration areas to handle PLC code ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Automation Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-powershell.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242732427" lang="en-US" data-node-id="242732427" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242732427"><h1 class="heading" style="color:black;">Accessing, creating and handling PLC POUs</h1><div class="p"></div><p>This chapter explains in-depth how to access PLC objects, for example POUs, Methods, Transitions, Properties, and how to access their corresponding implementation and declaration areas to handle PLC code. It also covers how to import/export PLC objects in PLCopen XML. The following list shows all chapters in this article:</p><ul class="list"><li value="1">General information about PLC objects</li><li value="2">Accessing the implementation / declaration area of a POU</li><li value="3">Accessing Sub-POUs (Actions, Properties, ...)</li><li value="4">Creating PLC objects</li><li value="5">PLC access modifier</li><li value="6">Importing / Exporting PLCopen XML</li><li value="7">Import existing POUs (templates)</li></ul><div class="p"></div><div class="textmodule" id="243192459"><h2 class="subheading">General information about PLC objects</h2><p>Although every tree item is considered to be of type <a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a>, some items need to be casted to a more special interface to gain access to all of their methods and properties, for example POUs which need to be casted to the interface <a href="ms-xhelp:///?Id=beckhoff-d3a7-40b6-a30c-bfb946f00775">ITcPlcPou</a> to get access to their unique methods and properties.</p><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="374410635"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>ITcSmTreeItem plcPousItem = systemManager.LookupTreeItem("TIPC^PlcGenerated^PlcGenerated Project^POUs");<br />ITcSmTreeItem newFb = plcPousItem.CreateChild("FB_TEST", 604, "", IECLANGUAGETYPES.IECLANGUAGE_ST);<br />ITcPlcPou fbPou = (ITcPlcPou)newFb;<br /></code> </pre></div><p><strong>Code snippet (Powershell):</strong></p><div class="textmodule" id="1570640011"><div class="metalist"></div><pre class="prettyprint lang-powershell">$plcPousItem = $systemManager.LookupTreeItem(<code>"TIPC^PlcGenerated^PlcGenerated Project^POUs")<br /></code>$newFb = $plcPousItem.CreateChild(<code>"FB_TEST", 604, "", 6)</code></pre></div><p>In this example, the POU <em>MAIN</em> is being created in a PLC-Project. The object <em>programPou</em> references this POU and can now be used to access specific methods and properties of the POU by using the corresponding method/property of the ITcPlcPou interface.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a><a href="ms-xhelp:///?Id=beckhoff-d3a7-40b6-a30c-bfb946f00775"></a></div></div><div class="textmodule" id="243193995"><h2 class="subheading">Accessing the implementation / declaration area of a POU</h2><p>You can also get read/write access to either the implementation or declaration area of a POU by using the interfaces <a href="ms-xhelp:///?Id=beckhoff-d348-4244-abd2-530c8d017b63">ITcPlcImplementation</a> or <a href="ms-xhelp:///?Id=beckhoff-a071-405b-9d25-d1c1ddeccb64">ITcPlcDeclaration</a>, as the following example shows.</p><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="374412171"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>ITcPlcDeclaration fbPouDecl = (ITcPlcDeclaration) fbPou;<br />ITcPlcImplementation fbPouImpl = (ITcPlcImplementation) fbPou;<br />string decl = fbPouDecl.DeclarationText;<br />string impl = fbPouImpl.ImplementationText;<br />string implXml = fbPouImpl.ImplementationXml;</code> </pre></div><p><strong>Code snippet (Powershell):</strong></p><div class="textmodule" id="1570645387"><div class="metalist"></div><pre class="prettyprint lang-powershell">$decl = $newFb.DeclarationText<br />$impl = $newFb.ImplementationText<br />$implXml = $newFb.ImplementationXml</pre></div><p>When comparing both interfaces, you will notice that the accessible properties in both interfaces differ from each other. For example the ITcPlcImplementation interface offers a property "Language" whereas ITcPlcDeclaration doesn't. This is because, according to IEC, the declaration area is not based on a real programming language (e.g. ST), therefore this property does not make sense when used on a declaration area.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-d348-4244-abd2-530c8d017b63"></a><a href="ms-xhelp:///?Id=beckhoff-a071-405b-9d25-d1c1ddeccb64"></a></div></div><div class="textmodule" id="243195531"><h2 class="subheading">Accessing Sub-POUs (Actions, Properties, ...)</h2><p>POUs may have more sub-items like Methods, Transitions, Actions and Properties. It is important to understand that not every sub-item of a POU also has both an implementation and a declaration area. Actions and Transitions, for example, only have an implementation area. Therefore, casting to one of the interfaces mentioned above is only valid if the corresponding sub-object has this area. The following table gives an overview about which areas are available in the different types of POUs.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Tree Item</p></th><th>
+<p class="text-left">Type</p></th><th>
+<p class="text-left">Declaration Area</p></th><th>
+<p class="text-left">Implementation Area</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Program</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Function</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Function Block</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Action</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">No</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Method</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Property (Get/Set)</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Transition</p>
+</td><td>
+<p class="text-left">POU</p>
+</td><td>
+<p class="text-left">No</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Enum</p>
+</td><td>
+<p class="text-left">DUT</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr><tr><td>
+<p class="text-left">Struct</p>
+</td><td>
+<p class="text-left">DUT</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr><tr><td>
+<p class="text-left">Union</p>
+</td><td>
+<p class="text-left">DUT</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr><tr><td>
+<p class="text-left">Alias</p>
+</td><td>
+<p class="text-left">DUT</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr><tr><td>
+<p class="text-left">Interface</p>
+</td><td>
+<p class="text-left">Interface</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr><tr><td>
+<p class="text-left">Property (Get/Set)</p>
+</td><td>
+<p class="text-left">Interface</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td></tr><tr><td>
+<p class="text-left">Global variables</p>
+</td><td>
+<p class="text-left">GVL</p>
+</td><td>
+<p class="text-left">Yes</p>
+</td><td>
+<p class="text-left">No</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243198091"><h2 class="subheading">Creating PLC-Objects</h2><p>The creation of PLC-Objects is simple and can be achieved via the <a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a">CreateChild()</a> method of the <a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a> interface. Depending on the type of POU, the parameters of this method need to be interpreted differently. The following table gives the necessary information to be able to create different POU types. Please note that the vInfo parameter may be a string array, if more than one parameter is needed. Each array position and whether it is optional or not, is marked as [...] below.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 12.5%;"></col><col style="width: 7.1%;"></col><col style="width: 26.7%;"></col><col style="width: 53.6%;"></col></colgroup><thead><tr><th><p class="text-left">Tree Item</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Parameter "nSubType"</p></th><th><p class="text-left">Parameter "vInfo"</p></th></tr></thead><tbody><tr><td><p class="text-left">Program</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">602</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> May be used for derivation (keywords "Extends" or "Implements"). If keywords "Extends" AND "Implements" should be used, this field specifies the keyword "Extends".<br /><strong>[2, optional]: </strong> Interface or POU name which should be extended/implemented (mandatory, if [1] is used). If keywords "Extends" AND "Implements" should be used, this field specifies the library to extend..<br /><strong>[3, optional]: </strong> If keywords "Extends" AND "Implements" should be used, this field specifies the keyword "Implements".<br /><strong>[4, optional]: </strong> If keywords "Extends" AND "Implements" should be used, this field specifies the interface used for derivation.</p>
+</td></tr><tr><td><p class="text-left">Function</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">603</p>
+</td><td><p class="text-left"><strong>[0]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>.<br /><strong>[1]: </strong> Return data type of function. May be a PLC data type, e.g. DINT, BOOL, ...</p>
+</td></tr><tr><td><p class="text-left">Function Block</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">604</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> May be used for derivation (keywords "Extends" or "Implements"). If keywords "Extends" AND "Implements" should be used, this field specifies the keyword "Extends".<br /><strong>[2, optional]: </strong> Interface or POU name which should be extended/implemented (mandatory, if [1] is used). If keywords "Extends" AND "Implements" should be used, this field specifies the library to extend..<br /><strong>[3, optional]: </strong> If keywords "Extends" AND "Implements" should be used, this field specifies the keyword "Implements".<br /><strong>[4, optional]: </strong> If keywords "Extends" AND "Implements" should be used, this field specifies the interface used for derivation.</p>
+</td></tr><tr><td><p class="text-left">Action</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">608</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> May contain PLCopen XML string with code for Action</p>
+</td></tr><tr><td><p class="text-left">Method</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">609</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> Return data type<br /><strong>[2, optional]: </strong> Access modfier, e.g. PUBLIC. By default, PUBLIC is used.<br /><strong>[3, optional]: </strong> May contain PLCopen XML string with code for Action</p>
+</td></tr><tr><td><p class="text-left">Property</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">611</p>
+</td><td><p class="text-left"><strong>[0]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a><br /><strong>[1]: </strong> Return data type<br /><strong>[2, optional]: </strong> Access modifier, e.g. PUBLIC. By default, PUBLIC is used.</p>
+</td></tr><tr><td><p class="text-left">Property Get</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">613</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> Access modifier, e.g. PUBLIC. By default, PUBLIC is used.<br /><strong>[2, optional]: </strong> May contain PLCopen XML string with code for Action</p>
+</td></tr><tr><td><p class="text-left">Property Set</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">614</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> Access modifier, e.g. PUBLIC. By default, PUBLIC is used.<br /><strong>[2, optional]: </strong> May contain PLCopen XML string with code for Action</p>
+</td></tr><tr><td><p class="text-left">Transition</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">616</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> IEC programming language, as definied by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>. By default, ST (Structured Text) is used.<br /><strong>[1, optional]: </strong> May contain PLCopen XML string with code for Action</p>
+</td></tr><tr><td><p class="text-left">Enum</p>
+</td><td><p class="text-left">DUT</p>
+</td><td><p class="text-left">605</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">Struct</p>
+</td><td><p class="text-left">DUT</p>
+</td><td><p class="text-left">606</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">Union</p>
+</td><td><p class="text-left">DUT</p>
+</td><td><p class="text-left">607</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">Alias</p>
+</td><td><p class="text-left">DUT</p>
+</td><td><p class="text-left">623</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">618</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> Extending type</p>
+</td></tr><tr><td><p class="text-left">Property</p>
+</td><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">612</p>
+</td><td><p class="text-left"><strong>[0]: </strong> Return data type</p>
+</td></tr><tr><td><p class="text-left">Property Get</p>
+</td><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">654</p>
+</td><td><p class="text-left">No vInfo parameter is needed and "null" can be used.</p>
+</td></tr><tr><td><p class="text-left">Property Set</p>
+</td><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">655 </p>
+</td><td><p class="text-left">No vInfo parameter is needed and "null" can be used.</p>
+</td></tr><tr><td><p class="text-left">Method</p>
+</td><td><p class="text-left">Interface</p>
+</td><td><p class="text-left">610</p>
+</td><td><p class="text-left"><strong>[0]: </strong> Return data type</p>
+</td></tr><tr><td><p class="text-left">Global variables</p>
+</td><td><p class="text-left">GVL</p>
+</td><td><p class="text-left">615</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">PLC Folder</p>
+</td><td><p class="text-left">Folder</p>
+</td><td><p class="text-left">601</p>
+</td><td><p class="text-left">No vInfo parameter is needed and "null" can be used.</p>
+</td></tr><tr><td><p class="text-left">Parameter List</p>
+</td><td><p class="text-left">PL</p>
+</td><td><p class="text-left">629</p>
+</td><td><p class="text-left"><strong>[0, optional]: </strong> May contain declaration text</p>
+</td></tr><tr><td><p class="text-left">UML Class Diagram</p>
+</td><td><p class="text-left">POU</p>
+</td><td><p class="text-left">631</p>
+</td><td><p class="text-left"><strong>---</strong></p>
+</td></tr></tbody></table><p><strong>Example: </strong> The following code snippet shows how to use the vInfo parameter to create a Functionblock "FB_Test" with the keywords extends and/or implements, depending on the value of the bool variables <em>bExtends</em> and <em>bImplements.</em> The extended library is <em>ADSRDSTATE</em> and the implemented interface <em>ITcADI</em>.</p><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="374414091"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>string[] vInfo;<br />bool bExtends = true;<br />bool bImplements = true;<br /><br />if (bExtends &amp;&amp; bImplements)<br />{<br />  vInfo= new string[5];<br />}<br />else <br />{<br />  if (bExtends || bImplements)<br />  {<br />    vInfo= new string[3];<br />  }<br />  else<br />  {<br />    vInfo= new string[1];<br />  }<br />}<br />vInfo[0] = language.AsString();<br />if (bExtends &amp;&amp; bImplements)<br />{<br />  vInfo[1] = "Extends";<br />  vInfo[2] = "ADSRDSTATE";<br />  vInfo[3] = "Implements";<br />  vInfo[4] = "ITcADI";<br />}<br />else <br />{<br />  if (bExtends)<br />  {<br />    vInfo[1] = "Extends";<br />    vInfo[2] = "ADSRDSTATE";<br />  }<br />  else<br />  {<br />    if (bImplements)<br />    {<br />      vInfo[1] = "Implements";<br />      vInfo[2] = "ITcADI";<br />    }<br />  }<br />}<br /><br />ITcSmTreeItem newPOU = parent.CreateChild("FB_Test", 604,<br />"", fbVInfo);</code> </pre></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_automationinterface/1033/safety/notice_bk_infosymbol.png" alt="33685391" /></td><td class="info-content"><p class="safety-cause">Please note</p><p class="safety-consequence">If the paramerter vInfo includes only one value (marked as [0] in the table above), you shouldn't create an array of size 1, instead just use a regular variable. Example: When using nSubType 618 (Interface), you should use vInfo as follows.</p></td></tr></tbody></table><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="374415627"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>ITcSmTreeItem interface1 = pou.CreateChild("NewInterface1", 618, "", null); // no expansion type<br />ITcSmTreeItem interface2 = pou.CreateChild("NewInterface2", 618, "", "ITcUnknown"); // expands ITcUnknown interface<br /></code> </pre></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a><a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730"></a></div></div><div class="textmodule" id="243199627"><h2 class="subheading">PLC access modifier</h2><p>The following access modifiers are valid and may be used as a vInfo parameter, as shown in the table above: PUBLIC, PRIVATE, PROTECTED, INTERNAL.</p><div class="p"></div></div><div class="textmodule" id="243202187"><h2 class="subheading">Importing / Exporting PLCopen XML</h2><p>You can also import/export PLC elements in PLCopen XML, which can be achieved via the <a href="ms-xhelp:///?Id=beckhoff-691d-4659-9aaf-8aefa2dd580a">ITcPlcIECProject</a> interface. Methods and properties of this interface can only be executed directly on a PLC project node, for example:</p><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="374417163"><div class="metalist"></div><pre class="prettyprint lang-cs"><code>ITcSmTreeItem plcProject =<br />systemManager.LookupTreeItem("TIPC^PlcGenerated^PlcGenerated<br />Project");<br />ITcPlcIECProject importExport = (ITcPlcIECProject)<br />plcProject;<br />importexport.PlcOpenExport(plcOpenExportFile,<br />"MyPous.POUProgram;MyPous.POUFunctionBlock");<br />importExport.PlcOpenImport(plcOpenExportFile,<br />(int)PLCIMPORTOPTIONS.PLCIMPORTOPTIONS_NONE);</code> </pre></div><p><strong>Code snippet (Powershell):</strong></p><div class="textmodule" id="1570680587"><div class="metalist"></div><pre class="prettyprint lang-powershell">$plcProject = $systemManager.LookupTreeItem(<code>"TIPC^PlcGenerated^PlcGenerated<br />Project")<br />$plcProject.PlcOpenExport(plcOpenExportFile, "MyPous.POUProgram;MyPous.POUFunctionBlock")<br />$plcProject.PlcOpenImport(plcOpenExportFile,0)</code></pre></div><p>This code snippet assumes that there is already a PLC project added to the TwinCAT configuration, which will be referenced via the object <em>plcProject</em>. This reference is casted to the object <em>importexport</em> of type ITcPlcIECProject, which is then used to export the POUs POUProgram and POUFunctionBlock (both reside in the PLC folder "MyPOUs") into an XML file and then import them again. </p><p>The available options for import are: None (0), Rename (1), Replace (2), Skip (3)</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-1665-4f0f-ac4e-d8a1e4596726"></a><a href="ms-xhelp:///?Id=beckhoff-691d-4659-9aaf-8aefa2dd580a"></a></div></div><h2 class="subheading">Import existing POUs (templates)</h2><p>PLC templates are available in two units: You can either use the complete PLC project as a whole or each POU individually as a template. The later is covered in this chapter. One of the reasons a developer may choose individual POUs as templates, is that it is easier to build a pool of existing functionalities and encapsulate them in separate POUs, e.g. different function blocks covering different sorting algorithms. Upon project creation, the developer simply chooses which functionality he needs in his TwinCAT project and accesses the template tool to retrieve the corresponding POU and import it to his PLC project.</p><p><strong>Code snippet (C#):</strong></p><div class="textmodule" id="717748619"><div class="metalist"></div><pre class="prettyprint lang-cs">ITcSmTreeItem plcProject = systemManager.LookupTreeItem(<code>"</code>TIPC^<code>PlcGenerated^PlcGenerated Project");<br />plcProject.CreateChild("NameOfImportedPOU", 58, null, pathToPouFile);<br />plcProject.CreateChild(null, 58, null, stringArrayWithPathsToPouFiles);</code></pre></div><p><strong>Code snippet (Powershell):</strong></p><div class="textmodule" id="1570697867"><div class="metalist"></div><pre class="prettyprint lang-powershell">$plcProject = $systemManager.LookupTreeItem(“TIPC^<code>PlcGenerated^PlcGenerated Project")<br />$plcProject.CreateChild("NameOfImportedPOU", 58, $null, $pathToPouFile)<br />$plcProject.CreateChild($null, 58, $null, $stringArrayWithPathsToPouFiles)</code></pre></div><p>Please note: A POU template file may not only be a .TcPou file but also the corresponding files for DUTs and/or GVLs. The example above demonstrates two common ways to import POU template files. The first is to import a single file, the second to import multiple files at once by storing the file paths to a string array and using this string array as the vInfo parameter of CreateChild().</p></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

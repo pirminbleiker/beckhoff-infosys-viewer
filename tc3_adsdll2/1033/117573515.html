@@ -1,0 +1,33 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117573515" /><meta name="releaseid" content="117573515" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcAdsSync::ReadWrite</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcAdsSync::ReadWrite" /><meta name="Microsoft.Help.Id" content="beckhoff-245d-4052-a2be-c96c164fc8d8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4139-4c72-ad4a-a4969796e215" /><meta name="Microsoft.Help.TOCOrder" content="43698" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcAdsSync::ReadWrite" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Values" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Values" /><meta name="Description" content="This method writes a value to an ADS device and receive back the data device in one call ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="An (ADSERRORCODES)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117573515" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117573515" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a9a2-453e-8ce0-d612e032410d">TE1000 | TwinCAT 3 ADS-DLL C++</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117573515"><h1 class="heading" style="color:black;">ITcAdsSync::ReadWrite</h1><div class="metalist"></div><p>This method writes a value to an ADS device and receive back the data device in one call.</p><pre class="prettyprint lang-cpp">HRESULT ReadWrite(<br /> long indexGroup,<br /> long indexOffset,<br /> long cbRdLen,<br /> long* pcbRead,<br /> byte* pRdData,<br /> long cbWrLen,<br /> byte* pWrData); </pre><div class="textmodule" id="117751947"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 28.5%;"></col><col style="width: 71.4%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>indexGroup</strong></p>
+</td><td>
+<p class="text-left">[in] A variable of the type long that holds the index group of the variable we want to read.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>indexOffset</strong></p>
+</td><td>
+<p class="text-left">[in] A variable of the type long that holds the index offset of the variable we want to read.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>cbRdLen</strong></p>
+</td><td>
+<p class="text-left">[in] Count of byte we want to read from the variable.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>pcbRead</strong></p>
+</td><td>
+<p class="text-left">[out] Pointer to a variable the returns the count of bytes we really had read.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>pRdData</strong></p>
+</td><td>
+<p class="text-left">[out, size_is(cbRdLen), length_is(*pcbRead)] A pointer to the first element of a byte array with the length <strong>cbRdLen</strong> of the data we want to read from a variable in an Ads device.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>cbWrLen</strong></p>
+</td><td>
+<p class="text-left">[in] Count of byte we want to write to the variable.</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>pWrData</strong></p>
+</td><td>
+<p class="text-left">[in, size_is(pWrData)] A pointer to the first element of a byte array with the length <strong>cbWrLen</strong> of the data we want to write to a variable in an Ads device.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="117753483"><h2 class="subheading">Return Values</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 28.5%;"></col><col style="width: 71.4%;"></col></colgroup><tbody><tr><td><p class="text-left"><strong>S_OK</strong></p>
+</td><td><p class="text-left">The function was successfully called</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-deb2-48af-8e81-442922cabd15">ADSERRORCODES</a> </p>
+</td><td><p class="text-left">An error occurs</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-deb2-48af-8e81-442922cabd15"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

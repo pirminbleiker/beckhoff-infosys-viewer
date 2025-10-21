@@ -1,0 +1,59 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="348547723" /><meta name="releaseid" content="348547723" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>End position</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="End position" /><meta name="Microsoft.Help.Id" content="beckhoff-9804-46e9-88cb-299e8bd0acd8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e536-405a-b64a-428ca60e1d69" /><meta name="Microsoft.Help.TOCOrder" content="28868" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="End position" /><meta name="Microsoft.Help.F1" content="position End" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.End position" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.position End" /><meta name="Microsoft.Help.Keywords" content="End" /><meta name="Microsoft.Help.Keywords" content="position" /><meta name="System.Keywords" content="End" /><meta name="System.Keywords" content="position" /><meta name="Description" content="The following parameters can be accessed via CNC objects to define the end position ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Block search" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="348547723" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="348547723" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-795e-4a5a-a60c-2dc32dc65199">TF5200 | Block search</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-348547723"><h1 class="heading" style="color:black;">End position</h1><p>The following parameters can be accessed via CNC objects to define the end position.</p><ul class="list"><li value="1">File offset</li><li value="2">File name</li><li value="3">Program path ID</li><li value="4">Pass counter</li></ul><p>They are described below.</p><div class="p"></div><div class="textmodule" id="359231371"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.15cm;"></col><col style="width: 12.86cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>File offset</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Defines the file offset at which point processing is to end.</p>
+</td></tr><tr><td><p>Type</p>
+</td><td><p>SGN32</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[0, MAX_SGN32]</p>
+</td></tr><tr><td><p>HMI elements</p>
+</td><td><p>mc_cmd_bs_pos_end_offset_w             (write)</p>
+<p>mc_cmd_bs_pos_end_offset_r              (read)</p>
+</td></tr><tr><td><p>IndexOffset</p>
+</td><td><p>0x54     (write)</p>
+<p>0x6C     (read)</p>
+<p>(IndexGroup = 0x000201&lt;ii&gt; where &lt;ii&gt; = channel)</p>
+</td></tr></tbody></table></div><div class="textmodule" id="359235339"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.15cm;"></col><col style="width: 12.86cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>File name</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Specifies the file which contains the end position specified by file offset. This means that actual processing end at this point.</p>
+</td></tr><tr><td><p>Type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[0, 83] – maximum 84 characters</p>
+</td></tr><tr><td><p>HMI elements</p>
+</td><td><p>mc_cmd_bs_pos_end_name_w             (write)</p>
+<p>mc_cmd_bs_pos_end_name_r              (read)</p>
+</td></tr><tr><td><p>IndexOffset</p>
+</td><td><p>0x53     (write)</p>
+<p>0x6B     (read)</p>
+<p>(IndexGroup = 0x000201&lt;ii&gt; where &lt;ii&gt; = channel)</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-consequence">The specified block search filename must be identical with the file started in automatic mode. It also contains any additional specified path.</p><p class="safety-consequence">If an explicit path is specified at program start, the path must also be included in the block search when the filename is specified.</p></td></tr></tbody></table><div class="p"></div><div class="textmodule" id="359238539"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.15cm;"></col><col style="width: 12.86cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Program path ID</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The identifier indicates whether the NC program defined by the filename is located on the main program path (HP) or the subroutine path (UP).</p>
+</td></tr><tr><td><p>Type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>0 - HP (default); 1 - UP</p>
+</td></tr><tr><td><p>HMI elements</p>
+</td><td><p>mc_cmd_bs_pos_end_type_w                (write)</p>
+<p>mc_cmd_bs_pos_end_type_r                 (read)</p>
+</td></tr><tr><td><p>IndexOffset</p>
+</td><td><p>0x52     (write)</p>
+<p>0x6A     (read)</p>
+<p>(IndexGroup = 0x000201&lt;ii&gt; where &lt;ii&gt; = channel)</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="359241739"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.15cm;"></col><col style="width: 12.86cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Pass counter end position</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The pass counter determines the number of times the end position should be passed up to the end of machining, e.g. in loops.</p>
+</td></tr><tr><td><p>Type</p>
+</td><td><p>SGN16</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[ 1; MAX_SGN16 ], default 1</p>
+</td></tr><tr><td><p>HMI elements</p>
+</td><td><p>mc_cmd_bs_pos_end_count_w             (write)</p>
+<p>mc_cmd_bs_pos_end_count_r              (read)</p>
+</td></tr><tr><td><p>IndexOffset</p>
+</td><td><p>0x55     (write)</p>
+<p>0x6D     (read)</p>
+<p>(IndexGroup = 0x000201&lt;ii&gt; where &lt;ii&gt; = channel)</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9804-46e9-88cb-299e8bd0acd8"></a><a href="ms-xhelp:///?Id=beckhoff-9804-46e9-88cb-299e8bd0acd8"></a><a href="ms-xhelp:///?Id=beckhoff-9804-46e9-88cb-299e8bd0acd8"></a><a href="ms-xhelp:///?Id=beckhoff-9804-46e9-88cb-299e8bd0acd8"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

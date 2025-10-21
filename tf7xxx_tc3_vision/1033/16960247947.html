@@ -1,0 +1,80 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16960247947" /><meta name="releaseid" content="16960247947" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>WarpPerspective (Exp)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="WarpPerspective (Exp)" /><meta name="Microsoft.Help.Id" content="beckhoff-d376-44df-9c59-5a8477743100" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0471-42cb-9113-2ba2f5770d88" /><meta name="Microsoft.Help.TOCOrder" content="39970" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="WarpPerspective (Exp)" /><meta name="Microsoft.Help.F1" content="(Exp) WarpPerspective" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.WarpPerspective (Exp)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.(Exp) WarpPerspective" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Apply a perspective transformation to an image ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16960247947" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16960247947" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16960247947"><h1 class="heading" style="color:black;">WarpPerspective (Exp)</h1><div class="textmodule" id="5563107467"></div><p>Apply a perspective transformation to an image. <br />Can use available TwinCAT Job Tasks for executing parallel code regions.<br />Can return partial results when canceled by Watchdog.</p><div class="textmodule" id="16960248971"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960248971-4cc')" id="16960248971-4cc_b"></button><code id="16960248971-4cc">HRESULT WarpPerspective(<br />    HRESULT                        hrPrev,<br />    ITcVnImage*                    ipSrcImage,<br />    ITcVnImage*&amp;                   ipDestImage,<br />    TcVnMatrix3x3_LREAL&amp;           aTransformationMatrix,<br />    ULONG                          nDestWidth,<br />    ULONG                          nDestHeight,<br />    ETcVnInterpolationType         eInterpolationType,<br />    bool                           bWarpInverse,<br />    ETcVnBorderInterpolationMethod eBorderInterpolation,<br />    double                         fBorderValue<br />)</code></pre></div><div class="textmodule" id="16960250763"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipSrcImage</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Source image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipDestImage</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>&amp;</p>
+                </td><td>
+                  <p class="text-left">Destination image (An appropriate image will be created if required.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aTransformationMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left">Perspective transformation matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nDestWidth</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">Width of the destination image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nDestHeight</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">Height of the destination image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eInterpolationType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d791-4e31-b66e-12e3ec56ad19">ETcVnInterpolationType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Interpolation method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bWarpInverse</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">Handle aTransformationMatrix as the inverse transformation</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eBorderInterpolation</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1682-4bda-abd5-8ba5316c3621">ETcVnBorderInterpolationMethod</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Border interpolation method (ISOLATED not supported)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fBorderValue</p>
+                </td><td>
+                  <p class="text-left">double</p>
+                </td><td>
+                  <p class="text-left">Border value, if CONSTANT is used</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a"></a><a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd"></a><a href="ms-xhelp:///?Id=beckhoff-d791-4e31-b66e-12e3ec56ad19"></a><a href="ms-xhelp:///?Id=beckhoff-1682-4bda-abd5-8ba5316c3621"></a></div></div><div class="textmodule" id="16960251787"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="58603131" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16960252811"><h2 class="subheading">Required License</h2><p>TC3 Vision Base</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

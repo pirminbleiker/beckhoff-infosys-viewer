@@ -1,0 +1,125 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6193066251" /><meta name="releaseid" content="6193066251" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Export to svb</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Export to svb" /><meta name="Microsoft.Help.Id" content="beckhoff-6a81-42f3-8627-7f7359ea7230" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1d94-41f4-9912-63f5be0d531a" /><meta name="Microsoft.Help.TOCOrder" content="7472" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Export to svb" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Export to svb" /><meta name="Microsoft.Help.Keywords" content="Format description for developers" /><meta name="System.Keywords" content="Format description for developers" /><meta name="Description" content="The TwinCAT Scope also supports the export of data to a binary format specified by Beckhoff ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE13xx | Scope View" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6193066251" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6193066251" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-14e0-485d-bf78-2af67b4b43fc">TE13xx | TwinCAT 3 Scope View</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6193066251"><h1 class="heading" style="color:black;">Export to svb</h1><p>The TwinCAT Scope also supports the export of data to a binary format specified by Beckhoff. The file extension of the created file is svb. The following parameters can be set:</p><figure class="img_original"><img src="/te13xx_tc3_scopeview/1033/Images/png/6193091723__Web.png" width="786" height="593" alt="11203266" /></figure><p>The header can be shown and hidden and also moved to its own file. You can choose whether to export the values in scaled or unscaled form, with and without sampling rate/time information.</p><div class="p"></div><div class="textmodule" id="6193317259"><h2 class="subheading">Format description for developers</h2><p>The binary data format is based on the text format but contains no separators. Instead the byte lengths of all variable data types (such as character strings) are contained in the corresponding headers. All times are specified in the file time format: 1 tick = 100 ns; origin is 1.1.1601 0h. All characters are stored in UTF8.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 30.7%;"></col><col style="width: 34.0%;"></col><col style="width: 35.2%;"></col></colgroup><tbody><tr><td><p class="text-left"><em>Variable</em></p>
+</td><td><p class="text-left"><em>Size (Bytes) or Number of character</em></p>
+</td><td><p class="text-left"><em>DataType</em></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>MAIN-HEADER</strong></p>
+</td></tr><tr><td><p class="text-left">HeaderSize</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">NameSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Name</p>
+</td><td><p class="text-left">NameSize</p>
+</td><td><p class="text-left">Array of Char</p>
+</td></tr><tr><td><p class="text-left">StartTime</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">EndTime</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">ChannelCount</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p class="text-left"><em>Variable</em></p>
+</td><td><p class="text-left"><em>Size (Bytes)</em></p>
+</td><td><p class="text-left"><em>DataType</em></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Channel - Header #1</strong></p>
+</td></tr><tr><td><p class="text-left">ChannelHeaderSize</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">NameSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Name</p>
+</td><td><p class="text-left">NameSize</p>
+</td><td><p class="text-left">Array of Char</p>
+</td></tr><tr><td><p class="text-left">NetIdSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">NetId</p>
+</td><td><p class="text-left">NetIdSize</p>
+</td><td><p class="text-left">Array of Char </p>
+</td></tr><tr><td><p class="text-left">Port</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Sample Time </p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">SymbolBased</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">bool (as byte)</p>
+</td></tr><tr><td><p class="text-left">SymoblNameSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Symbol name: </p>
+</td><td><p class="text-left">SymbolNameSize</p>
+</td><td><p class="text-left">Array of Char</p>
+</td></tr><tr><td><p class="text-left">CommentSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Comment</p>
+</td><td><p class="text-left">CommentSize</p>
+</td><td><p class="text-left">Array of Char</p>
+</td></tr><tr><td><p class="text-left">IndexGroup</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">IndexOffset</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">DataTypeSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">DataType</p>
+</td><td><p class="text-left">DataTypeSize</p>
+</td><td><p class="text-left">Array of Char</p>
+</td></tr><tr><td><p class="text-left">DataTypeId</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">VariableSize</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Int32</p>
+</td></tr><tr><td><p class="text-left">Samples in File</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">Data in File</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">File-StartPosition</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td><p class="text-left">Offset</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Real64</p>
+</td></tr><tr><td><p class="text-left">Scalefactor</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Real64</p>
+</td></tr><tr><td><p class="text-left">Bitmask</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Int64</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Channel-Header #2</strong></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>...</strong></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Channel-Header #MainHeader.ChannelCount</strong></p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p class="text-left"><em>Variable</em></p>
+</td><td><p class="text-left"><em>Size (Bytes)</em></p>
+</td><td><p class="text-left"><em>DataType</em></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Data Channel #1</strong></p>
+</td></tr><tr><td colspan="3"><p class="text-left">DataPoint #1</p>
+</td></tr><tr><td><p class="text-left">Timestamp</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">UInt32</p>
+</td></tr><tr><td><p class="text-left">Value</p>
+</td><td><p class="text-left">ChannelHeader1.VariableSize</p>
+</td><td><p class="text-left">ChannelHeader.DataType</p>
+</td></tr><tr><td colspan="3"><p class="text-left">DataPoint #2</p>
+</td></tr><tr><td colspan="3"><p class="text-left">...</p>
+</td></tr><tr><td colspan="3"><p class="text-left">DataPoint ChannelHeader #1.Samples In File</p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Data Channel #2</strong></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>...</strong></p>
+</td></tr><tr><td colspan="3"><p class="text-left"><strong>Data Channel #MainHeader.ChannelCount</strong></p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

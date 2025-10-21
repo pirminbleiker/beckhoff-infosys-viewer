@@ -1,0 +1,70 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408459531" /><meta name="releaseid" content="9408459531" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>IAdsNotifications.AddDeviceNotificationExAsync Method (String, NotificationSettings, Object, Type, .Int32., CancellationToken)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="IAdsNotifications.AddDeviceNotificationExAsync Method (String, NotificationSettings, Object, Type, .Int32., CancellationToken)" /><meta name="Microsoft.Help.Id" content="beckhoff-0aed-4766-9584-1cd53bc5b679" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-dc03-412d-a8ec-ea4651b5397d" /><meta name="Microsoft.Help.TOCOrder" content="44799" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="IAdsNotifications.AddDeviceNotificationExAsync Method (String" /><meta name="Microsoft.Help.F1" content="NotificationSettings" /><meta name="Microsoft.Help.F1" content="Object" /><meta name="Microsoft.Help.F1" content="Type" /><meta name="Microsoft.Help.F1" content=".Int32." /><meta name="Microsoft.Help.F1" content="CancellationToken)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.IAdsNotifications.AddDeviceNotificationExAsync Method (String" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.NotificationSettings" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Object" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Type" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace..Int32." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CancellationToken)" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Namespace: TwinCAT ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408459531" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408459531" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408459531"><h1 class="heading" style="color:black;">IAdsNotifications.AddDeviceNotificationExAsync Method (String, NotificationSettings, Object, Type, .Int32., CancellationToken)</h1><p>Connects a variable to the ADS client
+asynchronously. The ADS client will be notified by the <a href="ms-xhelp:///?Id=beckhoff-33c6-4775-baee-a0a6742452d2">AdsNotificationEx</a>
+event.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Abstractions (in
+TwinCAT.Ads.Abstractions.dll) Version: 6.0.328+39e3229
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="9415752715"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">Task&lt;ResultHandle&gt; AddDeviceNotificationExAsync(<br />    string symbolPath,<br />    NotificationSettings settings,<br />    Object? userData,<br />    Type type,<br />    int[]? args,<br />    CancellationToken cancel<br />)</pre></div><div class="textmodule" id="9415754507"><h2 class="subheading">Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">symbolPath</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.string">System.String</a><br />
+The symbol/instance path of the ADS variable.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">settings</p>
+                </td><td>
+                  <p class="text-left">Type: <a href="ms-xhelp:///?Id=beckhoff-77ac-4c4f-a995-d181c4f2ff60">TwinCAT.Ads.NotificationSettings</a><br />
+The notification settings.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">userData</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">System.Object</a><br />
+This object can be used to store user specific data (tag data)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">type</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.type">System.Type</a><br />
+Type of the object stored in the event argument
+('AnyType')</p>
+                </td></tr><tr><td>
+                  <p class="text-left">args</p>
+                </td><td>
+                  <p class="text-left">Type: .<a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.int32">System.Int32</a>.<br />
+Additional arguments (for 'AnyType')</p>
+                </td></tr><tr><td>
+                  <p class="text-left">cancel</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">System.Threading.CancellationToken</a><br />
+The Cancellation token.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-77ac-4c4f-a995-d181c4f2ff60"></a></div></div><div class="textmodule" id="9415755531"><h2 class="subheading">Return Value</h2><p>
+Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>.<a href="ms-xhelp:///?Id=beckhoff-4907-49e0-b7a0-ee2091446648">ResultHandle</a>.<br />
+A task that represents the asynchronous
+'AddDeviceNotification' operation. The <a href="ms-xhelp:///?Id=beckhoff-4907-49e0-b7a0-ee2091446648">ResultHandle</a> type
+parameter contains the created handle (<a href="ms-xhelp:///?Id=beckhoff-e9dd-4d55-b730-00f3ec1bbf34">Handle</a>) and the
+<a href="ms-xhelp:///?Id=beckhoff-099c-4c03-ad9a-1813538bb9eb">ErrorCode</a>
+after execution.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4907-49e0-b7a0-ee2091446648"></a><a href="ms-xhelp:///?Id=beckhoff-e9dd-4d55-b730-00f3ec1bbf34"></a><a href="ms-xhelp:///?Id=beckhoff-099c-4c03-ad9a-1813538bb9eb"></a></div></div><div class="textmodule" id="9415756555"><h2 class="subheading">Remarks</h2><p>Because
+notifications allocate TwinCAT system resources, a complementary
+call to <a href="ms-xhelp:///?Id=beckhoff-ccfd-4d03-9aa8-7f559f54da3a">DeleteDeviceNotificationAsync(UInt32,
+CancellationToken)</a> should always be called when the
+notification is not used anymore.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ccfd-4d03-9aa8-7f559f54da3a"></a></div></div><div class="textmodule" id="9415757579"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-3d50-421b-96c6-301277f5676b">IAdsNotifications
+Interface</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-dc03-412d-a8ec-ea4651b5397d">AddDeviceNotificationExAsync
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-33c6-4775-baee-a0a6742452d2">IAdsNotifications.AdsNotificationEx</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-ccfd-4d03-9aa8-7f559f54da3a">IAdsNotifications.DeleteDeviceNotificationAsync(UInt32,
+CancellationToken)</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-d97d-4c25-b4b3-64e0aaf36519">AddDeviceNotificationEx
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-dc03-412d-a8ec-ea4651b5397d">AddDeviceNotificationExAsync
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-e51a-42a5-a749-b349d7039bdf">TryAddDeviceNotificationEx
+Overload</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3d50-421b-96c6-301277f5676b"></a><a href="ms-xhelp:///?Id=beckhoff-dc03-412d-a8ec-ea4651b5397d"></a><a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76"></a><a href="ms-xhelp:///?Id=beckhoff-33c6-4775-baee-a0a6742452d2"></a><a href="ms-xhelp:///?Id=beckhoff-ccfd-4d03-9aa8-7f559f54da3a"></a><a href="ms-xhelp:///?Id=beckhoff-d97d-4c25-b4b3-64e0aaf36519"></a><a href="ms-xhelp:///?Id=beckhoff-e51a-42a5-a749-b349d7039bdf"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

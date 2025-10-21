@@ -1,0 +1,51 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1446522251" /><meta name="releaseid" content="1446522251" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>CoE – Online</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="CoE – Online" /><meta name="Microsoft.Help.Id" content="beckhoff-5fdf-4f3e-86c9-d10322c30a9d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4a9f-4271-861a-be2b708b4f74" /><meta name="Microsoft.Help.TOCOrder" content="6972" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="CoE – Online" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CoE – Online" /><meta name="Microsoft.Help.Keywords" content="EtherCAT, &quot;CoE – Online&quot; tab" /><meta name="System.Keywords" content="EtherCAT, &quot;CoE – Online&quot; tab" /><meta name="Description" content="The &quot;CoE-Online&quot; tab becomes available when you are connected to the target system and select the EtherCAT device in the IO tree ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="I/O" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1446522251" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1446522251" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-556a-4fbc-9da2-fd45ed62ac3e"><span>TwinCAT 3 | I/O</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1446522251"><h1 class="heading" style="color:black;">CoE – Online</h1><h2 class="subheading">EtherCAT, "CoE – Online" tab</h2><p>The "CoE-Online" tab becomes available when you are connected to the target system and select the EtherCAT device in the IO tree.</p><p>"CoE" means "CANopen over EtherCAT". The "CoE – Online" tab lists the contents of the object directory of a slave device and allows the user to change the contents of an RW object of this directory.</p><p>The indices in the object dictionary are divided into different areas.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.8%;"></col><col style="width: 76.1%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Object index range</p></th><th>
+<p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x0000 – 0x0FFF</p>
+</td><td>
+<p class="text-left">Objects for the data type description.</p>
+</td></tr><tr><td>
+<p class="text-left">0x1000 – 0x1FFF</p>
+</td><td>
+<p class="text-left">Communication objects<br />These objects do not directly contain application information. They contain settings that are required to configure the communication features of a slave device (e.g. the mapping content for each PDO, a list of the activated PDOs, time parameters.)</p>
+</td></tr><tr><td>
+<p class="text-left">0x2000 – 0x5FFF</p>
+</td><td>
+<p class="text-left">Vendor-specific objects<br />These objects contain application information that is not defined in a standard application profile, but is customer-specific.</p>
+</td></tr><tr><td>
+<p class="text-left">0x6000 – 0x9FFF</p>
+</td><td>
+<p class="text-left">Profile-specific objects<br />These objects contain application information defined by a standard application profile.</p>
+</td></tr><tr><td>
+<p class="text-left">0xA000 – 0xFFFF</p>
+</td><td>
+<p class="text-left">Reserved.</p>
+</td></tr></tbody></table><div class="p"></div><figure class="img_original"><img src="/tc3_io_intro/1033/Images/png/1265637771__en-US__Web.png" width="850" height="839" alt="65319718" /></figure><p><strong>"Update List" button</strong>:</p><p>Clicking the "Update List" button updates all objects in the list display.</p><p><strong>"Advanced…" button</strong>:</p><p>The "Advanced…" button opens the "Advanced Settings" dialog. In it, you can define which objects are to be displayed in the list.</p><figure class="img_original"><img src="/tc3_io_intro/1033/Images/png/1569897867__en-US__Web.png" width="660" height="383" alt="51006550" /></figure><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 29.6%;"></col><col style="width: 70.3%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Online - via SDO Information</p>
+</td><td>
+<p class="text-left">If this radio button is selected, the list of the objects included in the object directory of the slave is uploaded from the slave via SDO information. The list below can be used to specify which object types are to be uploaded.</p>
+</td></tr><tr><td>
+<p class="text-left">Offline – from Device Description</p>
+</td><td>
+<p class="text-left">The description of the slave from the XML file is displayed. The list below can be used to specify which object types are to be uploaded.</p>
+</td></tr><tr><td>
+<p class="text-left">Offline – via EDS File</p>
+</td><td>
+<p class="text-left">If this radio button is selected, the list of objects contained in the object dictionary of the slave is read from an EDS file provided by the user.</p>
+</td></tr><tr><td>
+<p class="text-left">Device OD</p>
+</td><td>
+<p class="text-left">If this option is selected, the basic dictionary is used as Module Object Dictionary.</p>
+</td></tr><tr><td>
+<p class="text-left">Module OD (via AoE port)</p>
+</td><td>
+<p class="text-left">This option can be used to set a special dictionary as Module Object Dictionary, if such a dictionary is available.</p>
+</td></tr><tr><td>
+<p class="text-left">Hide Standard Objects</p>
+</td><td>
+<p class="text-left">If this checkbox is checked, standard objects are not displayed.</p>
+</td></tr><tr><td>
+<p class="text-left">Hide PDO Objects</p>
+</td><td>
+<p class="text-left">If this checkbox is checked, the PDOs are not displayed.</p>
+</td></tr></tbody></table><p><strong>"Add to Startup…" button</strong>:</p><p>The "Add to Startup…" button currently has no function and is therefore grayed out.</p><p><strong>"Auto Update" checkbox</strong>:</p><p>If this checkbox is checked, the value of the objects is automatically updated.</p><p><strong>"Single Update" checkbox</strong>:</p><p>If this checkbox is checked, the value of the objects is only updated when the object list is uploaded again or the "Update List" button is clicked.</p><p><strong>"Show Offline Data" checkbox</strong>: If the "Show Offline Data" checkbox is checked, the table displays "Offline" data. The "Offline/ Online Data" text box is assigned the entry "Offline Data". In configuration mode, the "Show Offline Data" checkbox is checked automatically.</p><p><strong>"Offline/ Online Data" text box</strong>: The "Offline/ Online Data" text box either shows "Offline Data" in red letters or "Online Data" in green letters. The texts indicate whether "Online" values or "Offline" values are displayed in the table.</p><p><strong>"Module OD (AoE Port)" text box:</strong></p><p><strong>"Index" column</strong>: The index number is used to uniquely identify a parameter. The index number is divided into a main index and a subindex. The subindex is separated from the main index by a colon. Parameters that have the same main index are marked as belonging together and ordered – they are distinguished by the subindex.</p><p><strong>"Name" column</strong>: The parameter name is displayed here as comprehensible and usually self-explanatory text.</p><p><strong>"Flags" column</strong>: Contains an indication whether the parameter can only be read or also written to.</p><p><strong>"Value" column</strong>: Depending on the parameter, the parameter value can be a text, a number or another parameter index.</p><p><strong>"Unit" column</strong>: The "Unit" column describes units of objects, if applicable. Not all objects have a unit.</p></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

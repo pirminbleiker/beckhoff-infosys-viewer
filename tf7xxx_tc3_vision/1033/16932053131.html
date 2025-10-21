@@ -1,0 +1,154 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16932053131" /><meta name="releaseid" content="16932053131" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>F_VN_MeasureMinEdgeDistanceExp</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="F_VN_MeasureMinEdgeDistanceExp" /><meta name="Microsoft.Help.Id" content="beckhoff-b610-44a2-8d9f-8347ecd24d78" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f84c-4274-8087-ad0d2896de4d" /><meta name="Microsoft.Help.TOCOrder" content="38663" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="F_VN_MeasureMinEdgeDistanceExp" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.F_VN_MeasureMinEdgeDistanceExp" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Further information" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Application" /><meta name="Microsoft.Help.Keywords" content="Related functions" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           In/Outputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Further information" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Application" /><meta name="System.Keywords" content="Related functions" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Measure the minimum distance within the specified search window between 2 edges ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16932053131" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16932053131" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16932053131"><h1 class="heading" style="color:black;">F_VN_MeasureMinEdgeDistanceExp</h1><div class="textmodule" id="5563042571"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="715" height="320" viewBox="25 0 715 320"><defs><filter id="fbshadow" height="315" width="640"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_3920590" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_ipsrcimage" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_fmindistance" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_astartpoint" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_aendpoint" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_eedgedirection" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_fminstrength" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_nsearchlines" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_fsearchlinedist" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_nmaxthickness" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_binvertsearchdirection" x1="25" y1="165" x2="50" y2="165" stroke="#000000" stroke-width="1" /><line id="l_fsearchgap" x1="25" y1="180" x2="50" y2="180" stroke="#000000" stroke-width="1" /><line id="l_nsubpixelsiterations" x1="25" y1="195" x2="50" y2="195" stroke="#000000" stroke-width="1" /><line id="l_fapproxprecision" x1="25" y1="210" x2="50" y2="210" stroke="#000000" stroke-width="1" /><line id="l_ealgorithm" x1="25" y1="225" x2="50" y2="225" stroke="#000000" stroke-width="1" /><line id="l_ipedgepoints1" x1="25" y1="240" x2="50" y2="240" stroke="#000000" stroke-width="1" /><line id="l_ipedgepoints2" x1="25" y1="255" x2="50" y2="255" stroke="#000000" stroke-width="1" /><line id="l_apoint1" x1="25" y1="270" x2="50" y2="270" stroke="#000000" stroke-width="1" /><line id="l_apoint2" x1="25" y1="285" x2="50" y2="285" stroke="#000000" stroke-width="1" /><line id="l_hrprev" x1="25" y1="300" x2="50" y2="300" stroke="#000000" stroke-width="1" /><line id="l_f_vn_measureminedgedistanceexp" x1="690" y1="30" x2="715" y2="30" stroke="#000000" stroke-width="1" /><rect id="r__f_vn_measureminedgedistanceexp_" x="50" y="0" width="640" height="315" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_f_vn_measureminedgedistanceexp_" x="370" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> F_VN_MeasureMinEdgeDistanceExp </text><text id="ipsrcimage" x="55" y="35" text-anchor="start" fill="#000000">ipSrcImage<tspan fill="#A9A9A9" font-style="italic">  ITcVnImage</tspan></text><text id="t_symbol1" x="38" y="45" text-anchor="start" fill="#000000">↔</text><text id="fmindistance" x="55" y="50" fill="#000000">fMinDistance<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="t_symbol1" x="38" y="60" text-anchor="start" fill="#000000">↔</text><text id="astartpoint" x="55" y="65" fill="#000000">aStartPoint<tspan fill="#A9A9A9" font-style="italic">  TcVnPoint2_REAL</tspan></text><text id="t_symbol1" x="38" y="75" text-anchor="start" fill="#000000">↔</text><text id="aendpoint" x="55" y="80" fill="#000000">aEndPoint<tspan fill="#A9A9A9" font-style="italic">  TcVnPoint2_REAL</tspan></text><text id="eedgedirection" x="55" y="95" text-anchor="start" fill="#000000">eEdgeDirection<tspan fill="#A9A9A9" font-style="italic">  ETcVnEdgeDirection</tspan></text><text id="fminstrength" x="55" y="110" text-anchor="start" fill="#000000">fMinStrength<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="nsearchlines" x="55" y="125" text-anchor="start" fill="#000000">nSearchLines<tspan fill="#A9A9A9" font-style="italic">  UDINT</tspan></text><text id="fsearchlinedist" x="55" y="140" text-anchor="start" fill="#000000">fSearchLineDist<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="nmaxthickness" x="55" y="155" text-anchor="start" fill="#000000">nMaxThickness<tspan fill="#A9A9A9" font-style="italic">  UDINT</tspan></text><text id="binvertsearchdirection" x="55" y="170" text-anchor="start" fill="#000000">bInvertSearchDirection<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="fsearchgap" x="55" y="185" text-anchor="start" fill="#000000">fSearchGap<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="nsubpixelsiterations" x="55" y="200" text-anchor="start" fill="#000000">nSubpixelsIterations<tspan fill="#A9A9A9" font-style="italic">  UDINT</tspan></text><text id="fapproxprecision" x="55" y="215" text-anchor="start" fill="#000000">fApproxPrecision<tspan fill="#A9A9A9" font-style="italic">  REAL</tspan></text><text id="ealgorithm" x="55" y="230" text-anchor="start" fill="#000000">eAlgorithm<tspan fill="#A9A9A9" font-style="italic">  ETcVnEdgeDetectionAlgorithm</tspan></text><text id="ipedgepoints1" x="55" y="245" text-anchor="start" fill="#000000">ipEdgePoints1<tspan fill="#A9A9A9" font-style="italic">  Reference To ITcVnContainer</tspan></text><text id="ipedgepoints2" x="55" y="260" text-anchor="start" fill="#000000">ipEdgePoints2<tspan fill="#A9A9A9" font-style="italic">  Reference To ITcVnContainer</tspan></text><text id="t_symbol1" x="38" y="270" text-anchor="start" fill="#000000">↔</text><text id="apoint1" x="55" y="275" fill="#000000">aPoint1<tspan fill="#A9A9A9" font-style="italic">  TcVnPoint2_REAL</tspan></text><text id="t_symbol1" x="38" y="285" text-anchor="start" fill="#000000">↔</text><text id="apoint2" x="55" y="290" fill="#000000">aPoint2<tspan fill="#A9A9A9" font-style="italic">  TcVnPoint2_REAL</tspan></text><text id="hrprev" x="55" y="305" text-anchor="start" fill="#000000">hrPrev<tspan fill="#A9A9A9" font-style="italic">  HRESULT</tspan></text><text id="f_vn_measureminedgedistanceexp" x="685" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">HRESULT  </tspan>F_VN_MeasureMinEdgeDistanceExp</text></g></svg></div><p>Measure the minimum distance within the specified search window between 2 edges. (expert function)<br />Can use available TwinCAT Job Tasks for executing parallel code regions.<br />Can return partial results when canceled by Watchdog.</p><div class="textmodule" id="16932054155"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16932054155-4cc')" id="16932054155-4cc_b"></button><code id="16932054155-4cc">FUNCTION F_VN_MeasureMinEdgeDistanceExp : HRESULT<br />VAR_INPUT<br />    ipSrcImage             : ITcVnImage;<br />END_VAR<br />VAR_IN_OUT<br />    fMinDistance           : REAL;<br />    aStartPoint            : TcVnPoint2_REAL;<br />    aEndPoint              : TcVnPoint2_REAL;<br />END_VAR<br />VAR_INPUT<br />    eEdgeDirection         : ETcVnEdgeDirection;<br />    fMinStrength           : REAL;<br />    nSearchLines           : UDINT;<br />    fSearchLineDist        : REAL;<br />    nMaxThickness          : UDINT;<br />    bInvertSearchDirection : BOOL;<br />    fSearchGap             : REAL;<br />    nSubpixelsIterations   : UDINT;<br />    fApproxPrecision       : REAL;<br />    eAlgorithm             : ETcVnEdgeDetectionAlgorithm;<br />    ipEdgePoints1          : Reference To  ITcVnContainer;<br />    ipEdgePoints2          : Reference To  ITcVnContainer;<br />END_VAR<br />VAR_IN_OUT<br />    aPoint1                : TcVnPoint2_REAL;<br />    aPoint2                : TcVnPoint2_REAL;<br />END_VAR<br />VAR_INPUT<br />    hrPrev                 : HRESULT;<br />END_VAR</code></pre></div><div class="textmodule" id="16932057611"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/9007203453831051__Web.jpg" alt="35133190" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">ipSrcImage</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e2a3-4a10-84be-791f46ac993f">ITcVnImage</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Source image (1 channel)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eEdgeDirection</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-62a6-4bce-baad-20455328c0d5">ETcVnEdgeDirection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Specification of the edge direction from aStartPoint to aEndPoint to search for</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinStrength</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Specification of the minimum strength (intensity difference) of the edge to search for</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSearchLines</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Width of the search window, i.e. the number of search lines (1, 3, 5, 7, ...), centered around the line specified by aStartPoint and aEndPoint</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fSearchLineDist</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Distance between the search lines in pixels (&gt; 0)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMaxThickness</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Specification of the maximum thickness of the edge to search for, which means fMinStrength must be reached within nMaxThickness pixels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bInvertSearchDirection</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">If true, the search starts from the center point between aStartPoint and aEndPoint in both directions</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fSearchGap</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Optional width of a gap (&gt;= 0, centered between aStartPoint and aEndPoint), that is neglected for searching edges (can reduce execution time). The 2 edges to search for must be on different sides of the gap.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSubpixelsIterations</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Specifies the number of subpixels (for INTERPOLATION, 10 - 20 usually is sufficient) or maximum number of iterations for optimizing the parameters (for APPROX_ERF and APPROX_GAUSSIAN, 50 - 100 usually is sufficient)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fApproxPrecision</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Specifies the approximation precision for APPROX_ERF and APPROX_GAUSSIAN (0.001 usually is sufficient, unused for INTERPOLATION)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eAlgorithm</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aac0-43a5-a18b-cd1f754b1cd4">ETcVnEdgeDetectionAlgorithm</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Selection of the edge detection algorithm</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipEdgePoints1</p>
+                </td><td>
+                  <p class="text-left">
+                    <span class="emphasis-">Reference To </span>
+                    <a href="ms-xhelp:///?Id=beckhoff-6d82-4529-8ce6-42c56b5a852e">ITcVnContainer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the detected edge points of the edge near aStartPoint (optional, set to 0 if not required; ContainerType_Vector_TcVnPoint2_REAL)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipEdgePoints2</p>
+                </td><td>
+                  <p class="text-left">
+                    <span class="emphasis-">Reference To </span>
+                    <a href="ms-xhelp:///?Id=beckhoff-6d82-4529-8ce6-42c56b5a852e">ITcVnContainer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the detected edge points of the edge near aEndPoint (optional, set to 0 if not required; ContainerType_Vector_TcVnPoint2_REAL)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e2a3-4a10-84be-791f46ac993f"></a><a href="ms-xhelp:///?Id=beckhoff-62a6-4bce-baad-20455328c0d5"></a><a href="ms-xhelp:///?Id=beckhoff-aac0-43a5-a18b-cd1f754b1cd4"></a><a href="ms-xhelp:///?Id=beckhoff-6d82-4529-8ce6-42c56b5a852e"></a><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16932058635"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/9007203453831051__Web.jpg" alt="47763261" /> In/Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">fMinDistance</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Returns the minimum distance between the detected edges</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aStartPoint</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d1c5-4bca-ba3d-6438f54f5d1d">TcVnPoint2_REAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Position from which to start the search process (in the direction of aEndPoint)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aEndPoint</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d1c5-4bca-ba3d-6438f54f5d1d">TcVnPoint2_REAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Position where the search process ends</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aPoint1</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d1c5-4bca-ba3d-6438f54f5d1d">TcVnPoint2_REAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the point on the edge near aStartPoint, for which the minimum distance is achieved</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aPoint2</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d1c5-4bca-ba3d-6438f54f5d1d">TcVnPoint2_REAL</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the point on the edge near aEndPoint, for which the minimum distance is achieved</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d1c5-4bca-ba3d-6438f54f5d1d"></a></div></div><div class="textmodule" id="16932059659"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="27216171" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="7885625355"><div class="metalist"></div><h2 class="subheading">Further information</h2><p>The function <code>F_VN_MeasureMinEdgeDistanceExp</code> is the Expert version of <a href="ms-xhelp:///?Id=beckhoff-3643-49fd-b6b3-86b82455617e">F_VN_MeasureMinEdgeDistance</a>. It contains additional parameters.</p><h2 class="subheading">Parameter</h2><div class="textmodule" id="7885629067"><p><strong>Input image</strong></p><p>The input image <code>ipSrcImage</code> must be a 1-channel grayscale image.</p><p><strong>Minimum distance</strong> <sup>(Return value)</sup></p><p>The parameter <code>fMinDistance</code> returns the minimum distance between the two localized edges.</p></div><p><strong>Localized edge points</strong> <sup>(Return value)</sup></p><p>The containers <code>ipEdgePoints1</code> and <code>ipEdgePoints2</code> return the exact points that were localized on the basis of each search line. If not needed, the value 0 can be transferred instead of an interface pointer.</p><p>In addition, the points <code>aPoint1</code> and <code>aPoint2</code> return the points that have the minimum distance between the two edges.</p><p><strong>Search gap</strong> <sup>(Expert)</sup></p><p>Area in the center of the defined search line in which the search is omitted. This can reduce the execution time.</p><div class="textmodule" id="7892784523"><p><strong>Parameters for edge localization</strong></p><p>The remaining parameters are explained in detail in the chapter <a href="ms-xhelp:///?Id=beckhoff-f84c-4274-8087-ad0d2896de4d">Edge localization</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f84c-4274-8087-ad0d2896de4d"></a></div></div><h2 class="subheading">Application</h2><p>The measurement of the minimum edge distance with Expert parameters looks like this, for example:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('7885625355-14cc')" id="7885625355-14cc_b"></button><code id="7885625355-14cc">hr := F_VN_MeasureEdgeDistance(<br />    ipSrcImage              :=  ipImageIn, <br />    fMinDistance            :=  fDistance<br />    aStartPoint             :=  aStartPoint, <br />    aEndPoint               :=  aEndPoint,<br />    eEdgeDirection          :=  TCVN_ED_LIGHT_TO_DARK,<br />    fMinStrength            :=  fMinStrength, <br />    nSearchLines            :=  nSearchLines,<br /><strong>    </strong>fSearchLineDist         :=  3<br />    nMaxThickness           :=  7,<br />    bInvertSearchDirection  :=  TRUE,<br />    nSubpixelsIterations    :=  100,<br />    fApproxPrecision        :=  0.0001,<br />    eAlgorithm              :=  TCVN_EDA_APPROX_ERF,<br />    ipEdgePoints1           :=  ipEdge1, <br />    ipEdgePoints2           :=  ipEdge2, <br />    aPoint1                 :=  aPoint1, <br />    aPoint2                 :=  aPoint2,<br />    hrPrev                  :=  hr<br />);</code></pre><p>The localized edge points can be visualized with the functions <a href="ms-xhelp:///?Id=beckhoff-787a-4135-8c94-773b65f29a9a">F_VN_DrawContours</a> and <a href="ms-xhelp:///?Id=beckhoff-5978-4423-a222-7a870e8cb565">F_VN_DrawPoint</a>:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('7885625355-16cc')" id="7885625355-16cc_b"></button><code id="7885625355-16cc">hr := F_VN_DrawContours(ipEdgePoints1, -1, ipImageRes, aColorGreen, 5, hr);<br />hr := F_VN_DrawContours(ipEdgePoints2, -1, ipImageRes, aColorGreen, 5, hr);<br /><br />F_VN_DrawPoint(aPoint1[0], aPoint1[1], ipImageRes, TCVN_DS_X, aColorGreen, hr);<br />F_VN_DrawPoint(aPoint2[0], aPoint2[1], ipImageRes, TCVN_DS_X, aColorGreen, hr);</code></pre><h2 class="subheading">Related functions</h2><div class="textmodule" id="7884778763"><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-7a9b-43e1-8e5f-ced60f991d97">ClosestPointsBF</a> for calculating the closest points in two point clouds</li><li value="2"><a href="ms-xhelp:///?Id=beckhoff-2121-49f2-bc98-9631aaae1d77">MeasureAngleBetweenEdges</a> for measuring the angle between two edges</li><li value="3"><a href="ms-xhelp:///?Id=beckhoff-ba8d-46c1-96b4-0a773b680d96">MeasureEdgeDistance</a> for measuring the average distance between two edges</li><li value="4"><a href="ms-xhelp:///?Id=beckhoff-3643-49fd-b6b3-86b82455617e">MeasureMinEdgeDistance</a> for measuring the minimum distance between two edges</li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2121-49f2-bc98-9631aaae1d77"></a><a href="ms-xhelp:///?Id=beckhoff-ba8d-46c1-96b4-0a773b680d96"></a><a href="ms-xhelp:///?Id=beckhoff-3643-49fd-b6b3-86b82455617e"></a><a href="ms-xhelp:///?Id=beckhoff-7a9b-43e1-8e5f-ced60f991d97"></a></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2121-49f2-bc98-9631aaae1d77"></a><a href="ms-xhelp:///?Id=beckhoff-ba8d-46c1-96b4-0a773b680d96"></a><a href="ms-xhelp:///?Id=beckhoff-3643-49fd-b6b3-86b82455617e"></a><a href="ms-xhelp:///?Id=beckhoff-7a9b-43e1-8e5f-ced60f991d97"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f84c-4274-8087-ad0d2896de4d"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b610-44a2-8d9f-8347ecd24d78"></a><a href="ms-xhelp:///?Id=beckhoff-b610-44a2-8d9f-8347ecd24d78"></a><a href="ms-xhelp:///?Id=beckhoff-b610-44a2-8d9f-8347ecd24d78"></a><a href="ms-xhelp:///?Id=beckhoff-3643-49fd-b6b3-86b82455617e"></a><a href="ms-xhelp:///?Id=beckhoff-787a-4135-8c94-773b65f29a9a"></a><a href="ms-xhelp:///?Id=beckhoff-5978-4423-a222-7a870e8cb565"></a></div></div><div class="textmodule" id="16932060683"><h2 class="subheading">Required License</h2><p>TC3 Vision Metrology 2D</p></div><div class="textmodule" id="16923691531"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

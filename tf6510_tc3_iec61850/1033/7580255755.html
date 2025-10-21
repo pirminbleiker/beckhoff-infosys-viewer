@@ -1,0 +1,67 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7580255755" /><meta name="releaseid" content="7580255755" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ST_GseGoCBPublisherTx</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ST_GseGoCBPublisherTx" /><meta name="Microsoft.Help.Id" content="beckhoff-aa92-4bef-9c81-2af6a3161217" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6754-4a0a-81dc-8a483b2fd44b" /><meta name="Microsoft.Help.TOCOrder" content="35381" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ST_GseGoCBPublisherTx" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ST_GseGoCBPublisherTx" /><meta name="Microsoft.Help.Keywords" content="Components" /><meta name="System.Keywords" content="Components" /><meta name="Description" content="Information in the last-sent GOOSE message ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6510 | IEC 61850" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7580255755" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7580255755" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2c53-4b4b-b761-7e81effd7a9d">TF6510 | TwinCAT 3 IEC 61850</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7580255755"><h1 class="heading" style="color:black;">ST_GseGoCBPublisherTx</h1><div class="textmodule" id="7581766411"><p>Information in the last-sent GOOSE message.</p></div><div class="textmodule" id="7282599179"><p><strong>Namespace</strong>: <a href="ms-xhelp:///?Id=beckhoff-db75-42ff-b886-60dd3c432549">Tc3_Gse</a><br /><strong>Library</strong>: Tc3_Gse (Tc3_Gse.compiled-library)</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-db75-42ff-b886-60dd3c432549"></a></div></div><div class="textmodule" id="7582077963"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('7582077963-2cc')" id="7582077963-2cc_b"></button><code id="7582077963-2cc">TYPE ST_GseGoCBPublisherTx :<br />STRUCT<br />    eState               : E_GseGoCBPublisherState;<br />    (*-------------------------------------------*)<br />    srcAddr              : ETHERNET_ADDRESS;<br />    dstAddr              : ETHERNET_ADDRESS;<br />    nAPPID               : WORD;<br />    nVID                 : WORD(0..4095);<br />    ePRIORITY            : E_AcsiVLanPriority;<br />    (*-------------------------------------------*)<br />    sGoCBRef             : T_AcsiObjectReference;<br />    nTimeAllowedToLive   : UDINT;<br />    sDatSet              : T_AcsiObjectReference;<br />    sGoID                : T_AcsiVisString129;<br />    tT                   : T_UtcTime;<br />    nStNum               : UDINT;<br />    nSqNum               : UDINT;<br />    bTest                : BOOL;<br />    nConfRev             : UDINT;<br />    bNdsCom              : BOOL;<br />    nNumDatSetEntries    : UDINT;<br />    (*-------------------------------------------*)<br />    nMinTime             : UDINT(1..16#7FFFFFFF);<br />    nMaxTime             : UDINT(1..16#7FFFFFFF);<br />    nMultiplier          : BYTE(1..16#FF);<br />    nTimeRemainingToLive : UDINT;<br /><br />    ipAdapter            : I_GseAdapterClass;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="7582081547"><h2 class="subheading">Components</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 30.3%;"></col><col style="width: 44.6%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">eState</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2f33-4cb5-8e7b-3720cd487103">E_GseGoCBPublisherState</a></p>
+</td><td><p class="text-left">Publisher status.</p>
+</td></tr><tr><td><p class="text-left">srcAddr</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d121-41ca-8ca9-208064a41f7f">ETHERNET_ADDRESS</a></p>
+</td><td><p class="text-left">MAC address of the message source.</p>
+</td></tr><tr><td><p class="text-left">dstAddr</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d121-41ca-8ca9-208064a41f7f">ETHERNET_ADDRESS</a></p>
+</td><td><p class="text-left">MAC address of the message destination.</p>
+</td></tr><tr><td><p class="text-left">nAPPID</p>
+</td><td><p class="text-left">WORD</p>
+</td><td><p class="text-left">APPID.</p>
+</td></tr><tr><td><p class="text-left">nVID</p>
+</td><td><p class="text-left">WORD(0..4095)</p>
+</td><td><p class="text-left">Virtual LAN identification.</p>
+</td></tr><tr><td><p class="text-left">ePRIORITY</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-07aa-4748-9a2d-fd8cad1e987d">E_AcsiVLanPriority</a></p>
+</td><td><p class="text-left">Virtual LAN priority.</p>
+</td></tr><tr><td><p class="text-left">sGoCBRef</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11">T_AcsiObjectReference</a></p>
+</td><td><p class="text-left">GOOSE control block reference string.</p>
+</td></tr><tr><td><p class="text-left">nTimeAllowedToLive</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Permitted lifetime/validity duration of the GOOSE message [ms].</p>
+</td></tr><tr><td><p class="text-left">sDatSet</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11">T_AcsiObjectReference</a></p>
+</td><td><p class="text-left">Data set reference string.</p>
+</td></tr><tr><td><p class="text-left">sGoID</p>
+</td><td><p class="text-left">T_AcsiVisString129</p>
+</td><td><p class="text-left">GOOSE ID.</p>
+</td></tr><tr><td><p class="text-left">tT</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8b7c-455f-b619-d4fd9be9c166">T_UtcTime</a></p>
+</td><td><p class="text-left">Timestamp (UTC).</p>
+</td></tr><tr><td><p class="text-left">nStNum</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Status number.</p>
+</td></tr><tr><td><p class="text-left">nSqNum</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Sequence number.</p>
+</td></tr><tr><td><p class="text-left">bTest</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">Simulation/test flag.</p>
+</td></tr><tr><td><p class="text-left">nConfRev</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Configuration revision number.</p>
+</td></tr><tr><td><p class="text-left">bNdsCom</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">Configuration/parameterization required.</p>
+</td></tr><tr><td><p class="text-left">nNumDatSetEntries</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Number of data set entries.</p>
+</td></tr><tr><td><p class="text-left">nMinTime</p>
+</td><td><p class="text-left">UDINT(1..16#7FFFFFFF)</p>
+</td><td><p class="text-left">Start time for message repetitions [ms].</p>
+</td></tr><tr><td><p class="text-left">nMaxTime</p>
+</td><td><p class="text-left">UDINT(1..16#7FFFFFFF)</p>
+</td><td><p class="text-left">Final time for message repetitions [ms].</p>
+</td></tr><tr><td><p class="text-left">nMultiplier</p>
+</td><td><p class="text-left">BYTE(1..16#FF)</p>
+</td><td><p class="text-left">Multiplier for message repetitions [ms].</p>
+</td></tr><tr><td><p class="text-left">nTimeRemainingToLive</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Remaining lifetime/validity duration of the GOOSE message [ms].</p>
+</td></tr><tr><td><p class="text-left">ipAdapter</p>
+</td><td><p class="text-left">I_GseAdapterClass</p>
+</td><td><p class="text-left">GSE network adapter interface pointer.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2f33-4cb5-8e7b-3720cd487103"></a><a href="ms-xhelp:///?Id=beckhoff-d121-41ca-8ca9-208064a41f7f"></a><a href="ms-xhelp:///?Id=beckhoff-07aa-4748-9a2d-fd8cad1e987d"></a><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11"></a><a href="ms-xhelp:///?Id=beckhoff-8b7c-455f-b619-d4fd9be9c166"></a></div></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

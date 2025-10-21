@@ -1,0 +1,67 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="8116285451" /><meta name="releaseid" content="9007207371026443" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Project delivery</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Project delivery" /><meta name="Microsoft.Help.Id" content="beckhoff-6299-4976-a51b-258f8e52f771" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-66d9-47b2-8b05-3f83c416ddf1" /><meta name="Microsoft.Help.TOCOrder" content="940" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Project delivery" /><meta name="Microsoft.Help.F1" content="delivery Project" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Project delivery" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.delivery Project" /><meta name="Microsoft.Help.Keywords" content="Project" /><meta name="Microsoft.Help.Keywords" content="delivery" /><meta name="System.Keywords" content="Project" /><meta name="System.Keywords" content="delivery" /><meta name="Description" content="Once the development of a PLC project is completed and before the project is delivered, we recommend checking the following steps and, if they make sense in relation to the project, to perform them ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="PLC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="8116285451" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="8116285451" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7e98-4b63-8b59-7583db450b29"><span>TwinCAT 3 | PLC</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-8116285451"><h1 class="heading" style="color:black;">Project delivery</h1><p>Once the development of a PLC project is completed and before the project is delivered, we recommend checking the following steps and, if they make sense in relation to the project, to perform them.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 24.9%;"></col><col style="width: 24.9%;"></col><col style="width: 24.9%;"></col></colgroup><thead><tr><th><p class="text-left"><strong>Command/step</strong></p></th><th><p class="text-left"><strong>Where to find it</strong></p></th><th><p class="text-left"><strong>Purpose</strong></p></th><th><p class="text-left"><strong>Further information</strong></p></th></tr></thead><tbody><tr><td><p class="text-left">Activating the "Pin Version" option</p>
+</td><td><p class="text-left">TwinCAT 3 project</p>
+<p class="text-left">&gt; Double-click the SYSTEM node</p>
+<p class="text-left">&gt; "General" tab</p>
+</td><td><p class="text-left">On opening the project, the TwinCAT 3 Engineering version defined in the project is automatically used if it exists on the engineering computer.</p>
+<p class="text-left">For the avoidance of source code changes - when activating/logging in later - that could be triggered by the use of a different engineering version</p>
+</td><td><p class="text-left">TE1000 XAE\ Technologies\ Remote Manager\ TwinCAT integration\ Pin Version project setting</p>
+</td></tr><tr><td><p class="text-left">Setting the compiler version of the PLC application project to the "newest"</p>
+</td><td><p class="text-left">PLC project</p>
+<p class="text-left">&gt; Right-click the PLC project object</p>
+<p class="text-left">&gt; Select the "Properties" command</p>
+<p class="text-left">&gt; Open the "Compile" category</p>
+<p class="text-left">&gt; Set the "Compiler version" setting to "newest"</p>
+</td><td><p class="text-left">The compiler version used for application projects is then automatically the one that matches the engineering version that is loaded in the Remote Manager (see point 1: Pin Version). This is the intended method of use of the compiler version.</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-06cc-48fc-adc8-5a1b98576f40">Category Compile</a></p>
+</td></tr><tr><td><p class="text-left">Setting the PLC library references to a fixed version (no use of "always newest"/"*")</p>
+</td><td><p class="text-left">PLC project</p>
+<p class="text-left">For all library/placeholder references simultaneously with just one command:</p>
+<p class="text-left">&gt; Right-click the References node</p>
+<p class="text-left">&gt; Select the command "Use effective version"</p>
+<p class="text-left"> </p>
+<p class="text-left">or for individual or several libraries/placeholders (by multiple selection):</p>
+<p class="text-left">&gt; Right-click a library reference underneath the References node</p>
+<p class="text-left">&gt; Select the command "Use effective version"</p>
+<p class="text-left"> </p>
+<p class="text-left">or for individual libraries/placeholders:</p>
+<p class="text-left">&gt; Mark the library reference underneath the References node</p>
+<p class="text-left">&gt; Select a fixed version in the Properties window</p>
+<p class="text-left"> </p>
+<p class="text-left">or for individual placeholders:</p>
+<p class="text-left">&gt; Right-click the References node</p>
+<p class="text-left">&gt; Open the placeholder dialog</p>
+<p class="text-left">&gt; Select a fixed version in the "Library" column</p>
+</td><td><p class="text-left">For the avoidance of an Online Change query - when logging in later - that would be triggered by the automatic use of a newer library version if a library reference to "always newest"/"*" is triggered and a newer library version is available in the library repository for this library</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5543-47ab-8310-768d2bf700dd">Recommendations and notes</a></p>
+</td></tr><tr><td><p class="text-left">Checking the settings of the target archive</p>
+<p class="text-left">Note:<br />If you should change the settings, it is necessary to reactivate the configuration or the boot project in order for these settings to be accepted.</p>
+</td><td><p class="text-left">PLC project</p>
+<p class="text-left">&gt; Double-click the PLC project</p>
+<p class="text-left">&gt; "Settings" tab</p>
+</td><td><p class="text-left">For the avoidance of the inadvertent passing-on of the project sources or libraries due to saving on the target system</p>
+<ul class="list-in-table"><li value="1">Potential advantages if the project sources are located on the target:</li><ul class="lv2-list"><li value="1">The PLC project opened in the XAE can be compared in detail with the version on the target ("Compare Project with Target" command).</li><li value="2">The PLC project can be loaded and opened from the target ("Open Project from Target" command).</li></ul><li value="2">Potential disadvantages if the project sources are located on the target: Those with access to the target system can read/copy the sources.</li></ul>
+
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b339-4af1-8812-ef933699bcd8">Settings tab</a></p>
+</td></tr></tbody></table><div class="p"></div><p>For standard machines, the use/activation of the following options is usually helpful.<br />In addition, the two options are necessary if a complete machine update is to be carried out at file level.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 24.9%;"></col><col style="width: 24.9%;"></col><col style="width: 24.9%;"></col></colgroup><thead><tr><th><p class="text-left"><strong>Option</strong></p></th><th><p class="text-left"><strong>Where to find it</strong></p></th><th><p class="text-left"><strong>Purpose</strong></p></th><th><p class="text-left"><strong>Further information</strong></p></th></tr></thead><tbody><tr><td><p class="text-left">Option "Use relative NetIds" in the route settings</p>
+</td><td><p class="text-left">TwinCAT 3 project</p>
+<p class="text-left">&gt; Expand the SYSTEM node</p>
+<p class="text-left">&gt; Double-click the Route node</p>
+<p class="text-left">&gt; "NetId Management" tab</p>
+</td><td><p class="text-left">If the option "Use relative NetIds" is activated, then the first four digits correspond to the project NetId of a placeholder and are set according to the actual NetId of the target system. This allows a project or a configuration to be used on another, identical target system without manual adaptation of the project NetId.</p>
+<p class="text-left">Example:</p>
+<ul class="list-in-table"><li value="1">Target system with the AMS NetId 172.17.35.70.1.1</li><li value="2">NetId of the first device (e.g. EtherCAT Master)</li><ul class="lv2-list"><li value="1">if the option "Use relative NetIds" is not enabled: 172.17.35.70.2.1</li><li value="2">if the option "Use relative NetIds" is enabled: [172.17.35.70].2.1</li></ul></ul>
+
+</td><td><p class="text-left">TE1000 XAE\ System\ System node\ System sub-node\ Routes</p>
+<p class="text-left">and</p>
+<p class="text-left">TE1000 XAE\ System\ Machine update at file level\ Execute complete machine update</p>
+</td></tr><tr><td><p class="text-left">Option "Virtual device names" in the adapter settings of all network and USB devices</p>
+</td><td><p class="text-left">TwinCAT 3 project</p>
+<p class="text-left">&gt; Expand the I/O node</p>
+<p class="text-left">&gt; Expand the Device node</p>
+<p class="text-left">&gt; Double-click the device, e.g. the EtherCAT Master</p>
+<p class="text-left">&gt; "Adapter" tab</p>
+</td><td><p class="text-left">If the option "Virtual device names" is activated, then the spoken name or display name is used as a reference to the device. The system then uses the device name, not the MAC address.</p>
+</td><td><p class="text-left">TE1000 XAE\ I/O\ EtherCAT\ EtherCAT Master\ Adapter</p>
+<p class="text-left">and</p>
+<p class="text-left">TE1000 XAE\ System\ Machine update at file level\ Execute complete machine update</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

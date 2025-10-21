@@ -1,0 +1,66 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174890507" /><meta name="releaseid" content="174890507" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>User data</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="User data" /><meta name="Microsoft.Help.Id" content="beckhoff-f1fb-421a-9fdd-033d92a8a0d5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3f48-4e62-a935-3a1fa2bf5a1a" /><meta name="Microsoft.Help.TOCOrder" content="28396" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="User data" /><meta name="Microsoft.Help.F1" content="data User" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.User data" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.data User" /><meta name="Microsoft.Help.Keywords" content="User" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="System.Keywords" content="User" /><meta name="System.Keywords" content="data" /><meta name="Description" content="User data" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174890507" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174890507" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174890507"><h1 class="heading" style="color:black;">User data</h1><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Button number</strong><span class="index-entry" id="ID0EL2DQ"></span><span class="index-entry" id="ID0EQ2DQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Logical button number from which the command comes.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].command_w.<strong>log_key_nr</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].request_r.<strong>log_key_nr</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>One of the values which are defined as logical jog button pair numbers in the configuration list hand_mds.lis for the characteristics tasten_data[<em>X</em>].log_tasten_nr.</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.86cm;"></col><col style="width: 10.13cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Start/end of button press</strong><span class="index-entry" id="ID0EO5DQ"></span><span class="index-entry" id="ID0ET5DQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Start/end of button press event and motion direction of buttons in manual mode</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].command_w.<strong>direction</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].request_r.<strong>direction</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>INT</p>
+</td></tr><tr><td rowspan="4"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>-1</p>
+</td><td><p>Start of button press, negative motion direction</p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>End of button press</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>Start of button press, positive motion direction</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Special features</p>
+</td><td colspan="2"><p><strong>Consumption data item</strong></p>
+<p>Since the enforcement of a button press is a message-orientated transfer, both the “start of button press” event and the “end of button press” event must be generated by the PLC.</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Lifetime of the button signal</strong><span class="index-entry" id="ID0ENDEQ"></span><span class="index-entry" id="ID0ESDEQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This is a time period defined by number of interpolator cycles.</p>
+<p>If this element has a value unequal to 0, the CNC independently generates the “End of button press” event after receiving a “Start of button press” event after the time period expires and which was defined  by the number of specified interpolator cycles.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].command_w.<strong>life_time</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].request_r.<strong>life_time</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>Number of interpolator cycles</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>See <a href="ms-xhelp:///?Id=beckhoff-f1fb-421a-9fdd-033d92a8a0d5">Note</a></p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Retriggering “start of button press” event</strong><span class="index-entry" id="ID0EAHEQ"></span><span class="index-entry" id="ID0EFHEQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Retriggering the “start of button press” event.</p>
+<p>If the element <a href="ms-xhelp:///?Id=beckhoff-f1fb-421a-9fdd-033d92a8a0d5">“Life time of a button signal”</a> has a value unequal to 0, the “start of button press” event is retriggered if the “Lifetime of the button signal” has not yet expired.</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p><strong>Commanded value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].command_w.<strong>f_refresh</strong></p>
+<p><strong>Requested value</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.hb_mc_control.key[<em>key_idx</em>].request_r.<strong>f_refresh</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Retriggering the “start of button press” event, FALSE]</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>See <a href="ms-xhelp:///?Id=beckhoff-f1fb-421a-9fdd-033d92a8a0d5">Note</a></p>
+</td></tr></tbody></table><div class="p"></div><p><strong>Note:</strong> The “Lifetime of the button signal“ and “Retriggering the ‘start of button press’ event“ elements represent a sort of watchdog function. Their use is indicated in particular if the time response of the PLC is not ensured (deterministic, e.g. soft PLC as Windows task).</p><div class="page-break"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f1fb-421a-9fdd-033d92a8a0d5"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

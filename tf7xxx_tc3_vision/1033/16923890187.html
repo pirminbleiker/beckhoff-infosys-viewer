@@ -1,0 +1,49 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16923890187" /><meta name="releaseid" content="16923890187" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVnMorphologicalOperator</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVnMorphologicalOperator" /><meta name="Microsoft.Help.Id" content="beckhoff-b12b-42e7-9e79-ebf2610670fe" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07a1-4c3c-b9b6-44d3652049ba" /><meta name="Microsoft.Help.TOCOrder" content="37242" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVnMorphologicalOperator" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVnMorphologicalOperator" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="Microsoft.Help.Keywords" content="Related functions" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="System.Keywords" content="Related functions" /><meta name="Description" content="Offers morphological operators ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16923890187" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16923890187" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16923890187"><h1 class="heading" style="color:black;">ETcVnMorphologicalOperator</h1><div class="textmodule" id="6522608779"></div><p>Offers morphological operators.</p><div class="textmodule" id="16923891211"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16923891211-4cc')" id="16923891211-4cc_b"></button><code id="16923891211-4cc">TYPE ETcVnMorphologicalOperator :<br />(<br />    TCVN_MO_EROSION                        := 0x0,<br />    TCVN_MO_DILATION                       := 0x1,<br />    TCVN_MO_OPENING                        := 0x2,<br />    TCVN_MO_CLOSING                        := 0x3,<br />    TCVN_MO_GRADIENT                       := 0x4,<br />    TCVN_MO_WHITE_TOPHAT                   := 0x5,<br />    TCVN_MO_BLACK_TOPHAT                   := 0x6,<br />    TCVN_MO_OPENING_BY_RECONSTRUCTION      := 0x40000002,<br />    TCVN_MO_CLOSING_BY_RECONSTRUCTION      := 0x40000003,<br />    TCVN_MO_WHITE_TOPHAT_BY_RECONSTRUCTION := 0x40000005,<br />    TCVN_MO_BLACK_TOPHAT_BY_RECONSTRUCTION := 0x40000006<br />)DINT;<br />END_TYPE</code></pre></div><div class="textmodule" id="16923893003"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">TCVN_MO_EROSION</p>
+                </td><td>
+                  <p class="text-left">Shrinks objects (regions of foreground (i.e. white) pixels), removing regions smaller than the structuring element completely.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_DILATION</p>
+                </td><td>
+                  <p class="text-left">Expands objects and thereby closes small holes inside objects.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_OPENING</p>
+                </td><td>
+                  <p class="text-left">Applies an erosion first, a dilation second. Objects smaller than the structuring element are removed while outer shapes remain largely the same.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_CLOSING</p>
+                </td><td>
+                  <p class="text-left">Applies a dilation first, an erosion second. Holes inside objects that fit into the structuring element are closed completely while outer shapes remain largely the same.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_GRADIENT</p>
+                </td><td>
+                  <p class="text-left">Difference between the dilation and the erosion of an image.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_WHITE_TOPHAT</p>
+                </td><td>
+                  <p class="text-left">Difference between an input image and its opening.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_BLACK_TOPHAT</p>
+                </td><td>
+                  <p class="text-left">Difference between an input image and its closing.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_OPENING_BY_RECONSTRUCTION</p>
+                </td><td>
+                  <p class="text-left">Opening with subsequent reconstruction of objects that were not removed by the opening.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_CLOSING_BY_RECONSTRUCTION</p>
+                </td><td>
+                  <p class="text-left">Closing with subsequent reconstruction of objects that were not removed by the closing.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_WHITE_TOPHAT_BY_RECONSTRUCTION</p>
+                </td><td>
+                  <p class="text-left">White tophat with subsequent reconstruction of objects that were not removed by the white tophat.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_MO_BLACK_TOPHAT_BY_RECONSTRUCTION</p>
+                </td><td>
+                  <p class="text-left">Black tophat with subsequent reconstruction of objects that were not removed by the black tophat.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="8100166923"><h2 class="subheading">Related functions</h2><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-57c6-4c4f-be71-6b3003f25f8c">F_VN_MorphologicalOperator</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-57c6-4c4f-be71-6b3003f25f8c"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

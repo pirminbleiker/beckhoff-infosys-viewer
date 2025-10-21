@@ -1,0 +1,94 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5845109131" /><meta name="releaseid" content="13081471115" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Reading the safety controller signals</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Reading the safety controller signals" /><meta name="Microsoft.Help.Id" content="beckhoff-1982-43e8-bd73-c2a520fa51d3" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7872-4690-81f4-ad48ad5da8f6" /><meta name="Microsoft.Help.TOCOrder" content="19839" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_ReadSafeOPStatus" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_ReadSafeOPStatus" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_ReadSafeOPStatus reads signals of the safety controller ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081471115" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081471115" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081471115"><h1 class="heading" style="color:black;">Reading the safety controller signals</h1><h2 class="subheading">Description</h2><p>The function block KRC_ReadSafeOPStatus reads signals of the safety controller. (Only relevant if KUKA.SafeOperation is installed.)</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="535" height="185" viewBox="25 0 535 185"><defs><filter id="fbshadow" height="180" width="460"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_30752875" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_masteringtest_req_ext" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_braketest_req_ext" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_valid" x1="510" y1="30" x2="535" y2="30" stroke="#000000" stroke-width="1" /><line id="l_braketest_req_int" x1="510" y1="45" x2="535" y2="45" stroke="#000000" stroke-width="1" /><line id="l_masteringtest_req_int" x1="510" y1="60" x2="535" y2="60" stroke="#000000" stroke-width="1" /><line id="l_braketest_montime" x1="510" y1="75" x2="535" y2="75" stroke="#000000" stroke-width="1" /><line id="l_braketest_work" x1="510" y1="90" x2="535" y2="90" stroke="#000000" stroke-width="1" /><line id="l_brakes_ok" x1="510" y1="105" x2="535" y2="105" stroke="#000000" stroke-width="1" /><line id="l_braketest_warn" x1="510" y1="120" x2="535" y2="120" stroke="#000000" stroke-width="1" /><line id="l_masteringtestswitch_ok" x1="510" y1="135" x2="535" y2="135" stroke="#000000" stroke-width="1" /><line id="l_error" x1="510" y1="150" x2="535" y2="150" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="510" y1="165" x2="535" y2="165" stroke="#000000" stroke-width="1" /><rect id="r__krc_readsafeopstatus_" x="50" y="0" width="460" height="180" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_readsafeopstatus_" x="280" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_ReadSafeOPStatus </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="masteringtest_req_ext" x="55" y="50" text-anchor="start" fill="#000000">MASTERINGTEST_REQ_EXT<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="braketest_req_ext" x="55" y="65" text-anchor="start" fill="#000000">BRAKETEST_REQ_EXT<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="valid" x="505" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Valid</text><text id="braketest_req_int" x="505" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BRAKETEST_REQ_INT</text><text id="masteringtest_req_int" x="505" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>MASTERINGTEST_REQ_INT</text><text id="braketest_montime" x="505" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BRAKETEST_MONTIME</text><text id="braketest_work" x="505" y="95" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BRAKETEST_WORK</text><text id="brakes_ok" x="505" y="110" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BRAKES_OK</text><text id="braketest_warn" x="505" y="125" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BRAKETEST_WARN</text><text id="masteringtestswitch_ok" x="505" y="140" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>MASTERINGTESTSWITCH_OK</text><text id="error" x="505" y="155" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="505" y="170" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID</text></g></svg><figcaption>Function block KRC_ReadSafeOPStatus</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35%;"></col><col style="width: 12%;"></col><col style="width: 53%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">MASTERINGTEST_REQ_EXT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = mastering test requested by the PLC</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKETEST_REQ_EXT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = brake test requested by the PLC.</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 38%;"></col><col style="width: 13%;"></col><col style="width: 49%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Valid</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = data are valid</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKETEST_REQ_INT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = brake test requested by the safety controller.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">MASTERINGTEST_REQ_INT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = mastering test requested by the safety controller.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKETEST_MONTIME</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot was stopped due to elapsed brake test monitoring time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKETEST_WORK</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = brake test is currently being performed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKES_OK</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Edge <strong>TRUE</strong> --&gt; <strong>FALSE</strong>: A brake has been identified as defective.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BRAKETEST_WARN</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Edge <strong>FALSE</strong> --&gt; <strong>TRUE</strong>: At least 1 brake has been detected as having reached the wear limit.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">MASTERINGTESTSWITCH_OK</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = reference switch is OK.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

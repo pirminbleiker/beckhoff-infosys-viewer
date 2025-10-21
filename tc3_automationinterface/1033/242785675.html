@@ -1,0 +1,40 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242785675" /><meta name="releaseid" content="18014398752267659" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSmTreeItem Item Sub Types: E-Bus</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSmTreeItem Item Sub Types: E-Bus" /><meta name="Microsoft.Help.Id" content="beckhoff-4aa0-4f9a-b969-549c5ba67930" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2840-45cd-b168-c39f2db773ff" /><meta name="Microsoft.Help.TOCOrder" content="50932" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSmTreeItem Item Sub Types: E-Bus" /><meta name="Microsoft.Help.Keywords" content="Product revision" /><meta name="System.Keywords" content="Product revision" /><meta name="Description" content="Due to their architecture, E-Bus boxes , terminals and modules will be handled differently than their K-Bus counterparts, e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Automation Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242785675" lang="en-US" data-node-id="242785675" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242785675"><h1 class="heading" style="color:black;">ITcSmTreeItem Item Sub Types: E-Bus</h1><p>Due to their architecture, E-Bus <strong>boxes </strong>, <strong>terminals </strong> and <strong>modules </strong> will be handled differently than their K-Bus counterparts, e.g. during creation using the <a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a">CreateChild()</a> method. As each K-Bus terminal will be specified according to its specific sub type, E-Bus terminals are recognized via one common sub type and then specified via their "<strong>Product Revision </strong>" which will be used as the vInfo parameter in the CreateChild() method.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Sub type</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-center">9099</p>
+</td><td>
+<p class="text-left">Generic sub type for all EtherCAT terminals. In case of <a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a">CreateChild()</a>, a specific terminal will be defined via vInfo parameter.</p>
+</td></tr></tbody></table><p>There are a few exceptions to this rule, e.g. for RS232 terminals. The following table gives an overview about these exceptions:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O</p></th><th>
+<p class="text-left">ItemSubType</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">EP6002</p>
+</td><td>
+<p class="text-left">9101</p>
+</td><td>
+<p class="text-left">RS232 / RS422 / RS485 interface terminal</p>
+</td></tr><tr><td>
+<p class="text-left">EL6001</p>
+</td><td>
+<p class="text-left">9101</p>
+</td><td>
+<p class="text-left">RS232 interface terminal</p>
+</td></tr><tr><td>
+<p class="text-left">EL6002</p>
+</td><td>
+<p class="text-left">9101</p>
+</td><td>
+<p class="text-left">RS232 interface terminal (2-Channel)</p>
+</td></tr><tr><td>
+<p class="text-left">EL6021</p>
+</td><td>
+<p class="text-left">9103</p>
+</td><td>
+<p class="text-left">RS422 / RS485 interface terminal</p>
+</td></tr><tr><td>
+<p class="text-left">EL6022</p>
+</td><td>
+<p class="text-left">9103</p>
+</td><td>
+<p class="text-left">RS422 / RS485 interface terminal (2-Channel)</p>
+</td></tr></tbody></table><p><strong>Code Snippet (C#) </strong> </p><pre class="codeblock"><code><br />ITcSmTreeItem ek1100 = systemManager.LookupTreeItem("TIID^EtherCAT Master^EK1100");<br />ek1100.CreateChild("EL2002 - 1", 9099, "", "EL2002-0000-0016");<br /></code> </pre><div class="textmodule" id="243374731"><h2 class="subheading">Product revision</h2><p>Each E-Bus box/terminal/module has its own product revision, which you can view either by exporting its <a href="ms-xhelp:///?Id=beckhoff-a520-48ba-8bb2-96b80d320c26">XML description</a> or in the "Add Device" dialog in TwinCAT XAE.</p><p><img style="vertical-align: baseline;" src="/tc3_automationinterface/1033/Images/png/243077643__en-US__Web.png" alt="23030430" /> </p><p>For example, the EL2002 digital output terminal has the product revision EL2002-0000-0016, as you can also see in its XML description:</p><p><img style="vertical-align: baseline;" src="/tc3_automationinterface/1033/Images/png/243080843__en-US__Web.png" alt="5947281" /> </p><p>To get the XML description of a tree item, simply do the following:</p><ul class="list"><li value="1"> <strong>TwinCAT 2: </strong> Add the item to System Manager, select it and, from the menu, choose "Actions" --&gt; "Export XML description"</li><li value="2"> <strong>TwinCAT 3: </strong> Add the item to XAE, select it and, from the menu, choose "TwinCAT" --&gt; "Selected item" --&gt; "Export XML description"</li></ul><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a520-48ba-8bb2-96b80d320c26"></a></div></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

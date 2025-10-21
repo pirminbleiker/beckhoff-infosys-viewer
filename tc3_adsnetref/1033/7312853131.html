@@ -1,0 +1,56 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7312853131" /><meta name="releaseid" content="7312853131" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsConnection.TryAddDeviceNotificationEx Method</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsConnection.TryAddDeviceNotificationEx Method" /><meta name="Microsoft.Help.Id" content="beckhoff-ef94-46e0-84f5-b65508edf878" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-43c3-4531-8526-7af2dca1afa3" /><meta name="Microsoft.Help.TOCOrder" content="48390" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsConnection.TryAddDeviceNotificationEx Method" /><meta name="Microsoft.Help.F1" content="Method AdsConnection.TryAddDeviceNotificationEx" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsConnection.TryAddDeviceNotificationEx Method" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Method AdsConnection.TryAddDeviceNotificationEx" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Implements" /><meta name="Microsoft.Help.Keywords" content="Exceptions" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Implements" /><meta name="System.Keywords" content="Exceptions" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Connects a variable to the ADS client ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7312853131" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7312853131" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7312853131"><h1 class="heading" style="color:black;">AdsConnection.TryAddDeviceNotificationEx Method</h1><p>Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="7316818187"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public AdsErrorCode TryAddDeviceNotificationEx(<br />    string variableName,<br />    NotificationSettings settings,<br />    Object userData,<br />    Type type,<br />    int[] args,<br />    out uint handle<br />)</pre></div><div class="textmodule" id="7316819979"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Function TryAddDeviceNotificationEx ( <br />    variableName As String,<br />    settings As NotificationSettings,<br />    userData As Object,<br />    type As Type,<br />    args As Integer(),<br />    &lt;OutAttribute&gt; ByRef handle As UInteger<br />) As AdsErrorCode</pre></div><div class="textmodule" id="7316821771"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">variableName</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf">System.String</a><br />
+Name of the ADS variable.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">settings</p>
+                </td><td>
+                  <p class="text-left">Type: <a href="ms-xhelp:///?Id=beckhoff-e4ab-4578-93d2-93f635a0ced5">TwinCAT.Ads.NotificationSettings</a><br />
+The settings.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">userData</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a><br />
+This object can be used to store user specific data.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">type</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">System.Type</a><br />
+Type of the object stored in the event argument.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">args</p>
+                </td><td>
+                  <p class="text-left">Type: .<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/td2s409d">System.Int32</a>.<br />
+Additional arguments.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">handle</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ctys3981">System.UInt32</a>.<br />
+The handle.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e4ab-4578-93d2-93f635a0ced5"></a></div></div><div class="textmodule" id="7316822795"><h2 class="subheading">Return Value</h2><p>
+Type: <a href="ms-xhelp:///?Id=beckhoff-03b5-4e34-8756-35f7f95de575">AdsErrorCode</a><br />
+The handle of the notification.
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-03b5-4e34-8756-35f7f95de575"></a></div></div><div class="textmodule" id="7316823819"><h2 class="subheading">Implements</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-67b9-4a9d-9fff-99f0a60a85e3">IAdsNotifications.TryAddDeviceNotificationEx(String, NotificationSettings,
+Object, Type, .Int32., UInt32.)</a>
+          <br />
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-67b9-4a9d-9fff-99f0a60a85e3"></a></div></div><div class="textmodule" id="7316824843"><h2 class="subheading">Exceptions</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Exception</p>
+                </th><th>
+                  <p class="text-left">Condition</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/y31w16ca">ObjectDisposedException</a>
+                  </p>
+                </td><td></td></tr></tbody></table></div><div class="textmodule" id="7316826379"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-99bd-4efc-9b35-634379a65526">AdsConnection
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-99bd-4efc-9b35-634379a65526"></a><a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

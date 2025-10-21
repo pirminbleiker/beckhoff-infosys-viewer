@@ -1,0 +1,968 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7313915019" /><meta name="releaseid" content="7313915019" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Symbol Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Symbol Class" /><meta name="Microsoft.Help.Id" content="beckhoff-ff56-4640-98dd-59e77f87a052" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-345f-4c9c-9cd0-0fd87595214b" /><meta name="Microsoft.Help.TOCOrder" content="49427" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Symbol Class" /><meta name="Microsoft.Help.F1" content="Class Symbol" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Symbol Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class Symbol" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Events" /><meta name="Microsoft.Help.Keywords" content="Operators" /><meta name="Microsoft.Help.Keywords" content="Fields" /><meta name="Microsoft.Help.Keywords" content="Extension Methods" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Events" /><meta name="System.Keywords" content="Operators" /><meta name="System.Keywords" content="Fields" /><meta name="System.Keywords" content="Extension Methods" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="System ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7313915019" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7313915019" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7313915019"><h1 class="heading" style="color:black;">Symbol Class</h1><p>Symbol class</p><div class="textmodule" id="7323125003"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a>
+          <br />
+  <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">TwinCAT.Ads.TypeSystem.Instance</a><br />
+    TwinCAT.Ads.TypeSystem.Symbol<br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-345f-4c9c-9cd0-0fd87595214b">TwinCAT.Ads.TypeSystem</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9"></a><a href="ms-xhelp:///?Id=beckhoff-345f-4c9c-9cd0-0fd87595214b"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="7323126027"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class Symbol : Instance, IValueSymbol3, <br />    IValueSymbol2, IValueSymbol, IValueRawSymbol, ISymbol, IAttributedInstance, <br />    IInstance, IBitSize, IValueAnySymbol, IAdsSymbol, IProcessImageAddress</pre></div><div class="textmodule" id="7323127819"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Class Symbol<br />    Inherits Instance<br />    Implements IValueSymbol3, IValueSymbol2, IValueSymbol, IValueRawSymbol, <br />    ISymbol, IAttributedInstance, IInstance, IBitSize, IValueAnySymbol, <br />    IAdsSymbol, IProcessImageAddress</pre><p>The Symbol type exposes the
+following members.</p></div><div class="textmodule" id="7323129611"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="22207738" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b989-4071-87da-7167aeb36a38">AccessRights</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the access rights.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="65651917" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-85b9-4ccc-b2bd-43e47b5ca03d">Attributes</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Type Attributes.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="53996343" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9431-4c17-bbd6-4cbfee157793">BitSize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the size of this <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a> in
+bits.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="16205041" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9480-496b-9187-eafe9778be21">ByteSize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the (aligned) size of of the
+Type/Instance in Bytes
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="11627644" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d6ca-4e14-937e-f43d198006e6">Category</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the the <a href="ms-xhelp:///?Id=beckhoff-8999-4a5c-be84-bcb4f6df9725">DataTypeCategory</a> of
+the Instance.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="37539938" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4581-49b4-8abb-2377296417c5">Comment</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the comment.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="2315122" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4b38-497a-a2ca-cc7b76d10b12">Connection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the connection that produces values for
+this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="20836103" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1074-440e-ae82-87cc096706ca">ContextMask</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the context mask of this instance.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="53307200" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0864-4fbf-86f4-58855fbe8dbc">DataType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> of the
+<a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="10002760" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6636-4bee-b27b-921244af2486">HasValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+has a value.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="22915983" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e2fc-4bfe-b38e-599614abc16b">ImageBaseAddress</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a href="ms-xhelp:///?Id=beckhoff-1399-490b-a271-75415f4ada01">AmsAddress</a> of the
+Process Image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="4917263" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b4ed-4675-bcb4-f3fb6770958d">IndexGroup</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the index group of the Symbol</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="44255367" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2951-4edc-8a99-f9819a8d7343">IndexOffset</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the index offset of the Symbol</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="62753985" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f60e-40c0-8ea4-745a86dbdc2a">InstanceName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the instance (without periods
+(.)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="27914959" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-648b-45ec-8306-86f975d97469">InstancePath</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the relative / absolute access path to
+the instance (with periods (.))
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-9fb6-4bcd-8253-219e43029c9c">Instance.InstancePath</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="49908040" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b6c6-4dd9-989f-819bff62edeb">IsBitType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is not basing on a full DataType but instead of some sort of bit
+mapping
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="46519183" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ddd7-4d9b-9c0b-43c639abdfd2">IsByteAligned</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates that the Size of the Object is Byte
+aligned (BitSize % 8 == 0)
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="16019468" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cd29-4404-81ea-d0fbd8dcec9b">IsContainerType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether the Symbols
+datatype is a Container type.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="9957488" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-efc1-44f6-8a04-a286d2e9033f">IsDereferencedPointer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets a value indicating whether an
+ancestor is a dereferenced Pointer</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="22508532" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9c73-417c-9edb-0932c3cf9dcd">IsDereferencedReference</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets a value indicating whether an
+ancestor is a dereferenced Reference</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="1250201" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-767a-444e-b4db-4e6a03ffb3a4">IsPersistent</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates if this instance is
+persistent.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="11251817" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cded-462d-b9c8-f9cbe04f60c8">IsPointer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is reference.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="34157491" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1608-462b-b77d-4e8eeefa92de">IsPrimitiveType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is primitive.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="38981970" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-db48-4887-a62e-3f1ef8123de3">IsReadOnly</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates if this instance is read only.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="15293414" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6e41-46a6-91c3-f90d38c0761e">IsRecursive</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is recursive.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="3423000" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c2af-41c3-974b-e518aa0a0aa8">IsReference</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is reference.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="30807001" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2246-4b6b-ae0d-6571f58c5c73">IsStatic</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a> is
+static.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="8827554" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-88b9-4a2c-b4e6-257cde554c82">IsTcComInterfacePointer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates if this instance is a
+TcComInterfacePointer.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="12339124" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ea34-4782-9e85-dfefa27860e2">IsTypeGuid</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates if this instance has set TypeGuid
+flag.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="43943256" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0c76-4688-a403-992fd1483c8a">Namespace</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the namespace name.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="59944992" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ac07-4605-a313-a54ccdd72467">NotificationSettings</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets the notification settings.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="2634020" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6eea-45f3-a8a3-bf0b9dca1725">Parent</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the parent Symbol</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="23706180" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d248-4fce-ac2b-207d1a7f329e">Size</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the size of the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> in bytes
+or Bits dependant on <a href="ms-xhelp:///?Id=beckhoff-b6c6-4dd9-989f-819bff62edeb">IsBitType</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="12029035" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d61b-48ed-a839-5e7c14f6dd66">SubSymbolCount</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the number of SubSymbols</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="41152457" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4908-4aa6-be9f-5c1bf7cffedb">SubSymbols</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the SubSymbols of the <a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6">ISymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="34827799" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-11f2-4f43-bd9e-8ab3dad1e37b">TypeName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">DataType</a> that is
+used for this <a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992">IInstance</a>.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b989-4071-87da-7167aeb36a38"></a><a href="ms-xhelp:///?Id=beckhoff-85b9-4ccc-b2bd-43e47b5ca03d"></a><a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9"></a><a href="ms-xhelp:///?Id=beckhoff-9431-4c17-bbd6-4cbfee157793"></a><a href="ms-xhelp:///?Id=beckhoff-9480-496b-9187-eafe9778be21"></a><a href="ms-xhelp:///?Id=beckhoff-d6ca-4e14-937e-f43d198006e6"></a><a href="ms-xhelp:///?Id=beckhoff-8999-4a5c-be84-bcb4f6df9725"></a><a href="ms-xhelp:///?Id=beckhoff-4581-49b4-8abb-2377296417c5"></a><a href="ms-xhelp:///?Id=beckhoff-4b38-497a-a2ca-cc7b76d10b12"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-1074-440e-ae82-87cc096706ca"></a><a href="ms-xhelp:///?Id=beckhoff-0864-4fbf-86f4-58855fbe8dbc"></a><a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5"></a><a href="ms-xhelp:///?Id=beckhoff-8764-4f71-8692-cb02338ec992"></a><a href="ms-xhelp:///?Id=beckhoff-6636-4bee-b27b-921244af2486"></a><a href="ms-xhelp:///?Id=beckhoff-e2fc-4bfe-b38e-599614abc16b"></a><a href="ms-xhelp:///?Id=beckhoff-1399-490b-a271-75415f4ada01"></a><a href="ms-xhelp:///?Id=beckhoff-b4ed-4675-bcb4-f3fb6770958d"></a><a href="ms-xhelp:///?Id=beckhoff-2951-4edc-8a99-f9819a8d7343"></a><a href="ms-xhelp:///?Id=beckhoff-f60e-40c0-8ea4-745a86dbdc2a"></a><a href="ms-xhelp:///?Id=beckhoff-648b-45ec-8306-86f975d97469"></a><a href="ms-xhelp:///?Id=beckhoff-9fb6-4bcd-8253-219e43029c9c"></a><a href="ms-xhelp:///?Id=beckhoff-b6c6-4dd9-989f-819bff62edeb"></a><a href="ms-xhelp:///?Id=beckhoff-ddd7-4d9b-9c0b-43c639abdfd2"></a><a href="ms-xhelp:///?Id=beckhoff-cd29-4404-81ea-d0fbd8dcec9b"></a><a href="ms-xhelp:///?Id=beckhoff-efc1-44f6-8a04-a286d2e9033f"></a><a href="ms-xhelp:///?Id=beckhoff-9c73-417c-9edb-0932c3cf9dcd"></a><a href="ms-xhelp:///?Id=beckhoff-767a-444e-b4db-4e6a03ffb3a4"></a><a href="ms-xhelp:///?Id=beckhoff-cded-462d-b9c8-f9cbe04f60c8"></a><a href="ms-xhelp:///?Id=beckhoff-1608-462b-b77d-4e8eeefa92de"></a><a href="ms-xhelp:///?Id=beckhoff-db48-4887-a62e-3f1ef8123de3"></a><a href="ms-xhelp:///?Id=beckhoff-6e41-46a6-91c3-f90d38c0761e"></a><a href="ms-xhelp:///?Id=beckhoff-c2af-41c3-974b-e518aa0a0aa8"></a><a href="ms-xhelp:///?Id=beckhoff-2246-4b6b-ae0d-6571f58c5c73"></a><a href="ms-xhelp:///?Id=beckhoff-88b9-4a2c-b4e6-257cde554c82"></a><a href="ms-xhelp:///?Id=beckhoff-ea34-4782-9e85-dfefa27860e2"></a><a href="ms-xhelp:///?Id=beckhoff-0c76-4688-a403-992fd1483c8a"></a><a href="ms-xhelp:///?Id=beckhoff-ac07-4605-a313-a54ccdd72467"></a><a href="ms-xhelp:///?Id=beckhoff-6eea-45f3-a8a3-bf0b9dca1725"></a><a href="ms-xhelp:///?Id=beckhoff-d248-4fce-ac2b-207d1a7f329e"></a><a href="ms-xhelp:///?Id=beckhoff-d61b-48ed-a839-5e7c14f6dd66"></a><a href="ms-xhelp:///?Id=beckhoff-4908-4aa6-be9f-5c1bf7cffedb"></a><a href="ms-xhelp:///?Id=beckhoff-49f4-48aa-806e-5ecdc6861dc6"></a><a href="ms-xhelp:///?Id=beckhoff-11f2-4f43-bd9e-8ab3dad1e37b"></a></div></div><div class="textmodule" id="7323130635"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="45014743" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8281-4edf-80f9-11870a14500b">EnsureRights</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Ensures that the AccessRights are
+matched.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="2479504" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-40e7-45c0-af03-0bfb9a9e0bd4">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Equals
+(Overrides <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/bsc2ak47">Object.Equals(Object)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="22315541" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/4k87zsw7">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66622141" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-79f4-4fb6-b5d6-d6cfb8e19395">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the HashCode of the Address
+(Overrides <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/zdee4b3y">Object.GetHashCode.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="62728363" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dfwy45w9">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">Type</a> of the current instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="27684359" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/57ctke0a">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="47832642" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9bc6-4524-a001-ba3ee0decfce">OnGetSize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function getting the size of the
+<a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="27840597" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0815-4eec-83d0-ea6a22e75a55">OnReadRawValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading the raw
+value</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="49238785" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5611-4bc6-b38a-5b9be08def8d">OnReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading the dynamic
+value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="40495888" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3a44-4327-8801-51e62f31e0d6">OnSetInstanceName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets a new InstanceName InstancePath
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-de24-4e06-b1b2-abc02463db41">Instance.OnSetInstanceName(String)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="28918673" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-48fd-42f4-b67a-747632a01be2">OnTryReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for reading the dynamic
+value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="58941471" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6eef-4210-b8c5-1b30b63d99e1">OnTryWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for writing the dynamic
+value</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="60711194" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f1a2-4e2c-812c-10a2214b46bd">OnWriteRawValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for writing the
+RawValue</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="9529835" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7630-46f9-a707-3cf0c0c55df2">OnWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function for writing the dynamic
+value</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="18659651" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-31e8-4fe1-9186-c44c1efcf0e3">ReadAnyValue(Type)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into a new
+created instance of the managed type</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="33719131" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d995-4a85-8f4a-eb9c42b651c2">ReadAnyValue(Type,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into a new
+created instance of the managed type</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="35036724" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cb9c-4629-85be-4eedc980c7c7">ReadRawValue.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the raw value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> (Ads
+Read / Write)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="46895063" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0d6a-43d5-b53d-1f94271c99ff">ReadRawValue(Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the raw value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> (Ads
+Read / Write)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="19402390" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3916-4547-a1af-7c1c39209c16">ReadValue.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="40403784" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c626-4b57-9211-cc7573839bba">ReadValue(Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="28089744" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4d27-42b6-ab52-6c0777445eff">SetContextMask</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the context mask.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="51481110" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-304e-4910-99e3-e1b53783a235">SetParent</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the parent symbol.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="60676811" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6f33-49a3-b9a3-ba4be8c7abae">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/s1wwdcbf">String</a> that represents this instance.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-1cdf-4e61-a217-326a8615e142">Instance.ToString.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="9220392" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cf44-4a58-9ed8-96731e204b54">TryReadValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="15874671" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e3ae-42a1-b896-6cbd6c589a65">TryWriteValue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="8654311" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9b15-4936-ba0c-c1e8fba4ff04">UpdateAnyValue(Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into the
+specified managed value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="10779938" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d454-4bcd-b8c9-cf39de29813e">UpdateAnyValue(Object., Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of this <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">Value</a> into the
+specified managed value.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="29910586" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fd99-4b8c-9529-34d9fef16e07">WriteRawValue(.Byte.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the raw value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> (Ads
+Read / Write)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="759823" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cbb2-4130-8bf7-578d459c8338">WriteRawValue(.Byte., Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the raw value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> (Ads
+Read / Write)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="6838410" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8d4d-45fb-b7a4-9af9f3786d70">WriteValue(Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="61545692" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b171-4f10-b6eb-1a930f46f602">WriteValue(Object,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the Value of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a></p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8281-4edf-80f9-11870a14500b"></a><a href="ms-xhelp:///?Id=beckhoff-40e7-45c0-af03-0bfb9a9e0bd4"></a><a href="ms-xhelp:///?Id=beckhoff-79f4-4fb6-b5d6-d6cfb8e19395"></a><a href="ms-xhelp:///?Id=beckhoff-9bc6-4524-a001-ba3ee0decfce"></a><a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9"></a><a href="ms-xhelp:///?Id=beckhoff-0815-4eec-83d0-ea6a22e75a55"></a><a href="ms-xhelp:///?Id=beckhoff-5611-4bc6-b38a-5b9be08def8d"></a><a href="ms-xhelp:///?Id=beckhoff-3a44-4327-8801-51e62f31e0d6"></a><a href="ms-xhelp:///?Id=beckhoff-de24-4e06-b1b2-abc02463db41"></a><a href="ms-xhelp:///?Id=beckhoff-48fd-42f4-b67a-747632a01be2"></a><a href="ms-xhelp:///?Id=beckhoff-6eef-4210-b8c5-1b30b63d99e1"></a><a href="ms-xhelp:///?Id=beckhoff-f1a2-4e2c-812c-10a2214b46bd"></a><a href="ms-xhelp:///?Id=beckhoff-7630-46f9-a707-3cf0c0c55df2"></a><a href="ms-xhelp:///?Id=beckhoff-31e8-4fe1-9186-c44c1efcf0e3"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-d995-4a85-8f4a-eb9c42b651c2"></a><a href="ms-xhelp:///?Id=beckhoff-cb9c-4629-85be-4eedc980c7c7"></a><a href="ms-xhelp:///?Id=beckhoff-0d6a-43d5-b53d-1f94271c99ff"></a><a href="ms-xhelp:///?Id=beckhoff-3916-4547-a1af-7c1c39209c16"></a><a href="ms-xhelp:///?Id=beckhoff-c626-4b57-9211-cc7573839bba"></a><a href="ms-xhelp:///?Id=beckhoff-4d27-42b6-ab52-6c0777445eff"></a><a href="ms-xhelp:///?Id=beckhoff-304e-4910-99e3-e1b53783a235"></a><a href="ms-xhelp:///?Id=beckhoff-6f33-49a3-b9a3-ba4be8c7abae"></a><a href="ms-xhelp:///?Id=beckhoff-1cdf-4e61-a217-326a8615e142"></a><a href="ms-xhelp:///?Id=beckhoff-cf44-4a58-9ed8-96731e204b54"></a><a href="ms-xhelp:///?Id=beckhoff-e3ae-42a1-b896-6cbd6c589a65"></a><a href="ms-xhelp:///?Id=beckhoff-9b15-4936-ba0c-c1e8fba4ff04"></a><a href="ms-xhelp:///?Id=beckhoff-d454-4bcd-b8c9-cf39de29813e"></a><a href="ms-xhelp:///?Id=beckhoff-fd99-4b8c-9529-34d9fef16e07"></a><a href="ms-xhelp:///?Id=beckhoff-cbb2-4130-8bf7-578d459c8338"></a><a href="ms-xhelp:///?Id=beckhoff-8d4d-45fb-b7a4-9af9f3786d70"></a><a href="ms-xhelp:///?Id=beckhoff-b171-4f10-b6eb-1a930f46f602"></a></div></div><div class="textmodule" id="7323131659"><h2 class="subheading">Events</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="17040318" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4109-4ad7-ba22-efedd995ed30">RawValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the RawValue of the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> has
+changed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="19145137" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e1e6-4640-872b-b12ae9efaedb">ValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the (Primitive) value of the
+<a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>
+has changed.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4109-4ad7-ba22-efedd995ed30"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-e1e6-4640-872b-b12ae9efaedb"></a></div></div><div class="textmodule" id="7323132683"><h2 class="subheading">Operators</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315202059__Web.gif" alt="38088511" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315198731__Web.gif" alt="7252279" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9ff9-41e1-99b2-97bb48d734e5">Equality</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Operator==</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315202059__Web.gif" alt="65270516" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315198731__Web.gif" alt="50563733" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6737-42e3-af3c-1f2cd5bfbe02">Inequality</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Implements the != operator.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9ff9-41e1-99b2-97bb48d734e5"></a><a href="ms-xhelp:///?Id=beckhoff-6737-42e3-af3c-1f2cd5bfbe02"></a></div></div><div class="textmodule" id="7323133707"><h2 class="subheading">Fields</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="52420421" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7f40-4122-a7c0-2c035adc30c2">attributes</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">The attributes
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">Instance</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7f40-4122-a7c0-2c035adc30c2"></a><a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9"></a></div></div><div class="textmodule" id="7323134731"><h2 class="subheading">Extension Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="2021748" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-124e-41ce-a8d3-bcd2afc5b164">PollValuesAnnotated(IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the values as <a href="ms-xhelp:///?Id=beckhoff-e417-4e77-ada0-2cf73d7a8f4b">ValueChangedArgs</a>
+sequence annotated value on trigger sequence
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="18195740" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b4a3-4e7d-be24-5dd589f977b4">PollValuesAnnotated(TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the values as <a href="ms-xhelp:///?Id=beckhoff-e417-4e77-ada0-2cf73d7a8f4b">ValueChangedArgs</a>
+sequence with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="29543932" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="64568798" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f9b8-44d6-a04e-8b18b50e92c2">WhenValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets an observable sequence when the value of
+the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> has
+changed.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="44248276" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="62690165" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ec0a-474c-b01d-5d4eedab4f28">WriteValues(IObservable.Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Subscribes the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> to an
+observable sequence of values and writes them to the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="27340580" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-694f-4edf-a656-6c871d0be443">WriteValues(IObservable.Object., Action.Exception.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Subscribes the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> to an
+observable sequence of values and writes them to the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="44738633" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f8bb-4075-b307-0bddb6a5f789">WriteValues(IObservable.Object., CancellationToken)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Subscribes the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> to an
+observable sequence of values and writes them to the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="67103381" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0d69-4fe5-954e-d554009f2ae7">WriteValues(IObservable.Object., Action.Exception., CancellationToken)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Subscribes the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a> to an
+observable sequence of values and writes them to the <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">IValueSymbol</a>.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-124e-41ce-a8d3-bcd2afc5b164"></a><a href="ms-xhelp:///?Id=beckhoff-e417-4e77-ada0-2cf73d7a8f4b"></a><a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a"></a><a href="ms-xhelp:///?Id=beckhoff-b4a3-4e7d-be24-5dd589f977b4"></a><a href="ms-xhelp:///?Id=beckhoff-f9b8-44d6-a04e-8b18b50e92c2"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-ec0a-474c-b01d-5d4eedab4f28"></a><a href="ms-xhelp:///?Id=beckhoff-694f-4edf-a656-6c871d0be443"></a><a href="ms-xhelp:///?Id=beckhoff-f8bb-4075-b307-0bddb6a5f789"></a><a href="ms-xhelp:///?Id=beckhoff-0d69-4fe5-954e-d554009f2ae7"></a></div></div><div class="textmodule" id="7323135755"><h2 class="subheading">Remarks</h2><p>A Symbol is a
+(named) memory object within the Process Image with a fixed address
+indicated by Index Group and Index Offset. Symbols can optionally
+be addressed by instance path and are bound to a specific <a href="ms-xhelp:///?Id=beckhoff-7c06-4951-967d-0ab8f9bfd59a">DataType</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7c06-4951-967d-0ab8f9bfd59a"></a></div></div><div class="textmodule" id="7323136779"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-345f-4c9c-9cd0-0fd87595214b">TwinCAT.Ads.TypeSystem
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9">TwinCAT.Ads.TypeSystem.Instance</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd">TwinCAT.TypeSystem.IValueSymbol</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-d8c4-45b3-8cc9-57de092fe840">TwinCAT.TypeSystem.IValueAnySymbol</a>
+        </p><p>IValueAccessorProvider</p><p>ISymbolFactoryServicesProvider</p><p>IHierarchicalSymbol</p><p>ISymbolValueChangeNotify</p><p>IContextMaskProvider</p><p>IInstanceInternal</p><p>ISymbolInternal</p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7938-40fd-a67f-0934d3dbb4f1">TwinCAT.Ads.TypeSystem.IAdsSymbol</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-345f-4c9c-9cd0-0fd87595214b"></a><a href="ms-xhelp:///?Id=beckhoff-f9e4-4e91-8935-866a636fa4d9"></a><a href="ms-xhelp:///?Id=beckhoff-31d7-42b6-9783-e1684f8c0ecd"></a><a href="ms-xhelp:///?Id=beckhoff-d8c4-45b3-8cc9-57de092fe840"></a><a href="ms-xhelp:///?Id=beckhoff-7938-40fd-a67f-0934d3dbb4f1"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-e510-4601-a49d-61cce30b7787">Symbol Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-b384-4660-9026-fe65a14e3677">Symbol Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3f93-4766-adc6-2f29da351f4f">Symbol Events</a></li><li><a href="ms-xhelp:///?Id=beckhoff-01b4-4f2e-97fa-50658d3f0a2e">Symbol Operators</a></li><li><a href="ms-xhelp:///?Id=beckhoff-aa25-4255-bdd3-ff00ca4eb07c">Symbol Fields</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

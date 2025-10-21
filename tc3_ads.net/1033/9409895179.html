@@ -1,0 +1,36 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9409895179" /><meta name="releaseid" content="9409895179" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>DynamicValue.TryConvert Method</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="DynamicValue.TryConvert Method" /><meta name="Microsoft.Help.Id" content="beckhoff-a044-4c49-9733-4d4c9a558a66" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1161-4dcf-806f-857de87e8cea" /><meta name="Microsoft.Help.TOCOrder" content="46648" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="DynamicValue.TryConvert Method" /><meta name="Microsoft.Help.F1" content="Method DynamicValue.TryConvert" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.DynamicValue.TryConvert Method" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Method DynamicValue.TryConvert" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Provides implementation for type conversion operations ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Type: System.Object.&#xD;&#xA;The (result)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9409895179" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9409895179" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9409895179"><h1 class="heading" style="color:black;">DynamicValue.TryConvert Method</h1><p>Provides implementation for type conversion
+operations. Classes derived from the DynamicObject class can override this method to
+specify dynamic behavior for operations that convert an object from
+one type to another.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-73d7-4f01-8445-3939f83a53a6">TwinCAT.TypeSystem</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 6.0.328+39e3229
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="9422362891"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public override bool TryConvert(<br />    ConvertBinder binder,<br />    out Object?? result<br />)</pre></div><div class="textmodule" id="9422364683"><h2 class="subheading">Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">binder</p>
+                </td><td>
+                  <p class="text-left">Type: System.Dynamic.ConvertBinder<br />
+Provides information about the conversion operation. The
+binder.Type property provides the type to which the object must be
+converted. For example, for the statement (String)sampleObject in
+C# (CType(sampleObject, Type) in Visual Basic), where sampleObject
+is an instance of the class derived from the DynamicObject class, binder.Type returns the
+String type. The binder.Explicit
+property provides information about the kind of conversion that
+occurs. It returns true for explicit conversion and false for
+implicit conversion.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">result</p>
+                </td><td>
+                  <p class="text-left">Type: System.Object.<br />
+The result of the type conversion operation.</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="9422366219"><h2 class="subheading">Return Value</h2><p>
+Type: Boolean<br />
+true if the operation is successful; otherwise, false. If this
+method returns false, the run-time binder of the language
+determines the behavior. (In most cases, a language-specific
+run-time exception is thrown.)</p></div><div class="textmodule" id="9422367755"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-4318-476b-ac5c-c43d6f57e55e">DynamicValue
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-73d7-4f01-8445-3939f83a53a6">TwinCAT.TypeSystem
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4318-476b-ac5c-c43d6f57e55e"></a><a href="ms-xhelp:///?Id=beckhoff-73d7-4f01-8445-3939f83a53a6"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

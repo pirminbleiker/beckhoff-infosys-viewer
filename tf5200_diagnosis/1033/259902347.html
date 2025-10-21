@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="259902347" /><meta name="releaseid" content="259902347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 70020</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 70020" /><meta name="Microsoft.Help.Id" content="beckhoff-2124-4341-b88e-8dc364dc6642" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4007-45a3-aa37-e6f655a9b121" /><meta name="Microsoft.Help.TOCOrder" content="23767" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id70020" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id70020" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="70020" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="70020" /><meta name="Description" content="Dynamic position lag exceeds maximum ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="259902347" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="259902347" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-259902347"><h1 class="heading" style="color:black;">ID 70020</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.83cm;"></col><col style="width: 1.06cm;"></col><col style="width: 0.42cm;"></col><col style="width: 0.41cm;"></col><col style="width: 11.52cm;"></col></colgroup><tbody><tr><td colspan="5"><p><span class="index-entry" id="ID0EFOICB"></span>
+                    <strong>Dynamic position lag exceeds maximum.</strong>
+                  </p>
+                </td></tr><tr><td><p>Description</p>
+                </td><td colspan="4"><p>When the axis was moved, the position lag exceeded a permissible limit for the current motion velocity. </p>
+                  <p>Dynamic tracking/following error monitoring ([FCT-A1// Section: Description]) calculates the permissible position lag as a function of motion velocity when an axis is moved. It is configured individually in the lists for axis parameters ( P-AXIS-00167, P-AXIS-00168, P-AXIS-00169, P-AXIS-00170, P-AXIS-00172, P-AXIS-00176 and P-AXIS-00191). The NC controller provides two different methods to calculate the maximum permissible position lag:</p>
+                  <p>Type 1: Standard methods ? Use a parameterisable filter</p>
+                  <p>Type 2: Linear method ? is based on a theoretical position lag</p>
+                  <p class="text-left">?</p>
+                  <p>Possible causes of an excessive position lag may be, for example:</p>
+                  <ul class="list-in-table"><li value="1">Accelerations specified too large for the axis </li><li value="2">The occurrence of friction in the actuating system</li><li value="3">The axis is blocked and cannot move freely</li><li value="4">Poorly set position controller (for gain factor see P-AXIS-00099)</li><li value="5">Drive type SERCOS: If different proportional gain values are used in the drives and the axis parameters.</li></ul>
+                  <p class="text-left">?</p>
+                  <p>Possible solutions:</p>
+                  <ul class="list-in-table"><li value="1">Reduce the command accelerations</li><li value="2">Ensure free movement of the axis</li><li value="3">Check setting (gain factor Kv, see P-AXIS-00099) of position controller</li><li value="4">If necessary, change the parameterisation of the dynamic tracking/position lag monitoring ([FCT-A1// Section: Axis parameters])</li></ul>
+                </td></tr><tr><td><p>Response</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>8</p>
+                </td><td><p>Controlled halt of the axis, the control loop is open.</p>
+                </td></tr><tr><td><p>Solution</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>6</p>
+                </td><td><p>Check position controller, freedom of movement; minor accelerations</p>
+                </td></tr><tr><td rowspan="10"><p>Parameter</p>
+                </td><td rowspan="2"><p>%1:</p>
+                </td><td colspan="3"><p><span class="variable">Logical axis number</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Logical axis number of affected axis, see P-AXIS-00016</p>
+                </td></tr><tr><td rowspan="2"><p>%2:</p>
+                </td><td colspan="3"><p><span class="variable">Drive type</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Drive type of axis affected, see P-AXIS-00020</p>
+                </td></tr><tr><td rowspan="2"><p>%3:</p>
+                </td><td colspan="3"><p><span class="variable">Current value</span>
+                    <span class="variable">[0.1 ?m or 0.0001?]</span>
+                  </p>
+                </td></tr><tr><td colspan="3"><p>Current position lag</p>
+                </td></tr><tr><td rowspan="2"><p>%4:</p>
+                </td><td colspan="3"><p><span class="variable">Upper limit value</span><span class="variable">[0.1 ?m or 0.0001?]</span> </p>
+                </td></tr><tr><td colspan="3"><p>Maximum allowed position lag</p>
+                </td></tr><tr><td rowspan="2"><p>%5:</p>
+                </td><td colspan="3"><p><span class="variable">Block number</span> <span class="variable">[-]</span></p>
+                </td></tr><tr><td colspan="3"><p>Block number of the NC program where the error occurred</p>
+                </td></tr><tr><td rowspan="2"><p>Error type</p>
+                </td><td colspan="4"><p><span class="variable">11, Error message from position controller.</span>
+                  </p>
+                </td></tr><tr><td colspan="4"><p class="text-left">?</p>
+                </td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

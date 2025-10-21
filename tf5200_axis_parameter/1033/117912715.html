@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117912715" /><meta name="releaseid" content="117912715" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Positioning operation mode of an axis (P-AXIS-00320)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Positioning operation mode of an axis (P-AXIS-00320)" /><meta name="Microsoft.Help.Id" content="beckhoff-a8a9-418e-b8cd-4b7d568d9bea" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b11-4224-9f69-664d0b656b68" /><meta name="Microsoft.Help.TOCOrder" content="27664" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00320" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00320" /><meta name="Microsoft.Help.Keywords" content="Positioning" /><meta name="Microsoft.Help.Keywords" content="operation" /><meta name="Microsoft.Help.Keywords" content="mode" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="an" /><meta name="Microsoft.Help.Keywords" content="axis" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00320)" /><meta name="System.Keywords" content="Positioning" /><meta name="System.Keywords" content="operation" /><meta name="System.Keywords" content="mode" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="an" /><meta name="System.Keywords" content="axis" /><meta name="System.Keywords" content="(P-AXIS-00320)" /><meta name="Description" content="This parameter determines the manner how an axis moves to its commanded position ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117912715" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117912715" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117912715"><h1 class="heading" style="color:black;">Positioning operation mode of an axis (P-AXIS-00320)</h1><div class="metalist"></div><div class="textmodule" id="132484875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 5.71cm;"></col><col style="width: 7.54cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00320</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E5ZHS"></span><strong>Positioning operation mode of an axis</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter determines the manner how an axis moves to its commanded position. The operation modes are described in greater detail in the following table.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.operation_mode</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>DRIVE_DEFAULT</p>
+<p>DRIVE_POSITION_CONTROL</p>
+<p>CNC_POSITION_CONTROL</p>
+<p>DSC_POSITION_CONTROL</p>
+<p>OPEN_POSITION_LOOP_MODE</p>
+<p>OPEN_POSITION_LOOP_POS_FEEDBACK</p>
+<p>OPEN_POSITION_LOOP_VEL_FEEDBACK</p>
+<p>OPEN_POSITION_LOOP_NO_FEEDBACK</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>DRIVE_DEFAULT</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>For the position control in the numerical control (Operation mode CNC_POSITION_CONTROL) the active operation mode in the SERCOS drive must be 'velocity control?. Furthermore command velocity and actual position must be configured and transmitted in the cyclic telegram.</p>
+<p>In the operation mode CNC_POSITON_CONTROL only a NC-controlled homing without zero pulse search can be performed for SERCOS drives. The necessary parameter settings can be taken from [FCT-M1].</p>
+<p>In addition to setting the positioning method, the cyclic process data and the operation mode in the drive must be set accordingly.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 5.37cm;"></col><col style="width: 11.38cm;"></col></colgroup><tbody><tr><td><p><strong>String</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>DRIVE_DEFAULT</p>
+</td><td><p>Default setting for all drive types. The operation mode used (position control in the drive, position control in the controller, velocity control, etc.) is determined automatically. It depends e.g. on the drive type P-AXIS-00020 and on the configured telegram.</p>
+</td></tr><tr><td><p>DRIVE_POSITION_CONTROL</p>
+</td><td><p>Transmission of command position to the axis controller, position control takes place in the axis controller</p>
+</td></tr><tr><td><p>CNC_POSITION_CONTROL</p>
+</td><td><p>Position control takes place in the controller. The path resolution of the measuring system <a href="ms-xhelp:///?Id=beckhoff-5012-475d-9351-f822e7ca1148">P-AXIS-00234</a>/ <a href="ms-xhelp:///?Id=beckhoff-7a5c-4d50-a5a2-8e57a8c18af2">P-AXIS-00233</a>, the proportional factor k<sub>v</sub> of the P position control <a href="ms-xhelp:///?Id=beckhoff-c22e-4375-987b-545b412b7bdd">P-AXIS-00099</a> and the scaling factor of the manipulated variable <a href="ms-xhelp:///?Id=beckhoff-0942-441e-b0b6-c044dbbac22b">P-AXIS-00129</a>/ <a href="ms-xhelp:///?Id=beckhoff-e44e-4bdc-b536-970ee83ac4bf">P-AXIS-00128</a> must also be set.</p>
+<p>Transmission of a velocity command value to the axis controller, the velocity command value is calculated in CNC dependent on the position error of the axis.</p>
+</td></tr><tr><td><p>DSC_POSITION_CONTROL</p>
+</td><td><p>Drive type specific positioning method for PROFIDRIVE (DSC mode).</p>
+</td></tr></tbody></table><div class="page-break"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 5.37cm;"></col><col style="width: 11.38cm;"></col></colgroup><tbody><tr><td><p>OPEN_POSITION_LOOP_MODE</p>
+</td><td><p>Operation without position control (open loop mode). In this case only the programmed command velocity is transferred. This operation mode is possible only for spindles. A position or velocity eventually transferred from the drive controller is only used for the calculation of the 'revolution speed reached' signal.</p>
+<p>The actual velocity value for velocity monitoring is chosen as follows:</p>
+<p>If an actual position is configured, it is used for velocity monitoring.</p>
+<p>If no actual position but an actual revolution is configured, this is used for velocity monitoring.</p>
+<p>If neither an actual position nor an actual revolution is configured, the command velocity is used for velocity monitoring (sensorless spindle)</p>
+<p>The command velocity output to the spindle is scaled by the parameters <a href="ms-xhelp:///?Id=beckhoff-8091-4b19-8805-c8e8c432f535">P-AXIS-00205</a>, <a href="ms-xhelp:///?Id=beckhoff-39a7-4dbf-bb14-9b1302e0310e">P-AXIS-00206</a> and <a href="ms-xhelp:///?Id=beckhoff-3d06-439d-b9cd-730d454a5c11">P-AXIS-00207</a>. Use the parameter <a href="ms-xhelp:///?Id=beckhoff-2eab-4c74-a2e4-bdb10cfa7773">P-AXIS-00379</a> for Profidrive drives.</p>
+</td></tr><tr><td><p>OPEN_POSITION_LOOP_POS</p>
+<p>_FEEDBACK</p>
+</td><td><p>Operation without position control (open loop mode). The command velocity calculated by the interpolator is output. This operation mode is possible only for spindles.</p>
+<p>The actual velocity is calculated from the actual position delivered from the spindle. If no actual position is configured an error message is output.</p>
+<p>The command velocity output to the spindle is scaled by the parameters <a href="ms-xhelp:///?Id=beckhoff-8091-4b19-8805-c8e8c432f535">P-AXIS-00205</a>, <a href="ms-xhelp:///?Id=beckhoff-39a7-4dbf-bb14-9b1302e0310e">P-AXIS-00206</a> and <a href="ms-xhelp:///?Id=beckhoff-3d06-439d-b9cd-730d454a5c11">P-AXIS-00207</a>. Use the parameter <a href="ms-xhelp:///?Id=beckhoff-2eab-4c74-a2e4-bdb10cfa7773">P-AXIS-00379</a> for Profidrive drives.</p>
+</td></tr><tr><td><p>OPEN_POSITION_LOOP_VEL</p>
+<p>_FEEDBACK</p>
+</td><td><p>Operation without position control (open loop mode). The command velocity calculated by the interpolator is output. This operation mode is possible only for spindles.</p>
+<p>The actual velocity is calculated from the actual revolution supplied by the spindle. If no actual revolution is configured, an error message is output.</p>
+<p>The command velocity output to the spindle is scaled by the parameters <a href="ms-xhelp:///?Id=beckhoff-8091-4b19-8805-c8e8c432f535">P-AXIS-00205</a>, <a href="ms-xhelp:///?Id=beckhoff-39a7-4dbf-bb14-9b1302e0310e">P-AXIS-00206</a> and <a href="ms-xhelp:///?Id=beckhoff-3d06-439d-b9cd-730d454a5c11">P-AXIS-00207</a>. Use the parameter <a href="ms-xhelp:///?Id=beckhoff-2eab-4c74-a2e4-bdb10cfa7773">P-AXIS-00379</a> for Profidrive drives.</p>
+</td></tr><tr><td><p>OPEN_POSITION_LOOP_NO</p>
+<p>_FEEDBACK</p>
+</td><td><p>Operation without position control (open loop mode). The command velocity calculated by the interpolator is output. This operation mode is possible only for spindles.</p>
+<p>The actual velocity for velocity monitoring is calculated from the internal command velocity. The command velocity output to the spindle is scaled by the parameters <a href="ms-xhelp:///?Id=beckhoff-8091-4b19-8805-c8e8c432f535">P-AXIS-00205</a>, <a href="ms-xhelp:///?Id=beckhoff-39a7-4dbf-bb14-9b1302e0310e">P-AXIS-00206</a> and <a href="ms-xhelp:///?Id=beckhoff-3d06-439d-b9cd-730d454a5c11">P-AXIS-00207</a>. Use the parameter <a href="ms-xhelp:///?Id=beckhoff-2eab-4c74-a2e4-bdb10cfa7773">P-AXIS-00379</a> for Profidrive drives.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a8a9-418e-b8cd-4b7d568d9bea"></a><a href="ms-xhelp:///?Id=beckhoff-8091-4b19-8805-c8e8c432f535"></a><a href="ms-xhelp:///?Id=beckhoff-5012-475d-9351-f822e7ca1148"></a><a href="ms-xhelp:///?Id=beckhoff-7a5c-4d50-a5a2-8e57a8c18af2"></a><a href="ms-xhelp:///?Id=beckhoff-c22e-4375-987b-545b412b7bdd"></a><a href="ms-xhelp:///?Id=beckhoff-0942-441e-b0b6-c044dbbac22b"></a><a href="ms-xhelp:///?Id=beckhoff-e44e-4bdc-b536-970ee83ac4bf"></a><a href="ms-xhelp:///?Id=beckhoff-39a7-4dbf-bb14-9b1302e0310e"></a><a href="ms-xhelp:///?Id=beckhoff-3d06-439d-b9cd-730d454a5c11"></a><a href="ms-xhelp:///?Id=beckhoff-2eab-4c74-a2e4-bdb10cfa7773"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

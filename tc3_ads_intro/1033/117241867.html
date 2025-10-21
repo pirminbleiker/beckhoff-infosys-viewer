@@ -1,0 +1,31 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117241867" /><meta name="releaseid" content="117241867" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>General</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="General" /><meta name="Microsoft.Help.Id" content="beckhoff-d6d8-4971-9ef1-7b359d47c320" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0d51-4018-b99b-2d18f187a2cd" /><meta name="Microsoft.Help.TOCOrder" content="43593" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="General" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.General" /><meta name="Microsoft.Help.Keywords" content="Specification &quot;Index-Group&quot; of the PLC" /><meta name="System.Keywords" content="Specification &quot;Index-Group&quot; of the PLC" /><meta name="Description" content="The PLC software can be described as a virtual field unit (Automation Device), since it is a pure software PLC ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117241867" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117241867" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8003-4e57-9205-b8bf50694203"><span>TwinCAT 3 | ADS Basics</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-117241867"><h1 class="heading" style="color:black;">General</h1><p>The PLC software can be described as a virtual field unit (Automation Device), since it is a pure software PLC. It therefore provides a Beckhoff ADS (Automation Device Specification) interface for other communication partners (e.g. other virtual field units or Windows programs), via which it can be parameterised or interrogated. Use of the ADS standardises access to the PLC and incorporates it into the range of available virtual field units.</p><p>The READ and WRITE operations take place on the PLC interface (as defined by ADS) via two numbers: the index group (16 bit) and the index offset (32 bit). The ADS interface of the PLC will be described in more detail in the following pages with regard to the group and offset indices.</p><div class="p"></div><div class="textmodule" id="117476363"><h2 class="subheading">Specification "Index-Group" of the PLC</h2><div class="p"></div><p>The four global ranges of an ADS unit are shown as follows for the PLC as four sections in the index groups:</p><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Index-Group (0x = hex)</p></th><th>
+<p class="text-left">Index Group description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x00000000 0x00000FFF</p>
+</td><td>
+<p class="text-left">reserved</p>
+</td></tr><tr><td>
+<p class="text-left">0x00001000</p>
+</td><td>
+<p class="text-left">PLC ADS parameter range</p>
+</td></tr><tr><td>
+<p class="text-left">0x00002000</p>
+</td><td>
+<p class="text-left">PLC ADS status range</p>
+</td></tr><tr><td>
+<p class="text-left">0x00003000</p>
+</td><td>
+<p class="text-left">PLC ADS unit function range</p>
+</td></tr><tr><td>
+<p class="text-left">0x00004000</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6d61-4c1d-89fd-3e938bd4e387">PLC ADS services ( includes services to access PLC memory range (%M field) )</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x00006000 0x0000EFFF</p>
+</td><td>
+<p class="text-left">reserved for PLC ADS extension</p>
+</td></tr><tr><td>
+<p class="text-left">0x0000F000 0x0000FFFF</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-18e2-4d7d-9b98-d4a45eb49211">general TwinCAT ADS system services ( includes services to access PLC process diagram of the physical inputs and outputs )</a> </p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6d61-4c1d-89fd-3e938bd4e387"></a><a href="ms-xhelp:///?Id=beckhoff-18e2-4d7d-9b98-d4a45eb49211"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

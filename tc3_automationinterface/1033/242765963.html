@@ -1,0 +1,31 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242765963" /><meta name="releaseid" content="36028797261729931" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSysManager::UnlinkVariables</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSysManager::UnlinkVariables" /><meta name="Microsoft.Help.Id" content="beckhoff-3ef4-4201-954f-92afc7fc6d4a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8db7-40fa-84b1-a8278cbca602" /><meta name="Microsoft.Help.TOCOrder" content="50919" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSysManager::UnlinkVariables" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Values" /><meta name="Microsoft.Help.Keywords" content="Comments" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Values" /><meta name="System.Keywords" content="Comments" /><meta name="Description" content="The UnlinkVariables() method unlinks two variables, which are specified by their names, or clears all links from the first variable if the name bstrV2 of the second variable is empty ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Automation Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242765963" lang="en-US" data-node-id="242765963" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242765963"><h1 class="heading" style="color:black;">ITcSysManager::UnlinkVariables</h1><p>The UnlinkVariables() method unlinks two variables, which are specified by their names, or clears all links from the first variable if the name <em>bstrV2</em> of the second variable is empty. The two variables represented by their tree path name will be unlinked. The path names must have the same syntax as described in <a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6">ITcSysManager::LookupTreeItem</a>. The same shortcuts can be used.</p><div class="textmodule" id="374912523"><div class="metalist"></div><pre class="prettyprint lang-cpp"><code>HRESULT UnlinkVariables(BSTRbstrV1, BSTRbstrV2);</code> </pre></div><div class="textmodule" id="243313291"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">bstrV1</p>
+</td><td>
+<p class="text-left">[in] path name of the first variable. The full path name is required and each branch must be separated by a circumflex accent '^' or a tab.</p>
+</td></tr><tr><td>
+<p class="text-left">bstrV2</p>
+</td><td>
+<p class="text-left">[in, defaultvalue(L"")] path name of the second variable. If set the full path name is required and each branch must be separated by a circumflex accent '^' or a tab.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243315851"><h2 class="subheading">Return Values</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">S_OK</p>
+</td><td>
+<p class="text-left">function returns successfully.</p>
+</td></tr><tr><td>
+<p class="text-left">S_FALSE</p>
+</td><td>
+<p class="text-left">the two variables have no link between them.</p>
+</td></tr><tr><td>
+<p class="text-left">TSM_E_ITEMNOTFOUND (0x98510001)</p>
+</td><td>
+<p class="text-left">one or both of the path name(s) does not qualify an existing tree item.</p>
+</td></tr><tr><td>
+<p class="text-left">TSM_E_INVALIDITEMTYPE (0x98510002)</p>
+</td><td>
+<p class="text-left">one or both of the tree item(s) is not a variable.</p>
+</td></tr><tr><td>
+<p class="text-left">TSM_E_CORRUPTEDLINK (0x98510005)</p>
+</td><td>
+<p class="text-left">the two variables cannot unlinked.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243318411"><h2 class="subheading">Comments</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">If <em>bstrV2</em> is an empty string the function clears all links of variable given by <em>bstrV1</em>. If <em>bstrV2</em> is not empty only an existing link between both variables will be deleted.</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

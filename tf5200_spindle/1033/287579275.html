@@ -1,0 +1,82 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287579275" /><meta name="releaseid" content="287579275" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Curve-controlled acceleration</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Curve-controlled acceleration" /><meta name="Microsoft.Help.Id" content="beckhoff-aade-4b4d-a43f-5c4006495095" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-91a9-42b5-8a92-a939c5ec068d" /><meta name="Microsoft.Help.TOCOrder" content="29660" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Curve-controlled acceleration" /><meta name="Microsoft.Help.F1" content="acceleration Curve-controlled" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Curve-controlled acceleration" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.acceleration Curve-controlled" /><meta name="Microsoft.Help.Keywords" content="Curve-controlled" /><meta name="Microsoft.Help.Keywords" content="acceleration" /><meta name="System.Keywords" content="Curve-controlled" /><meta name="System.Keywords" content="acceleration" /><meta name="Description" content="Servo and main spindle motors can perform better with digital drive technology than with analogue technology, i ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287579275" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287579275" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287579275"><h1 class="heading" style="color:black;">Curve-controlled acceleration</h1><p>Servo and main spindle motors can perform better with digital drive technology than with analogue technology, i.e. the motors can be operated closer to their performance limits.</p><p>To fully exploit a motor during acceleration, it can be operated at its commutation limit curve. This curve defines the maximum available torque as a function of speed. It has been observed that motors can sometimes output 1.5 to 2 times the torque at up to half the nominal speed compared to the nominal speed.</p><p>For an endlessly rotating spindle, setpoint generation can be set to such a speed-dependent acceleration curve.</p><p>Typically the acceleration curve is constant in the lower speed range and then drops after a speed limit n<sub>limit</sub> according to a specified curve:</p><div class="p"></div><div class="img_original"><svg id="bcddb6b7-b41a-4eea-89d0-4fa6fe56031c" data-name="grafik" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370" height="310" viewBox="0 0 370 310"><defs><style>
+      .b0cd0846-f60f-421b-8542-576088f6b516 {
+        fill: url(#a2a7d513-eefd-4e7b-8eaa-680dd1a9541c);
+      }
+
+      .a6ac599b-b1a7-4dc0-b4fe-904cd504173e, .a78d76b6-800b-46b4-ad5c-24be76362040, .b0cd0846-f60f-421b-8542-576088f6b516 {
+        filter: url(#bb999eda-cc20-472f-ad3a-8e3ff2e5143e);
+      }
+
+      .a6ac599b-b1a7-4dc0-b4fe-904cd504173e {
+        fill: url(#f318e76f-3682-426d-96aa-190ab569b741);
+      }
+
+      .a78d76b6-800b-46b4-ad5c-24be76362040 {
+        fill: url(#bde688d6-fef8-4305-8606-44f3c275554e);
+      }
+
+      .fda2e1b5-294a-467c-81ac-43b9991aa48c {
+        mask: url(#e30f5446-4358-457f-adff-c72556d5a55e);
+      }
+
+      .b17105ac-5fae-4cd2-bc64-4e01696f0638 {
+        fill: #fff;
+      }
+
+      .a5c7fd64-4aa0-47b4-aed9-e362095d43d1, .a6936527-b885-49a0-bcaf-fad8e0a60185, .a96ad353-cecb-447e-9015-521b47122c96, .fd1a182d-3c84-4dd4-8601-d61794ce14ec {
+        fill: none;
+      }
+
+      .a96ad353-cecb-447e-9015-521b47122c96, .fd1a182d-3c84-4dd4-8601-d61794ce14ec {
+        stroke: #000;
+      }
+
+      .a96ad353-cecb-447e-9015-521b47122c96 {
+        stroke-miterlimit: 1;
+      }
+
+      .fd1a182d-3c84-4dd4-8601-d61794ce14ec {
+        stroke-linecap: round;
+      }
+
+      .a6936527-b885-49a0-bcaf-fad8e0a60185, .fd1a182d-3c84-4dd4-8601-d61794ce14ec {
+        stroke-linejoin: round;
+      }
+
+      .a643caa9-247b-417c-9fd9-54721ebaf55e, .bd85452e-b87b-4bf7-85aa-1954ad5ce149 {
+        font-size: 16px;
+        font-family: ArialMT, Arial;
+      }
+
+      .b091ba3e-7393-4de0-bc76-4a7812822b76 {
+        mask: url(#a2c52e70-54de-4f52-bd99-cfb1f5df6ed0);
+      }
+
+      .a6936527-b885-49a0-bcaf-fad8e0a60185 {
+        stroke: #00a3d9;
+      }
+
+      .a643caa9-247b-417c-9fd9-54721ebaf55e {
+        fill: #032b6b;
+      }
+
+      .bd75ad7e-c3a4-44f4-8adb-d8ebdf895862 {
+        font-size: 12px;
+      }
+
+      .ebda8712-94ea-4deb-a691-e68439f49170 {
+        mask: url(#a1e1b5bf-77eb-48f2-9762-b72960ac7fd1);
+      }
+
+      .e5341339-c4ca-47ca-8901-2f6be55df865 {
+        fill: #00a3d9;
+        opacity: 0.12;
+      }
+
+      .a5c7fd64-4aa0-47b4-aed9-e362095d43d1 {
+        stroke: #032b6b;
+        stroke-miterlimit: 10;
+        stroke-width: 0.75px;
+        stroke-dasharray: 4.943 4.943;
+      }
+    </style><linearGradient id="a2a7d513-eefd-4e7b-8eaa-680dd1a9541c" data-name="Unbenannter Verlauf 8" x1="21.72" y1="265.709" x2="72.593" y2="265.709" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.151" stop-color="#030303" /><stop offset="0.28" stop-color="#0e0e0e" /><stop offset="0.401" stop-color="#202020" /><stop offset="0.517" stop-color="#383838" /><stop offset="0.63" stop-color="#585858" /><stop offset="0.739" stop-color="gray" /><stop offset="0.847" stop-color="#aeaeae" /><stop offset="0.95" stop-color="#e3e3e3" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="f318e76f-3682-426d-96aa-190ab569b741" data-name="Unbenannter Verlauf 11" x1="21.72" y1="161.407" x2="313.546" y2="161.407" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.307" stop-color="#020202" /><stop offset="0.444" stop-color="#090909" /><stop offset="0.548" stop-color="#161616" /><stop offset="0.635" stop-color="#282828" /><stop offset="0.711" stop-color="#404040" /><stop offset="0.779" stop-color="#5d5d5d" /><stop offset="0.842" stop-color="#7f7f7f" /><stop offset="0.901" stop-color="#a7a7a7" /><stop offset="0.954" stop-color="#d3d3d3" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="bde688d6-fef8-4305-8606-44f3c275554e" data-name="Unbenannter Verlauf 9" x1="21.72" y1="196.765" x2="313.546" y2="196.765" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.229" stop-color="#030303" /><stop offset="0.365" stop-color="#0b0b0b" /><stop offset="0.477" stop-color="#191919" /><stop offset="0.576" stop-color="#2d2d2d" /><stop offset="0.667" stop-color="#484848" /><stop offset="0.751" stop-color="#686868" /><stop offset="0.83" stop-color="#8e8e8e" /><stop offset="0.905" stop-color="#bbb" /><stop offset="0.975" stop-color="#ebebeb" /><stop offset="1" stop-color="#fff" /></linearGradient><filter id="bb999eda-cc20-472f-ad3a-8e3ff2e5143e" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0" /></filter><mask id="e30f5446-4358-457f-adff-c72556d5a55e" x="21.72" y="259.246" width="50.873" height="12.925" maskUnits="userSpaceOnUse"><rect class="b0cd0846-f60f-421b-8542-576088f6b516" x="21.72" y="259.246" width="50.873" height="12.925" /></mask><mask id="a2c52e70-54de-4f52-bd99-cfb1f5df6ed0" x="21.72" y="120.84" width="291.826" height="81.135" maskUnits="userSpaceOnUse"><path class="a6ac599b-b1a7-4dc0-b4fe-904cd504173e" d="M313.466,201.975c-.728-.058-18.344-1.74-62.794-28.792C223.1,156.405,201.034,124.8,199,121.84H21.72v-1H199.267a.5.5,0,0,1,.415.222c.225.336,22.905,33.857,51.509,51.267,44.179,26.887,62.179,28.635,62.355,28.65Z" /></mask><mask id="a1e1b5bf-77eb-48f2-9762-b72960ac7fd1" x="21.72" y="120.84" width="291.826" height="151.85" maskUnits="userSpaceOnUse"><path class="a78d76b6-800b-46b4-ad5c-24be76362040" d="M313.546,200.979c-.176-.015-18.176-1.763-62.355-28.65-28.6-17.41-51.284-50.931-51.509-51.267a.5.5,0,0,0-.415-.222H21.72V272.171l291.786.519V201.477h0ZM208.928,134.906l-.132-.163Z" /></mask></defs><g class="fda2e1b5-294a-467c-81ac-43b9991aa48c"><rect class="b17105ac-5fae-4cd2-bc64-4e01696f0638" x="21.72" y="260.326" width="50.873" height="11.845" /></g><g><line class="a96ad353-cecb-447e-9015-521b47122c96" x1="21.233" y1="272.69" x2="21.233" y2="45.796" /><polygon points="26.219 47.255 21.233 38.62 16.247 47.255 26.219 47.255" /></g><g><line class="fd1a182d-3c84-4dd4-8601-d61794ce14ec" x1="332.128" y1="272.69" x2="21.233" y2="272.69" /><polygon points="330.669 277.677 339.303 272.69 330.669 267.704 330.669 277.677" /></g><text id="a2070ede-d42e-4f81-b5b2-8cf2505425c9" data-name="p9" class="bd85452e-b87b-4bf7-85aa-1954ad5ce149" transform="translate(11.448 20.561)">a<tspan x="8.898" y="6">B</tspan></text><g class="b091ba3e-7393-4de0-bc76-4a7812822b76"><path class="a6936527-b885-49a0-bcaf-fad8e0a60185" d="M21.72,121.34H199.266s22.631,33.745,51.666,51.416c44.86,27.3,62.574,28.721,62.574,28.721" /></g><text id="ecd9eeb3-f3f1-4bba-9599-3c3a241494b7" data-name="p9" class="bd85452e-b87b-4bf7-85aa-1954ad5ce149" transform="translate(351.264 276.29)">n</text><text id="a8c2a5a3-cd54-4995-80c2-8755b0a08ee1" data-name="p9" class="a643caa9-247b-417c-9fd9-54721ebaf55e" transform="translate(183.375 294.147)">n<tspan class="bd75ad7e-c3a4-44f4-8adb-d8ebdf895862" x="8.898" y="6">limit</tspan></text><g class="ebda8712-94ea-4deb-a691-e68439f49170"><path class="e5341339-c4ca-47ca-8901-2f6be55df865" d="M21.72,272.171V121.34H199.266s16.184,28.26,51.666,51.416c35.592,23.227,62.574,28.721,62.574,28.721V272.69Z" /></g><line class="a5c7fd64-4aa0-47b4-aed9-e362095d43d1" x1="198.489" y1="121.851" x2="198.489" y2="272.171" /></svg><figcaption>Acceleration curve as a function of speed</figcaption></div><div class="p"></div><p>As this acceleration curve varies for individual spindle gears, a corresponding data record must be provided for each gear.</p><p>Two methods are provided to define the acceleration curve and they can be selected by the machine parameter P-AXIS-00202.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f2b8-4b6e-bdd3-d2327aba815b"></a><a href="ms-xhelp:///?Id=beckhoff-2530-4d34-96eb-fc021fada935"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

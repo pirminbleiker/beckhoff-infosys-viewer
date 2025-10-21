@@ -1,0 +1,1923 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7312770187" /><meta name="releaseid" content="9007206567511179" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsConnection Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsConnection Class" /><meta name="Microsoft.Help.Id" content="beckhoff-99bd-4efc-9b35-634379a65526" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6e51-4737-8681-0674b42266c0" /><meta name="Microsoft.Help.TOCOrder" content="48309" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsConnection Class" /><meta name="Microsoft.Help.F1" content="Class AdsConnection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsConnection Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class AdsConnection" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Events" /><meta name="Microsoft.Help.Keywords" content="Extension Methods" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Events" /><meta name="System.Keywords" content="Extension Methods" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="AdsConnection Class" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7312770187" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7312770187" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7312770187"><h1 class="heading" style="color:black;">AdsConnection Class</h1><p>ADS Connection class</p><div class="textmodule" id="7316235531"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a>
+          <br />
+  TwinCAT.Ads.AdsConnection<br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="7316236555"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public sealed class AdsConnection : IAdsConnection, <br />    IConnection, IConnectionStateProvider, IAdsNotifications, IAdsAnyAccess, IAdsHandleAccess, <br />    ITcAdsRpcInvoke, IDisposable</pre></div><div class="textmodule" id="7316238347"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public NotInheritable Class AdsConnection<br />    Implements IAdsConnection, IConnection, IConnectionStateProvider, IAdsNotifications, <br />    IAdsAnyAccess, IAdsHandleAccess, ITcAdsRpcInvoke, IDisposable</pre><p>The AdsConnection type exposes the
+following members.</p></div><div class="textmodule" id="7316240139"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="9878566" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-792c-4ccc-b6d7-4cf7392b7537">AccessWaitTime</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the access wait time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="21798235" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a5e6-4f53-b2cd-b6bf3f6ffd2b">ActiveSince</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the UTC time when tha last
+active/resurrected Connection was established</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="61966394" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dff6-4aab-8027-c7d9b8dd4f8e">Address</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a href="ms-xhelp:///?Id=beckhoff-1399-490b-a271-75415f4ada01">AmsAddress</a> of the
+ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="20826634" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9f7a-4ae2-a370-80cb62692515">ClientAddress</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Get the <a href="ms-xhelp:///?Id=beckhoff-1399-490b-a271-75415f4ada01">AmsAddress</a> of the
+ADS client.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="53221981" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4b86-473f-b724-bf3880303c50">ConnectionEstablishedAt</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the UTC time when the Connection was
+originally established.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="9235789" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-804e-44c6-a555-ee51852ef2b4">ConnectionLostCount</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the connection lost count.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="16013242" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bf73-4630-b763-824632ea0af9">ConnectionLostTime</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the connection lost time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="9901453" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="22004215" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8c69-4ada-a1dc-0f08dac20bd8">ConnectionState</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current Connection state of the
+AdsConnection</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="63820209" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-313b-4ca1-886a-85b9914165d9">Disposed</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this
+AdsConnection is disposed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="37510972" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e0b8-4f6a-8dc2-8d22121f9d2e">Id</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the AdsConnection identifier.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="2054434" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cd26-44ca-bd70-db0ac91b4d81">IsActive</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether communication
+is in active state</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="18489906" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2221-43b3-a182-0a4d1194f3c1">IsConnected</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether the local ADS
+port was opened successfully. It does not indicate if the target
+port is available. Use the method ReadState to determine if the
+target port is available.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="32191431" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a1b8-4c9e-820b-88b5a86aa2b4">IsLocal</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether the ADS client
+is connected to a ADS Server on the local computer.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="21287424" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b274-426f-a804-c5c91340aba2">IsLost</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether the
+communication is in lost / open state</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="57369096" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7d0e-4343-a596-e930cfd80340">IsReconnecting</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether communication
+is ready for reconnecting</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="46559823" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7204-49d8-b272-0616adb8ffc8">Name</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="16385231" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4748-4533-bde7-9a3c8c7bf9e2">ResurrectingTries</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the number of tries to resurrect the
+AdsConnection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="13249351" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2a85-4370-8efc-d801b938232d">Resurrections</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the number of succeeded connection
+resurrections.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="52135297" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bcaa-42bd-a98c-397168da46fe">Session</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Session object of the AdsConnection object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="66564495" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f59a-4613-b035-ee13284d100c">State</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current <a href="ms-xhelp:///?Id=beckhoff-8c69-4ada-a1dc-0f08dac20bd8">ConnectionState</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="62209544" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bb25-40fe-b3d2-fd3f4b9348d7">Timeout</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the timeout (in milliseconds)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-792c-4ccc-b6d7-4cf7392b7537"></a><a href="ms-xhelp:///?Id=beckhoff-a5e6-4f53-b2cd-b6bf3f6ffd2b"></a><a href="ms-xhelp:///?Id=beckhoff-dff6-4aab-8027-c7d9b8dd4f8e"></a><a href="ms-xhelp:///?Id=beckhoff-1399-490b-a271-75415f4ada01"></a><a href="ms-xhelp:///?Id=beckhoff-9f7a-4ae2-a370-80cb62692515"></a><a href="ms-xhelp:///?Id=beckhoff-4b86-473f-b724-bf3880303c50"></a><a href="ms-xhelp:///?Id=beckhoff-804e-44c6-a555-ee51852ef2b4"></a><a href="ms-xhelp:///?Id=beckhoff-bf73-4630-b763-824632ea0af9"></a><a href="ms-xhelp:///?Id=beckhoff-8c69-4ada-a1dc-0f08dac20bd8"></a><a href="ms-xhelp:///?Id=beckhoff-313b-4ca1-886a-85b9914165d9"></a><a href="ms-xhelp:///?Id=beckhoff-e0b8-4f6a-8dc2-8d22121f9d2e"></a><a href="ms-xhelp:///?Id=beckhoff-cd26-44ca-bd70-db0ac91b4d81"></a><a href="ms-xhelp:///?Id=beckhoff-2221-43b3-a182-0a4d1194f3c1"></a><a href="ms-xhelp:///?Id=beckhoff-a1b8-4c9e-820b-88b5a86aa2b4"></a><a href="ms-xhelp:///?Id=beckhoff-b274-426f-a804-c5c91340aba2"></a><a href="ms-xhelp:///?Id=beckhoff-7d0e-4343-a596-e930cfd80340"></a><a href="ms-xhelp:///?Id=beckhoff-7204-49d8-b272-0616adb8ffc8"></a><a href="ms-xhelp:///?Id=beckhoff-4748-4533-bde7-9a3c8c7bf9e2"></a><a href="ms-xhelp:///?Id=beckhoff-2a85-4370-8efc-d801b938232d"></a><a href="ms-xhelp:///?Id=beckhoff-bcaa-42bd-a98c-397168da46fe"></a><a href="ms-xhelp:///?Id=beckhoff-f59a-4613-b035-ee13284d100c"></a><a href="ms-xhelp:///?Id=beckhoff-bb25-40fe-b3d2-fd3f4b9348d7"></a></div></div><div class="textmodule" id="7316241163"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="23014991" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8762-44a8-abfd-535a1f007669">AddDeviceNotification(String,
+AdsStream, AdsTransMode, Int32, Int32, Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="5808332" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9beb-4e97-8bb1-fc4abd9c3190">AddDeviceNotification(UInt32,
+UInt32, AdsStream, AdsTransMode, Int32, Int32, Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="52274992" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-66c2-4c1d-8b55-d5bf46168bff">AddDeviceNotification(String,
+AdsStream, Int32, Int32, AdsTransMode, Int32, Int32,
+Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Adds the device notification.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="712884" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f4df-4123-b16d-e692bdeb64eb">AddDeviceNotification(UInt32,
+UInt32, AdsStream, Int32, Int32, AdsTransMode, Int32, Int32,
+Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="6415961" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-46b2-499c-8ee7-405f7bcea6ad">AddDeviceNotificationEx(String,
+AdsTransMode, Int32, Int32, Object, Type)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57743657" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b676-4787-8109-5725434f1c78">AddDeviceNotificationEx(String,
+AdsTransMode, Int32, Int32, Object, Type, .Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="49930867" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bc01-4e5a-975a-2d2dfbf1e0d7">AddDeviceNotificationEx(UInt32,
+UInt32, AdsTransMode, Int32, Int32, Object, Type)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="46724626" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-03aa-44d5-a7fb-497b2279cdf1">AddDeviceNotificationEx(UInt32,
+UInt32, AdsTransMode, Int32, Int32, Object, Type, .Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event. If type is a
+string type, the first element of the parameter args specifies the
+number of characters of the string. If type is an array type, the
+number of elements for each dimension has to be specified in the
+parameter args. At the moment only 1 dimensional Arrays are
+supported.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="17868454" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aeb8-44c0-888d-340ab0823f4c">Close</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Closes the AdsConnection</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="26598360" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d594-45a8-8a4f-033b3263be06">Connect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">(Re)Connects the <a href="ms-xhelp:///?Id=beckhoff-48cb-4afd-9d7c-cbc672d69f6b">IConnection</a> when
+disconnected.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="38058649" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="6983522" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8f14-44c9-ac3c-8c1c4e49abf4">CreateSymbolLoader</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a new instance of the <a href="ms-xhelp:///?Id=beckhoff-75fe-4383-a0a0-f8edaf00b4dc">Symbol loader</a> with
+the specified mode.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="62851700" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7274-4ae6-a34b-266ce51dd436">CreateVariableHandle</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Generates a unique handle for an ADS
+variable.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="28794392" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0339-409e-8fa6-471b629c6249">DeleteDeviceNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Deletes an existing notification.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57822944" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-232d-498d-9945-35bd0fac036c">DeleteVariableHandle</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Releases the handle of a ADS variable
+again.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="50644452" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-87ec-4b95-b39d-1c6648b2ac09">Disconnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Disconnects this <a href="ms-xhelp:///?Id=beckhoff-48cb-4afd-9d7c-cbc672d69f6b">IConnection</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53146884" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1dab-40ff-9604-8ac5691c068c">Dispose</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Performs application-defined tasks associated
+with freeing, releasing, or resetting unmanaged resources.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="8559915" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/bsc2ak47">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="9930377" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/zdee4b3y">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="22264535" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dfwy45w9">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">Type</a> of the current instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66163095" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e46c-4aeb-9e60-075fbe2d5462">InvokeRpcMethod(String,
+Int32, .Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="58596944" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e935-4234-bdce-4f23df4744f0">InvokeRpcMethod(String,
+String, .Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57610453" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-78ce-41a1-9136-42f319353d7b">InvokeRpcMethod(ITcAdsSymbol,
+Int32, .Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="48732029" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0040-4eb6-a460-37845d1ec876">InvokeRpcMethod(ITcAdsSymbol,
+String, .Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="35935083" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4077-45bf-b50f-d0128a424fe0">Read(Int32,
+AdsStream)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="54980295" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2640-47a5-b701-2b1451278993">Read(UInt32,
+UInt32, AdsStream)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="25060610" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1ac7-4350-b5aa-6e64712e54c0">Read(Int32,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="24218901" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7153-4731-bdb1-56520f451a9a">Read(UInt32,
+UInt32, .Byte., Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="16643521" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2eb9-4b36-89b5-3beb39c5740a">Read(UInt32,
+UInt32, AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="15573968" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3540-495d-ac20-1f24c3a1baea">Read(UInt32,
+UInt32, .Byte., Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="5947985" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e7ac-4301-adc8-df4f12e62c4a">Read(UInt32,
+UInt32, AdsStream, Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53531871" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4a44-4b99-b08f-9929b81e3136">ReadAny(Int32,
+Type)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to an object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="12024794" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cbe6-4e9b-8194-6a240499ed50">ReadAny(Int32, Type,
+.Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads any.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41114283" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1748-4d75-be04-a68df81afa06">ReadAny(UInt32, UInt32,
+Type)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to an object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="34484227" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-00bc-4c02-b7d8-b7417553b73c">ReadAny(UInt32, UInt32,
+Type, .Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to an object. If the Type of the object to be read is
+a string type, the first element of the parameter args specifies
+the number of characters of the string. If the Type of the object
+to be read is an array type, the number of elements for each
+dimension has to be specified in the parameter args. At the moment
+only 1 dimensional Arrays are supported.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41922587" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-64ef-46a8-a0fc-5a3559a70692">ReadAny(UInt32, UInt32,
+Type, .Int32., Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to an object. If the Type of the object to be read is
+a string type, the first element of the parameter args specifies
+the number of characters of the string. If the Type of the object
+to be read is an array type, the number of elements for each
+dimension has to be specified in the parameter args. At the moment
+only 1 dimensional Arrays are supported.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41758964" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1443-4431-a6cc-149a2f3432f9">ReadAnyString(Int32,
+Int32, Encoding)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the string.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="40286359" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aa9e-4d58-aa1c-d310cd584de2">ReadAnyString(UInt32,
+UInt32, Int32, Encoding)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the string</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="27032918" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2051-4468-9565-293c494d7dcf">ReadDeviceInfo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the identification and version number of
+an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41969672" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-89da-404b-a40d-6fbb0e1c43f8">ReadState.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the ADS status and the device status
+from an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="42182736" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7cab-4515-a0c4-5b69b9defe7a">ReadState(Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the ADS status and the device status
+from an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="44100310" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-77c7-4357-8811-c10cbbcdc7eb">ReadSymbol(ITcAdsSymbol)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of a symbol and returns it as
+an object. Strings and all primitive datatypes(UInt32, Int32, Bool
+etc.) are supported. Arrays and structures cannot be read.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="61358475" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ddf0-4387-b4c0-df1426964d54">ReadSymbol(String, Type,
+Boolean)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the value of a symbol and returns the
+value as object. The parameter type must have the same layout as
+the ADS symbol.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="15355368" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ab4d-4550-b061-c1a118da5fcb">ReadSymbolInfo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Call this method to obtain information about
+the individual symbols (variables) in ADS devices.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="3980591" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-579b-44c8-967f-a9554095e249">ReadWrite(UInt32,
+UInt32, AdsStream, AdsStream)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="35825319" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7ecc-4a26-85cb-b717391b9b9a">ReadWrite(UInt32,
+UInt32, AdsStream, AdsStream, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53992418" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-febb-4b06-9288-969c654220b0">ReadWrite(Int32,
+AdsStream, Int32, Int32, AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="16169722" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7110-4010-b651-e94eb3add106">ReadWrite(UInt32,
+UInt32, .Byte., Int32, Int32, .Byte., Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="11309775" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7299-4309-9d8f-97fe57efeced">ReadWrite(UInt32,
+UInt32, AdsStream, Int32, Int32, AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="34679114" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-39ed-4039-8790-1f2f3d824ada">ReadWrite(UInt32,
+UInt32, .Byte., Int32, Int32, .Byte., Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="43676572" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3bee-4ffd-a5db-ebc63cb47e51">ReadWrite(UInt32,
+UInt32, AdsStream, Int32, Int32, AdsStream, Int32, Int32,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57544830" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="48141425" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-be1f-4cd8-8763-1d501b5a03db">TryAddDeviceNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="30619647" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ef94-46e0-84f5-b65508edf878">TryAddDeviceNotificationEx</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects a variable to the ADS client. The ADS
+client will be notified by the AdsNotification event.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="7141367" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7134-4e83-92e4-fedaf4dada20">TryDeleteDeviceNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Deletes an existing notification.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="64272308" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8d7e-4e8e-b8fd-af2a54aaf07f">TryInvokeRpcMethod(String,
+Int32, .Object., Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41579861" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c3f6-4403-a4cd-6ba35e5b768e">TryInvokeRpcMethod(String,
+String, .Object., Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="38674437" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-531a-4cab-adbf-dd10abf16df8">TryInvokeRpcMethod(ITcAdsSymbol,
+Int32, .Object., Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="12525620" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6fb7-4d10-9963-74ef2257297d">TryInvokeRpcMethod(ITcAdsSymbol,
+String, .Object., Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Invokes the specified RPC Method.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="45621724" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-41ab-4a58-a33f-422d0405b6a6">TryRead(Int32,
+AdsStream, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="7942332" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3376-418a-a05f-cce4ad0b8a42">TryRead(UInt32, UInt32,
+.Byte., Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="4372126" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f15c-49b6-98ae-dc88805996fc">TryRead(UInt32, UInt32,
+AdsStream, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="39349140" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9140-4a01-b3f0-826d777d088f">TryRead(UInt32, UInt32,
+.Byte., Int32, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="18597941" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa46-47e1-a7a3-a8fd154bde73">TryRead(UInt32, UInt32,
+AdsStream, Int32, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads data synchronously from an ADS device
+and writes it to the given stream.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="33163748" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-94c0-4c96-9cc1-6a2913cb3943">TryReadState(StateInfo.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the ADS status and the device status
+from an ADS server. Unlike the ReadState method this method does
+not call an exception on failure. Instead an AdsErrorCode is
+returned. If the return value is equal to AdsErrorCode.NoError the
+call was successful.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="30038281" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6e09-4fd8-af36-a79889983351">TryReadState(Int32,
+StateInfo.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the ADS status and the device status
+from an ADS server. Unlike the ReadState method this method does
+not call an exception on failure. Instead an AdsErrorCode is
+returned. If the return value is equal to AdsErrorCode.NoError the
+call was successfull.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="1909077" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bf70-4a03-96ac-4939f49cdacb">TryReadWrite(Int32,
+AdsStream, Int32, Int32, AdsStream, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="17181697" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-05ac-4057-b800-fb13117bdb65">TryReadWrite(UInt32,
+UInt32, .Byte., Int32, Int32, .Byte., Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="20417550" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-65e9-4557-8b44-e13cb086666f">TryReadWrite(UInt32,
+UInt32, AdsStream, Int32, Int32, AdsStream, Int32, Int32,
+Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="49540230" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-98b8-49d3-bb03-4b77f48c6299">TryReadWrite(UInt32,
+UInt32, .Byte., Int32, Int32, .Byte., Int32, Int32, Int32, Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="43208888" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcc6-438c-90b6-3ac13fb26817">TryReadWrite(UInt32,
+UInt32, AdsStream, Int32, Int32, AdsStream, Int32, Int32, Int32,
+Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS device and
+then Reads data from this device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53335679" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2b98-4615-a863-a9a6db8da312">TryWrite(Int32,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="10259067" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6155-4a2b-9a60-fd5b51ab8da1">TryWrite(UInt32, UInt32,
+.Byte., Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="25222741" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6b87-41e5-9239-a9d1e61ba851">TryWrite(UInt32, UInt32,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="25678078" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ce53-42d0-b961-6f76978026f9">TryWrite(UInt32, UInt32,
+.Byte., Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="29776111" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6957-45e3-8739-e58387bac1c9">TryWrite(UInt32, UInt32,
+AdsStream, Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66658409" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-144f-4c86-9997-6eba18de17a0">TryWriteControl(StateInfo)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="63054773" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f8c5-41f2-ac3c-66024d4bca36">TryWriteControl(StateInfo,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="30622053" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-86d6-44f4-b084-653a59ce2c19">TryWriteControl(StateInfo,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="7163025" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b914-4cc2-b09b-071cc1b78457">TryWriteControl(StateInfo,
+AdsStream, Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="64467225" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-461a-44df-9672-cbcbd25178d4">Write(Int32,
+AdsStream)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="43334120" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5459-4a1e-b28a-9fde9e36bd37">Write(UInt32,
+UInt32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Trigger Client Method/Command.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="54462766" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d9a6-45d5-af9a-b935d7eb26db">Write(UInt32, UInt32,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Trigger Client Method/Command.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="20402852" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4601-4211-a123-6b4ca91b8f93">Write(UInt32, UInt32,
+AdsStream)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="49407948" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b60b-4e3d-b4d9-0ab26dd800aa">Write(Int32,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="42018349" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-44e6-4ca5-879c-962e2f76f939">Write(UInt32, UInt32,
+AdsStream, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="42620826" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e844-4ded-bb13-5854bcccaa9a">Write(UInt32, UInt32,
+.Byte., Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="48043114" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c4b2-4763-926c-4318a9b750db">Write(UInt32, UInt32,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="29734848" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f2a5-4ba9-be66-8b9f1d46d654">Write(UInt32, UInt32,
+.Byte., Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66287044" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f2c4-483b-8144-c4e48443ecf2">Write(UInt32, UInt32,
+AdsStream, Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes data synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="59712487" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5be3-433a-80df-23ac33ea7286">WriteAny(Int32,
+Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes an object synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="541474" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a31b-43a7-a695-4de97211c3ee">WriteAny(Int32, Object,
+.Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes an object synchronously to an ADS
+device. If the Type of the object to be written is a string type,
+the first element of parameter args specifies the number of
+characters of the string.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="4873270" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-82ea-4f07-8535-c81351151fe9">WriteAny(UInt32, UInt32,
+Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes an object synchronously to an ADS
+device.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="43859437" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-965c-4f7b-afe0-03277c0a1d9e">WriteAny(UInt32, UInt32,
+Object, .Int32.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes an object synchronously to an ADS
+device. If the Type of the object to be written is a string type,
+the first element of parameter args specifies the number of
+characters of the string.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="59190614" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fda1-46e5-a900-371b1ff60819">WriteAny(UInt32, UInt32,
+Object, .Int32., Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes an object synchronously to an ADS
+device. If the Type of the object to be written is a string type,
+the first element of parameter args specifies the number of
+characters of the string.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="62953484" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-939d-400f-b78d-4a42ea993cd9">WriteControl(StateInfo)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="29710447" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8a85-4fdf-9f0e-453728510ba9">WriteControl(StateInfo,
+Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66067432" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f7be-4f34-9014-40e5d3c04c09">WriteControl(StateInfo,
+AdsStream, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57735976" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d758-44ef-8aa4-306ed6abddb8">WriteControl(StateInfo,
+AdsStream, Int32, Int32, Int32)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Changes the ADS status and the device status
+of an ADS server.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="49861736" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1a88-4c4f-a22b-4c6a167b4ca5">WriteSymbol(ITcAdsSymbol,
+Object)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes a value to the symbol. Strings and all
+primitive data types(UInt32, Int32, Bool etc.) are supported. Array
+and structures are not supported. If a string is passed as
+parameter, the method attempts to parse the string according to the
+ADS data type of the symbol.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="46102441" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b0b0-421b-8853-163b7a251d9c">WriteSymbol(String,
+Object, Boolean)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the passed object value to the
+specified ADS symbol.The parameter type must have the same layout
+as the ADS symbol.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8762-44a8-abfd-535a1f007669"></a><a href="ms-xhelp:///?Id=beckhoff-9beb-4e97-8bb1-fc4abd9c3190"></a><a href="ms-xhelp:///?Id=beckhoff-66c2-4c1d-8b55-d5bf46168bff"></a><a href="ms-xhelp:///?Id=beckhoff-f4df-4123-b16d-e692bdeb64eb"></a><a href="ms-xhelp:///?Id=beckhoff-46b2-499c-8ee7-405f7bcea6ad"></a><a href="ms-xhelp:///?Id=beckhoff-b676-4787-8109-5725434f1c78"></a><a href="ms-xhelp:///?Id=beckhoff-bc01-4e5a-975a-2d2dfbf1e0d7"></a><a href="ms-xhelp:///?Id=beckhoff-03aa-44d5-a7fb-497b2279cdf1"></a><a href="ms-xhelp:///?Id=beckhoff-aeb8-44c0-888d-340ab0823f4c"></a><a href="ms-xhelp:///?Id=beckhoff-d594-45a8-8a4f-033b3263be06"></a><a href="ms-xhelp:///?Id=beckhoff-48cb-4afd-9d7c-cbc672d69f6b"></a><a href="ms-xhelp:///?Id=beckhoff-8f14-44c9-ac3c-8c1c4e49abf4"></a><a href="ms-xhelp:///?Id=beckhoff-75fe-4383-a0a0-f8edaf00b4dc"></a><a href="ms-xhelp:///?Id=beckhoff-7274-4ae6-a34b-266ce51dd436"></a><a href="ms-xhelp:///?Id=beckhoff-0339-409e-8fa6-471b629c6249"></a><a href="ms-xhelp:///?Id=beckhoff-232d-498d-9945-35bd0fac036c"></a><a href="ms-xhelp:///?Id=beckhoff-87ec-4b95-b39d-1c6648b2ac09"></a><a href="ms-xhelp:///?Id=beckhoff-1dab-40ff-9604-8ac5691c068c"></a><a href="ms-xhelp:///?Id=beckhoff-e46c-4aeb-9e60-075fbe2d5462"></a><a href="ms-xhelp:///?Id=beckhoff-e935-4234-bdce-4f23df4744f0"></a><a href="ms-xhelp:///?Id=beckhoff-78ce-41a1-9136-42f319353d7b"></a><a href="ms-xhelp:///?Id=beckhoff-0040-4eb6-a460-37845d1ec876"></a><a href="ms-xhelp:///?Id=beckhoff-4077-45bf-b50f-d0128a424fe0"></a><a href="ms-xhelp:///?Id=beckhoff-2640-47a5-b701-2b1451278993"></a><a href="ms-xhelp:///?Id=beckhoff-1ac7-4350-b5aa-6e64712e54c0"></a><a href="ms-xhelp:///?Id=beckhoff-7153-4731-bdb1-56520f451a9a"></a><a href="ms-xhelp:///?Id=beckhoff-2eb9-4b36-89b5-3beb39c5740a"></a><a href="ms-xhelp:///?Id=beckhoff-3540-495d-ac20-1f24c3a1baea"></a><a href="ms-xhelp:///?Id=beckhoff-e7ac-4301-adc8-df4f12e62c4a"></a><a href="ms-xhelp:///?Id=beckhoff-4a44-4b99-b08f-9929b81e3136"></a><a href="ms-xhelp:///?Id=beckhoff-cbe6-4e9b-8194-6a240499ed50"></a><a href="ms-xhelp:///?Id=beckhoff-1748-4d75-be04-a68df81afa06"></a><a href="ms-xhelp:///?Id=beckhoff-00bc-4c02-b7d8-b7417553b73c"></a><a href="ms-xhelp:///?Id=beckhoff-64ef-46a8-a0fc-5a3559a70692"></a><a href="ms-xhelp:///?Id=beckhoff-1443-4431-a6cc-149a2f3432f9"></a><a href="ms-xhelp:///?Id=beckhoff-aa9e-4d58-aa1c-d310cd584de2"></a><a href="ms-xhelp:///?Id=beckhoff-2051-4468-9565-293c494d7dcf"></a><a href="ms-xhelp:///?Id=beckhoff-89da-404b-a40d-6fbb0e1c43f8"></a><a href="ms-xhelp:///?Id=beckhoff-7cab-4515-a0c4-5b69b9defe7a"></a><a href="ms-xhelp:///?Id=beckhoff-77c7-4357-8811-c10cbbcdc7eb"></a><a href="ms-xhelp:///?Id=beckhoff-ddf0-4387-b4c0-df1426964d54"></a><a href="ms-xhelp:///?Id=beckhoff-ab4d-4550-b061-c1a118da5fcb"></a><a href="ms-xhelp:///?Id=beckhoff-579b-44c8-967f-a9554095e249"></a><a href="ms-xhelp:///?Id=beckhoff-7ecc-4a26-85cb-b717391b9b9a"></a><a href="ms-xhelp:///?Id=beckhoff-febb-4b06-9288-969c654220b0"></a><a href="ms-xhelp:///?Id=beckhoff-7110-4010-b651-e94eb3add106"></a><a href="ms-xhelp:///?Id=beckhoff-7299-4309-9d8f-97fe57efeced"></a><a href="ms-xhelp:///?Id=beckhoff-39ed-4039-8790-1f2f3d824ada"></a><a href="ms-xhelp:///?Id=beckhoff-3bee-4ffd-a5db-ebc63cb47e51"></a><a href="ms-xhelp:///?Id=beckhoff-be1f-4cd8-8763-1d501b5a03db"></a><a href="ms-xhelp:///?Id=beckhoff-ef94-46e0-84f5-b65508edf878"></a><a href="ms-xhelp:///?Id=beckhoff-7134-4e83-92e4-fedaf4dada20"></a><a href="ms-xhelp:///?Id=beckhoff-8d7e-4e8e-b8fd-af2a54aaf07f"></a><a href="ms-xhelp:///?Id=beckhoff-c3f6-4403-a4cd-6ba35e5b768e"></a><a href="ms-xhelp:///?Id=beckhoff-531a-4cab-adbf-dd10abf16df8"></a><a href="ms-xhelp:///?Id=beckhoff-6fb7-4d10-9963-74ef2257297d"></a><a href="ms-xhelp:///?Id=beckhoff-41ab-4a58-a33f-422d0405b6a6"></a><a href="ms-xhelp:///?Id=beckhoff-3376-418a-a05f-cce4ad0b8a42"></a><a href="ms-xhelp:///?Id=beckhoff-f15c-49b6-98ae-dc88805996fc"></a><a href="ms-xhelp:///?Id=beckhoff-9140-4a01-b3f0-826d777d088f"></a><a href="ms-xhelp:///?Id=beckhoff-fa46-47e1-a7a3-a8fd154bde73"></a><a href="ms-xhelp:///?Id=beckhoff-94c0-4c96-9cc1-6a2913cb3943"></a><a href="ms-xhelp:///?Id=beckhoff-6e09-4fd8-af36-a79889983351"></a><a href="ms-xhelp:///?Id=beckhoff-bf70-4a03-96ac-4939f49cdacb"></a><a href="ms-xhelp:///?Id=beckhoff-05ac-4057-b800-fb13117bdb65"></a><a href="ms-xhelp:///?Id=beckhoff-65e9-4557-8b44-e13cb086666f"></a><a href="ms-xhelp:///?Id=beckhoff-98b8-49d3-bb03-4b77f48c6299"></a><a href="ms-xhelp:///?Id=beckhoff-dcc6-438c-90b6-3ac13fb26817"></a><a href="ms-xhelp:///?Id=beckhoff-2b98-4615-a863-a9a6db8da312"></a><a href="ms-xhelp:///?Id=beckhoff-6155-4a2b-9a60-fd5b51ab8da1"></a><a href="ms-xhelp:///?Id=beckhoff-6b87-41e5-9239-a9d1e61ba851"></a><a href="ms-xhelp:///?Id=beckhoff-ce53-42d0-b961-6f76978026f9"></a><a href="ms-xhelp:///?Id=beckhoff-6957-45e3-8739-e58387bac1c9"></a><a href="ms-xhelp:///?Id=beckhoff-144f-4c86-9997-6eba18de17a0"></a><a href="ms-xhelp:///?Id=beckhoff-f8c5-41f2-ac3c-66024d4bca36"></a><a href="ms-xhelp:///?Id=beckhoff-86d6-44f4-b084-653a59ce2c19"></a><a href="ms-xhelp:///?Id=beckhoff-b914-4cc2-b09b-071cc1b78457"></a><a href="ms-xhelp:///?Id=beckhoff-461a-44df-9672-cbcbd25178d4"></a><a href="ms-xhelp:///?Id=beckhoff-5459-4a1e-b28a-9fde9e36bd37"></a><a href="ms-xhelp:///?Id=beckhoff-d9a6-45d5-af9a-b935d7eb26db"></a><a href="ms-xhelp:///?Id=beckhoff-4601-4211-a123-6b4ca91b8f93"></a><a href="ms-xhelp:///?Id=beckhoff-b60b-4e3d-b4d9-0ab26dd800aa"></a><a href="ms-xhelp:///?Id=beckhoff-44e6-4ca5-879c-962e2f76f939"></a><a href="ms-xhelp:///?Id=beckhoff-e844-4ded-bb13-5854bcccaa9a"></a><a href="ms-xhelp:///?Id=beckhoff-c4b2-4763-926c-4318a9b750db"></a><a href="ms-xhelp:///?Id=beckhoff-f2a5-4ba9-be66-8b9f1d46d654"></a><a href="ms-xhelp:///?Id=beckhoff-f2c4-483b-8144-c4e48443ecf2"></a><a href="ms-xhelp:///?Id=beckhoff-5be3-433a-80df-23ac33ea7286"></a><a href="ms-xhelp:///?Id=beckhoff-a31b-43a7-a695-4de97211c3ee"></a><a href="ms-xhelp:///?Id=beckhoff-82ea-4f07-8535-c81351151fe9"></a><a href="ms-xhelp:///?Id=beckhoff-965c-4f7b-afe0-03277c0a1d9e"></a><a href="ms-xhelp:///?Id=beckhoff-fda1-46e5-a900-371b1ff60819"></a><a href="ms-xhelp:///?Id=beckhoff-939d-400f-b78d-4a42ea993cd9"></a><a href="ms-xhelp:///?Id=beckhoff-8a85-4fdf-9f0e-453728510ba9"></a><a href="ms-xhelp:///?Id=beckhoff-f7be-4f34-9014-40e5d3c04c09"></a><a href="ms-xhelp:///?Id=beckhoff-d758-44ef-8aa4-306ed6abddb8"></a><a href="ms-xhelp:///?Id=beckhoff-1a88-4c4f-a22b-4c6a167b4ca5"></a><a href="ms-xhelp:///?Id=beckhoff-b0b0-421b-8853-163b7a251d9c"></a></div></div><div class="textmodule" id="7316242187"><h2 class="subheading">Events</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="12268788" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ba84-4a70-9263-58386b8989fa">AdsNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the ADS device sends a
+notification to the client.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="43310235" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8bb5-49ba-8559-0aadb2036e97">AdsNotificationError</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when a exception has occurred during
+notification management.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="54247797" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-754b-4b31-ba99-e4ffb306d889">AdsNotificationEx</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the ADS devices sends a
+notification to the client.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="18468133" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7008-4e8e-8aa1-b3cc32aef5df">AdsStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when ADS State has been changed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="31995475" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2a8c-4aa7-ba33-cf7e3bd3fa50">AdsSymbolVersionChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the symbol version has been
+changed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="19523824" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-95ba-4c86-85e8-bdc6eb824fd5">AmsRouterNotification</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when the Route sends an
+Notification.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315192075__Web.gif" alt="41496693" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="37925924" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-166d-49de-96c1-69ef6046a497">ConnectionStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when connection status of the
+AdsConnection has been changed.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ba84-4a70-9263-58386b8989fa"></a><a href="ms-xhelp:///?Id=beckhoff-8bb5-49ba-8559-0aadb2036e97"></a><a href="ms-xhelp:///?Id=beckhoff-754b-4b31-ba99-e4ffb306d889"></a><a href="ms-xhelp:///?Id=beckhoff-7008-4e8e-8aa1-b3cc32aef5df"></a><a href="ms-xhelp:///?Id=beckhoff-2a8c-4aa7-ba33-cf7e3bd3fa50"></a><a href="ms-xhelp:///?Id=beckhoff-95ba-4c86-85e8-bdc6eb824fd5"></a><a href="ms-xhelp:///?Id=beckhoff-166d-49de-96c1-69ef6046a497"></a></div></div><div class="textmodule" id="7316243211"><h2 class="subheading">Extension Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="5788996" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="52100967" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d5f5-4cc6-ade3-218d63ac2a8e">PollAdsState(IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-d956-4a24-9b9a-4ae91cc4646f">AdsState</a>s via
+Polling.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="66255527" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="59428836" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3c4a-414f-9238-d01313321300">PollAdsState(TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-d956-4a24-9b9a-4ae91cc4646f">AdsState</a>s via
+Polling.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="65097479" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-81be-42ce-a319-54b4d07472f7">PollValues(String, Type,
+IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="49006401" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bcd7-4f00-a5b0-08264798eac8">PollValues(String, Type,
+TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="38404427" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a39f-4e3a-8ef6-fef2e0890a06">PollValues(String, Type,
+.Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="10095526" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ec62-45a4-b4b8-6aa98cbb22ae">PollValues(String, Type,
+IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="23750876" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-010f-44b4-ba03-69922d2cd13e">PollValues(String, Type,
+TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="12431292" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-42c0-4811-81e3-172475973c41">PollValues(String, Type,
+.Int32., IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="44772769" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9035-4451-bad2-c111cb071b93">PollValues(String, Type,
+.Int32., TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="301738" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-92b1-44ba-86a1-e8531f78439e">PollValues.T.(String, IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="2715650" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fb40-4242-84e5-83a58a881355">PollValues.T.(String, TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="24440857" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7e5e-4a14-80e3-a1aeb77eac67">PollValues.T.(String, IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="18641129" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d1f6-4e84-96ef-3196a006aab4">PollValues.T.(String, TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="33552433" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8d7c-4fd0-bfc4-42c5439fab25">PollValues.T.(String, .Int32., IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="33536443" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="33392537" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a463-4115-8953-afad5598bda3">PollValues.T.(String, .Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="32097378" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7fe8-439c-a31d-77844394864b">PollValues.T.(String, .Int32., IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="20440953" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="49750854" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5c15-47ff-b93b-b9c18c6ac051">PollValues.T.(String, .Int32., TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="45104506" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6bf5-4e6c-a290-f7e4d471cb98">WhenNotification(ISymbol)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-ed7a-4ee1-9f5c-d6959d96b217">Notification</a>s.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="3287374" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="29586371" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-94a7-46d7-b5f4-a7676d2f6ac3">WhenNotification(ISymbolCollection)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-ed7a-4ee1-9f5c-d6959d96b217">Notification</a>
+objects.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="64950755" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e070-48de-afae-6ebcc470f1ce">WhenNotification(ISymbol,
+NotificationSettings)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-ed7a-4ee1-9f5c-d6959d96b217">Notification</a>s.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="47685885" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="26519788" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7c23-4084-94c2-56feff56b02e">WhenNotification(ISymbolCollection,
+NotificationSettings)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Gets an observable sequence of <a href="ms-xhelp:///?Id=beckhoff-ed7a-4ee1-9f5c-d6959d96b217">Notification</a>
+objects.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213">AdsClientExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="37351504" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="619218" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5e2b-4fd6-b35f-0eaec76a5473">WhenValueChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Observable sequence of Values driven by ADS
+Notifications on the specified symbol.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a">ValueSymbolExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="5572963" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="50156668" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9688-432d-8546-63069c50c3c9">WriteValues.T.(String, IObservable.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Writes the sequence of values to the symbol
+specified by the instance path.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315200395__Web.gif" alt="48756830" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/png/7315190411__Web.png" alt="36158290" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3934-4184-8d13-28d2a18bc0b4">WriteValues.T.(String, IObservable.T., Action.Exception.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Overloaded.
+</p>
+                  <p class="text-left">Writes the sequence of values to the symbol
+specified by the instance path.
+(Defined by <a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3">AnyTypeExtensions</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d5f5-4cc6-ade3-218d63ac2a8e"></a><a href="ms-xhelp:///?Id=beckhoff-d956-4a24-9b9a-4ae91cc4646f"></a><a href="ms-xhelp:///?Id=beckhoff-2e8d-424a-9690-cf45c74c2213"></a><a href="ms-xhelp:///?Id=beckhoff-3c4a-414f-9238-d01313321300"></a><a href="ms-xhelp:///?Id=beckhoff-81be-42ce-a319-54b4d07472f7"></a><a href="ms-xhelp:///?Id=beckhoff-7d1b-4f94-ab71-ec8bf95be7f3"></a><a href="ms-xhelp:///?Id=beckhoff-bcd7-4f00-a5b0-08264798eac8"></a><a href="ms-xhelp:///?Id=beckhoff-a39f-4e3a-8ef6-fef2e0890a06"></a><a href="ms-xhelp:///?Id=beckhoff-ec62-45a4-b4b8-6aa98cbb22ae"></a><a href="ms-xhelp:///?Id=beckhoff-010f-44b4-ba03-69922d2cd13e"></a><a href="ms-xhelp:///?Id=beckhoff-42c0-4811-81e3-172475973c41"></a><a href="ms-xhelp:///?Id=beckhoff-9035-4451-bad2-c111cb071b93"></a><a href="ms-xhelp:///?Id=beckhoff-92b1-44ba-86a1-e8531f78439e"></a><a href="ms-xhelp:///?Id=beckhoff-fb40-4242-84e5-83a58a881355"></a><a href="ms-xhelp:///?Id=beckhoff-7e5e-4a14-80e3-a1aeb77eac67"></a><a href="ms-xhelp:///?Id=beckhoff-d1f6-4e84-96ef-3196a006aab4"></a><a href="ms-xhelp:///?Id=beckhoff-8d7c-4fd0-bfc4-42c5439fab25"></a><a href="ms-xhelp:///?Id=beckhoff-a463-4115-8953-afad5598bda3"></a><a href="ms-xhelp:///?Id=beckhoff-7fe8-439c-a31d-77844394864b"></a><a href="ms-xhelp:///?Id=beckhoff-5c15-47ff-b93b-b9c18c6ac051"></a><a href="ms-xhelp:///?Id=beckhoff-6bf5-4e6c-a290-f7e4d471cb98"></a><a href="ms-xhelp:///?Id=beckhoff-ed7a-4ee1-9f5c-d6959d96b217"></a><a href="ms-xhelp:///?Id=beckhoff-94a7-46d7-b5f4-a7676d2f6ac3"></a><a href="ms-xhelp:///?Id=beckhoff-e070-48de-afae-6ebcc470f1ce"></a><a href="ms-xhelp:///?Id=beckhoff-7c23-4084-94c2-56feff56b02e"></a><a href="ms-xhelp:///?Id=beckhoff-5e2b-4fd6-b35f-0eaec76a5473"></a><a href="ms-xhelp:///?Id=beckhoff-6e74-4a00-9b8e-184a2062b93a"></a><a href="ms-xhelp:///?Id=beckhoff-9688-432d-8546-63069c50c3c9"></a><a href="ms-xhelp:///?Id=beckhoff-3934-4184-8d13-28d2a18bc0b4"></a></div></div><div class="textmodule" id="7316244235"><h2 class="subheading">Remarks</h2><p>The ADS
+Connection class represents an ADS Point-to-Point Connection
+between client and server. It is established by using the Connect
+method of the <a href="ms-xhelp:///?Id=beckhoff-f809-44d7-bd10-db697d6587c0">AdsSession</a> object.
+An ADS Connection can have different <a href="ms-xhelp:///?Id=beckhoff-8c69-4ada-a1dc-0f08dac20bd8">ConnectionStates</a>,
+which represent the state of the logical ADS connection.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f809-44d7-bd10-db697d6587c0"></a><a href="ms-xhelp:///?Id=beckhoff-8c69-4ada-a1dc-0f08dac20bd8"></a></div></div><div class="textmodule" id="7316245259"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0">TwinCAT.Ads
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-f809-44d7-bd10-db697d6587c0">TwinCAT.Ads.AdsSession</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788">TwinCAT.Ads.IAdsConnection</a>
+        </p><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/aax125c9">System.IDisposable</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6e51-4737-8681-0674b42266c0"></a><a href="ms-xhelp:///?Id=beckhoff-f809-44d7-bd10-db697d6587c0"></a><a href="ms-xhelp:///?Id=beckhoff-e7f1-4e6b-b671-b499a3cbf788"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-db91-454e-ba7f-e638ff3bf496">AdsConnection Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-43c3-4531-8526-7af2dca1afa3">AdsConnection Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-b9c6-4c86-9051-8f5f9e05bcf1">AdsConnection Events</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

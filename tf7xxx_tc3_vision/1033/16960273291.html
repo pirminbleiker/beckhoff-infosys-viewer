@@ -1,0 +1,60 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16960273291" /><meta name="releaseid" content="16960273291" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>FileSourceControl</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FileSourceControl" /><meta name="Microsoft.Help.Id" content="beckhoff-033d-4536-a6f9-ad278c84be3d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4463-4679-b469-15cc6c5f508e" /><meta name="Microsoft.Help.TOCOrder" content="40194" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FileSourceControl" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FileSourceControl" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Methods" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Methods" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="This FB provides access to the images send by a File Source instance ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16960273291" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16960273291" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16960273291"><h1 class="heading" style="color:black;">FileSourceControl</h1><div class="textmodule" id="5747270283"></div><p>This FB provides access to the images send by a File Source instance.</p><div class="textmodule" id="16960274315"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Constructor:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960274315-4cc')" id="16960274315-4cc_b"></button><code id="16960274315-4cc">FileSourceControl(<br />    OTCID oidITcVnFileImageProvider<br />)</code></pre></div><div class="textmodule" id="16960276107"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/gif/4199082635__Web.gif" alt="3927163" /> Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 30.0%;"></col><col style="width: 70.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-59ac-48e6-8102-67573076fee6">GetCurrentImage</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (if any).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0ede-4944-8c8d-997543197f18">GetCurrentImageAndFileName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (if any) and the corresponding file name.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2221-4db6-af7c-9475addf7cbc">StartAcquisition</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Activates the File Source. If not in trigger mode, it will start sending images.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ba86-4364-90ec-afa75134d554">StopAcquisition</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Deactivates the File Source. It will stop sending images.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5d6e-4b63-a991-f977c20acb38">Reset</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reset the controller to initial state (might require multiple calls depending on current state, until S_OK is returned)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4a41-4bf2-a758-5616e27f081e">GetState</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current state of the internal camera control state machine.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-40b0-4e5a-9561-9fbb7c95d786">TriggerImage</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">If in trigger mode, this function triggers the next image in the list.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d26f-4546-9a4f-a582cfdb535a">TriggerImageExp</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">If in trigger mode, this function triggers a specific image in the list.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ee5e-4b1f-a3d9-35b7d62411f2">TriggerImageByName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">If in trigger mode, this function triggers a specific image in the list by name.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-59ac-48e6-8102-67573076fee6"></a><a href="ms-xhelp:///?Id=beckhoff-0ede-4944-8c8d-997543197f18"></a><a href="ms-xhelp:///?Id=beckhoff-2221-4db6-af7c-9475addf7cbc"></a><a href="ms-xhelp:///?Id=beckhoff-ba86-4364-90ec-afa75134d554"></a><a href="ms-xhelp:///?Id=beckhoff-5d6e-4b63-a991-f977c20acb38"></a><a href="ms-xhelp:///?Id=beckhoff-4a41-4bf2-a758-5616e27f081e"></a><a href="ms-xhelp:///?Id=beckhoff-40b0-4e5a-9561-9fbb7c95d786"></a><a href="ms-xhelp:///?Id=beckhoff-d26f-4546-9a4f-a582cfdb535a"></a><a href="ms-xhelp:///?Id=beckhoff-ee5e-4b1f-a3d9-35b7d62411f2"></a></div></div><div class="textmodule" id="16960316811"><h2 class="subheading">Required License</h2><p>TC3 Vision Base</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-59ac-48e6-8102-67573076fee6">GetCurrentImage</a></li><li><a href="ms-xhelp:///?Id=beckhoff-0ede-4944-8c8d-997543197f18">GetCurrentImageAndFileName</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2221-4db6-af7c-9475addf7cbc">StartAcquisition</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ba86-4364-90ec-afa75134d554">StopAcquisition</a></li><li><a href="ms-xhelp:///?Id=beckhoff-5d6e-4b63-a991-f977c20acb38">Reset</a></li><li><a href="ms-xhelp:///?Id=beckhoff-4a41-4bf2-a758-5616e27f081e">GetState</a></li><li><a href="ms-xhelp:///?Id=beckhoff-40b0-4e5a-9561-9fbb7c95d786">TriggerImage</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d26f-4546-9a4f-a582cfdb535a">TriggerImageExp</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ee5e-4b1f-a3d9-35b7d62411f2">TriggerImageByName</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

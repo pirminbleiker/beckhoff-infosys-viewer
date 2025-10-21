@@ -1,0 +1,658 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287673483" /><meta name="releaseid" content="287673483" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Axis parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Axis parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-f6db-4da9-a879-61843dd696ab" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-54d0-4230-a628-a760cc7a5def" /><meta name="Microsoft.Help.TOCOrder" content="29673" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Axis parameters" /><meta name="Microsoft.Help.F1" content="parameters Axis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Axis parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Axis" /><meta name="Microsoft.Help.Keywords" content="Overview" /><meta name="Microsoft.Help.Keywords" content="Settings for modulo calculation" /><meta name="Microsoft.Help.Keywords" content="Speeds and velocities" /><meta name="Microsoft.Help.Keywords" content="Curve-controlled acceleration of spindles" /><meta name="Microsoft.Help.Keywords" content="Referencing" /><meta name="Microsoft.Help.Keywords" content="Gear change" /><meta name="Microsoft.Help.Keywords" content="Direction of rotation of rotary axes" /><meta name="Microsoft.Help.Keywords" content="Sensorless spindles" /><meta name="System.Keywords" content="Overview" /><meta name="System.Keywords" content="Settings for modulo calculation" /><meta name="System.Keywords" content="Speeds and velocities" /><meta name="System.Keywords" content="Curve-controlled acceleration of spindles" /><meta name="System.Keywords" content="Referencing" /><meta name="System.Keywords" content="Gear change" /><meta name="System.Keywords" content="Direction of rotation of rotary axes" /><meta name="System.Keywords" content="Sensorless spindles" /><meta name="Description" content="Only the specific parameters for spindle axes are described here ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287673483" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287673483" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287673483"><h1 class="heading" style="color:black;">Axis parameters</h1><h2 class="subheading"><strong>Overview</strong></h2><p>Only the specific parameters for spindle axes are described here. Refer to the [AXIS] documentation for details on further parameters available for setting axes.</p><div class="textmodule" id="129568139"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00015</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ER4GK"></span><strong>Axis mode</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>Axes can be traversed in different operating modes.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.achs_mode</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0x00000001 - 0x10000000</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0x00000001</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129539723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00016</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0ELBHK"></span><strong>Logical axis number</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The logical axis number is a system-wide unique identifier for each axis. The entire management of axis data in the NC kernel takes place using the logical axis number.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kopf.achs_nr</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 &lt; achs_nr &lt; MAX(UNS16)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>1</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>It is not allowed to use the same logical axis number more than once. The logical axis number "0" is not allowed.</p><p>The assignment of an axis designation in the NC program to a logical axis (axis number) takes place in the channel parameters [CHAN].</p><p>This entry is not adopted when the axis parameter list is updated. Updates only become effective when the controller is rebooted.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="129550603"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00018</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E2FHK"></span><strong>Axis type (linear axis, rotary axes, spindle)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter specifies the axis type of an axis.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.achs_typ</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>Linear axis (ACHSTYP_TRANSLATOR)   : 0x0001</p><p>Rotary axis (ACHSTYP_ROTATOR)         : 0x0002</p><p>Spindle (ACHSTYP_SPINDEL):               : 0x0004</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>ACHSTYP_TRANSLATOR</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Depending on the axis type that is set, special functionalities are addressed in the NC kernel.</p><p>Examples:</p><p>- modulo calculation for rotary axes,</p><p>- speed monitoring for spindles</p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129545867"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00020</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ECKHK"></span><strong>Drive type</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the drive type for each axis. A choice of drive types can be made for each axis:</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.antr_typ</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1  : Conventional drive interface</p>
+<p>2  : SERCOS drive interface</p>
+<p>3  : PROFIDRIVE MC drive interface</p>
+<p>4  : Drive simulation</p>
+<p>5  : Beckhoff Lightbus drive interface</p>
+<p>6  : Drive interface +-10V over field bus (terminal)</p>
+<p>7  : RT Ethernet drive interface</p>
+<p>8  : CANopen drive interface</p>
+<p>16  : Virtual axis</p>
+<p>32  : CAN bus</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0x0004</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>This entry is not adopted when the axis parameter list is updated. Updates only become effective when the controller is rebooted.</p>
+<p>Axis parameter block data can be divided into drive type dependent and drive type independent parameters.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="129687819"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00159</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFQHK"></span><strong>Reverse of sign for setpoint and actual value</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The turning direction of a spindle is defined in this parameter. If reverse is TRUE, the signs of the output and input data are changed. This is an option for keeping the signs of setpoint and actual values.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].reverse</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131755787"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00234</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EMVHK"></span><strong>Distance resolution of measurement (numerator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The distance resolution of the measuring system is entered in the dimension [increment/0.1 µm] for translatory axes or [increment/0.0001°] for rotary axes. The number of increments must be entered in 'getriebe[i].wegaufz' (numerator), the size of the motion path in [0.1µm] for translatory axes or in [0.0001°] for rotary axes in 'getriebe[i].wegaufn' (denominator).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].wegaufz</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ wegaufz ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: increments</p>
+</td><td><p>R,S: increments</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>These entries are not taken over when the axis parameter list is updated. A controller reboot is required to update.</p>
+<p>Note that when a distance resolution is greater than 1, the motion range is restricted to less than (-MAX(UNS32)… +MAX(UNS32)) [µm/10<sup>-</sup>³<sup> </sup>°].</p>
+<p>If wegaufz is 0, the CNC generates the warning 110386 and corrects the parameter to the value 1.</p>
+<p>If P-AXIS-00234/ P-AXIS-00233 are used, the parameters P-AXIS-00362 and P-AXIS-00363 must be set to 1.</p>
+<p><strong>Recommendation:</strong> It is recommended to set the path resolution using the parameters P-AXIS-00362 and P-AXIS-00363 .</p>
+<p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131738251"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00233</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EW4HK"></span><strong>Distance resolution of measurement (denominator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The distance resolution of the measuring system is entered in the dimension [increment/0.1 µm] for translatory axes or [increment/0.0001°] for rotary axes. The number of increments must be entered in 'getriebe[i].wegaufz' (numerator), the size of the motion path in [0.1µm] for translatory axes or in [0.0001°] for rotary axes in 'getriebe[i].wegaufn' (denominator).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].wegaufn</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ wegaufn ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R,S: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>These entries are not adopted when updating the axis parameter list. For updating to take effect, the control system must be restarted.</p>
+<p>Note that when a distance resolution is greater than 1, the motion range is restricted to less than (-MAX(UNS32)… +MAX(UNS32)) [µm/10<sup>-</sup>³<sup> </sup>°].</p>
+<p>If wegaufn is 0, the CNC generates the warning 110086 and corrects the parameter to the value 1.</p>
+<p>If P-AXIS-00234/ P-AXIS-00233 are used, the parameters P-AXIS-00362 and P-AXIS-00363 must be set to 1.</p>
+<p><strong>Recommendation:</strong> It is recommended to set the path resolution using the parameters P-AXIS-00362 and P-AXIS-00363 .</p>
+<p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131733131"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00129</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EBGAM"></span><strong>Adaptation of command value of drive to the drive format (numerator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The speed setpoint calculated in the position controller must be adapted to the D/A format of the D/A converter. The digital value at the D/A converter input (getriebe[i].multi_gain_z/getriebe[i].mulit_gain_n) must be specified at which the axis travels at the velocity of [1m/min] or at the speed [1000°/min].</p>
+<p>Denominator : P-AXIS-00128</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].multi_gain_z</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ multi_gain_z ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Bit</p>
+</td><td><p>R,S: Bit</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>2000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131727499"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00128</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3LAM"></span><strong>Adapting the drive command value to the drive format (denominator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The speed setpoint calculated in the position controller must be adapted to the D/A format of the D/A converter. The digital value at the D/A converter input (getriebe[i].multi_gain_z/getriebe[i].mulit_gain_n) must be specified at which the axis travels at the velocity of [1m/min] or at the speed [1000°/min].</p>
+<p>Numerator: P-AXIS-00129</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].multi_gain_n</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ multi_gain_n ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131456011"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00099</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EURAM"></span><strong>Proportional factor kv for P-positional control</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The P-positional controller has the amplification factor k<sub>v. </sub>The parameter is only effective if the CNC internal position control is used. With drive amplifiers with integrated position control, the amplification must be defined in the drive.</p><p>The parameter P-AXIS-00320 determines the manner how an axis moves to its commanded position.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].kv</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 &lt; kv ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 0.01/s</p></td><td><p>R,S: 0.01/s</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>1000</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading"><strong>Settings for modulo calculation</strong></h2><div class="textmodule" id="129572875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00126</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EKWAM"></span><strong>Upper modulo limit</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>For modulo calculation for rotary axes, an upper modulo limit' (e.g. 360°) should be set.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].moduloo</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>SGN32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>modulou &lt; moduloo ≤ MAX(SGN32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p class="text-left"> </p></td><td><p>R,S: 0.0001°</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>3600000</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Modulo calculation is activated automatically for rotary axes and spindles (axis types 0x2 and 0x4).</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="129580043"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00127</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EY1AM"></span><strong>Lower modulo limit</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>For modulo calculation for rotary axes, a lower modulo limit (e.g. 0°) should be set.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].modulou</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>MIN(SGN32) ≤ modulou &lt; moduloo</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>Modulo calculation is activated automatically for rotary axes and spindles (axis types 0x2 and 0x4).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="129585931"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00125</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ERABM"></span><strong>Number of rotations in case of modulo error compensation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>When a rotary axis is operated, in certain circumstances the modulo circle of the command variables cannot be converted to the modulo circle of the increments without errors. The modulo circle of the increments is less by the rounding error. This is compensated by the modulo compensation in the position controller so that the missing increments per modulo rotation can be preset as integers in the machine data P-AXIS-00124 .</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].modulo_umdreh</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ modulo_umdreh ≤ MAX(SGN16)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>This function is activated via the parameter P-AXIS-00120.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="129590667"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00124</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E2GBM"></span><strong>Error in modulo circle</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>See also P-AXIS-00125</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].modulo_fehler</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>MIN(SGN16) ... MAX(SGN16)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: increments</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="129608203"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00120</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ETMBM"></span><strong>Activation of modulo compensation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter activates the modulo compensation in position controller.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>lr_param.mod_komp</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><h2 class="subheading"><strong>Speeds and velocities</strong></h2><div class="textmodule" id="129710091"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00220</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0E3RBM"></span><strong>Limiting velocity for the measurement system</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>Especially with spindles, the limit at which the measuring system supplies erroneous signals at higher rotation speeds can be exceeded. The parameter describes the velocity value at which the position controller has to switch over to open-loop controlled operation mode.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].vb_regelgrenze</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 ≤ vb_regelgrenze ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>S</p></td></tr><tr><td><p>Dimension</p></td><td><p class="text-left"> </p></td><td><p>S: 0.001°/s</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>200000</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>Simulation, Conventional, Terminal, Lightbus, Profidrive</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129692555"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00216</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EWVBM"></span><strong>Limit for spindle speed 'zero'</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>Especially in the case of spindles, the barrier should be given below which rotational speed monitoring in the position controller shows the state 'speed zero'.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>getriebe[i].vb_min_null</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 ≤ vb_min_null ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>S</p></td></tr><tr><td><p>Dimension</p></td><td><p class="text-left"> </p></td><td><p>S: 0.001°/s</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>100</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129714827"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00217</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ETZBM"></span><strong>Speed-value attained - tolerance band</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the actual speed value at which the status 'speed-value attained' is declared.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.vb_prozent</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ... 1000</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 0.1%</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>100</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p><strong>Configuration example:</strong></p>
+<p>For 'kenngr.vb_prozent = 100' the message 'speed-value attained' appears when '1.1 * commanded speed ≥ actual speed-value ≥ 0.9 * commanded speed '.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131249931"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00209</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E55BM"></span><strong>Rapid mode velocity</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The rapid traverse velocity is specified for positioning in rapid traverse (G00).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].vb_eilgang</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ vb_eilgang ≤ P-AXIS-00212</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µm/s</p>
+</td><td><p>R,S: 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>166666</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><h2 class="subheading"><strong>Curve-controlled acceleration of spindles</strong></h2><p>A gear speed specific acceleration curve is defined by the following parameters. This functionality is only possible for axes of the spindle type with endless rotation.</p><div class="p"></div><div class="textmodule" id="131368203"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00202</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3ECM"></span><strong>Type of the characteristic acceleration curve</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the type of the characteristic acceleration curve.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.typ</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: No characteristic curve acceleration is active, acceleration profile acc. to P-AXIS-00270</p>
+<p>1: Hyperbola</p>
+<p>2: Polynomial</p>
+<p>3: Asynchronous drive</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131373067"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00130</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E4KCM"></span><strong>Limit speed of the acceleration curve</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the limit speed from which onwards the acceleration is specified in a polynomial or hyperbolic form (see P-AXIS-00202).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.n_grenz</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; n_grenz ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 10<sup>-</sup>³<sup> </sup>°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131384843"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00007</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3QCM"></span><strong>Constant acceleration in the range n&lt;ngrenz</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines a constant acceleration in the range n&lt;n<sub>grenz</sub></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.a_konst</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ a_konst ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131389579"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00010</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFWCM"></span><strong>Minimum value of acceleration which may not be undershot.</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter defines the minimum value of acceleration, which may not be undershot.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.a_min</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ a_min ≤ MAX(UNS32</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131414667"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00026</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EM2CM"></span><strong>Parameter of the a(n) Polynomial (B1)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>B1 parameter of the a(n) polynomial</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.b1</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>REAL64 range</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 1/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131418763"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00027</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EHADM"></span><strong>Parameter of the a(n) Polynomial (B2)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>B2 parameter of the a(n) polynomial</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.b2</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>REAL64 range</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 1/°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131421963"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00028</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ECFDM"></span><strong>Parameter of the a(n) Polynomial (B3)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>B3 parameter of the a(n) polynomial</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.b3</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>REAL64 range</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: s/°²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131427851"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00240</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E4JDM"></span><strong>Maximum acceleration for acceleration curve of type 3 (</strong>P-AXIS-00202<strong>)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This acceleration value is used in constant range with n &lt; N1.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.a_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ a_max ≤ P-AXIS-00008</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: °/s²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131432715"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00241</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFQDM"></span><strong>Speed limit 1 for acceleration curve of type 3 (</strong>P-AXIS-00202<strong>)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Above this speed the transition to curve characteristic becomes proportional to 1/n.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.n1</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ n1 ≤ P-AXIS-00242</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 10<sup>-</sup>³<sup> </sup>°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131450379"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00242</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ETWDM"></span><strong>Speed limit 2 for acceleration curve of type 3 (</strong>P-AXIS-00202<strong>)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Above this speed the transition to curve characteristic becomes proportional to 1/n².</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].beschl_kennlinie.n2</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ n2 ≤ P-AXIS-00212</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 10<sup>-</sup>³ °/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading"><strong>Referencing</strong></h2><div class="textmodule" id="130024587"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00156</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EA4DM"></span><strong>Homing without cam</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>A changeover of homing strategy can be carried out so that homing is done without cam (e.g. only with zero pulse), i.e. without reverting.</p><p>In this case the parameter P-AXIS-00156 should be set to TRUE.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.ref_ohne_nocken</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0/1</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>Conventional, Terminal, Lightbus, Profidrive</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>To be assigned for analogue spindles only. If P-AXIS-00156 is assigned with 1 (TRUE), then it is <strong>imperative that</strong> P-AXIS-00157 is assigned with 1 (TRUE).</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130019595"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 7.5cm;"></col><col style="width: 7.5cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00157</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EQBEM"></span><strong>Homing without reverting</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>Via parameter P-AXIS-00157 a restriction of homing can occur that will prohibit any reverting.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>kenngr.ref_ohne_rev</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0/1</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>0</p></td></tr><tr><td><p>drive types.</p></td><td colspan="2"><p>Conventional, Terminal, Lightbus, Profidrive</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The speed during reversing is set with the parameter P-AXIS-00064 (fast_from_cam). By reverting, it is possible to repeatedly move to the reference cam at slow speed.</p><p>To be assigned for analogue spindles only. P-AXIS-00157 <strong>must</strong> be assigned with 1 (TRUE) if P-AXIS-00156 is assigned with 1 (TRUE).</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading"><strong>Gear change</strong></h2><div class="textmodule" id="131059851"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00078</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EZGEM"></span><strong>Gear change position</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The gear change position is given by this parameter for every gear step.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].getr_schalt_pos</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>P-AXIS-00177 &lt; getr_schalt_pos &lt; P-AXIS-00178</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R,S: 0.0001°</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The definition of this parameter becomes significant when several gear steps are present.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="130556043"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00079</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EANEM"></span><strong>Default gear step number</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the gear step number which is supposed to be active at the time of controller start-up.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.getriebe_stufe</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ getriebe_stufe &lt; MAX(UNS16)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><h2 class="subheading"><strong>Direction of rotation of rotary axes</strong></h2><div class="textmodule" id="129724427"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00224</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EMSEM"></span><strong>Restriction of direction of spindle rotation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If a spindle may only be operated in one direction, then the parameter should be set to 1.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.vorz_richtung</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129719563"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00031</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ETXEM"></span><strong>Definition of preferred direction of spindle rotation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If only one direction of rotation is permitted for spindles (P-AXIS-00224), this parameter defines the direction of rotation.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.beweg_richt</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: Negative direction of rotation</p>
+<p>1: Positive direction of rotation</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>Positive direction of rotation signifies that coordinate values increase. Negative direction of rotation signifies that coordinate values decrease.</p>
+<p>This parameter is used only if the parameter P-AXIS-00224 is assigned the value 1.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading"><strong>Sensorless spindles</strong></h2><div class="textmodule" id="132451467"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00206</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E44EM"></span><strong>Normalisation of command velocity (numerator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The conversion factor of the command velocity to drive format is defined by specifying the value output to the drive and the related distance covered in the time specified in P-AXIS-00207 .</p>
+<p>This parameter specifies the conversion factor numerator. (P-AXIS-00205 is the denominator)<br />The factor indicates the number of velocity increments output.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.v_reso_num</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ v_reso_num ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: increments</p>
+</td><td><p>R,S: increments</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>All drive types</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132446859"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00205</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EJEFM"></span><strong>Normalisation of the velocity (denominator)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The conversion factor of the set velocity to drive format is obtained by specifying the value output to the drive and the related path distance covered in the time specified in P-AXIS-00207.</p><p>This parameter specifies the conversion factor numerator. (P-AXIS-00206 is the numerator) </p><p>This parameter indicates the path covered in the time specified in P-AXIS-00207, provided the value in P-AXIS-00206 is output to the drive. The path is specified in 1 µm or 0.001°.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>antr.v_reso_denom</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>1 ≤ v_reso_denom ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 1µm</p></td><td><p>R,S: 0,001°</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>36</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>All drive types</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132433419"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00207</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EYJFM"></span><strong>Time base for normalisation of velocity</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The time base for adapting the velocity interface to the unit used in the drive can be specified as value per minute, second or sampling interval. If normalisation per sampling interval is selected, the output value changes proportionally depending on the CNC cycle time at constant velocity. This may be essential depending on the drive.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.v_time_base</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: per minute</p>
+<p>1: per second</p>
+<p>2: per sampling interval</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129683083"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00265</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFPFM"></span><strong>Velocity limit for switching to velocity controlled mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If any spindle revolution higher than the given limit is commanded, the operation mode is switched to velocity control automatically.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.velocity_position_control_on</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ velocity_position_control_on ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>2000000000</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>For a sensorless spindle only a velocity of 0 is useful.</p>
+<p>Therefore the command velocity of the interpolator is always output and not the setpoint velocity of the position controller.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="129678347"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00266</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EPUFM"></span><strong>Velocity limit for switching back to position control</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If the actual revolution during any positioning via M19 is higher than the given limit, the spindle is first decelerated to the limit. Afterwards the operation mode is switched back to position control.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.velocity_position_control_off</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ velocity_position_control_off ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>S: 0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>For a sensorless spindle only a velocity of 0 is useful</p>
+<p>Therefore the command velocity of the interpolator is always output and not the setpoint velocity of the position controller.</p>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a><a href="ms-xhelp:///?Id=beckhoff-f6db-4da9-a879-61843dd696ab"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

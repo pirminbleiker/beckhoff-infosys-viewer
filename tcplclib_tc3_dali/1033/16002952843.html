@@ -1,0 +1,113 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16002952843" /><meta name="releaseid" content="16002952843" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Introduction</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Introduction" /><meta name="Microsoft.Help.Id" content="beckhoff-4bcc-4a96-b7d1-75344b6c1e4c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6ed8-4163-a2fd-17236d118845" /><meta name="Microsoft.Help.TOCOrder" content="5582" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Introduction" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Introduction" /><meta name="Microsoft.Help.Keywords" content="Input value" /><meta name="Microsoft.Help.Keywords" content="Timer" /><meta name="Microsoft.Help.Keywords" content="Event filter" /><meta name="Microsoft.Help.Keywords" content="Input Notification event" /><meta name="Microsoft.Help.Keywords" content="Hysteresis" /><meta name="Microsoft.Help.Keywords" content="Deadtime timer" /><meta name="System.Keywords" content="Input value" /><meta name="System.Keywords" content="Timer" /><meta name="System.Keywords" content="Event filter" /><meta name="System.Keywords" content="Input Notification event" /><meta name="System.Keywords" content="Hysteresis" /><meta name="System.Keywords" content="Deadtime timer" /><meta name="Description" content="IEC 62386-306 describes DALI control devices that are defined as general purpose sensors ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_DALI" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16002952843" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16002952843" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-be78-42b8-88b6-af379bcf182b">TwinCAT 3 | PLC Library: Tc3_DALI</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16002952843"><h1 class="heading" style="color:black;">Introduction</h1><div class="textmodule" id="16034694923"><p>IEC 62386-306 describes DALI control devices that are defined as general purpose sensors.</p><p>DALI control devices according to IEC 62386-306 correspond to instance type 6. The type of an instance can be queried with the function block <a href="ms-xhelp:///?Id=beckhoff-4e47-4141-a2f7-0b8d951a8ccc">FB_DALI103QueryInstanceType</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4e47-4141-a2f7-0b8d951a8ccc"></a></div></div><div class="textmodule" id="16034711947"><h2 class="subheading">Input value</h2><p>The function block <a href="ms-xhelp:///?Id=beckhoff-3e37-4608-8abd-6ac757d5d2ab">FB_DALI103QueryInputValue</a> can be used to query the current state (<em>inputValue</em>) of the general purpose sensor.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3e37-4608-8abd-6ac757d5d2ab"></a></div></div><div class="textmodule" id="16034724747"><h2 class="subheading">Timer</h2><p>IEC 62386-306 defines various timers for triggering device-specific events.</p><p>The event for the instance type 6 in conjunction with the associated timers is explained below.</p><p>The respective time is calculated from</p><figure class="img_original"><img src="/tcplclib_tc3_dali/1033/Images/gif/6777074443__Web.gif" width="248" height="40" alt="25417198" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col><col style="width: 14.2%;"></col></colgroup><thead><tr><th><p class="text-left">Time</p></th><th><p class="text-left">Multiplier</p></th><th><p class="text-left">Preset value of the multiplier</p></th><th><p class="text-left">T<sub>incr</sub> Incremental value</p></th><th><p class="text-left">T<sub>default</sub> Default value</p></th><th><p class="text-left">T<sub>min </sub>lowest possible set value</p></th><th><p class="text-left">T<sub>max</sub> highest possible set value</p></th></tr></thead><tbody><tr><td><p class="text-left"> T<sub>deadtime</sub></p></td><td><p class="text-left"> <em>tDeadtime</em></p></td><td><p class="text-left"> 30</p></td><td><p class="text-left"> 50 ms</p></td><td><p class="text-left"> 1.5 s</p></td><td><p class="text-left"> 0 s</p></td><td><p class="text-left"> 12.75 s</p></td></tr><tr><td><p class="text-left"> T<sub>report</sub></p></td><td><p class="text-left"> <em>tReport</em></p></td><td><p class="text-left"> 30</p></td><td><p class="text-left"> 5 s</p></td><td><p class="text-left"> 2 min 30 s</p></td><td><p class="text-left"> 5 s</p></td><td><p class="text-left"> 21 min 15 s</p></td></tr><tr><td><p class="text-left"> T<sub>alarmReport</sub></p></td><td><p class="text-left"> <em>tAlarmReport</em></p></td><td><p class="text-left"> 30</p></td><td><p class="text-left"> 5 s</p></td><td><p class="text-left"> 2 min 30 s</p></td><td><p class="text-left"> 5 s</p></td><td><p class="text-left"> 21 min 15 s</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tcplclib_tc3_dali/1033/safety/notice_bk_infosymbol.png" alt="27428197" /></td><td class="info-content"><p class="safety-consequence">Set the times so that as few events as possible are sent. If too many events are sent, this can have a negative effect on the behavior of the application.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="16034737803"><h2 class="subheading">Event filter</h2><div class="textmodule" id="16103496203"><p>DALI control devices are capable of sending different events. The event filter consists of an 8-bit value, where each individual bit defines whether an event is blocked or released. The event is released if the corresponding bit is set, otherwise it is blocked.</p><p>The function block <a href="ms-xhelp:///?Id=beckhoff-716e-486f-85fa-58064fbf88bf">FB_DALI103QueryEventFilter</a> can be used to read the value of the event filter; the function block <a href="ms-xhelp:///?Id=beckhoff-e683-4f4d-a4a4-4e777d20e95c">FB_DALI103SetEventFilter</a> can be used to write to it.</p><p>The event filter (see <a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d">eventFilter</a>) must be configured accordingly in order to trigger time-controlled events.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-716e-486f-85fa-58064fbf88bf"></a><a href="ms-xhelp:///?Id=beckhoff-e683-4f4d-a4a4-4e777d20e95c"></a><a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d"></a></div></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 18.5%;"></col><col style="width: 41.8%;"></col><col style="width: 39.6%;"></col></colgroup><thead><tr><th><p class="text-left"> Bit</p></th><th><p class="text-left"> Event</p></th><th><p class="text-left"> Description</p></th></tr></thead><tbody><tr><td><p class="text-left"> 0</p></td><td><p class="text-left"> <em>Measured value report</em></p></td><td><p class="text-left"> Measured Value Report event activated.</p></td></tr><tr><td><p class="text-left"> 1</p></td><td><p class="text-left"> <em>Alarm 0 activated</em></p></td><td><p class="text-left"> Alarm 0 activated-Event is active.</p></td></tr><tr><td><p class="text-left"> 2</p></td><td><p class="text-left"> <em>Alarm 0 deactivated</em></p></td><td><p class="text-left"> Alarm 0 deactivated-Event is active.</p></td></tr><tr><td><p class="text-left"> 3</p></td><td><p class="text-left"> <em>Alarm 1 activated</em></p></td><td><p class="text-left"> Alarm 1 activated-Event is active.</p></td></tr><tr><td><p class="text-left"> 4</p></td><td><p class="text-left"> <em>Alarm 1 deactivated</em></p></td><td><p class="text-left"> Alarm 1 deactivated-Event is active.</p></td></tr><tr><td><p class="text-left"> 5</p></td><td><p class="text-left"> <em>Alarm 2 activated</em></p></td><td><p class="text-left"> Alarm 2 activated-Event is active.</p></td></tr><tr><td><p class="text-left"> 6</p></td><td><p class="text-left"> <em>Alarm 2 deactivated</em></p></td><td><p class="text-left"> Alarm 2 deactivated-Event is active.</p></td></tr><tr><td><p class="text-left"> 7</p></td><td><p class="text-left"> <em>Alarm 3 activated</em></p></td><td><p class="text-left"> Alarm 3 activated-Event is active.</p></td></tr><tr><td><p class="text-left"> 8</p></td><td><p class="text-left"> <em>Alarm 3 deactivated</em></p></td><td><p class="text-left"> Alarm 3 deactivated-Event is active.</p></td></tr><tr><td><p class="text-left"> 9…15</p></td><td><p class="text-left"> <em>-</em></p></td><td><p class="text-left"> Reserved</p></td></tr></tbody></table><div class="textmodule" id="16034765707"><h2 class="subheading"><em>Input Notification</em> event</h2><p>With instance type 6 there is the possibility to release the event with the help of the event filter. The event is sent from the DALI control device by a <em>Input Notification</em> and can be received with <a href="ms-xhelp:///?Id=beckhoff-c5cd-44c1-8234-75eba47f258e">FB_DALIGetInputNotification</a>.</p><p>The events are listed in the following table.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Event Name</p>
+          </th><th>
+            <p class="text-left">Event Information</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">
+              <em>Measured Value</em>
+            </p>
+          </td><td>
+            <p class="text-left">2#1X_XXXX_XXXX</p>
+          </td><td>
+            <p class="text-left">The event contains the current measured value (9 bits).</p>
+            <p class="text-left">If the resolution is greater than 9, only a change of the input value is communicated with this event. This can then be read with <a href="ms-xhelp:///?Id=beckhoff-3e37-4608-8abd-6ac757d5d2ab">FB_DALI103QueryInputValue</a>.</p>
+            <p class="text-left">If the resolution is less than or equal to 9, this event contains the current input value.</p>
+          </td></tr><tr><td rowspan="4">
+            <p class="text-left">
+              <em>Alarm 0</em>
+            </p>
+          </td><td>
+            <p class="text-left">2#00_XXXX_XX00</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[0]</em> is 0 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_XX01</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[0]</em> is 1 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_XX10</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[0]</em> is 0 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_XX11</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[0]</em> is 1 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td rowspan="4">
+            <p class="text-left">
+              <em>Alarm 1</em>
+            </p>
+          </td><td>
+            <p class="text-left">2#00_XXXX_00XX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[1]</em> is 0 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_01XX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[1]</em> is 1 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_10XX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[1]</em> is 0 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XXXX_11XX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[1]</em> is 1 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td rowspan="4">
+            <p class="text-left">
+              <em>Alarm 2</em>
+            </p>
+          </td><td>
+            <p class="text-left">2#00_XX00_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[2]</em> is 0 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XX01_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[2]</em> is 1 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XX10_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[2]</em> is 0 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_XX11_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[2]</em> is 1 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td rowspan="4">
+            <p class="text-left">
+              <em>Alarm 3</em>
+            </p>
+          </td><td>
+            <p class="text-left">2#00_00XX_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[3]</em> is 0 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_01XX_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[3]</em> is 1 and has not changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_10XX_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[3]</em> is 0 and has changed since the last alarm event transmission.</p>
+          </td></tr><tr><td>
+            <p class="text-left">2#00_11XX_XXXX</p>
+          </td><td>
+            <p class="text-left">
+              <em>alarmIsActivated[3]</em> is 1 and has changed since the last alarm event transmission.</p>
+          </td></tr></tbody></table><p>The points marked with X can either assume the value 0 or 1 and thus combine several events or output the measured value.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c5cd-44c1-8234-75eba47f258e"></a><a href="ms-xhelp:///?Id=beckhoff-3e37-4608-8abd-6ac757d5d2ab"></a></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c5cd-44c1-8234-75eba47f258e"></a><a href="ms-xhelp:///?Id=beckhoff-3e37-4608-8abd-6ac757d5d2ab"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-716e-486f-85fa-58064fbf88bf"></a><a href="ms-xhelp:///?Id=beckhoff-e683-4f4d-a4a4-4e777d20e95c"></a><a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d"></a></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4bcc-4a96-b7d1-75344b6c1e4c"></a><a href="ms-xhelp:///?Id=beckhoff-4bcc-4a96-b7d1-75344b6c1e4c"></a></div></div><div class="textmodule" id="16103522955"><h2 class="subheading">Hysteresis</h2><p>To avoid too frequent, disturbing changes of the output value, it is possible to define a hysteresis for DALI devices with instance type 6.</p><p>A percentage value can be specified via the <a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d">hysteresis</a> variable for the calculation of a hysteresis band.</p><p>The function block <a href="ms-xhelp:///?Id=beckhoff-2233-469b-9d05-78354a062e17">FB_DALI306QueryHysteresis</a> can be used to query the value, the function block <a href="ms-xhelp:///?Id=beckhoff-7eed-4727-9c08-2003958c47ba">FB_DALI306SetHysteresis</a> can be used to specify it.</p><p>As the percentage hysteresis can lead to strong fluctuations with a low measured value, a minimum hysteresis can be specified via the variable <a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d">hysteresisMin</a>. The minimum hysteresis is an absolute value with a range from 0 to 255.</p><p>The reset value depends on the resolution of the input values specified by the vendor.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19.6%;"></col><col style="width: 80.3%;"></col></colgroup><thead><tr><th><p class="text-left"> resolution</p></th><th><p class="text-left"> Vendor-dependent reset value</p></th></tr></thead><tbody><tr><td><p class="text-left"> 1…6</p></td><td><p class="text-left"> 0</p></td></tr><tr><td><p class="text-left"> 7</p></td><td><p class="text-left"> 1</p></td></tr><tr><td><p class="text-left"> 8</p></td><td><p class="text-left"> 2</p></td></tr><tr><td><p class="text-left"> 9</p></td><td><p class="text-left"> 5</p></td></tr><tr><td><p class="text-left"> 10</p></td><td><p class="text-left"> 10</p></td></tr><tr><td><p class="text-left"> 11</p></td><td><p class="text-left"> 20</p></td></tr><tr><td><p class="text-left"> 12</p></td><td><p class="text-left"> 40</p></td></tr><tr><td><p class="text-left"> 13</p></td><td><p class="text-left"> 81</p></td></tr><tr><td><p class="text-left"> 14</p></td><td><p class="text-left"> 163</p></td></tr><tr><td><p class="text-left"> &gt; 15</p></td><td><p class="text-left"> 255</p></td></tr></tbody></table><p>The function block <a href="ms-xhelp:///?Id=beckhoff-4659-4508-9413-f4d3c044ceef">FB_DALI306QueryHysteresisMin</a> can be used to query the value, the function block <a href="ms-xhelp:///?Id=beckhoff-8885-4135-8681-246a8d65a2e2">FB_DALI306SetHysteresisMin</a> can be used to specify it manually.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d"></a><a href="ms-xhelp:///?Id=beckhoff-2233-469b-9d05-78354a062e17"></a><a href="ms-xhelp:///?Id=beckhoff-7eed-4727-9c08-2003958c47ba"></a><a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d"></a><a href="ms-xhelp:///?Id=beckhoff-4659-4508-9413-f4d3c044ceef"></a><a href="ms-xhelp:///?Id=beckhoff-8885-4135-8681-246a8d65a2e2"></a></div></div><div class="textmodule" id="16103655563"><h2 class="subheading">Deadtime timer</h2><p>Several events may not be sent from an instance at the same time. To avoid this a dead time (T<sub>deadtime</sub>) can be activated (see <a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d">tDeadtime</a>).</p><p>If the Deadtime Timer is active, an instance should not send any further events until the timer T<sub>deadtime</sub> has expired. The timer is restarted after the sending of an event.</p><p>If a new event occurs before the current event is sent, then the new event replaces the existing one. This can happen if the bus is not available or if the timer T<sub>Deadtime</sub> is in use.</p><p>If T<sub>report</sub> &lt; T<sub>deadtime</sub>, then T<sub>report</sub> = T<sub>deadtime</sub>, regardless of which value T<sub>report</sub> had before.</p><p>If T<sub>alarmReport</sub> &lt; T<sub>deadtime</sub>, then T<sub>alarmReport</sub> = T<sub>deadtime</sub>, regardless of the previous value of T<sub>alarmReport</sub>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5f19-45db-9fb9-5bf0545c577d"></a></div></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

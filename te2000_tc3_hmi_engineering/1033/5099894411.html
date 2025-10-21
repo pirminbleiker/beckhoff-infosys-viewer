@@ -1,0 +1,59 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5099894411" /><meta name="releaseid" content="36028802118858379" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Increment</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Increment" /><meta name="Microsoft.Help.Id" content="beckhoff-9fff-444b-b4d3-09f45c9b72e8" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a2ac-4c35-82b4-c38e1f984863" /><meta name="Microsoft.Help.TOCOrder" content="9510" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Increment" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Increment" /><meta name="Microsoft.Help.Keywords" content="Parameter" /><meta name="Microsoft.Help.Keywords" content="Return value" /><meta name="System.Keywords" content="Parameter" /><meta name="System.Keywords" content="Return value" /><meta name="Description" content="Version 1 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE2000 | HMI Engineering" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="5099894411" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="5099894411" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4a71-4629-a7e8-6db2231ecb8c"><span>TE2000 | TwinCAT 3 HMI Engineering</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-5099894411"><h1 class="heading" style="color:black;">Increment</h1><div class="metalist"></div><p>
+    <strong>Version 1.8</strong>
+  </p><pre class="prettyprint lang-typescript"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('5099894411-4cc')" id="5099894411-4cc_b"></button><code id="5099894411-4cc">function Increment(symbol: Symbol | undefined | null, maxValue?: number | null): void</code></pre><p>
+    <strong>Version 1.10</strong>
+  </p><pre class="prettyprint lang-typescript"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('5099894411-6cc')" id="5099894411-6cc_b"></button><code id="5099894411-6cc"><br />function Increment(ctx: TcHmi.SelectableRequired&lt;TcHmi.Context, 'success' | 'error'&gt;, symbol: TcHmi.Symbol&lt;number&gt; | null, maxValue?: number | null, stepWidth?: number | null): void</code></pre><p>The Increment function counts a numerical value in a binding upward in steps of a specified step size.</p><h2 class="subheading">Parameter</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Name</p>
+          </th><th>
+            <p class="text-left">Type</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">ctx</p>
+            <p class="text-left">
+              <strong>Available from version 1.10</strong>
+            </p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-4fd8-479c-bd5d-b164f9b29f1e">TcHmi</a>.<a href="ms-xhelp:///?Id=beckhoff-39e5-4ef9-ad10-6e793e7ae0ca">SelectableRequired</a>&lt;<a href="ms-xhelp:///?Id=beckhoff-4fd8-479c-bd5d-b164f9b29f1e">TcHmi</a>.<a href="ms-xhelp:///?Id=beckhoff-f4c4-47d4-b030-9efa0c921522">Context</a>&gt;</p>
+          </td><td>
+            <p class="text-left">Context object</p>
+            <p class="text-left">Does not need to be specified by the user when it is used in a trigger or function expression. In this case the transfer and the evaluation is done by the corresponding parser.</p>
+            <p class="text-left">Is used by the caller to indicate success or failure to the framework during execution.</p>
+            <p class="text-left">If the function is used directly in JavaScript/TypeScript, the context object must be passed in the call and evaluated if necessary.</p>
+          </td></tr><tr><td>
+            <p class="text-left">symbol</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-8ca0-4d3d-986b-493d9aee3e0c">Symbol</a>
+            </p>
+          </td><td>
+            <p class="text-left">The value to be incremented. The value must be specified as a <a href="ms-xhelp:///?Id=beckhoff-0488-4405-85b1-3586ad3a658b">binding</a> to a symbol.</p>
+          </td></tr><tr><td>
+            <p class="text-left">maxValue</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-c5bf-4207-aed2-3fdb067fe371">number</a>
+            </p>
+          </td><td>
+            <p class="text-left">A maximum value that may not be exceeded.</p>
+          </td></tr><tr><td>
+            <p class="text-left">stepWidth</p>
+          </td><td>
+            <p class="text-left">
+              <a href="ms-xhelp:///?Id=beckhoff-c5bf-4207-aed2-3fdb067fe371">number</a>
+            </p>
+          </td><td>
+            <p class="text-left">The step size with which the value is to be incremented.</p>
+          </td></tr></tbody></table><div class="p"></div><h2 class="subheading">Return value</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50%;"></col><col style="width: 50%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Type</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">void</p>
+          </td><td>
+            <p class="text-left">No return value.</p>
+          </td></tr></tbody></table><div class="p"></div><p>
+    <strong>NuGet package: </strong>
+    <a class="externallink" target="_blank" href="https://www.nuget.org/packages/Beckhoff.TwinCAT.HMI.Functions">Beckhoff.TwinCAT.HMI.Functions</a>
+  </p><div class="textmodule" id="14007505163"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/te2000_tc3_hmi_engineering/1033/safety/notice_bk_infosymbol.png" alt="43760374" /></td><td class="info-content"><p class="safety-consequence">NuGet packages are available from version 1.12.</p></td></tr></tbody></table></div><div class="textmodule" id="12267161227"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/te2000_tc3_hmi_engineering/1033/safety/notice_bk_infosymbol.png" alt="58299052" /></td><td class="info-content"><p class="safety-consequence">Available from 1.8</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

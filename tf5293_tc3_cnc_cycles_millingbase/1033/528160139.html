@@ -1,0 +1,82 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="528160139" /><meta name="releaseid" content="528160139" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameterisation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameterisation" /><meta name="Microsoft.Help.Id" content="beckhoff-94c6-40d2-a5cc-796664cbda66" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-977a-4427-ae68-54f16eb38aab" /><meta name="Microsoft.Help.TOCOrder" content="31052" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameterisation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameterisation" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="Microsoft.Help.Keywords" content="Machining directions 1-6" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Machining directions 1-6" /><meta name="Description" content="Parameterisation" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5293 | Milling Base" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="528160139" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="528160139" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-528160139"><h1 class="heading" style="color:black;">Parameterisation</h1><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 28.3%;"></col><col style="width: 71.7%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P1</p>
+</td><td><p>Reference plane default value = 0</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Retraction plane (relative to the reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P3</p>
+</td><td><p>Safety clearance (relative to the reference plane, unsigned)</p>
+</td></tr><tr><td><p>@P5</p>
+</td><td><p>Maximum infeed Z (unsigned)</p>
+</td></tr><tr><td><p>@P30</p>
+</td><td><p>Machining direction:</p>
+<p>1: from left to right</p>
+<p>2: from right to left</p>
+<p>3: from front to rear</p>
+<p>4: from rear to front</p>
+<p>5: alternating left/right</p>
+<p>6: alternating front/rear</p>
+</td></tr><tr><td><p>@P31</p>
+</td><td><p>Machining mode:</p>
+<p>"Roughing" or 1: Roughing</p>
+<p>"Finishing" or 2: Finishing (default value)</p>
+<p>"Roughing+Finishing" or 3: Roughing and finishing</p>
+</td></tr><tr><td><p>@P80</p>
+</td><td><p>1st corner X position start point</p>
+</td></tr><tr><td><p>@P81</p>
+</td><td><p>1st corner Y position start point</p>
+</td></tr><tr><td><p>@P82</p>
+</td><td><p>1st corner Z position start point</p>
+</td></tr><tr><td><p>@P83</p>
+</td><td><p>2nd corner X position end point</p>
+</td></tr><tr><td><p>@P84</p>
+</td><td><p>2nd corner Y position end point</p>
+</td></tr><tr><td><p>@P85</p>
+</td><td><p>2nd corner Z position end point</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 18.7%;"></col><col style="width: 81.3%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Maximum feed XY in mm (unsigned) default value=60 percent of current tool diameter</p>
+</td></tr><tr><td><p>@P15</p>
+</td><td><p>Finishing allowance (unsigned) default value = 0.2 mm</p>
+</td></tr><tr><td><p>@P32</p>
+</td><td><p>Feed mode in Z</p>
+<p>1: Vertical (default)</p>
+<p>2: Oscillating (central milling only in combination with @P86)</p>
+</td></tr><tr><td><p>@P42</p>
+</td><td><p>Rotate machining by 180 degrees about zero point</p>
+<p>0: no rotation (default)</p>
+<p>1: rotate by 180 degrees about zero point</p>
+</td></tr><tr><td><p>@P86</p>
+</td><td><p>Central milling</p>
+<p>0: defined machining surface (default)</p>
+<p>1: central to the defined machining surface</p>
+</td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><h2 class="subheading">Machining directions 1-6</h2><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528243595__Web.gif" width="1498" height="1086" alt="65012854" /><figcaption>Machining direction parameter 1 of 6</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528246027__Web.gif" width="1498" height="1086" alt="48244776" /><figcaption>Machining direction parameter 2 of 6</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528249483__Web.gif" width="1498" height="1086" alt="31549806" /><figcaption>Machining direction parameter 3 of 6</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528302603__Web.gif" width="1498" height="1086" alt="15512799" /><figcaption>Machining direction parameter 4 of 6</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528304523__Web.gif" width="1498" height="1086" alt="5397470" /><figcaption>Machining direction parameter 5 of 6</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/528306443__Web.gif" width="1498" height="1086" alt="48577235" /><figcaption>Machining direction parameter 6 of 6</figcaption></figure><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 3.5%;"></col><col style="width: 14.0%;"></col><col style="width: 82.6%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>No.</strong>
+</p>
+</td><td><p><strong>Machining direction</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>From left to right</p>
+</td><td><p>Feed always takes place on the left-hand side outside the workpiece in the Z direction and machining is always to the right.</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>From right to left</p>
+</td><td><p>Feed always takes place on the right-hand side outside the workpiece in the Z direction and machining is always to the left.</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>From front to rear</p>
+</td><td><p>Feed always takes place in front of the workpiece in the Z direction and machining is always to the rear.</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>From rear to front</p>
+</td><td><p>Feed always takes place behind the workpiece in the Z direction and machining is always to the front.</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>Alternating left and right</p>
+</td><td><p>Feed takes place from the front left outside the workpiece in the Z direction. Machining is to the right until the tool diameter passes over the workpiece edge. The surface is then machined in zig-zag.</p>
+</td></tr><tr><td><p>6</p>
+</td><td><p>Alternating front to rear</p>
+</td><td><p>Feed takes place from the front left outside the workpiece in the Z direction. Machining is to the rear until the tool diameter passes over the workpiece edge. The surface is then machined in zig-zag.</p>
+</td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

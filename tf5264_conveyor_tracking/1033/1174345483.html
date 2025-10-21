@@ -1,0 +1,322 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1174345483" /><meta name="releaseid" content="1174345483" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Delay time compensation</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Delay time compensation" /><meta name="Microsoft.Help.Id" content="beckhoff-755e-41bf-ba30-a66112291f82" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-962b-4647-9e26-e55f7f3b1346" /><meta name="Microsoft.Help.TOCOrder" content="30417" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Delay time compensation" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Delay time compensation" /><meta name="Microsoft.Help.Keywords" content="Delay" /><meta name="Microsoft.Help.Keywords" content="time" /><meta name="Microsoft.Help.Keywords" content="compensation" /><meta name="System.Keywords" content="Delay" /><meta name="System.Keywords" content="time" /><meta name="System.Keywords" content="compensation" /><meta name="Description" content="Delay times occur at various points between the latch moment of the actual position value and generation of command values for the machine ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5264 | Conveyor Tracking" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1174345483" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1174345483" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3e67-45ba-a501-36c44cec4583">TF5264 | Conveyor Tracking</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1174345483"><h1 class="heading" style="color:black;">Delay time compensation</h1><p>Delay times occur at various points between the latch moment of the actual position value and generation of command values for the machine.</p><p>Delays occur during transfer on the fieldbus:</p><ul class="list"><li value="1">when the latch moment of the actual value is detected by the drive and </li><li value="2">when the command value is transferred to the drive</li></ul><p>Delay times occur in the CNC due to </p><ul class="list"><li value="1">the filters set for the actual values of the conveyor (see <a href="ms-xhelp:///?Id=beckhoff-7e8c-4b0c-9ca5-fae7f07a679b">Filtering the actual values of the conveyor axis</a>) and also </li><li value="2">individual cycles may be delayed due to internal data transfer</li></ul><p>Internal delays can be minimised by optimising the scheduling of “SWITCHED” in the CNC (see CNC scheduler). </p><p>The figure below shows a schematic diagram of the effects described and the resulting error in delay time by means of an example workpiece:</p><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.49689in" height="3.35687in" viewBox="0 0 611.776 241.695" xml:space="preserve" color-interpolation-filters="sRGB" class="st17">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#d8d8d8;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st3 {fill:#ff0000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st4 {font-size:1em}
+		.st5 {fill:#00b0f0;stroke:#ffffff;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st6 {fill:#ffffff;font-family:Calibri;font-size:1.00001em}
+		.st7 {marker-end:url(#mrkr13-20);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st8 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st9 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st10 {fill:#4bacc6;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st11 {stroke:#f59d56;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st12 {stroke:#f59d56;stroke-dasharray:1.5,3;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st13 {fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st14 {marker-start:url(#mrkr13-64);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st15 {marker-start:url(#mrkr13-70);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st16 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.37313432835821}
+		.st17 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-20" class="st8" v:arrowType="13" v:arrowSize="2" v:setback="13.08" refX="-13.08" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-4.36,-4.36) " />
+		</marker>
+		<marker id="mrkr13-64" class="st8" v:arrowType="13" v:arrowSize="2" v:setback="12.6" refX="12.6" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(4.36) " />
+		</marker>
+		<marker id="mrkr13-70" class="st16" v:arrowType="13" v:arrowSize="2" v:setback="7.8" refX="7.8" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(2.68) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="shape20-1" v:mID="20" v:groupContext="shape" transform="translate(425.613,-0.375)">
+			<title>Tabelle.20</title>
+			<desc>conveyor</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="66.189" cy="151.199" width="132.38" height="180.992" />
+			<rect x="0" y="60.7028" width="132.378" height="180.992" class="st1" />
+			<text x="43.67" y="75.5" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />conveyor</text>		</g>
+		<g id="shape1-4" v:mID="1" v:groupContext="shape" transform="translate(257.285,-48.8888)">
+			<title>Tabelle.1</title>
+			<desc>conveyor drive +∆t_drive</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="44.0176" cy="222.83" width="88.04" height="37.7294" />
+			<rect x="0" y="203.965" width="88.0353" height="37.7294" class="st3" />
+			<text x="7.82" y="219.23" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />conveyor drive<v:newlineChar /><tspan x="20.33" dy="1.2em" class="st4">+</tspan>∆t_drive</text>		</g>
+		<g id="shape2-8" v:mID="2" v:groupContext="shape" transform="translate(260.859,-166.731)">
+			<title>Tabelle.2</title>
+			<desc>machine drives +∆t_drive</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="44.0176" cy="222.83" width="88.04" height="37.7294" />
+			<rect x="0" y="203.965" width="88.0353" height="37.7294" class="st3" />
+			<text x="7.13" y="219.23" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />machine drives<v:newlineChar /><tspan x="20.33" dy="1.2em" class="st4">+</tspan>∆t_drive</text>		</g>
+		<g id="shape3-12" v:mID="3" v:groupContext="shape" transform="translate(0.375,-38.9675)">
+			<title>Tabelle.3</title>
+			<desc>CNC</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="99.1417" cy="146.188" width="198.29" height="191.014" />
+			<rect x="0" y="50.6811" width="198.283" height="191.014" class="st5" />
+			<text x="4" y="65.48" class="st6" v:langID="1031"><v:paragraph /><v:tabList />CNC</text>		</g>
+		<g id="shape4-15" v:mID="4" v:groupContext="shape" transform="translate(257.285,416.076) rotate(180)">
+			<title>Tabelle.4</title>
+			<desc>bus ∆t_1</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="41.4747" cy="241.695" width="82.95" height="0" transform="rotate(180)" />
+			<path d="M0 241.69 L73.14 241.69" class="st7" />
+			<rect v:rectContext="textBkgnd" x="-52.9007" y="-237.695" width="22.8518" height="28.8001" transform="rotate(180)" class="st9" />
+			<text x="-50.13" y="-226.89" transform="rotate(180)" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />bus<v:newlineChar /><tspan x="-52.9" dy="1.2em" class="st4">∆</tspan>t_1 </text>		</g>
+		<g id="shape5-24" v:mID="5" v:groupContext="shape" transform="translate(175.82,-185.752)">
+			<title>Tabelle.5</title>
+			<desc>bus ∆t_2</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="42.5197" cy="241.695" width="85.04" height="0" />
+			<path d="M0 241.69 L75.23 241.69" class="st7" />
+			<rect v:rectContext="textBkgnd" x="31.0938" y="245.695" width="22.8518" height="28.8001" class="st9" />
+			<text x="33.87" y="256.5" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />bus<v:newlineChar /><v:paragraph v:horizAlign="1" /><tspan x="31.09" dy="1.2em" class="st4">∆</tspan>t_2 </text>		</g>
+		<g id="shape6-32" v:mID="6" v:groupContext="shape" transform="translate(25.0724,-110.926)">
+			<title>Tabelle.6</title>
+			<desc>Conveyor synchronisation + ∆t_filter</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="74.6318" cy="224.237" width="149.27" height="34.915" />
+			<rect x="0" y="206.78" width="149.264" height="34.915" class="st5" />
+			<text x="4" y="221.58" class="st6" v:langID="1031"><v:paragraph /><v:tabList />Conveyor synchronisation<v:newlineChar /><tspan x="4" dy="1.2em" class="st4">+ </tspan>∆t_filter</text>		</g>
+		<g id="shape7-36" v:mID="7" v:groupContext="shape" transform="translate(25.0724,-50.296)">
+			<title>Tabelle.7</title>
+			<desc>CNC internal data transport + ∆t_internal</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="74.6318" cy="224.237" width="149.27" height="34.915" />
+			<rect x="0" y="206.78" width="149.264" height="34.915" class="st5" />
+			<text x="4" y="221.58" class="st6" v:langID="1031"><v:paragraph /><v:tabList />CNC internal data transport<v:newlineChar /><tspan x="4" dy="1.2em" class="st4">+ </tspan>∆t_internal</text>		</g>
+		<g id="shape8-40" v:mID="8" v:groupContext="shape" transform="translate(447.785,-33.2982)">
+			<title>Tabelle.8</title>
+			<desc>workpiece</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="44.0176" cy="191.16" width="88.04" height="101.069" />
+			<rect x="0" y="140.625" width="88.0353" height="101.069" class="st10" />
+			<text x="33.42" y="194.76" class="st2" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />workpiece</text>		</g>
+		<g id="shape9-43" v:mID="9" v:groupContext="shape" transform="translate(447.785,-33.2982)">
+			<title>Tabelle.9</title>
+			<path d="M45.52 241.69 A49.6063 45.5156 90 0 1 0 192.09 A51.4631 38.429 90 0 1 38.43 140.63" class="st11" />
+		</g>
+		<g id="shape10-46" v:mID="10" v:groupContext="shape" transform="translate(447.785,-33.2982)">
+			<title>Tabelle.10</title>
+			<path d="M45.52 241.69 L45.52 229.38 A49.6063 45.5156 90 0 1 0 179.77 A51.4631 38.429 90 0 1 38.43 128.31" class="st12" />
+		</g>
+		<g id="shape11-49" v:mID="11" v:groupContext="shape" transform="translate(424.894,-203.59)">
+			<title>Tabelle.11</title>
+			<desc>Ideal curve Delayed curve</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="68.8208" cy="222.83" width="137.65" height="37.7294" />
+			<rect x="0" y="203.965" width="137.642" height="37.7294" class="st13" />
+			<text x="46.52" y="219.23" class="st2" v:langID="1031"><v:paragraph /><v:tabList /><v:tabChar />Ideal curve<v:newlineChar /><v:tabChar /><tspan x="46.52" dy="1.2em" class="st4">Delayed curve</tspan></text>		</g>
+		<g id="shape12-53" v:mID="12" v:groupContext="shape" transform="translate(429.307,-229.414)">
+			<title>Tabelle.12</title>
+			<path d="M0 241.69 L38.27 241.69" class="st11" />
+		</g>
+		<g id="shape13-56" v:mID="13" v:groupContext="shape" transform="translate(429.307,-214.958)">
+			<title>Tabelle.13</title>
+			<path d="M0 241.69 L38.27 241.69" class="st12" />
+		</g>
+		<g id="shape14-59" v:mID="14" v:groupContext="shape" transform="translate(332.637,130.971) rotate(90)">
+			<title>Tabelle.14</title>
+			<path d="M9.45 241.69 L9.81 241.69 L24.11 241.69" class="st14" />
+		</g>
+		<g id="shape16-65" v:mID="16" v:groupContext="shape" transform="translate(331.105,191.714) rotate(-90)">
+			<title>Tabelle.16</title>
+			<desc>moving direction</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="38.9764" cy="241.695" width="77.96" height="0" transform="rotate(90)" />
+			<path d="M11.7 241.69 L12.06 241.69 L77.95 241.69" class="st15" />
+			<rect v:rectContext="textBkgnd" x="232.977" y="-53.3764" width="43.694" height="28.8001" transform="rotate(90)" class="st9" />
+			<text x="240.63" y="-42.58" transform="rotate(90)" class="st2" v:langID="1031"><v:paragraph v:horizAlign="2" /><v:tabList />moving <tspan x="232.98" dy="1.2em" class="st4">direction</tspan></text>		</g>
+		<g id="shape17-74" v:mID="17" v:groupContext="shape" transform="translate(25.0724,-169.171)">
+			<title>Tabelle.17</title>
+			<desc>CNC feedforward - ∆t_feedforward</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="74.6318" cy="224.237" width="149.27" height="34.915" />
+			<rect x="0" y="206.78" width="149.264" height="34.915" class="st5" />
+			<text x="4" y="221.58" class="st6" v:langID="1031"><v:paragraph /><v:tabList />CNC feedforward<v:newlineChar /><tspan x="4" dy="1.2em" class="st4">-</tspan> ∆t_feedforward</text>		</g>
+		<g id="shape19-78" v:mID="19" v:groupContext="shape" transform="translate(329.802,72.5243) rotate(90)">
+			<title>Tabelle.19</title>
+			<path d="M9.45 241.69 L9.81 241.69 L24.11 241.69" class="st14" />
+		</g>
+	</g>
+</svg><figcaption>Schematic diagram of delay times</figcaption></div><div class="p"></div><p>The CNC has a feedforward control to compensate for errors caused by delay times. The axis parameter <a href="ms-xhelp:///?Id=beckhoff-bd3b-4467-a763-6c4694857afa">P-AXIS-00626</a> defines the delay time compensation and the position uses the delay time for feedforward control at the current filtered velocity. </p><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="8.13148in" height="3.56521in" viewBox="0 0 585.467 256.695" xml:space="preserve" color-interpolation-filters="sRGB" class="st13">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st3 {marker-end:url(#mrkr13-9);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st4 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.22935779816514}
+		.st5 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st6 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st7 {font-size:1em}
+		.st8 {marker-start:url(#mrkr13-29);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st9 {fill:none;stroke:#4bacc6;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st10 {fill:#4bacc6;font-family:Calibri;font-size:1.00001em}
+		.st11 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st12 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st13 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-9" class="st4" v:arrowType="13" v:arrowSize="2" v:setback="13.08" refX="-13.08" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-4.36,-4.36) " />
+		</marker>
+		<marker id="mrkr13-29" class="st4" v:arrowType="13" v:arrowSize="2" v:setback="12.6" refX="12.6" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(4.36) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="shape6-1" v:mID="6" v:groupContext="shape" transform="translate(398.67,-167.194)">
+			<title>Tabelle.6</title>
+			<desc>+</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="6.37795" cy="250.317" width="12.76" height="12.7559" />
+			<ellipse cx="6.37795" cy="250.317" rx="6.37795" ry="6.37795" class="st1" />
+			<text x="4" y="253.92" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />+</text>		</g>
+		<g id="shape8-4" v:mID="8" v:groupContext="shape" transform="translate(110.907,-174.012)">
+			<title>Tabelle.8</title>
+			<desc>Unfiltered conveyor pos</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="143.293" cy="256.695" width="286.59" height="0" />
+			<path d="M0 256.69 L276.78 256.69" class="st3" />
+			<rect v:rectContext="textBkgnd" x="84.5843" y="238.295" width="117.417" height="14.4001" class="st5" />
+			<text x="84.58" y="249.1" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Unfiltered conveyor pos</text>		</g>
+		<g id="shape9-12" v:mID="9" v:groupContext="shape" transform="translate(410.717,-173.717)">
+			<title>Tabelle.9</title>
+			<desc>Feedforward position of conveyor</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="82.2047" cy="256.695" width="164.41" height="0" />
+			<path d="M0 256.69 L154.6 256.69" class="st3" />
+			<rect v:rectContext="textBkgnd" x="23.3792" y="223.895" width="117.651" height="28.8001" class="st6" />
+			<text x="23.38" y="234.69" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Feedforward position of <tspan x="59.68" dy="1.2em" class="st7">conveyor</tspan></text>		</g>
+		<g id="shape10-20" v:mID="10" v:groupContext="shape" transform="translate(235.875,-77.2441)">
+			<title>Tabelle.10</title>
+			<desc>Default velocity filter</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="44.4483" cy="239.829" width="88.9" height="33.7323" />
+			<rect x="0" y="222.963" width="88.8966" height="33.7323" class="st1" />
+			<text x="6.29" y="237.76" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Default velocity <tspan x="32.78" dy="1.2em" class="st7">filter</tspan></text>		</g>
+		<g id="shape11-24" v:mID="11" v:groupContext="shape" transform="translate(124.418,-66.6968)">
+			<title>Tabelle.11</title>
+			<path d="M13.23 256.69 L12.87 256.69 L0.97 256.69 L0 227.64" class="st8" />
+		</g>
+		<g id="shape12-30" v:mID="12" v:groupContext="shape" transform="translate(387.189,-96.4016)">
+			<title>Tabelle.12</title>
+			<desc>Delay</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="18.8504" cy="238.27" width="37.71" height="36.8504" />
+			<rect x="0" y="219.845" width="37.7008" height="36.8504" class="st1" />
+			<text x="5.21" y="241.87" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Delay</text>		</g>
+		<g id="shape13-33" v:mID="13" v:groupContext="shape" transform="translate(353.001,-65.2205)">
+			<title>Tabelle.13</title>
+			<path d="M0 256.69 L53.04 256.69 L53.04 235.32" class="st3" />
+		</g>
+		<g id="shape14-38" v:mID="14" v:groupContext="shape" transform="translate(662.872,85.8315) rotate(89.2796)">
+			<title>Tabelle.14</title>
+			<path d="M9.45 256.69 L9.81 256.69 L34.39 256.69" class="st8" />
+		</g>
+		<g id="shape15-43" v:mID="15" v:groupContext="shape" transform="translate(52.2992,-1.5)">
+			<title>Tabelle.15</title>
+			<desc>Feedforward control</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="199.051" cy="182.286" width="398.11" height="148.819" />
+			<rect x="0" y="107.876" width="398.103" height="148.819" class="st9" />
+			<text x="148.82" y="249.1" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Feedforward control</text>		</g>
+		<g id="shape20-46" v:mID="20" v:groupContext="shape" transform="translate(98.1971,-168.402)">
+			<title>Tabelle.20</title>
+			<desc>+</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="6.37795" cy="250.317" width="12.76" height="12.7559" />
+			<ellipse cx="6.37795" cy="250.317" rx="6.37795" ry="6.37795" class="st1" />
+			<text x="4" y="253.92" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />+</text>		</g>
+		<g id="shape21-49" v:mID="21" v:groupContext="shape" transform="translate(10.3406,-174.307)">
+			<title>Tabelle.21</title>
+			<desc>Conveyor position</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="43.937" cy="256.695" width="87.88" height="0" />
+			<path d="M0 256.69 L78.06 256.69" class="st3" />
+			<rect v:rectContext="textBkgnd" x="20.7543" y="223.895" width="46.3653" height="28.8001" class="st6" />
+			<text x="20.75" y="234.69" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Conveyor <tspan x="24.19" dy="1.2em" class="st7">position</tspan></text>		</g>
+		<g id="shape22-57" v:mID="22" v:groupContext="shape" transform="translate(361.887,10.3406) rotate(90)">
+			<title>Tabelle.22</title>
+			<desc>Noise</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="32.6134" cy="256.695" width="65.23" height="0" transform="rotate(-90)" />
+			<path d="M0 256.69 L55.42 256.69" class="st3" />
+			<rect v:rectContext="textBkgnd" x="-270.441" y="14.2135" width="27.4925" height="14.4001" transform="rotate(-90)" class="st6" />
+			<text x="-270.44" y="25.01" transform="rotate(-90)" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Noise</text>		</g>
+		<g id="shape24-64" v:mID="24" v:groupContext="shape" transform="translate(147.572,-47.7265)">
+			<title>Tabelle.24</title>
+			<desc>Constant velocity?</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="29.7638" cy="238.27" width="59.53" height="36.8504" />
+			<rect x="0" y="219.845" width="59.5276" height="36.8504" class="st1" />
+			<text x="7.86" y="234.64" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Constant <tspan x="8.11" dy="1.2em" class="st7">velocity?</tspan></text>		</g>
+		<g id="shape26-68" v:mID="26" v:groupContext="shape" transform="translate(175.441,-84.5769)">
+			<title>Tabelle.26</title>
+			<desc>yes</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="2" />
+			<v:textRect cx="30.2168" cy="251.462" width="60.44" height="10.4664" />
+			<path d="M0 256.69 L0 246.23 L50.62 246.23" class="st3" />
+			<rect v:rectContext="textBkgnd" x="22.169" y="238.295" width="16.0958" height="14.4001" class="st6" />
+			<text x="22.17" y="249.1" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />yes</text>		</g>
+		<g id="shape27-75" v:mID="27" v:groupContext="shape" transform="translate(175.441,-38.3504)">
+			<title>Tabelle.27</title>
+			<desc>no</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="30.2168" cy="252.007" width="60.44" height="9.37613" />
+			<path d="M0 247.32 L0 256.69 L50.62 256.69" class="st3" />
+			<rect v:rectContext="textBkgnd" x="23.9005" y="251.319" width="12.6329" height="14.4001" class="st6" />
+			<text x="23.9" y="262.12" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />no</text>		</g>
+		<g id="shape29-82" v:mID="29" v:groupContext="shape" transform="translate(324.771,-36.9331)">
+			<title>Tabelle.29</title>
+			<path d="M0 199.32 L28.23 199.32 L28.23 228.41 L28.23 256.69 L0 256.69" class="st11" />
+		</g>
+		<g id="shape30-85" v:mID="30" v:groupContext="shape" transform="translate(106.724,-95.752)">
+			<title>Tabelle.30</title>
+			<desc>d/(∆t)</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="18.8504" cy="238.27" width="37.71" height="36.8504" />
+			<rect x="0" y="219.845" width="37.7008" height="36.8504" class="st1" />
+			<text x="4.35" y="241.87" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />d/(∆t)</text>		</g>
+		<g id="shape32-88" v:mID="32" v:groupContext="shape" transform="translate(379.86,82.6832) rotate(90)">
+			<title>Tabelle.32</title>
+			<path d="M0 256.69 L31.6 256.69" class="st3" />
+		</g>
+		<g id="shape33-93" v:mID="33" v:groupContext="shape" transform="translate(57.6095,-66.6968)">
+			<title>Tabelle.33</title>
+			<desc>Unfiltered velocity</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.1654" cy="242.248" width="66.34" height="28.8939" />
+			<rect x="0" y="227.801" width="66.3307" height="28.8939" class="st12" />
+			<text x="8.35" y="238.65" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Unfiltered <v:lf /><tspan x="14.29" dy="1.2em" class="st7">velocity</tspan></text>		</g>
+		<g id="shape35-97" v:mID="35" v:groupContext="shape" transform="translate(236.04,-20.8346)">
+			<title>Tabelle.35</title>
+			<desc>Dynamic velocity filter</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0" />
+			<v:textRect cx="44.4483" cy="239.829" width="88.9" height="33.7323" />
+			<rect x="0" y="222.963" width="88.8966" height="33.7323" class="st1" />
+			<text x="23.31" y="237.76" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Dynamic <tspan x="12.54" dy="1.2em" class="st7">velocity filter</tspan></text>		</g>
+	</g>
+</svg><figcaption>Block diagram of feedforward control and velocity filter</figcaption></div><div class="p"></div><p>Feedforward control assumes that the current filtered conveying velocity is constant. This is why conveyor velocities that are as constant as possible lead to better results. If the conveyor velocity fluctuates, the resulting contour error increases at higher conveyor velocities with the same delay time.</p><p>The CNC indicates the display variable synchro_lag to detect the delay time. This variable and suitable programs can <a href="ms-xhelp:///?Id=beckhoff-7cee-40d5-b06e-a9c9d761c93e">measure the delay time at start-up</a>.</p><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7e8c-4b0c-9ca5-fae7f07a679b"></a><a href="ms-xhelp:///?Id=beckhoff-bd3b-4467-a763-6c4694857afa"></a><a href="ms-xhelp:///?Id=beckhoff-7cee-40d5-b06e-a9c9d761c93e"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

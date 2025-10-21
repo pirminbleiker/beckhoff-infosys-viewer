@@ -1,0 +1,52 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="939457035" /><meta name="releaseid" content="939457035" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-325c-4ae1-a730-43976d82b0df" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8447-4f16-ad42-72b5467b3ac8" /><meta name="Microsoft.Help.TOCOrder" content="31147" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameters" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="All reference cycle parameters containing geometrical descriptions of the object to be milled must be transferred for deburring (see Programming example) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5293 | Milling Base" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="939457035" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="939457035" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f90-4c63-930e-1253bee132c1">TF5293 | Milling Base</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-939457035"><h1 class="heading" style="color:black;">Parameters</h1><p>All reference cycle parameters containing geometrical descriptions of the object to be milled must be transferred for deburring (see <a href="ms-xhelp:///?Id=beckhoff-6b62-4151-9f0e-5221d806311f">Programming example</a>).</p><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 36.1%;"></col><col style="width: 50.0%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P100</p>
+</td><td><p>Reference cycle as character string</p>
+</td></tr></tbody></table><p>Only one parameter must be defined from the following list. The other parameter is calculated from the specified parameter and the chamfer geometry data. We recommend specifying the tool radius of the milling cutter used in the reference cycle (@P104). The resulting uniform tool offset to the workpiece edge results in a uniform chamfer. However, if the machining depth is specified, it can lead to an uneven chamfer since the radius of the previous milling cutter is not included.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 15.1%;"></col><col style="width: 84.9%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P1</p>
+</td><td><p>Reference plane (absolute)</p>
+</td></tr><tr><td><p>@P2</p>
+</td><td><p>Retraction plane (absolute)</p>
+</td></tr><tr><td><p>@P3</p>
+</td><td><p>Safety clearance in Z (relative to reference plane/machining height)</p>
+</td></tr><tr><td><p>@P4</p>
+</td><td><p>Machining depth</p>
+<p>If this parameter is specified, it can lead to an uneven chamfer since the radius of the previous milling cutter is not included.</p>
+</td></tr><tr><td><p>@P104</p>
+</td><td><p>Tool radius of the milling cutter used in the reference cycle (corresponds to radial tool offset to the workpiece edge during chamfer milling)</p>
+<p>If the chamfer milling cutter radius is smaller than this tool radius, the parameters must be defined in @P4.</p>
+</td></tr></tbody></table><p>In addition, only one parameter must be defined from the following list. The other parameter is calculated internally from the specified parameter and the point angle of the chamfer cutter (@P103).</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 36.1%;"></col><col style="width: 23.6%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P101</p>
+</td><td><p>Chamfer depth</p>
+</td></tr><tr><td><p>@P102</p>
+</td><td><p>chamfer width</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 32.5%;"></col><col style="width: 67.5%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P5</p>
+</td><td><p>Maximum infeed Z (unsigned)</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Maximum infeed in XY (unsigned)</p>
+</td></tr><tr><td><p>@P103</p>
+</td><td><p>Tool point angle</p>
+<p>Default value = 90 degrees</p>
+</td></tr><tr><td><p>@P105</p>
+</td><td><p>Feed rate for machining</p>
+<p>Default value = Active feed rate at cycle call</p>
+</td></tr><tr><td><p>@P106</p>
+</td><td><p>Feed rate for infeed in Z</p>
+<p>Default value = Active feed rate at cycle call</p>
+</td></tr><tr><td><p>@P107</p>
+</td><td><p>Adjacent to the contour</p>
+<p>0: Contour chamfer (default)</p>
+<p>1: Chamfer adjacent to the contour</p>
+</td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/994510475__Web.gif" width="2000" height="1000" alt="66588669" /><figcaption>Parameter definition of variant 1</figcaption></figure><figure class="img_80"><img src="/tf5293_tc3_cnc_cycles_millingbase/1033/Images/gif/994510987__Web.gif" width="2000" height="1000" alt="62427117" /><figcaption>Parameter definition of variant 2</figcaption></figure><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6b62-4151-9f0e-5221d806311f"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

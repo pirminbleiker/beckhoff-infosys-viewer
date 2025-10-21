@@ -1,0 +1,47 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174855819" /><meta name="releaseid" content="174855819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Control Unit</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Control Unit" /><meta name="Microsoft.Help.Id" content="beckhoff-4657-4439-b00f-b761fea99c01" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a266-474e-97fc-dc0aa3ba08a5" /><meta name="Microsoft.Help.TOCOrder" content="28374" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Control Unit" /><meta name="Microsoft.Help.F1" content="Unit Control" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Control Unit" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Unit Control" /><meta name="Microsoft.Help.Keywords" content="Control" /><meta name="Microsoft.Help.Keywords" content="Unit" /><meta name="System.Keywords" content="Control" /><meta name="System.Keywords" content="Unit" /><meta name="Description" content="Control Unit" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174855819" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174855819" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174855819"><h1 class="heading" style="color:black;">Control Unit</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Operation mode</strong><span class="index-entry" id="ID0EH24O"></span><span class="index-entry" id="ID0EM24O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Control unit to switch over the operation mode and poll the current state of operation mode management, including flow control of user data.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>MC_CONTROL_MCM_MODE_STATE_UNIT, see description <a href="ms-xhelp:///?Id=beckhoff-1106-4b38-b302-da57318723a0">Control Unit with usage check</a></p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.channel_mc_control.<strong>mode_and_state</strong></p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested data</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.command_w</strong></p>
+<p><strong>.request_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499">HLI_PROC_TRANS_TO_MODE_STATE</a></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC writes command_w and reads request_r</p>
+</td></tr><tr><td colspan="2"><p>Return data</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.state_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-65f2-4c64-925f-8ce9ebceca11">HLI_IMCM_MODE_STATE</a></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td colspan="2"><p>Flow control of commanded value</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.command_semaphor_rw</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Consumption data item</strong></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>CNC accepts the commanded data if this element has the value TRUE and sets this element to the value FALSE after complete acceptance of the data.</p>
+<p>PLC can write data for commanding if this element has the value FALSE. The PLC sets this element to the value TRUE if all data to be commanded is written.</p>
+</td></tr><tr><td colspan="2"><p>Flow control of requested data</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.request_semaphor_rw</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Consumption data item</strong></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>CNC writes the data requested by the GUI if this element is FALSE and then sets this element to TRUE.</p>
+<p>PLC reads the data requested by the GUI if this value is TRUE. After the PLC fully accepts the data, the PLC sets this element to FALSE.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1106-4b38-b302-da57318723a0"></a><a href="ms-xhelp:///?Id=beckhoff-a8bc-41ca-afbf-fdf874fe1499"></a><a href="ms-xhelp:///?Id=beckhoff-65f2-4c64-925f-8ce9ebceca11"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

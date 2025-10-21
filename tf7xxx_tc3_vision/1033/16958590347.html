@@ -1,0 +1,95 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16958590347" /><meta name="releaseid" content="16958590347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>MatchDescriptorsKnnBF</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="MatchDescriptorsKnnBF" /><meta name="Microsoft.Help.Id" content="beckhoff-50ed-4bf5-85b8-73e3638c5e6a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-02f5-4b4a-b7a6-d64e14869154" /><meta name="Microsoft.Help.TOCOrder" content="40062" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="MatchDescriptorsKnnBF" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.MatchDescriptorsKnnBF" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Match descriptors (k nearest neighbors) using a brute force approach ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16958590347" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16958590347" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16958590347"><h1 class="heading" style="color:black;">MatchDescriptorsKnnBF</h1><div class="textmodule" id="7862963851"></div><p>Match descriptors (k nearest neighbors) using a brute force approach. <br />Can use available TwinCAT Job Tasks for executing parallel code regions.</p><div class="textmodule" id="16958591371"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16958591371-4cc')" id="16958591371-4cc_b"></button><code id="16958591371-4cc">HRESULT MatchDescriptorsKnnBF(<br />    HRESULT                hrPrev,<br />    ITcVnImage*            ipQueryDescriptors,<br />    ITcVnImage*            ipTrainDescriptors,<br />    ITcVnContainer*&amp;       ipMatches,<br />    ULONG                  nK,<br />    ITcVnImage*            ipMask = nullptr,<br />    bool                   bCompactResult = false,<br />    ETcVnNormalizationType eNormType = NT_L2,<br />    bool                   bCrossCheck = false<br />)</code></pre></div><div class="textmodule" id="16958593163"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipQueryDescriptors</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Query descriptors (i.e. descriptors of a reference/template image)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipTrainDescriptors</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Training descriptors (i.e. descriptors of a source/input image)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipMatches</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4">ITcVnContainer*</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns a container which is filled with the descriptor matches (ContainerType_Vector_Vector_TcVnDMatch; Non-zero interface pointers are reused.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nK</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Number of required best train matches for each query descriptor (i.e. nk := 2)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipMask</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">nullptr</p>
+                </td><td>
+                  <p class="text-left">Mask to specify permissable matches, i.e. query[i] can be matched with train[j] only if mask[i][j] != 0 (set to 0 if no mask required)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bCompactResult</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">If true, matches vector does not contain entries for fully masked-out query descriptors</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eNormType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5f26-4eee-8c62-b5484957e8bb">ETcVnNormalizationType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">NT_L2</p>
+                </td><td>
+                  <p class="text-left">Normalization type (only L1, L2, L2SQR, HAMMING, HAMMING2 supported). HAMMING2 should be used for ORB descriptors if the ORB nBriefPoints parameter is 3 or 4)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bCrossCheck</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">If true, only consistent matches are returned, i.e. query-&gt;train and train-&gt;query detect the same match (only used if nK = 1)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a"></a><a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4"></a><a href="ms-xhelp:///?Id=beckhoff-5f26-4eee-8c62-b5484957e8bb"></a></div></div><div class="textmodule" id="16958594187"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="15582386" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16958595211"><h2 class="subheading">Required License</h2><p>TC3 Vision Matching</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

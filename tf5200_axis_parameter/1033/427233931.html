@@ -1,0 +1,81 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="427233931" /><meta name="releaseid" content="427233931" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Settings of position scaling</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Settings of position scaling" /><meta name="Microsoft.Help.Id" content="beckhoff-31d4-4927-88dc-dc9c520e0ce2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1da5-4a63-9c41-947585d83c2f" /><meta name="Microsoft.Help.TOCOrder" content="27925" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Settings of position scaling" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Settings of position scaling" /><meta name="Microsoft.Help.Keywords" content="Example 1" /><meta name="Microsoft.Help.Keywords" content="Example 2" /><meta name="Microsoft.Help.Keywords" content="Example 3" /><meta name="Microsoft.Help.Keywords" content="Example 4:" /><meta name="System.Keywords" content="Example 1" /><meta name="System.Keywords" content="Example 2" /><meta name="System.Keywords" content="Example 3" /><meta name="System.Keywords" content="Example 4:" /><meta name="Description" content="Linear axis with a rotary encoder fitted to the motor with 2^20 increments per motor revolution (indirect measuring system), a gear with a gear ratio of 2:1 (input/output) and a ball screw spindle with a spindle pitch of 20 mm ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="427233931" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="427233931" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-427233931"><h1 class="heading" style="color:black;">Settings of position scaling</h1><h2 class="subheading">Example 1</h2><p>Linear axis with a rotary encoder fitted to the motor with 2^20 increments per motor revolution (indirect measuring system), a gear with a gear ratio of 2:1 (input/output) and a ball screw spindle with a spindle pitch of 20 mm.</p><figure class="img_fixed_column"><img src="/tf5200_axis_parameter/1033/Images/png/426930571__en__Web.png" width="638" height="364" alt="66447021" /><figcaption>Position scaling with rotary encoder</figcaption></figure><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 1.73cm;"></col><col style="width: 3.53cm;"></col><col style="width: 2.00cm;"></col><col style="width: 8.75cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00092</div>
+</td><td><div class="cnc-codeblock">1048576</div>
+</td><td><div class="cnc-codeblock">( incr_per_rev 2 ^ 20<br />( Increments per motor revolution</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00362</div>
+</td><td><div class="cnc-codeblock">200000</div>
+</td><td><div class="cnc-codeblock">( feed_const_num 20 mm <br />( = 200000 * 0.1 µm</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00363</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( feed_const_denom 1 revolution</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00511</div>
+</td><td><div class="cnc-codeblock">2</div>
+</td><td><div class="cnc-codeblock">( gear_fact_num gear<br />( Input revolutions</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00512</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( gear_fact_denom gear <br />( Output revolutions</div>
+</td></tr></tbody></table><div class="page-break"></div><div class="p"></div><h2 class="subheading">Example 2</h2><p>Linear axis with a linear encoder fitted to the spindle nut with a resolution of 1 µm (direct measuring system), a gear with a gear ratio of 2:1 (input/output) and a ball screw spindle with a spindle pitch of 20 mm.</p><figure class="img_fixed_column"><img src="/tf5200_axis_parameter/1033/Images/png/426932235__en__Web.png" width="623" height="354" alt="61152280" /><figcaption>Position scaling with linear encoder</figcaption></figure><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 1.75cm;"></col><col style="width: 3.50cm;"></col><col style="width: 2.00cm;"></col><col style="width: 8.75cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00092</div>
+</td><td><div class="cnc-codeblock">1000</div>
+</td><td><div class="cnc-codeblock">( incr_per_rev <br />( 1000 increments</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00362</div>
+</td><td><div class="cnc-codeblock">10000</div>
+</td><td><div class="cnc-codeblock">( feed_const_num 20 mm <br />( = 10000 * 0.1 µm</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00363</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( feed_const_denom 1 revolution</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00511</div>
+</td><td><div class="cnc-codeblock">2</div>
+</td><td><div class="cnc-codeblock">( gear_fact_num gear<br />( Input revolutions</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00512</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( gear_fact_denom gear <br />( Output revolutions</div>
+</td></tr></tbody></table><div class="page-break"></div><h2 class="subheading">Example 3</h2><p>Spindle with an encoder fitted to the motor with 2^24 increments per revolution and a gear with a gear ratio of 1:3 (input/output).</p><figure class="img_fixed_column"><img src="/tf5200_axis_parameter/1033/Images/png/427191435__en__Web.png" width="615" height="296" alt="13499615" /><figcaption>Position scaling with fitted encoder</figcaption></figure><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 1.73cm;"></col><col style="width: 3.53cm;"></col><col style="width: 2.25cm;"></col><col style="width: 8.00cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00092</div>
+</td><td><div class="cnc-codeblock">16777216</div>
+</td><td><div class="cnc-codeblock">( incr_per_rev <br />( 2^24 increments</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00362</div>
+</td><td><div class="cnc-codeblock">3600000</div>
+</td><td><div class="cnc-codeblock">( feed_const_num 1 revolution<br />( The result at the gear output is<br />(360 ° = 360 * 10000 * 0.1 µ°</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00363</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( feed_const_denom 1 revolution</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00511</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( gear_fact_num gear<br />( Input revolutions</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00512</div>
+</td><td><div class="cnc-codeblock">3</div>
+</td><td><div class="cnc-codeblock">( gear_fact_denom gear <br />( Output revolutions</div>
+</td></tr></tbody></table><div class="p"></div><div class="page-break"></div><h2 class="subheading"><strong>Example 4:</strong></h2><p>Gear ratios with numerical values with several decimal points.</p><p>Assuming:</p><ul class="list"><li value="1">A motor delivers 131072 increments per revolution.</li><li value="2">A spindle with a pitch of 1.7/8 inch and <br />a gear with a ratio of 7:1 are fitted.</li><li value="3">Notice that, after ‘expansion’, the product is less than 2^31 - 1. A factor of 1000000 would therefore be too large.</li></ul><div class="p"></div><p>Covered path per motor revolution in 0.1 um: </p><p>1.7/8 *25.4 /7 * 10000 = 7710.714285714285714 </p><div class="p"></div><p>Expand the above fraction by 10 to remove the decimal point. </p><p>(17 * 254000)/(80 * 7) </p><div class="p"></div><p>The entire fraction feed_const_num/ feed_const_denom is thus </p><figure class="img_original"><img src="/tf5200_axis_parameter/1033/Images/png/567508491__Web.png" width="225" height="66" alt="54387673" /></figure><p>Shortened by 10:</p><figure class="img_original"><img src="/tf5200_axis_parameter/1033/Images/png/567510155__Web.png" width="185" height="60" alt="19727017" /></figure><div class="p"></div><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 1.75cm;"></col><col style="width: 3.50cm;"></col><col style="width: 2.00cm;"></col><col style="width: 8.75cm;"></col></colgroup><tbody><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00092</div>
+</td><td><div class="cnc-codeblock">131072</div>
+</td><td><div class="cnc-codeblock">( incr_per_rev </div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00362</div>
+</td><td><div class="cnc-codeblock">7340032</div>
+</td><td><div class="cnc-codeblock">( feed_const_num 20 mm <br />( = 10000 * 0.1 µm</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00363</div>
+</td><td><div class="cnc-codeblock">431800</div>
+</td><td><div class="cnc-codeblock">( feed_const_denom 1 revolution</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00511</div>
+</td><td><div class="cnc-codeblock">7</div>
+</td><td><div class="cnc-codeblock">( gear_fact_num gear<br />( Input revolutions</div>
+</td></tr><tr><td><div class="cnc-codeblock"></div>
+</td><td><div class="cnc-codeblock">P-AXIS-00512</div>
+</td><td><div class="cnc-codeblock">1</div>
+</td><td><div class="cnc-codeblock">( gear_fact_denom gear <br />( Output revolutions</div>
+</td></tr></tbody></table><div class="p"></div><div class="p"></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

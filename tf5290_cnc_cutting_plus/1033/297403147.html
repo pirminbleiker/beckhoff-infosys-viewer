@@ -1,0 +1,61 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="297403147" /><meta name="releaseid" content="297403147" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Round tube, projection</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Round tube, projection" /><meta name="Microsoft.Help.Id" content="beckhoff-493e-45bf-8f39-e989fbc2c57e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d335-403b-9d89-000e09b49df9" /><meta name="Microsoft.Help.TOCOrder" content="30778" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Round tube" /><meta name="Microsoft.Help.F1" content="projection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Round tube" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.projection" /><meta name="Microsoft.Help.Keywords" content="Round" /><meta name="Microsoft.Help.Keywords" content="tube," /><meta name="Microsoft.Help.Keywords" content="projection" /><meta name="System.Keywords" content="Round" /><meta name="System.Keywords" content="tube," /><meta name="System.Keywords" content="projection" /><meta name="Description" content="With projected round tube machining, the programmed X/Y path is mapped by parallel projection onto the lateral surface of a tube ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5290 | Cutting Plus" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="297403147" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="297403147" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fc0c-4d0e-812c-fb838f1f601f">TF5290 | Cutting Plus</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-297403147"><h1 class="heading" style="color:black;">Round tube, projection</h1><p>With projected round tube machining, the programmed X/Y path is mapped by parallel projection onto the lateral surface of a tube. The distance from the tube (Z height) is kept constant by transformation on the curved tube. If the distance is changed, a Z height change can be additionally programmed.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5290_cnc_cutting_plus/1033/Images/bk_infosymbol.png" alt="25929511" /></td><td class="info-content"><p class="safety-cause">Machining is possible up to a programmable radius limit. This value is always less than the tube radius.</p><p class="safety-consequence">If a position is programmed outside this limit, processing is aborted with the error message ID 292011.</p></td></tr></tbody></table><p>Before selecting the transformation, the tube must be positioned so that the Y axis is within the set limit 'LIMIT' (see NC command #CYL [...]).</p><p>The specified feed rate refers to the original path programmed. The real feed rate of the tool in the round tube is higher, especially at the edge zone of the tube.<br /></p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="580" height="500" viewBox="0 0 580 500"><defs><style>
+      .b5adda43-0498-430f-b67f-b7e0961e8f0c {
+        stroke: #616161;
+        fill: url(#a0e9b4ab-e6f4-4945-b929-a6e4afc4ebed);
+      }
+
+      .b5adda43-0498-430f-b67f-b7e0961e8f0c, .bb9b7d3f-809e-4d39-a134-c6e5ac80679d, .e54c592c-10ba-470f-82a9-3cfda71e9c42, .ea1a52f5-b552-4ce8-95a1-baeb8f69edad {
+        stroke-width: 0.5px;
+      }
+
+      .ed60f91a-5a13-40b1-a4bf-a529ffd5a75f {
+        fill: none;
+        stroke-width: 0.75px;
+        stroke-dasharray: 4.943 4.943;
+      }
+
+      .bb9b7d3f-809e-4d39-a134-c6e5ac80679d, .e54c592c-10ba-470f-82a9-3cfda71e9c42, .ea1a52f5-b552-4ce8-95a1-baeb8f69edad, .ed60f91a-5a13-40b1-a4bf-a529ffd5a75f {
+        stroke: #00133f;
+      }
+
+      .bb9b7d3f-809e-4d39-a134-c6e5ac80679d, .e54c592c-10ba-470f-82a9-3cfda71e9c42, .ed60f91a-5a13-40b1-a4bf-a529ffd5a75f {
+        stroke-miterlimit: 1;
+      }
+
+      .ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf {
+        font-size: 18px;
+      }
+
+      .ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf, .b5ac467a-d5c7-47bf-9736-f4b88069c914, .ba1c9aaa-b3e9-438e-a648-6e4608a9ae69, .e54c592c-10ba-470f-82a9-3cfda71e9c42 {
+        fill: #00133f;
+      }
+
+      .ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf, .ba1c9aaa-b3e9-438e-a648-6e4608a9ae69, .f8208035-45d6-4254-96c6-ced19fd77e4b {
+        font-family: ArialMT, Arial;
+      }
+
+      .bd16c025-fc27-479f-8e6b-6175c1707ba5 {
+        letter-spacing: -0.018em;
+      }
+
+      .ea1a52f5-b552-4ce8-95a1-baeb8f69edad {
+        stroke-linejoin: round;
+        fill: url(#a9102785-cbee-44cd-8262-fe5535f9181c);
+      }
+
+      .ba1c9aaa-b3e9-438e-a648-6e4608a9ae69 {
+        font-size: 17px;
+      }
+
+      .f8208035-45d6-4254-96c6-ced19fd77e4b {
+        font-size: 16px;
+      }
+
+      .a254be3b-c006-4d52-a372-9deb73e13cfc {
+        font-size: 14px;
+      }
+
+      .bb9b7d3f-809e-4d39-a134-c6e5ac80679d {
+        fill: #fff;
+      }
+    </style><linearGradient id="a0e9b4ab-e6f4-4945-b929-a6e4afc4ebed" data-name="Unbenannter Verlauf 6" x1="307" y1="102" x2="307" y2="434" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.066" stop-color="#e0e0e0" /><stop offset="0.13" stop-color="#fff" /><stop offset="0.288" stop-color="#666" /><stop offset="0.328" stop-color="#6b6b6b" /><stop offset="0.376" stop-color="#797979" /><stop offset="0.426" stop-color="#909090" /><stop offset="0.479" stop-color="#b1b1b1" /><stop offset="0.483" stop-color="#b3b3b3" /><stop offset="0.556" stop-color="#8f8f8f" /><stop offset="0.71" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="a9102785-cbee-44cd-8262-fe5535f9181c" data-name="Neues Verlaufsfeld 22" x1="590.142" y1="-59.733" x2="590.142" y2="-223.155" gradientTransform="translate(-90.142 326.673)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00a3d9" /><stop offset="0.043" stop-color="#1faede" /><stop offset="0.145" stop-color="#62c6e8" /><stop offset="0.243" stop-color="#9adbf0" /><stop offset="0.332" stop-color="#c6eaf6" /><stop offset="0.411" stop-color="#e5f6fb" /><stop offset="0.478" stop-color="#f8fdfe" /><stop offset="0.525" stop-color="#fff" /><stop offset="0.565" stop-color="#f6fcfe" /><stop offset="0.631" stop-color="#ddf3fa" /><stop offset="0.715" stop-color="#b5e4f4" /><stop offset="0.813" stop-color="#7dd0ec" /><stop offset="0.922" stop-color="#37b7e1" /><stop offset="1" stop-color="#00a3d9" /></linearGradient></defs><title>2-2_1 Programmierung bei Konturprojektion (image6)</title><g id="bb81ebb9-fe10-4abe-ad2a-490a345c2325" data-name="mantelflaeche"><rect class="b5adda43-0498-430f-b67f-b7e0961e8f0c" x="141" y="102" width="332" height="332" /></g><g id="b0bfe4d0-655c-49b2-96ab-4b002e6169af" data-name="bemassung 1"><line class="ed60f91a-5a13-40b1-a4bf-a529ffd5a75f" x1="517.429" y1="267.967" x2="382.496" y2="267.967" /><line class="ed60f91a-5a13-40b1-a4bf-a529ffd5a75f" x1="517.429" y1="101.967" x2="480.496" y2="101.967" /><line class="ed60f91a-5a13-40b1-a4bf-a529ffd5a75f" x1="230.429" y1="267.967" x2="84.496" y2="267.967" /><line class="ed60f91a-5a13-40b1-a4bf-a529ffd5a75f" x1="121.949" y1="101.938" x2="84.015" y2="101.938" /><text id="ab1e4099-a8ea-4602-ab55-a162b6479a83" data-name="p9" class="ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf" transform="translate(32.846 273.78)"><tspan class="bd16c025-fc27-479f-8e6b-6175c1707ba5">Y</tspan><tspan x="11.681" y="0" xml:space="preserve"> = 0</tspan></text><text id="e3e3ee5a-8dc6-4e2a-8bda-bd12799de792" data-name="p9" class="ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf" transform="translate(16.967 106.831)">radius</text><polygon class="ea1a52f5-b552-4ce8-95a1-baeb8f69edad" points="502.426 115.196 509 115.196 500.145 103.518 491 115.196 497.543 115.196 497.543 255.262 491 255.262 500.145 266.94 509 255.262 502.426 255.262 502.426 115.196" /><text id="efe355d6-ae6f-45cf-922a-0e98362415b3" data-name="p9" class="ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf" transform="translate(516.832 190.058)">radius</text><text id="addf466e-3c78-42f4-b454-90e2191a04f4" data-name="p9" class="ba1c9aaa-b3e9-438e-a648-6e4608a9ae69" transform="translate(269.22 42.172)">projection<tspan x="-27.414" y="20.4">top view</tspan></text><line class="ed60f91a-5a13-40b1-a4bf-a529ffd5a75f" x1="121.881" y1="433.93" x2="83.948" y2="433.93" /><text id="f1606216-0f64-4cca-b509-642521d1dea1" data-name="p9" class="ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf" transform="translate(9.014 437.783) scale(1.32 1)">-</text><text class="ae1132a7-5d0c-4d3a-bbe2-a0b0727ef2bf" transform="translate(16.926 438.783)">radius</text><path class="b5ac467a-d5c7-47bf-9736-f4b88069c914" d="M324.173,213a55,55,0,0,1,0,110v0h-89.1v-110h89.007l.1,0m0-1-.094,0H234.071V324h90.1v0a56,56,0,0,0,0-112Z" /><text id="f3f90391-b1d6-4ff0-9bb0-597659b8c2ba" data-name="p9" class="ba1c9aaa-b3e9-438e-a648-6e4608a9ae69" transform="translate(264.821 262.396)"><tspan class="bd16c025-fc27-479f-8e6b-6175c1707ba5">workpiece</tspan><tspan x="18.722" y="20.4">contour</tspan></text></g><g id="ab532c6f-7a03-4baa-8e9e-a31171241d03" data-name="koordinatensystem 1"><polygon points="105.041 42.14 108.616 42.14 104.642 35.257 100.667 42.14 104.243 42.14 104.243 493.903 105.041 493.903 105.041 42.14" /><polygon points="513.874 471.704 513.874 475.28 520.757 471.305 513.874 467.331 513.874 470.907 82.111 470.907 82.111 471.704 513.874 471.704" /><text id="ec053c6e-97d9-40a2-9576-e931682407eb" data-name="p9" class="f8208035-45d6-4254-96c6-ced19fd77e4b" transform="translate(84.951 18.639)">Y<tspan class="a254be3b-c006-4d52-a372-9deb73e13cfc" x="10.672" y="5">PCS</tspan></text><text id="adf673c3-34f9-4d45-bf7c-13e35f3c5fcf" data-name="p9" class="f8208035-45d6-4254-96c6-ced19fd77e4b" transform="translate(531.845 477.052)">X<tspan class="a254be3b-c006-4d52-a372-9deb73e13cfc" x="10.672" y="5">PCS</tspan></text></g><g id="e947fb41-cccd-4417-a692-e25e6b064331" data-name="np1"><path class="e54c592c-10ba-470f-82a9-3cfda71e9c42" d="M104.642,462.305a9,9,0,0,0-9,9h9Z" /><path class="bb9b7d3f-809e-4d39-a134-c6e5ac80679d" d="M95.642,471.305a9,9,0,0,0,9,9v-9Z" /><path class="e54c592c-10ba-470f-82a9-3cfda71e9c42" d="M104.642,480.305a9,9,0,0,0,9-9h-9Z" /><path class="bb9b7d3f-809e-4d39-a134-c6e5ac80679d" d="M113.642,471.305a9,9,0,0,0-9-9v9Z" /></g></svg><figcaption>Programming with path projection</figcaption></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8911-400e-9459-141f899d6d8d"></a><a href="ms-xhelp:///?Id=beckhoff-f519-4610-b75b-2629be23180e"></a><a href="ms-xhelp:///?Id=beckhoff-6907-4c70-83e9-f2801e1e2622"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

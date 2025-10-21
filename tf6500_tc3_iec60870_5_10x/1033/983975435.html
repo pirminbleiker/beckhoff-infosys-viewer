@@ -1,0 +1,202 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="983975435" /><meta name="releaseid" content="18014399493457419" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Group configuration flags</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Group configuration flags" /><meta name="Microsoft.Help.Id" content="beckhoff-2ffa-40ef-9dcd-5b1b2afdda1d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d7bc-48e9-81c6-9a46e84c98be" /><meta name="Microsoft.Help.TOCOrder" content="34429" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Group configuration flags" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Group configuration flags" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="The group flags are used to assign application objects (data points) to certain groups ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_IEC60870_5_10x (TwinCAT v3.1.4012.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="983975435" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="983975435" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4b10-4798-a442-871dcb262c49"><span>TF6500 | TwinCAT 3 IEC 60870-5-10x</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-983975435"><h1 class="heading" style="color:black;">Group configuration flags</h1><p>The group flags are used to assign application objects (data points) to certain groups. The group flags for station query and count transfer are defined as follows:</p><ul class="list"><li value="1">Station interrogation: All application objects that were assigned to group 1 to 16 automatically also belong to the global group: IEC870_GRP_INROGEN;</li><li value="2">Count transfer: All application objects that were assigned to group 1 to 4 automatically also belong to the global group: IEC870_GRP_REQCOGEN;</li></ul><p>Automatic assignment of the application objects to the global group can be prevented by masking the relevant bits during configuration.</p><p>Examples:</p><p>IEC870_GRP_INRO3 AND NOT IEC870_GRP_INROGEN </p><p>or</p><p>IEC870_GRP_REQCO1 AND NOT IEC870_GRP_REQCOGEN </p><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 28.1%;"></col><col style="width: 28.1%;"></col><col style="width: 43.7%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Constant</p></th><th>
+<p class="text-left">Value</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td colspan="3">
+<p class="text-left"><strong>Station interrogation</strong> </p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INROGEN</p>
+</td><td>
+<p class="text-left">16#00000001</p>
+</td><td>
+<p class="text-left">Queried through general query (station or global)</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO1</p>
+</td><td>
+<p class="text-left">16#00000003</p>
+</td><td>
+<p class="text-left">Queried through station query of group 1</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO2</p>
+</td><td>
+<p class="text-left">16#00000005</p>
+</td><td>
+<p class="text-left">Queried through station query of group 2</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO3</p>
+</td><td>
+<p class="text-left">16#00000009</p>
+</td><td>
+<p class="text-left">Queried through station query of group 3</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO4</p>
+</td><td>
+<p class="text-left">16#00000011</p>
+</td><td>
+<p class="text-left">Queried through station query of group 4</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO5</p>
+</td><td>
+<p class="text-left">16#00000021</p>
+</td><td>
+<p class="text-left">Queried through station query of group 5</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO6</p>
+</td><td>
+<p class="text-left">16#00000041</p>
+</td><td>
+<p class="text-left">Queried through station query of group 6</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO7</p>
+</td><td>
+<p class="text-left">16#00000081</p>
+</td><td>
+<p class="text-left">Queried through station query of group 7</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO8</p>
+</td><td>
+<p class="text-left">16#00000101</p>
+</td><td>
+<p class="text-left">Queried through station query of group 8</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO9</p>
+</td><td>
+<p class="text-left">16#00000201</p>
+</td><td>
+<p class="text-left">Queried through station query of group 9</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO10</p>
+</td><td>
+<p class="text-left">16#00000401</p>
+</td><td>
+<p class="text-left">Queried through station query of group 10</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO11</p>
+</td><td>
+<p class="text-left">16#00000801</p>
+</td><td>
+<p class="text-left">Queried through station query of group 11</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO12</p>
+</td><td>
+<p class="text-left">16#00001001</p>
+</td><td>
+<p class="text-left">Queried through station query of group 12</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO13</p>
+</td><td>
+<p class="text-left">16#00002001</p>
+</td><td>
+<p class="text-left">Queried through station query of group 13</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO14</p>
+</td><td>
+<p class="text-left">16#00004001</p>
+</td><td>
+<p class="text-left">Queried through station query of group 14</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO15</p>
+</td><td>
+<p class="text-left">16#00008001</p>
+</td><td>
+<p class="text-left">Queried through station query of group 15</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_INRO16</p>
+</td><td>
+<p class="text-left">16#00010001</p>
+</td><td>
+<p class="text-left">Queried through station query of group 16</p>
+</td></tr><tr><td colspan="3">
+<p class="text-left"><strong>Count transfer</strong> </p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REQCOGEN</p>
+</td><td>
+<p class="text-left">16#00020000</p>
+</td><td>
+<p class="text-left">Queried through general counter query</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REQCO1</p>
+</td><td>
+<p class="text-left">16#00060000</p>
+</td><td>
+<p class="text-left">Queried through counter query of group 1</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REQCO2</p>
+</td><td>
+<p class="text-left">16#000A0000</p>
+</td><td>
+<p class="text-left">Queried through counter query of group 2</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REQCO3</p>
+</td><td>
+<p class="text-left">16#00120000</p>
+</td><td>
+<p class="text-left">Queried through counter query of group 3</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REQCO4</p>
+</td><td>
+<p class="text-left">16#00220000</p>
+</td><td>
+<p class="text-left">Queried through counter query of group 4</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_LOCFREEZE</p>
+</td><td>
+<p class="text-left">16#00400000</p>
+</td><td>
+<p class="text-left">Enables cyclic local relocation of the counter values</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_LOCRESET</p>
+</td><td>
+<p class="text-left">16#00800000</p>
+</td><td>
+<p class="text-left">Enables cyclic local resetting of the counter values</p>
+</td></tr><tr><td colspan="3">
+<p class="text-left"><strong>Others</strong> </p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_IV_OFF</p>
+</td><td>
+<p class="text-left">16#01000000</p>
+</td><td>
+<p class="text-left">Disables setting of the quality flag: Invalid (IV)</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_REVERSE</p>
+</td><td>
+<p class="text-left">16#02000000</p>
+</td><td>
+<p class="text-left">Object is used in reverse direction (reserved)</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_SELECTCMD</p>
+</td><td>
+<p class="text-left">16#04000000</p>
+</td><td>
+<p class="text-left">Force command selection/execution for this data point (reserved)</p>
+</td></tr><tr><td>
+<p class="text-left">not defined</p>
+</td><td>
+<p class="text-left">16#08000000</p>
+</td><td>
+<p class="text-left">not used (reserved)</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_USERCMD</p>
+</td><td>
+<p class="text-left">16#10000000</p>
+</td><td>
+<p class="text-left">User-defined command (reserved)</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_BACKGROUND</p>
+</td><td>
+<p class="text-left">16#20000000</p>
+</td><td>
+<p class="text-left">Enables background query for this data point</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_PERCYC</p>
+</td><td>
+<p class="text-left">16#40000000</p>
+</td><td>
+<p class="text-left">Enables periodic/cyclic data transfer for this data point</p>
+</td></tr><tr><td>
+<p class="text-left">IEC870_GRP_SPONTOFF</p>
+</td><td>
+<p class="text-left">16#80000000</p>
+</td><td>
+<p class="text-left">Disables spontaneous data transfer for this data point</p>
+</td></tr></tbody></table><div class="p"></div><div class="textmodule" id="985353611"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target system type</p></th><th><p class="text-left">PLC libraries to be linked (category group)</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4012.0</p></td><td><p class="text-left">PC oder CX (x86, x64, Arm®)</p></td><td><p class="text-left">Tc2_IEC60870_5_10x (Communication-&gt;IEC60870)<br />Tc2_SerialCom (Communication-&gt;Serial)<br />Tc2_TcpIp (Communication-&gt;TcpIp)<br />Tc2_Utilities (System)</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

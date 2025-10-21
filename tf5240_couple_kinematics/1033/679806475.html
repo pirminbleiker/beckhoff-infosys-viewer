@@ -1,0 +1,53 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="679806475" /><meta name="releaseid" content="679806475" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Axis parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Axis parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-f4cc-4401-8b50-4501736055c2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-59e4-4247-aa2f-1eaaff61ce5d" /><meta name="Microsoft.Help.TOCOrder" content="30277" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Axis parameters" /><meta name="Microsoft.Help.F1" content="parameters Axis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Axis parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Axis" /><meta name="Microsoft.Help.Keywords" content="Axis" /><meta name="Microsoft.Help.Keywords" content="parameters" /><meta name="System.Keywords" content="Axis" /><meta name="System.Keywords" content="parameters" /><meta name="Description" content="This parameter defines the drive type for each axis ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5240 | Couple kinematics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="679806475" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="679806475" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5293-45e3-be11-45d6ae2bcee4">TF5240 | Couple kinematics</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-679806475"><h1 class="heading" style="color:black;">Axis parameters</h1><div class="textmodule" id="129545867"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00020</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EHZBI"></span><strong>Drive type</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the drive type for each axis. A choice of drive types can be made for each axis:</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.antr_typ</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1  : Conventional drive interface</p>
+<p>2  : SERCOS drive interface</p>
+<p>3  : PROFIDRIVE MC drive interface</p>
+<p>4  : Drive simulation</p>
+<p>5  : Beckhoff Lightbus drive interface</p>
+<p>6  : Drive interface +-10V over field bus (terminal)</p>
+<p>7  : RT Ethernet drive interface</p>
+<p>8  : CANopen drive interface</p>
+<p>16  : Virtual axis</p>
+<p>32  : CAN bus</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0x0004</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>This entry is not adopted when the axis parameter list is updated. Updates only become effective when the controller is rebooted.</p>
+<p>Axis parameter block data can be divided into drive type dependent and drive type independent parameters.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="130099723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00118</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EL6BI"></span><strong>Define axis as measurement axis</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The parameter must be assigned to TRUE for all axes that participate in a measurement traverse.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>kenngr.messachse</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f4cc-4401-8b50-4501736055c2"></a><a href="ms-xhelp:///?Id=beckhoff-f4cc-4401-8b50-4501736055c2"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

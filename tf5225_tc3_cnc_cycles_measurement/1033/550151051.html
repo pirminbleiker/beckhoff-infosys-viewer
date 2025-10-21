@@ -1,0 +1,409 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="550151051" /><meta name="releaseid" content="550151051" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Process (internal cycle)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Process (internal cycle)" /><meta name="Microsoft.Help.Id" content="beckhoff-8d0f-49da-916e-c326051571b4" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-acb3-4530-867c-066a701cf941" /><meta name="Microsoft.Help.TOCOrder" content="29873" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Process (internal cycle)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Process (internal cycle)" /><meta name="Microsoft.Help.Keywords" content="Process" /><meta name="Microsoft.Help.Keywords" content="(internal" /><meta name="Microsoft.Help.Keywords" content="cycle)" /><meta name="System.Keywords" content="Process" /><meta name="System.Keywords" content="(internal" /><meta name="System.Keywords" content="cycle)" /><meta name="Description" content="Starting position before the cycle is called: The touch probe must be positioned either manually or in automatic mode as centrally as possible and at a short clearance above the first sphere ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5225 | Measurement" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="550151051" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="550151051" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5aed-4721-ac9c-63c7f8d1c4d6">TF5225 | Measurement</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-550151051"><h1 class="heading" style="color:black;">Process (internal cycle)</h1><p>Starting position before the cycle is called: The touch probe must be positioned either manually or in automatic mode as centrally as possible and at a short clearance above the first sphere. It stands vertically, i.e. the touch probe rotation stands at 0. In addition, the touch probe must be in initial position.</p><p>The position of the touch probe in the Z axis is retained for all pre-positions.</p><p>The internal cycle process can be described as follows:</p><ol class="list"><li value="1">The touch probe first runs a measurement in the Z direction and a total of four lateral measurements, after which it returns to the starting position. If a measurement repetition was specified in @P88 to enhance accuracy, the measurement is repeated, whereby the lateral measurements take place at the calculated height of the equator.</li><li value="2">The touch probe approaches the second pre-position specified in @P41 and @P43 with constant Z position.</li><li value="3">The second sphere is measured in the same way as in step 1.</li><li value="4">The touch probe approaches the third pre-position specified in @P42 and @P44 with constant Z position.</li><li value="5">The third sphere is measured in the same way as in step 1.</li><li value="6">The touch probe returns to the starting position.</li></ol><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1078" height="510" viewBox="0 0 1078 510"><defs><style>
+      .ae62ada1-4c94-4a8f-9681-3caa9c9ac3a9, .ae77fcf0-32e7-4aa3-acc5-70631d85d1e1, .b05710ca-86bd-4716-b669-ce6a740af576, .bf3cbf8d-b062-4aa8-8fbe-482fc97f5a6f, .f34535a6-2911-4301-b693-7db769d8aaec {
+        stroke: #5c5c5c;
+      }
+
+      .a45ff254-aa43-4ef3-8c9d-673e4330bf43, .a632a06d-31a6-42a1-aff0-77e83785e959, .a8b4a19f-46a3-4b24-a36c-185d0487b020, .a9528d60-6828-4fb8-b3c3-ff8ca09313a6, .aa5eae45-de86-40f0-a807-a141ae07e40e, .ae62ada1-4c94-4a8f-9681-3caa9c9ac3a9, .ae77fcf0-32e7-4aa3-acc5-70631d85d1e1, .aecdf279-1714-46e6-823c-7e8b35ef632c, .aedb77d9-b315-4a01-8102-269004b829a7, .af213688-9947-4046-b558-24a6a3df5f77, .b05710ca-86bd-4716-b669-ce6a740af576, .b0986121-d9eb-4ade-936c-ef8eb36c1c83, .b246f9f4-458f-4b6a-94d1-4cf57b6afc8c, .b3b8cc7a-b51b-4198-b9ee-827c9f615df3, .b8eed06f-0409-4f2b-9a05-79935bc07031, .be41f21a-373f-48a3-bee5-981c4b7b2c38, .e4487c91-1a57-454a-a1d1-d89729bd7688, .e9909d88-6858-4b7e-a3ae-4b67a2eeb9bc, .e9d09c85-b728-4f59-938a-6c6c6fbf0368, .eca8381e-c93c-47c4-9054-15d8223e92d1, .ee1df2b6-c4b7-4165-9f3d-24cb250ade72, .eeb49b82-c765-40ae-9445-2f925dd66977, .f34535a6-2911-4301-b693-7db769d8aaec, .f914d2fd-a51d-4066-a436-800251a1f077, .fe077a89-50f4-4219-8668-9b35b31eed0c {
+        stroke-linejoin: round;
+      }
+
+      .a0b0684a-c699-4ccd-82ca-24a93775d750, .a29d9a07-3b7e-4b68-a0b8-1f3cddf43e2a, .a3ff56e8-366a-498a-9d49-9aa93e64ce67, .a45ff254-aa43-4ef3-8c9d-673e4330bf43, .a468d5ce-9167-4f77-bacc-ee86e9d3c97f, .a5a1374b-9d72-4ee5-a4af-ebc11438d277, .a65a1284-cee0-4b03-a10f-7e1c92d298c9, .a6ed133a-e89c-4322-b576-6971ea4b07e9, .aa5eae45-de86-40f0-a807-a141ae07e40e, .aa817687-0397-482e-b121-5df61b52b515, .aac80d1b-252e-4790-8c9c-2c9da37bcf3d, .ad06f011-8de1-44c2-b5dc-530e20450eb5, .ae62ada1-4c94-4a8f-9681-3caa9c9ac3a9, .ae77fcf0-32e7-4aa3-acc5-70631d85d1e1, .ae79a7d5-b11a-4200-bf53-425c22e20f48, .aecdf279-1714-46e6-823c-7e8b35ef632c, .aedb77d9-b315-4a01-8102-269004b829a7, .af213688-9947-4046-b558-24a6a3df5f77, .afb68741-e850-4ae8-b2bb-3bf841791e7a, .afcc01b7-55fd-4c37-b6d4-0bdb04c2c57c, .b00464e2-0534-4abf-bf77-81bdba4cba58, .b05710ca-86bd-4716-b669-ce6a740af576, .b0986121-d9eb-4ade-936c-ef8eb36c1c83, .b1cc43f3-9619-4250-96e0-2ead201961a0, .b246f9f4-458f-4b6a-94d1-4cf57b6afc8c, .b29a8888-4f58-447d-a834-ba0f7d099e33, .b3b8cc7a-b51b-4198-b9ee-827c9f615df3, .b4026ad2-21d1-4118-8676-14fcc1339f59, .b437e91f-e2f9-4321-a31e-32f9cd61294b, .b51ce0a3-303e-4f70-8721-b20db5db530a, .b77dd2c1-64a7-40c6-9e9f-77e2cdf96339, .b7e49c22-886c-4a52-9cf8-0577231fa5c2, .b83dea45-6007-4fa2-98bf-99c1e563ea77, .b8eed06f-0409-4f2b-9a05-79935bc07031, .ba84f345-ef5d-41b0-ba61-c0f5820fc0f4, .bb3453f6-0139-4606-aed9-b272fe77c3e8, .bb81061e-7c14-468c-b042-8329f45ebd93, .bbcb163a-20dd-4942-9505-3ce9b89db42f, .bc3e6c32-3794-4aab-9452-88fc443e9a6d, .bc9749fd-0ed5-4371-a332-fa999988b01f, .bd9b3126-07f6-464d-aa85-1a2689653b3e, .bdb4bf5d-3cd3-44db-b9db-a2d54bf29e38, .bdf4da03-0b44-452b-9f3d-ad4f8d437c0e, .be41f21a-373f-48a3-bee5-981c4b7b2c38, .bf3cbf8d-b062-4aa8-8fbe-482fc97f5a6f, .e2833d5b-a1ab-4f78-a4e3-9643bb528df2, .e365ccfd-cbfa-44a9-8c1e-6078f69dde29, .e440630e-cf1e-4d3e-a460-a25ad8ad107b, .e4487c91-1a57-454a-a1d1-d89729bd7688, .e4c373b0-2225-4a0f-80a0-15f4cc3918dd, .e9909d88-6858-4b7e-a3ae-4b67a2eeb9bc, .e9d09c85-b728-4f59-938a-6c6c6fbf0368, .ea34eb35-3ba1-4c41-8e9f-b2a094a98a87, .eb2d991a-fc47-4883-8ea0-4d3b3bde5f14, .eb464a0e-ec5c-4cdf-a7e1-82cc73ebf17e, .eca8381e-c93c-47c4-9054-15d8223e92d1, .ed0437cd-a1e3-4d7b-85f0-a58712e978f5, .ee1df2b6-c4b7-4165-9f3d-24cb250ade72, .eeb49b82-c765-40ae-9445-2f925dd66977, .f018f765-ebc8-4189-9ecb-fec04c791427, .f06e047a-6f52-4c7a-978f-084cbc5055cb, .f085b261-2eaf-4032-9f3c-06e95dccd798, .f10d4d5b-8853-4a4e-ac0b-b5f7d5ad9734, .f34535a6-2911-4301-b693-7db769d8aaec, .f7a3291c-157f-49aa-8dbd-ac4fea0b171a, .f914d2fd-a51d-4066-a436-800251a1f077, .f9684084-0253-4db9-88f0-018e47c00129, .f9bf6c98-bfc0-41d8-82d7-b0a76d9ba09d, .f9e92449-75e4-43b2-b13d-e8af9fcdc075, .fdc70538-9988-4db5-83b3-f53eed7450db, .fdeb2ef9-505e-4af2-866e-98f78bc8f47d, .fe077a89-50f4-4219-8668-9b35b31eed0c {
+        stroke-width: 0.5px;
+      }
+
+      .f34535a6-2911-4301-b693-7db769d8aaec {
+        fill: url(#b6a7716c-b67e-4b58-9987-6cb4e4352cfd);
+      }
+
+      .f1bea1df-ea3a-4ca6-9fd8-ab6cf9e79244 {
+        fill: url(#e74e8210-f71f-4219-9656-f10f20d99978);
+      }
+
+      .bb81061e-7c14-468c-b042-8329f45ebd93, .bbcb163a-20dd-4942-9505-3ce9b89db42f, .bc3e6c32-3794-4aab-9452-88fc443e9a6d, .bd9b3126-07f6-464d-aa85-1a2689653b3e, .f1bea1df-ea3a-4ca6-9fd8-ab6cf9e79244 {
+        filter: url(#b95084e7-66be-474f-af5a-ab2073deb310);
+      }
+
+      .ae62ada1-4c94-4a8f-9681-3caa9c9ac3a9 {
+        fill: url(#a61a37c1-1236-48bb-9d41-a44e1ec25863);
+      }
+
+      .a0b0684a-c699-4ccd-82ca-24a93775d750, .a2633784-398c-4ef7-a079-efaba2978bc4, .a29d9a07-3b7e-4b68-a0b8-1f3cddf43e2a, .a468d5ce-9167-4f77-bacc-ee86e9d3c97f, .a5a1374b-9d72-4ee5-a4af-ebc11438d277, .a65a1284-cee0-4b03-a10f-7e1c92d298c9, .a6ed133a-e89c-4322-b576-6971ea4b07e9, .aa817687-0397-482e-b121-5df61b52b515, .aac80d1b-252e-4790-8c9c-2c9da37bcf3d, .ad06f011-8de1-44c2-b5dc-530e20450eb5, .ae79a7d5-b11a-4200-bf53-425c22e20f48, .afcc01b7-55fd-4c37-b6d4-0bdb04c2c57c, .b29a8888-4f58-447d-a834-ba0f7d099e33, .b437e91f-e2f9-4321-a31e-32f9cd61294b, .b51ce0a3-303e-4f70-8721-b20db5db530a, .b77dd2c1-64a7-40c6-9e9f-77e2cdf96339, .b7e49c22-886c-4a52-9cf8-0577231fa5c2, .ba84f345-ef5d-41b0-ba61-c0f5820fc0f4, .bb3453f6-0139-4606-aed9-b272fe77c3e8, .bb81061e-7c14-468c-b042-8329f45ebd93, .bbcb163a-20dd-4942-9505-3ce9b89db42f, .bc3e6c32-3794-4aab-9452-88fc443e9a6d, .bd9b3126-07f6-464d-aa85-1a2689653b3e, .bdb4bf5d-3cd3-44db-b9db-a2d54bf29e38, .bdf4da03-0b44-452b-9f3d-ad4f8d437c0e, .e440630e-cf1e-4d3e-a460-a25ad8ad107b, .eb2d991a-fc47-4883-8ea0-4d3b3bde5f14, .eb464a0e-ec5c-4cdf-a7e1-82cc73ebf17e, .f018f765-ebc8-4189-9ecb-fec04c791427, .f06e047a-6f52-4c7a-978f-084cbc5055cb, .f085b261-2eaf-4032-9f3c-06e95dccd798, .f7a3291c-157f-49aa-8dbd-ac4fea0b171a, .f9e92449-75e4-43b2-b13d-e8af9fcdc075, .fdc70538-9988-4db5-83b3-f53eed7450db, .fdeb2ef9-505e-4af2-866e-98f78bc8f47d {
+        stroke: #616161;
+      }
+
+      .bbcb163a-20dd-4942-9505-3ce9b89db42f {
+        fill: url(#fc18af66-525a-47d5-a9cd-78fcc60a0200);
+      }
+
+      .bd9b3126-07f6-464d-aa85-1a2689653b3e {
+        fill: url(#b461587c-706b-49b8-a9a3-29c843a04351);
+      }
+
+      .bc3e6c32-3794-4aab-9452-88fc443e9a6d {
+        fill: url(#b553efa9-6f3b-406b-8bd8-10b2e5e85997);
+      }
+
+      .bb81061e-7c14-468c-b042-8329f45ebd93 {
+        fill: url(#ae36edeb-a822-464e-a21c-ca5ae3f1b90e);
+      }
+
+      .a6533098-35a4-46b8-be80-841270eecdf9 {
+        mask: url(#e02fe50c-b844-4335-b8cf-643485cbbb93);
+      }
+
+      .b05710ca-86bd-4716-b669-ce6a740af576 {
+        fill: #545454;
+        fill-opacity: 0.27;
+        stroke-linecap: round;
+        opacity: 0.44;
+      }
+
+      .aebb9e72-89c6-46c5-be6a-b1d9e5aaa225 {
+        mask: url(#b95c3ead-c908-4794-8d62-16bd7916597c);
+      }
+
+      .b4a4323c-890f-4660-9d2a-7f8c8cc17df5, .e440630e-cf1e-4d3e-a460-a25ad8ad107b {
+        fill: #3f3f3f;
+      }
+
+      .b4a4323c-890f-4660-9d2a-7f8c8cc17df5 {
+        opacity: 0.75;
+      }
+
+      .ae77fcf0-32e7-4aa3-acc5-70631d85d1e1 {
+        fill: url(#b3ff3d5d-8bbe-4973-8274-658fa20c8e9b);
+      }
+
+      .af52a16a-bcb8-4f61-81ba-fbfad13e335d {
+        mask: url(#b44f3922-fefe-4049-8526-35c365f8ed74);
+      }
+
+      .b0986121-d9eb-4ade-936c-ef8eb36c1c83 {
+        stroke: #717171;
+        fill: url(#f9eb0c7e-3fac-4a7a-ada6-d4e4945f34fd);
+      }
+
+      .a0b0684a-c699-4ccd-82ca-24a93775d750, .a2633784-398c-4ef7-a079-efaba2978bc4, .a632a06d-31a6-42a1-aff0-77e83785e959, .a8b4a19f-46a3-4b24-a36c-185d0487b020, .a9528d60-6828-4fb8-b3c3-ff8ca09313a6, .b7ff049a-adc2-4405-934c-f35d6b45e981, .e0ea7acd-9828-4275-a030-48b576cb0f1a, .ebf611bf-df41-4926-9013-23c0aabc4593, .f0fccb00-189d-454b-a58f-11b9d92a0c1a {
+        fill: none;
+      }
+
+      .bf3cbf8d-b062-4aa8-8fbe-482fc97f5a6f {
+        fill: url(#a4e21025-8351-4cf2-a459-756a8656a641);
+      }
+
+      .ae79a7d5-b11a-4200-bf53-425c22e20f48 {
+        fill: url(#a8550e8f-12e0-4308-ad05-d564b3b20cb1);
+      }
+
+      .a3ff56e8-366a-498a-9d49-9aa93e64ce67, .a45ff254-aa43-4ef3-8c9d-673e4330bf43, .aa5eae45-de86-40f0-a807-a141ae07e40e, .aecdf279-1714-46e6-823c-7e8b35ef632c, .aedb77d9-b315-4a01-8102-269004b829a7, .af213688-9947-4046-b558-24a6a3df5f77, .b246f9f4-458f-4b6a-94d1-4cf57b6afc8c, .b3b8cc7a-b51b-4198-b9ee-827c9f615df3, .b8eed06f-0409-4f2b-9a05-79935bc07031, .be41f21a-373f-48a3-bee5-981c4b7b2c38, .e2833d5b-a1ab-4f78-a4e3-9643bb528df2, .e4487c91-1a57-454a-a1d1-d89729bd7688, .e9909d88-6858-4b7e-a3ae-4b67a2eeb9bc, .e9d09c85-b728-4f59-938a-6c6c6fbf0368, .eca8381e-c93c-47c4-9054-15d8223e92d1, .ee1df2b6-c4b7-4165-9f3d-24cb250ade72, .eeb49b82-c765-40ae-9445-2f925dd66977, .f914d2fd-a51d-4066-a436-800251a1f077, .f9684084-0253-4db9-88f0-018e47c00129, .fe077a89-50f4-4219-8668-9b35b31eed0c {
+        stroke: #00133f;
+      }
+
+      .a45ff254-aa43-4ef3-8c9d-673e4330bf43 {
+        fill: url(#a5cbfbe2-f589-498f-b8c5-304549b3bcab);
+      }
+
+      .a3ff56e8-366a-498a-9d49-9aa93e64ce67, .e2833d5b-a1ab-4f78-a4e3-9643bb528df2, .ebf611bf-df41-4926-9013-23c0aabc4593, .f9684084-0253-4db9-88f0-018e47c00129 {
+        stroke-miterlimit: 1;
+      }
+
+      .f9684084-0253-4db9-88f0-018e47c00129 {
+        fill: url(#e3588731-99c2-4ef4-a557-d0260de5a943);
+      }
+
+      .eb2d991a-fc47-4883-8ea0-4d3b3bde5f14 {
+        fill: url(#a35d19f5-fc43-41a1-826a-9db3fd7db490);
+      }
+
+      .bcc1dc3c-e837-4338-bc17-b01bb03cf522 {
+        mask: url(#aae0d9ee-0270-4727-8328-6d39f75d5622);
+      }
+
+      .aa817687-0397-482e-b121-5df61b52b515 {
+        fill: url(#b97f9e0f-a4f7-46c0-bae0-59473834710a);
+      }
+
+      .a6ed133a-e89c-4322-b576-6971ea4b07e9, .afcc01b7-55fd-4c37-b6d4-0bdb04c2c57c, .f06e047a-6f52-4c7a-978f-084cbc5055cb, .fdeb2ef9-505e-4af2-866e-98f78bc8f47d {
+        opacity: 0.2;
+      }
+
+      .a6ed133a-e89c-4322-b576-6971ea4b07e9 {
+        fill: url(#bf3c4f06-c288-4c71-8cb3-2b31efa055c6);
+      }
+
+      .b246f9f4-458f-4b6a-94d1-4cf57b6afc8c {
+        fill: url(#e01bfc5f-eee4-4481-a49f-daca39131884);
+      }
+
+      .b3b8cc7a-b51b-4198-b9ee-827c9f615df3 {
+        fill: url(#fb05e840-52c7-4610-95ed-79d7a4ce58dd);
+      }
+
+      .aecdf279-1714-46e6-823c-7e8b35ef632c {
+        fill: url(#aec18032-bbd6-4c02-b3d2-865f720cc16f);
+      }
+
+      .a468d5ce-9167-4f77-bacc-ee86e9d3c97f {
+        fill: url(#fb1c61e7-7ee6-4399-8b97-df085ba87971);
+      }
+
+      .b6d722dc-655c-475d-aa4a-1455ab134e72 {
+        mask: url(#bac28022-15e4-4967-a7a1-b38dd837c647);
+      }
+
+      .f085b261-2eaf-4032-9f3c-06e95dccd798 {
+        fill: url(#eab8e8c0-8d4e-4343-a10d-62028cc0e18f);
+      }
+
+      .afcc01b7-55fd-4c37-b6d4-0bdb04c2c57c {
+        fill: url(#a76e917f-a24a-4db3-b2ee-8f0a91f2dd3c);
+      }
+
+      .a65a1284-cee0-4b03-a10f-7e1c92d298c9 {
+        fill: url(#a4b6b9fc-b429-4e46-b7b6-53adcd5f5290);
+      }
+
+      .b6933f35-4bfd-425a-9b85-e2695b294057 {
+        mask: url(#b11cd113-f5e5-4cb6-bc97-6f18ad5a2289);
+      }
+
+      .b29a8888-4f58-447d-a834-ba0f7d099e33 {
+        fill: url(#a7dcb529-ac86-4628-bb65-58789c47eecd);
+      }
+
+      .fdeb2ef9-505e-4af2-866e-98f78bc8f47d {
+        fill: url(#bb83586a-be6a-4047-9941-7f4973feec0f);
+      }
+
+      .aac80d1b-252e-4790-8c9c-2c9da37bcf3d {
+        fill: url(#a41270e3-bf55-4359-92a2-678eac03779c);
+      }
+
+      .eb1b27da-4af2-4360-a235-1f10f4b55593 {
+        mask: url(#b6c72950-5b88-4614-b8c2-234a33586500);
+      }
+
+      .fdc70538-9988-4db5-83b3-f53eed7450db {
+        fill: url(#e9942e43-9a0e-462b-b16f-22d5989a340e);
+      }
+
+      .f06e047a-6f52-4c7a-978f-084cbc5055cb {
+        fill: url(#a40fc760-61e9-4d91-a012-ac8e7bb13b29);
+      }
+
+      .a632a06d-31a6-42a1-aff0-77e83785e959, .a8b4a19f-46a3-4b24-a36c-185d0487b020, .a9528d60-6828-4fb8-b3c3-ff8ca09313a6, .b7ff049a-adc2-4405-934c-f35d6b45e981, .e0ea7acd-9828-4275-a030-48b576cb0f1a, .ebf611bf-df41-4926-9013-23c0aabc4593 {
+        stroke: #01436b;
+      }
+
+      .a2633784-398c-4ef7-a079-efaba2978bc4, .a632a06d-31a6-42a1-aff0-77e83785e959, .a9528d60-6828-4fb8-b3c3-ff8ca09313a6, .e0ea7acd-9828-4275-a030-48b576cb0f1a, .ebf611bf-df41-4926-9013-23c0aabc4593 {
+        stroke-width: 0.75px;
+      }
+
+      .e0ea7acd-9828-4275-a030-48b576cb0f1a {
+        stroke-dasharray: 1 4;
+      }
+
+      .af213688-9947-4046-b558-24a6a3df5f77 {
+        fill: url(#b7474b6c-d319-458a-9ae6-922a8fe8c905);
+      }
+
+      .e2833d5b-a1ab-4f78-a4e3-9643bb528df2 {
+        fill: url(#fd600925-ebf7-463e-a479-00841034e06e);
+      }
+
+      .a3ff56e8-366a-498a-9d49-9aa93e64ce67 {
+        fill: url(#a684f445-4e5b-4b52-a007-f50a2638de7b);
+      }
+
+      .a632a06d-31a6-42a1-aff0-77e83785e959, .ebf611bf-df41-4926-9013-23c0aabc4593 {
+        stroke-dasharray: 6 6;
+      }
+
+      .a2c42c9a-a864-42a7-a38b-20f03c74420f, .b0f0c86b-2b50-460e-b49c-7ed2dc4458c8, .e25d7185-41b3-4452-b129-f7dc35338443, .ec5bff88-68b7-4eb5-9ab7-8f47f92d066f, .f3ad72e8-d276-4ef7-bd78-b4acaa3baf49 {
+        fill: #01436b;
+      }
+
+      .b0f0c86b-2b50-460e-b49c-7ed2dc4458c8 {
+        font-size: 21.74908px;
+      }
+
+      .b0f0c86b-2b50-460e-b49c-7ed2dc4458c8, .e25d7185-41b3-4452-b129-f7dc35338443, .ec5bff88-68b7-4eb5-9ab7-8f47f92d066f, .f3ad72e8-d276-4ef7-bd78-b4acaa3baf49 {
+        font-family: ArialMT, Arial;
+      }
+
+      .fe077a89-50f4-4219-8668-9b35b31eed0c {
+        fill: url(#ae28fca9-ff72-4cb2-b8fd-b302a17c34ed);
+      }
+
+      .ee1df2b6-c4b7-4165-9f3d-24cb250ade72 {
+        fill: url(#a1d7cc58-0f7e-4df9-9eac-65bd222d7ca4);
+      }
+
+      .be41f21a-373f-48a3-bee5-981c4b7b2c38 {
+        fill: url(#fe8d88bc-f22c-43e4-8416-92aac145b9cb);
+      }
+
+      .b8eed06f-0409-4f2b-9a05-79935bc07031 {
+        fill: url(#a7cc0101-a3d0-465a-9fae-5a1dbe31dc1f);
+      }
+
+      .e9d09c85-b728-4f59-938a-6c6c6fbf0368 {
+        fill: url(#bc6b2c4d-4bdd-430b-8fde-5fcdbdfe7e15);
+      }
+
+      .e4487c91-1a57-454a-a1d1-d89729bd7688 {
+        fill: url(#b3b8fa22-b733-41c9-a493-886eef37d6c0);
+      }
+
+      .aedb77d9-b315-4a01-8102-269004b829a7 {
+        fill: url(#bb67b88e-4021-4b5d-adc7-06141fef0bb6);
+      }
+
+      .e9909d88-6858-4b7e-a3ae-4b67a2eeb9bc {
+        fill: url(#b942e03f-1c77-4ad0-9d7f-233dde692a56);
+      }
+
+      .aa5eae45-de86-40f0-a807-a141ae07e40e {
+        fill: url(#f0d0a1ad-257c-4cee-bfe0-33af0237a0ff);
+      }
+
+      .eca8381e-c93c-47c4-9054-15d8223e92d1 {
+        fill: url(#a35fee85-6589-429f-a7ad-7bd0b74208b7);
+      }
+
+      .f914d2fd-a51d-4066-a436-800251a1f077 {
+        fill: url(#a64f4bad-8ea6-4723-958b-b9f6a9070274);
+      }
+
+      .eeb49b82-c765-40ae-9445-2f925dd66977 {
+        fill: url(#b36e873e-0297-40f8-af30-b43129da71f2);
+      }
+
+      .e25d7185-41b3-4452-b129-f7dc35338443 {
+        font-size: 25px;
+      }
+
+      .b00464e2-0534-4abf-bf77-81bdba4cba58, .b1cc43f3-9619-4250-96e0-2ead201961a0, .b4026ad2-21d1-4118-8676-14fcc1339f59, .e365ccfd-cbfa-44a9-8c1e-6078f69dde29, .e4c373b0-2225-4a0f-80a0-15f4cc3918dd, .ea34eb35-3ba1-4c41-8e9f-b2a094a98a87, .ed0437cd-a1e3-4d7b-85f0-a58712e978f5, .f9bf6c98-bfc0-41d8-82d7-b0a76d9ba09d {
+        stroke: #3f0400;
+      }
+
+      .b4026ad2-21d1-4118-8676-14fcc1339f59 {
+        fill: url(#baacd571-732a-46a4-8b00-5bcc98d9110c);
+      }
+
+      .afb68741-e850-4ae8-b2bb-3bf841791e7a, .b83dea45-6007-4fa2-98bf-99c1e563ea77, .bc9749fd-0ed5-4371-a332-fa999988b01f, .f10d4d5b-8853-4a4e-ac0b-b5f7d5ad9734 {
+        stroke: #676767;
+      }
+
+      .b83dea45-6007-4fa2-98bf-99c1e563ea77 {
+        fill: url(#b0882037-3882-4dc2-9450-e020874b2445);
+      }
+
+      .bc9749fd-0ed5-4371-a332-fa999988b01f {
+        fill: url(#ebe3b364-ce60-48cb-90f9-40d1b9dccc53);
+      }
+
+      .a5a1374b-9d72-4ee5-a4af-ebc11438d277 {
+        fill: url(#a3042adf-7280-48e3-9a41-c11ce9bb93f0);
+      }
+
+      .f018f765-ebc8-4189-9ecb-fec04c791427 {
+        fill: url(#e80558f4-27d9-492d-bedf-9129eed248f4);
+      }
+
+      .a29d9a07-3b7e-4b68-a0b8-1f3cddf43e2a {
+        fill: url(#e2326b15-f9c9-4c7a-afa9-5d59a53eb1ff);
+      }
+
+      .bb3453f6-0139-4606-aed9-b272fe77c3e8 {
+        fill: url(#baef0421-87f0-45ab-803b-da30db178b9d);
+      }
+
+      .f9e92449-75e4-43b2-b13d-e8af9fcdc075 {
+        fill: url(#bfa6dcab-cfd5-4099-8b73-e93a0a20156d);
+      }
+
+      .bdf4da03-0b44-452b-9f3d-ad4f8d437c0e {
+        fill: #757575;
+      }
+
+      .ba84f345-ef5d-41b0-ba61-c0f5820fc0f4 {
+        fill: url(#a80ea566-320b-480a-8f69-d6cb9e928204);
+      }
+
+      .f7a3291c-157f-49aa-8dbd-ac4fea0b171a {
+        fill: url(#ab44219e-bb0e-48d2-98fd-85533c87c73b);
+      }
+
+      .e365ccfd-cbfa-44a9-8c1e-6078f69dde29 {
+        fill: url(#a95f04c1-07ba-47c8-a673-0168499b0586);
+      }
+
+      .b00464e2-0534-4abf-bf77-81bdba4cba58 {
+        fill: url(#a1f22484-e388-4186-96b2-857df6d40a85);
+      }
+
+      .ea34eb35-3ba1-4c41-8e9f-b2a094a98a87 {
+        fill: url(#f36aad90-240b-44d4-92e9-65215b8a9a14);
+      }
+
+      .ed0437cd-a1e3-4d7b-85f0-a58712e978f5 {
+        fill: url(#afba386f-2a6a-413d-86aa-2d945a96e6f1);
+      }
+
+      .f9bf6c98-bfc0-41d8-82d7-b0a76d9ba09d {
+        fill: url(#bb3cc514-bb9a-4643-a720-a889e331c447);
+      }
+
+      .afb68741-e850-4ae8-b2bb-3bf841791e7a {
+        fill: url(#b6b6fa17-976a-403d-bbf5-275fc5657e00);
+      }
+
+      .f10d4d5b-8853-4a4e-ac0b-b5f7d5ad9734 {
+        fill: url(#bceead54-9ca5-41b7-a9de-5cf1a42bdbdd);
+      }
+
+      .b437e91f-e2f9-4321-a31e-32f9cd61294b {
+        fill: url(#ac7f6ea7-7ed4-421d-9dc0-d074602c9d52);
+      }
+
+      .b51ce0a3-303e-4f70-8721-b20db5db530a {
+        fill: url(#a5450a5d-9b40-4530-95ba-335065777644);
+      }
+
+      .b77dd2c1-64a7-40c6-9e9f-77e2cdf96339 {
+        fill: url(#ff8085e2-4574-45bf-98de-7e02d895e17e);
+      }
+
+      .eb464a0e-ec5c-4cdf-a7e1-82cc73ebf17e {
+        fill: url(#e5e9458b-43b2-4492-9a9c-1e857161e001);
+      }
+
+      .b7e49c22-886c-4a52-9cf8-0577231fa5c2 {
+        fill: url(#fbc3d9e9-2fe2-4108-a87e-b8a3bfa43c53);
+      }
+
+      .ad06f011-8de1-44c2-b5dc-530e20450eb5 {
+        fill: url(#a40ca2ee-7de1-4a6a-8140-f13026a2c266);
+      }
+
+      .bdb4bf5d-3cd3-44db-b9db-a2d54bf29e38 {
+        fill: url(#ec9e1f5f-574d-41f7-aead-367d9074c38a);
+      }
+
+      .b1cc43f3-9619-4250-96e0-2ead201961a0 {
+        fill: url(#a5082fae-d782-4a02-9217-4135aa0e26e5);
+      }
+
+      .e4c373b0-2225-4a0f-80a0-15f4cc3918dd {
+        fill: url(#b28bd80c-9ef8-44a3-ad2a-f90bda9f8845);
+      }
+
+      .ec5bff88-68b7-4eb5-9ab7-8f47f92d066f, .f3ad72e8-d276-4ef7-bd78-b4acaa3baf49 {
+        font-size: 20px;
+      }
+
+      .f3ad72e8-d276-4ef7-bd78-b4acaa3baf49 {
+        letter-spacing: -0.01807em;
+      }
+    </style><linearGradient id="b6a7716c-b67e-4b58-9987-6cb4e4352cfd" x1="201.30207" y1="427.93431" x2="207.60994" y2="400.61192" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="0.14912" stop-color="#cdcdcd" /><stop offset="0.38381" stop-color="#858585" /><stop offset="0.59481" stop-color="#4c4c4c" /><stop offset="0.77426" stop-color="#232323" /><stop offset="0.91511" stop-color="#090909" /><stop offset="1" /></linearGradient><radialGradient id="e74e8210-f71f-4219-9656-f10f20d99978" data-name="Unbenannter Verlauf 51" cx="719.3435" cy="392.20995" r="27.87474" gradientTransform="translate(-319.86 -85.7831) scale(1.66598 1.19325)" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.0927" stop-color="#2a2a2a" /><stop offset="0.22863" stop-color="#626262" /><stop offset="0.36548" stop-color="#929292" /><stop offset="0.50026" stop-color="#b9b9b9" /><stop offset="0.63245" stop-color="#d8d8d8" /><stop offset="0.76143" stop-color="#eee" /><stop offset="0.88569" stop-color="#fbfbfb" /><stop offset="1" stop-color="#fff" /></radialGradient><linearGradient id="a61a37c1-1236-48bb-9d41-a44e1ec25863" x1="242.54635" y1="435.97356" x2="248.84663" y2="408.68402" xlink:href="#b6a7716c-b67e-4b58-9987-6cb4e4352cfd" /><linearGradient id="fc18af66-525a-47d5-a9cd-78fcc60a0200" data-name="Unbenannter Verlauf 46" x1="852.47703" y1="389.2128" x2="852.47703" y2="340.70375" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="0.37264" stop-color="#fdfdfd" /><stop offset="0.50689" stop-color="#f6f6f6" /><stop offset="0.60258" stop-color="#ebebeb" /><stop offset="0.67999" stop-color="#dadada" /><stop offset="0.74626" stop-color="#c4c4c4" /><stop offset="0.80498" stop-color="#a8a8a8" /><stop offset="0.8581" stop-color="#888" /><stop offset="0.90691" stop-color="#626262" /><stop offset="0.95232" stop-color="#373737" /><stop offset="0.99262" stop-color="#090909" /><stop offset="1" /></linearGradient><linearGradient id="b461587c-706b-49b8-a9a3-29c843a04351" x1="402.64192" y1="398.59562" x2="402.64192" y2="366.17099" xlink:href="#fc18af66-525a-47d5-a9cd-78fcc60a0200" /><linearGradient id="b553efa9-6f3b-406b-8bd8-10b2e5e85997" x1="311.07308" y1="302.65366" x2="311.07308" y2="270.22904" xlink:href="#fc18af66-525a-47d5-a9cd-78fcc60a0200" /><linearGradient id="ae36edeb-a822-464e-a21c-ca5ae3f1b90e" x1="110.68635" y1="369.64178" x2="110.68635" y2="337.21716" xlink:href="#fc18af66-525a-47d5-a9cd-78fcc60a0200" /><mask id="e02fe50c-b844-4335-b8cf-643485cbbb93" x="-21.39791" y="351.99033" width="492.26239" height="135.86799" maskUnits="userSpaceOnUse"><polygon id="babbbe01-9122-4514-9cf0-018ac0c98d28" data-name="form1 3" class="f34535a6-2911-4301-b693-7db769d8aaec" points="-21.148 376.578 -21.119 352.24 429.318 451.797 429.311 479.422 -21.148 376.578" /></mask><filter id="b95084e7-66be-474f-af5a-ab2073deb310" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0" /></filter><mask id="b95c3ead-c908-4794-8d62-16bd7916597c" x="824.71978" y="355.2758" width="107.66463" height="53.88894" maskUnits="userSpaceOnUse"><ellipse class="f1bea1df-ea3a-4ca6-9fd8-ab6cf9e79244" cx="878.55209" cy="382.22027" rx="53.83231" ry="26.94447" /></mask><linearGradient id="b3ff3d5d-8bbe-4973-8274-658fa20c8e9b" x1="82.39133" y1="507.03518" x2="409.57845" y2="340.32501" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6e6e6e" /><stop offset="0.3293" stop-color="#f7f7f7" /><stop offset="0.5" stop-color="#8c8c8c" /><stop offset="0.5914" stop-color="#c7c7c7" /><stop offset="1" stop-color="#7a7a7a" /></linearGradient><mask id="b44f3922-fefe-4049-8526-35c365f8ed74" x="19.82601" y="360.14628" width="451.03847" height="127.71204" maskUnits="userSpaceOnUse"><polygon id="aca6da26-fafe-4651-876e-c766c36d0d70" data-name="form1 3" class="ae62ada1-4c94-4a8f-9681-3caa9c9ac3a9" points="20.143 384.628 20.137 360.695 470.452 459.846 470.452 487.446 20.143 384.628" /></mask><linearGradient id="f9eb0c7e-3fac-4a7a-ada6-d4e4945f34fd" data-name="Neues Verlaufsfeld 10" x1="187.74443" y1="486.90477" x2="368.59984" y2="246.90153" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#c2c2c2" /><stop offset="0.19282" stop-color="#e1e1e1" /><stop offset="0.37254" stop-color="#f7f7f7" /><stop offset="0.4879" stop-color="#fff" /><stop offset="0.99462" stop-color="#c2c2c2" /></linearGradient><linearGradient id="a4e21025-8351-4cf2-a459-756a8656a641" x1="775.68522" y1="460.40355" x2="1090.81515" y2="299.83683" xlink:href="#b3ff3d5d-8bbe-4973-8274-658fa20c8e9b" /><linearGradient id="a8550e8f-12e0-4308-ad05-d564b3b20cb1" x1="822.84186" y1="455.87616" x2="1032.96717" y2="245.75085" xlink:href="#f9eb0c7e-3fac-4a7a-ada6-d4e4945f34fd" /><linearGradient id="a5cbfbe2-f589-498f-b8c5-304549b3bcab" data-name="Neues Verlaufsfeld 9" x1="876.45576" y1="199.2439" x2="897.71722" y2="219.93292" gradientTransform="matrix(0.9795, 0.2015, -0.2015, 0.9795, -52.75507, -111.20116)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#dffdff" /><stop offset="0.16969" stop-color="#bff0f9" /><stop offset="0.54372" stop-color="#6ccfeb" /><stop offset="1" stop-color="#00a3d9" /></linearGradient><linearGradient id="e3588731-99c2-4ef4-a557-d0260de5a943" x1="117.10008" y1="35.26794" x2="157.79439" y2="35.26794" gradientTransform="translate(1035.53702 210.82282) rotate(147.24274)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a35d19f5-fc43-41a1-826a-9db3fd7db490" data-name="Unbenannter Verlauf 52" x1="826.40197" y1="364.95828" x2="878.55209" y2="364.95828" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.13038" stop-color="#fff" /><stop offset="0.31048" stop-color="#666" /><stop offset="0.33918" stop-color="#6b6b6b" /><stop offset="0.37248" stop-color="#797979" /><stop offset="0.40807" stop-color="#909090" /><stop offset="0.44506" stop-color="#b1b1b1" /><stop offset="0.44758" stop-color="#b3b3b3" /><stop offset="0.51613" stop-color="#8f8f8f" /><stop offset="0.65995" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><mask id="aae0d9ee-0270-4727-8328-6d39f75d5622" x="826.15068" y="340.09174" width="52.65142" height="49.37106" maskUnits="userSpaceOnUse"><path id="aa0fe249-975a-4c42-9463-d97995867873" data-name="messtaster7" class="bbcb163a-20dd-4942-9505-3ce9b89db42f" d="M852.01354,347.28739c-19.46725,0-25.61157-6.56154-25.61157-6.56154l.07734,38.08855s1.69044,10.50982,24.4662,10.39751c26.18825-.13641,27.60658-10.39751,27.60658-10.39751V340.70375S871.47738,347.28739,852.01354,347.28739Z" /></mask><radialGradient id="b97f9e0f-a4f7-46c0-bae0-59473834710a" data-name="Unbenannter Verlauf 29" cx="834.34812" cy="275.47466" r="81.05516" gradientTransform="translate(70.03776 20.92763) scale(0.92421 0.92421)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="1" stop-color="#525252" /></radialGradient><radialGradient id="bf3c4f06-c288-4c71-8cb3-2b31efa055c6" data-name="Unbenannter Verlauf 34" cx="834.34812" cy="275.47466" r="81.05516" gradientTransform="translate(70.03776 20.92763) scale(0.92421 0.92421)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="0.27308" stop-color="#fdfdfd" /><stop offset="0.41071" stop-color="#f5f5f5" /><stop offset="0.5181" stop-color="#e8e8e8" /><stop offset="0.60987" stop-color="#d5d5d5" /><stop offset="0.69164" stop-color="#bcbcbc" /><stop offset="0.76629" stop-color="#9e9e9e" /><stop offset="0.83562" stop-color="#7a7a7a" /><stop offset="0.90067" stop-color="#515151" /><stop offset="0.96006" stop-color="#232323" /><stop offset="1" /></radialGradient><linearGradient id="e01bfc5f-eee4-4481-a49f-daca39131884" x1="557.89518" y1="373.21279" x2="589.27694" y2="373.21279" gradientTransform="translate(1035.53702 210.82282) rotate(147.24274)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="fb05e840-52c7-4610-95ed-79d7a4ce58dd" x1="536.98739" y1="253.10714" x2="566.64189" y2="253.10714" gradientTransform="translate(1035.53702 210.82282) rotate(147.24274)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="aec18032-bbd6-4c02-b3d2-865f720cc16f" x1="761.68999" y1="423.45605" x2="794.41458" y2="423.45605" gradientTransform="translate(1035.53702 210.82282) rotate(147.24274)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="fb1c61e7-7ee6-4399-8b97-df085ba87971" x1="383.06259" y1="382.38331" x2="422.22124" y2="382.38331" xlink:href="#a35d19f5-fc43-41a1-826a-9db3fd7db490" /><mask id="bac28022-15e4-4967-a7a1-b38dd837c647" x="382.81109" y="365.55326" width="39.66014" height="33.29236" maskUnits="userSpaceOnUse"><path id="b5fa75ce-f307-45b7-9693-7dd35631acc0" data-name="messtaster7" class="bd9b3126-07f6-464d-aa85-1a2689653b3e" d="M402.29389,371.11454c-14.61763,0-19.2313-4.92695-19.2313-4.92695l.05808,24.60005s1.26932,7.89164,18.37126,7.80731c19.6643-.10243,20.72931-7.80731,20.72931-7.80731V366.171S416.909,371.11454,402.29389,371.11454Z" /></mask><radialGradient id="eab8e8c0-8d4e-4343-a10d-62028cc0e18f" cx="364.13352" cy="307.06115" r="62.86301" gradientTransform="translate(84.36274 24.78556) rotate(3.10382) scale(0.8948 0.8948)" xlink:href="#b97f9e0f-a4f7-46c0-bae0-59473834710a" /><radialGradient id="a76e917f-a24a-4db3-b2ee-8f0a91f2dd3c" cx="364.13352" cy="307.06115" r="62.86301" gradientTransform="translate(84.36274 24.78556) rotate(3.10382) scale(0.8948 0.8948)" xlink:href="#bf3c4f06-c288-4c71-8cb3-2b31efa055c6" /><linearGradient id="a4b6b9fc-b429-4e46-b7b6-53adcd5f5290" x1="291.49376" y1="286.44135" x2="330.6524" y2="286.44135" xlink:href="#a35d19f5-fc43-41a1-826a-9db3fd7db490" /><mask id="b11cd113-f5e5-4cb6-bc97-6f18ad5a2289" x="291.24226" y="269.6113" width="39.66014" height="33.29236" maskUnits="userSpaceOnUse"><path id="b0836e99-9904-42e0-a5f5-34bc0e7a5d51" data-name="messtaster7" class="bc3e6c32-3794-4aab-9452-88fc443e9a6d" d="M310.72505,275.17258c-14.61762,0-19.23129-4.92695-19.23129-4.92695l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V270.229S325.34012,275.17258,310.72505,275.17258Z" /></mask><radialGradient id="a7dcb529-ac86-4628-bb65-58789c47eecd" cx="261.79964" cy="199.84004" r="62.86301" gradientTransform="matrix(0.89349, 0.04845, -0.04845, 0.89349, 79.0336, 29.60285)" xlink:href="#b97f9e0f-a4f7-46c0-bae0-59473834710a" /><radialGradient id="bb83586a-be6a-4047-9941-7f4973feec0f" cx="261.79964" cy="199.84004" r="62.86301" gradientTransform="matrix(0.89349, 0.04845, -0.04845, 0.89349, 79.0336, 29.60285)" xlink:href="#bf3c4f06-c288-4c71-8cb3-2b31efa055c6" /><linearGradient id="a41270e3-bf55-4359-92a2-678eac03779c" x1="91.10703" y1="353.42947" x2="130.26567" y2="353.42947" xlink:href="#a35d19f5-fc43-41a1-826a-9db3fd7db490" /><mask id="b6c72950-5b88-4614-b8c2-234a33586500" x="90.85553" y="336.59942" width="39.66014" height="33.29236" maskUnits="userSpaceOnUse"><path id="a04cdf69-aa7d-4e49-bf58-0eee65e3a61e" data-name="messtaster7" class="bb81061e-7c14-468c-b042-8329f45ebd93" d="M110.33832,342.1607c-14.61762,0-19.23129-4.927-19.23129-4.927l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V337.21716S124.95339,342.1607,110.33832,342.1607Z" /></mask><radialGradient id="e9942e43-9a0e-462b-b16f-22d5989a340e" cx="37.855" cy="274.70343" r="62.86301" gradientTransform="matrix(0.89349, 0.04845, -0.04845, 0.89349, 82.36675, 40.55114)" xlink:href="#b97f9e0f-a4f7-46c0-bae0-59473834710a" /><radialGradient id="a40fc760-61e9-4d91-a012-ac8e7bb13b29" cx="37.855" cy="274.70343" r="62.86301" gradientTransform="matrix(0.89349, 0.04845, -0.04845, 0.89349, 82.36675, 40.55114)" xlink:href="#bf3c4f06-c288-4c71-8cb3-2b31efa055c6" /><linearGradient id="b7474b6c-d319-458a-9ae6-922a8fe8c905" x1="378.6727" y1="-113.40484" x2="417.72923" y2="-113.40484" gradientTransform="translate(739.51042 -174.09852) rotate(90)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="fd600925-ebf7-463e-a479-00841034e06e" x1="-15.16598" y1="365.20308" x2="6.64796" y2="386.05017" gradientTransform="matrix(-0.984, -0.1781, 0.1781, -0.984, 860.91103, 668.88178)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a684f445-4e5b-4b52-a007-f50a2638de7b" x1="752.82732" y1="396.38721" x2="794.79503" y2="396.38721" gradientTransform="matrix(0.8487, -0.5289, 0.5289, 0.8487, -66.25727, 391.65467)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="ae28fca9-ff72-4cb2-b8fd-b302a17c34ed" x1="356.575" y1="256.55546" x2="372.55844" y2="272.10855" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a1d7cc58-0f7e-4df9-9eac-65bd222d7ca4" x1="339.66717" y1="428.21266" x2="369.01189" y2="428.21266" gradientTransform="translate(739.51042 -174.09852) rotate(90)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="fe8d88bc-f22c-43e4-8416-92aac145b9cb" x1="550.49125" y1="329.17379" x2="566.98445" y2="344.93597" gradientTransform="matrix(-0.984, -0.1781, 0.1781, -0.984, 860.91103, 668.88178)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a7cc0101-a3d0-465a-9fae-5a1dbe31dc1f" x1="343.60727" y1="59.68011" x2="376.66225" y2="59.68011" gradientTransform="matrix(0.8487, -0.5289, 0.5289, 0.8487, -66.25727, 391.65467)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="bc6b2c4d-4bdd-430b-8fde-5fcdbdfe7e15" x1="467.28599" y1="328.5488" x2="483.1319" y2="343.96807" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="b3b8fa22-b733-41c9-a493-886eef37d6c0" x1="436.39464" y1="336.40235" x2="465.86657" y2="336.40235" gradientTransform="translate(739.51042 -174.09852) rotate(90)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="bb67b88e-4021-4b5d-adc7-06141fef0bb6" x1="442.95926" y1="250.34377" x2="459.54592" y2="266.19527" gradientTransform="matrix(-0.984, -0.1781, 0.1781, -0.984, 860.91103, 668.88178)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="b942e03f-1c77-4ad0-9d7f-233dde692a56" x1="372.41065" y1="190.59242" x2="402.81208" y2="190.59242" gradientTransform="matrix(0.8487, -0.5289, 0.5289, 0.8487, -66.25727, 391.65467)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="f0d0a1ad-257c-4cee-bfe0-33af0237a0ff" x1="176.33616" y1="358.53636" x2="192.02297" y2="373.80081" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a35fee85-6589-429f-a7ad-7bd0b74208b7" x1="407.51631" y1="628.28721" x2="437.05371" y2="628.28721" gradientTransform="translate(739.51042 -174.09852) rotate(90)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="a64f4bad-8ea6-4723-958b-b9f6a9070274" x1="137.91565" y1="11.68369" x2="171.00513" y2="11.68369" gradientTransform="matrix(0.8487, -0.5289, 0.5289, 0.8487, -66.25727, 391.65467)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><linearGradient id="b36e873e-0297-40f8-af30-b43129da71f2" x1="735.61887" y1="225.94049" x2="752.35865" y2="241.93832" gradientTransform="matrix(-0.984, -0.1781, 0.1781, -0.984, 860.91103, 668.88178)" xlink:href="#a5cbfbe2-f589-498f-b8c5-304549b3bcab" /><radialGradient id="baacd571-732a-46a4-8b00-5bcc98d9110c" cx="1014.93012" cy="71.77192" r="4.69895" gradientTransform="matrix(0.74427, 0, 0, -0.74427, 97.13126, 258.61679)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset="1" stop-color="#ff424a" /></radialGradient><linearGradient id="b0882037-3882-4dc2-9450-e020874b2445" data-name="Neues Verlaufsfeld 8" x1="848.77347" y1="184.86419" x2="856.232" y2="184.86419" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3e3e3e" /><stop offset="0.26075" stop-color="#929292" /><stop offset="0.50806" stop-color="#fff" /><stop offset="0.67473" stop-color="#959595" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="ebe3b364-ce60-48cb-90f9-40d1b9dccc53" x1="847.04596" y1="157.01538" x2="857.69618" y2="157.01538" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3e3e3e" /><stop offset="0.1129" stop-color="#929292" /><stop offset="0.17339" stop-color="#fff" /><stop offset="0.34677" stop-color="#2e2e2e" /><stop offset="0.36992" stop-color="#333" /><stop offset="0.39678" stop-color="#414141" /><stop offset="0.42551" stop-color="#585858" /><stop offset="0.45554" stop-color="#797979" /><stop offset="0.48628" stop-color="#a2a2a2" /><stop offset="0.49731" stop-color="#b3b3b3" /><stop offset="0.63575" stop-color="#959595" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="a3042adf-7280-48e3-9a41-c11ce9bb93f0" x1="839.33693" y1="145.55961" x2="866.023" y2="139.39865" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.03898" stop-color="#e0e0e0" /><stop offset="0.10618" stop-color="#fff" /><stop offset="0.21102" stop-color="#666" /><stop offset="0.25434" stop-color="#6b6b6b" /><stop offset="0.30462" stop-color="#797979" /><stop offset="0.35836" stop-color="#909090" /><stop offset="0.4142" stop-color="#b1b1b1" /><stop offset="0.41801" stop-color="#b3b3b3" /><stop offset="0.48925" stop-color="#919191" /><stop offset="0.5793" stop-color="#c7c7c7" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="e80558f4-27d9-492d-bedf-9129eed248f4" x1="821.41414" y1="137.00058" x2="885.16549" y2="122.28242" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.03898" stop-color="#e0e0e0" /><stop offset="0.10618" stop-color="#fff" /><stop offset="0.21102" stop-color="#666" /><stop offset="0.25434" stop-color="#6b6b6b" /><stop offset="0.30462" stop-color="#797979" /><stop offset="0.35836" stop-color="#909090" /><stop offset="0.4142" stop-color="#b1b1b1" /><stop offset="0.41801" stop-color="#b3b3b3" /><stop offset="0.48925" stop-color="#919191" /><stop offset="0.5793" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="e2326b15-f9c9-4c7a-afa9-5d59a53eb1ff" x1="820.67599" y1="119.90598" x2="884.24397" y2="119.90598" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#656565" /><stop offset="0.07258" stop-color="#bababa" /><stop offset="0.12903" stop-color="#d6d6d6" /><stop offset="0.29032" stop-color="#303030" /><stop offset="0.31795" stop-color="#353535" /><stop offset="0.35002" stop-color="#434343" /><stop offset="0.3843" stop-color="#5a5a5a" /><stop offset="0.4199" stop-color="#7b7b7b" /><stop offset="0.44758" stop-color="#999" /><stop offset="0.51613" stop-color="#757575" /><stop offset="0.62231" stop-color="#b0b0b0" /><stop offset="1" /></linearGradient><linearGradient id="baef0421-87f0-45ab-803b-da30db178b9d" x1="817.70013" y1="82.72206" x2="887.29274" y2="82.72206" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.06586" stop-color="#e0e0e0" /><stop offset="0.13038" stop-color="#fff" /><stop offset="0.31048" stop-color="#666" /><stop offset="0.33918" stop-color="#6b6b6b" /><stop offset="0.37248" stop-color="#797979" /><stop offset="0.40807" stop-color="#909090" /><stop offset="0.44506" stop-color="#b1b1b1" /><stop offset="0.44758" stop-color="#b3b3b3" /><stop offset="0.51613" stop-color="#8f8f8f" /><stop offset="0.65995" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="bfa6dcab-cfd5-4099-8b73-e93a0a20156d" x1="847.48897" y1="66.20875" x2="857.50769" y2="40.10911" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.24194" stop-color="#e0e0e0" /><stop offset="0.26075" stop-color="#e3e3e3" /><stop offset="0.42204" stop-color="#fff" /><stop offset="1" stop-color="#5e5e5e" /></linearGradient><linearGradient id="a80ea566-320b-480a-8f69-d6cb9e928204" x1="844.72159" y1="41.39153" x2="860.17853" y2="41.39153" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.03898" stop-color="#e0e0e0" /><stop offset="0.10618" stop-color="#fff" /><stop offset="0.21102" stop-color="#666" /><stop offset="0.26053" stop-color="#6b6b6b" /><stop offset="0.31799" stop-color="#797979" /><stop offset="0.37941" stop-color="#909090" /><stop offset="0.44323" stop-color="#b1b1b1" /><stop offset="0.44758" stop-color="#b3b3b3" /><stop offset="0.51613" stop-color="#8f8f8f" /><stop offset="0.64113" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="ab44219e-bb0e-48d2-98fd-85533c87c73b" x1="851.43349" y1="31.0925" x2="853.59374" y2="25.46484" xlink:href="#bfa6dcab-cfd5-4099-8b73-e93a0a20156d" /><radialGradient id="a95f04c1-07ba-47c8-a673-0168499b0586" cx="914.22959" cy="244.04644" r="3.78904" gradientTransform="translate(70.03776 20.92763) scale(0.92421 0.92421)" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><radialGradient id="a1f22484-e388-4186-96b2-857df6d40a85" cx="953.21504" cy="307.31201" r="3.78906" gradientTransform="translate(70.03776 20.92763) scale(0.92421 0.92421)" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><radialGradient id="f36aad90-240b-44d4-92e9-65215b8a9a14" cx="925.16635" cy="-93.57777" r="4.69895" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><radialGradient id="afba386f-2a6a-413d-86aa-2d945a96e6f1" cx="884.9748" cy="-12.0277" r="4.69895" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><radialGradient id="bb3cc514-bb9a-4643-a720-a889e331c447" cx="101.16665" cy="36.6477" r="4.99213" gradientTransform="matrix(0.8053, 0, 0, -0.8053, 29.31532, 257.181)" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><linearGradient id="b6b6fa17-976a-403d-bbf5-275fc5657e00" x1="106.49046" y1="204.29298" x2="115.06416" y2="204.29298" xlink:href="#b0882037-3882-4dc2-9450-e020874b2445" /><linearGradient id="bceead54-9ca5-41b7-a9de-5cf1a42bdbdd" x1="104.50466" y1="172.28033" x2="116.74726" y2="172.28033" xlink:href="#ebe3b364-ce60-48cb-90f9-40d1b9dccc53" /><linearGradient id="ac7f6ea7-7ed4-421d-9dc0-d074602c9d52" x1="95.64301" y1="159.11174" x2="126.31907" y2="152.02962" xlink:href="#a3042adf-7280-48e3-9a41-c11ce9bb93f0" /><linearGradient id="a5450a5d-9b40-4530-95ba-335065777644" x1="75.04048" y1="149.273" x2="148.32367" y2="132.35424" xlink:href="#e80558f4-27d9-492d-bedf-9129eed248f4" /><linearGradient id="ff8085e2-4574-45bf-98de-7e02d895e17e" x1="74.19197" y1="129.62248" x2="147.26436" y2="129.62248" xlink:href="#e2326b15-f9c9-4c7a-afa9-5d59a53eb1ff" /><linearGradient id="e5e9458b-43b2-4492-9a9c-1e857161e001" x1="70.77117" y1="86.87898" x2="150.76897" y2="86.87898" xlink:href="#baef0421-87f0-45ab-803b-da30db178b9d" /><linearGradient id="fbc3d9e9-2fe2-4108-a87e-b8a3bfa43c53" x1="105.01392" y1="67.89667" x2="116.53059" y2="37.89472" xlink:href="#bfa6dcab-cfd5-4099-8b73-e93a0a20156d" /><linearGradient id="a40ca2ee-7de1-4a6a-8140-f13026a2c266" x1="101.83276" y1="39.36888" x2="119.60076" y2="39.36888" xlink:href="#a80ea566-320b-480a-8f69-d6cb9e928204" /><linearGradient id="ec9e1f5f-574d-41f7-aead-367d9074c38a" x1="109.53857" y1="27.48783" x2="112.02182" y2="21.01875" xlink:href="#bfa6dcab-cfd5-4099-8b73-e93a0a20156d" /><radialGradient id="a5082fae-d782-4a02-9217-4135aa0e26e5" cx="349.7619" cy="121.38957" r="4.99213" gradientTransform="matrix(0.8053, 0, 0, -0.8053, 29.31532, 257.181)" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /><radialGradient id="b28bd80c-9ef8-44a3-ad2a-f90bda9f8845" cx="463.96446" cy="0.95289" r="4.99213" gradientTransform="matrix(0.8053, 0, 0, -0.8053, 29.31532, 257.181)" xlink:href="#baacd571-732a-46a4-8b00-5bcc98d9110c" /></defs><g id="fbfecfa6-4bee-48b1-b519-b82977f19d0c" data-name="form1"><g class="a6533098-35a4-46b8-be80-841270eecdf9"><polygon id="b7b82a7f-c1ac-4ced-bc3d-04efe80e1ed5" data-name="form1_4" class="b05710ca-86bd-4716-b669-ce6a740af576" points="20.228 384.433 20.091 360.396 470.53 459.949 470.614 487.608 20.228 384.433" /></g><g class="aebb9e72-89c6-46c5-be6a-b1d9e5aaa225"><ellipse class="b4a4323c-890f-4660-9d2a-7f8c8cc17df5" cx="878.55209" cy="382.22027" rx="53.83231" ry="26.94447" /></g><polygon id="ab46e6d9-54e5-4ef2-a8a7-abbc2b0f70d0" data-name="form1_3" class="ae77fcf0-32e7-4aa3-acc5-70631d85d1e1" points="20.076 384.734 20.091 360.396 470.53 459.949 470.614 487.608 20.076 384.734" /><g class="af52a16a-bcb8-4f61-81ba-fbfad13e335d"><polygon id="bd280de2-eb4d-4f86-9ef3-5e1282dde868" data-name="form1_4" class="b05710ca-86bd-4716-b669-ce6a740af576" points="20.076 384.734 20.091 360.396 470.53 459.949 470.614 487.608 20.076 384.734" /></g><polygon class="b0986121-d9eb-4ade-936c-ef8eb36c1c83" points="20.171 360.629 370.707 248.489 470.61 460.182 20.171 360.629" /></g><g id="ea4eac1f-f68b-4ebc-b62f-4a2a64fab75a" data-name="grafik rechts"><g><path class="f0fccb00-189d-454b-a58f-11b9d92a0c1a" d="M746.50635,402.55945l-.13214-23.15094,250.50586,55.36474c42.26862-43.96972,68.754-107.4345,68.754-179.42547,0-134.0636-95.50666-242.74359-213.32013-242.74359-117.81342,0-213.32007,108.68-213.32007,242.74359,0,134.06354,95.50665,242.74353,213.32007,242.74353,45.57226,0,87.80005-15.87287,122.4602-43.23987Z" /><path class="b05710ca-86bd-4716-b669-ce6a740af576" d="M746.50635,402.55945l228.26776,52.292a218.50407,218.50407,0,0,0,22.106-20.07819L746.37421,379.40851Z" /></g><path class="bf3cbf8d-b062-4aa8-8fbe-482fc97f5a6f" d="M746.36011,402.84979,974.62183,454.97a218.46953,218.46953,0,0,0,22.25824-20.19678L746.37421,379.40851Z" /><path class="ae79a7d5-b11a-4200-bf53-425c22e20f48" d="M996.88007,434.77325c37.86523-39.38909,63.04944-94.42718,67.88727-157.22222L746.37421,379.40851Z" /></g><g id="bcacb2c7-4393-4083-a1bd-78d870ad2b4f" data-name="pfeil2"><polygon id="fe93e0a8-022d-4f87-9c34-c560d1e59d69" data-name="pfeil2" class="a45ff254-aa43-4ef3-8c9d-673e4330bf43" points="751.496 270.124 759.438 265.748 777.767 269.221 786.724 264.166 796.332 275.553 759.393 279.592 769.918 273.651 751.496 270.124" /><polygon id="ba3f8d07-30b8-4c75-8813-2c21d0c42790" data-name="pfeil2" class="f9684084-0253-4db9-88f0-018e47c00129" points="911.011 245.767 919.749 247.287 904.294 257.054 914.275 258.83 883.68 266.439 885.236 253.662 895.445 255.479 911.011 245.767" /></g><g id="b132f42e-1ad6-4d61-a3f0-37f6c3431e82" data-name="kugel"><path id="a2c983e3-0acb-4a1d-8e9d-b0c2521f3856" data-name="messtaster7" class="eb2d991a-fc47-4883-8ea0-4d3b3bde5f14" d="M852.01354,347.28739c-19.46725,0-25.61157-6.56154-25.61157-6.56154l.07734,38.08855s1.69044,10.50982,24.4662,10.39751c26.18825-.13641,27.60658-10.39751,27.60658-10.39751V340.70375S871.47738,347.28739,852.01354,347.28739Z" /><g class="bcc1dc3c-e837-4338-bc17-b01bb03cf522"><path id="b9ff4017-7a3e-4b1f-9e44-aae09598c4d5" data-name="messtaster7" class="e440630e-cf1e-4d3e-a460-a25ad8ad107b" d="M852.01354,347.28739c-19.46725,0-25.61157-6.56154-25.61157-6.56154l.07734,38.08855s1.69044,10.50982,24.4662,10.39751c26.18825-.13641,27.60658-10.39751,27.60658-10.39751V340.70375S871.47738,347.28739,852.01354,347.28739Z" /></g><circle class="aa817687-0397-482e-b121-5df61b52b515" cx="852.53386" cy="292.4156" r="56.35582" /><circle class="a6ed133a-e89c-4322-b576-6971ea4b07e9" cx="852.53386" cy="292.4156" r="56.35582" /></g><g id="a8f66a9b-952d-4657-a09b-627f9366578f" data-name="kugeln1"><polygon id="a1b4c29f-5a78-43ac-b1ba-5d7fd29f7601" data-name="pfeil2" class="b246f9f4-458f-4b6a-94d1-4cf57b6afc8c" points="359.075 200.597 366.202 201.626 354.041 208.396 362.131 209.583 337.487 214.997 338.604 206.132 346.874 207.327 359.075 200.597" /><polygon id="f813675a-24f4-4523-876b-a9a4c0fe88ab" data-name="pfeil2" class="b3b8cc7a-b51b-4198-b9ee-827c9f615df3" points="440.987 288.6 447.819 289.836 437.457 297.452 445.272 298.886 422.448 305.212 422.857 294.774 430.567 296.188 440.987 288.6" /><polygon id="b6322165-701f-4be4-b8f0-93e78d30057b" data-name="pfeil2" class="aecdf279-1714-46e6-823c-7e8b35ef632c" points="160.76 268.643 167.822 269.952 154.625 277.132 162.194 278.556 137.856 283.861 139.649 274.314 147.512 275.793 160.76 268.643" /><path id="f9d52d70-fd7b-4a48-ac2a-7884f10dca52" data-name="messtaster7" class="a468d5ce-9167-4f77-bacc-ee86e9d3c97f" d="M402.29389,371.11454c-14.61763,0-19.2313-4.92695-19.2313-4.92695l.05808,24.60005s1.26932,7.89164,18.37126,7.80731c19.6643-.10243,20.72931-7.80731,20.72931-7.80731V366.171S416.909,371.11454,402.29389,371.11454Z" /><g class="b6d722dc-655c-475d-aa4a-1455ab134e72"><path id="b60e85fa-0294-4c66-a128-b9114ea79a61" data-name="messtaster7" class="e440630e-cf1e-4d3e-a460-a25ad8ad107b" d="M402.29389,371.11454c-14.61763,0-19.2313-4.92695-19.2313-4.92695l.05808,24.60005s1.26932,7.89164,18.37126,7.80731c19.6643-.10243,20.72931-7.80731,20.72931-7.80731V366.171S416.909,371.11454,402.29389,371.11454Z" /></g><circle class="f085b261-2eaf-4032-9f3c-06e95dccd798" cx="402.68459" cy="329.91224" r="42.31664" transform="translate(-17.27252 22.28748) rotate(-3.10382)" /><circle class="afcc01b7-55fd-4c37-b6d4-0bdb04c2c57c" cx="402.68459" cy="329.91224" r="42.31664" transform="translate(-17.27252 22.28748) rotate(-3.10382)" /><path id="fc34e65d-0a66-4ea3-b8ac-1db20fc78998" data-name="messtaster7" class="a65a1284-cee0-4b03-a10f-7e1c92d298c9" d="M310.72505,275.17258c-14.61762,0-19.23129-4.92695-19.23129-4.92695l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V270.229S325.34012,275.17258,310.72505,275.17258Z" /><g class="b6933f35-4bfd-425a-9b85-e2695b294057"><path id="b2902dec-9260-405b-8825-3a6037ea0810" data-name="messtaster7" class="e440630e-cf1e-4d3e-a460-a25ad8ad107b" d="M310.72505,275.17258c-14.61762,0-19.23129-4.92695-19.23129-4.92695l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V270.229S325.34012,275.17258,310.72505,275.17258Z" /></g><circle class="b29a8888-4f58-447d-a834-ba0f7d099e33" cx="311.11575" cy="233.97028" r="42.31664" transform="translate(-12.21203 17.18871) rotate(-3.10382)" /><circle class="fdeb2ef9-505e-4af2-866e-98f78bc8f47d" cx="311.11575" cy="233.97028" r="42.31664" transform="translate(-12.21203 17.18871) rotate(-3.10382)" /><path id="b27bc59c-6fbd-4b63-b493-0b6c9ad5538a" data-name="messtaster7" class="aac80d1b-252e-4790-8c9c-2c9da37bcf3d" d="M110.33832,342.1607c-14.61762,0-19.23129-4.927-19.23129-4.927l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V337.21716S124.95339,342.1607,110.33832,342.1607Z" /><g class="eb1b27da-4af2-4360-a235-1f10f4b55593"><path id="a3e89caa-493d-40bd-9245-82c6ac84d2e4" data-name="messtaster7" class="e440630e-cf1e-4d3e-a460-a25ad8ad107b" d="M110.33832,342.1607c-14.61762,0-19.23129-4.927-19.23129-4.927l.05807,24.60005s1.26933,7.89164,18.37126,7.80731c19.66431-.10242,20.72931-7.80731,20.72931-7.80731V337.21716S124.95339,342.1607,110.33832,342.1607Z" /></g><circle class="fdc70538-9988-4db5-83b3-f53eed7450db" cx="110.72902" cy="300.9584" r="42.31664" transform="translate(-16.13308 6.43696) rotate(-3.10382)" /><circle class="f06e047a-6f52-4c7a-978f-084cbc5055cb" cx="110.72902" cy="300.9584" r="42.31664" transform="translate(-16.13308 6.43696) rotate(-3.10382)" /></g><g id="e328dbbe-a71d-4b1b-a5c6-77391e9f2e78" data-name="pfeil1"><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="908.88477" y1="389.50864" x2="908.88477" y2="448.39417" /><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="908.88477" y1="298.15627" x2="908.88477" y2="366.75837" /><polygon id="a4ef006f-c354-4174-9f90-f110850906f7" data-name="pfeil2" class="af213688-9947-4046-b558-24a6a3df5f77" points="848.69 204.574 856.518 205.859 856.349 225.411 867.922 227.384 852.37 243.631 837.908 222.268 848.69 224.105 848.69 204.574" /><polygon id="b1d3846e-0e78-4c72-adb1-647a2867fbf5" data-name="pfeil2" class="e2833d5b-a1ab-4f78-a4e3-9643bb528df2" points="954.064 302.628 947.202 307.595 928.952 304.101 919.594 310.691 910.191 297.235 943.872 293.592 935.923 299.191 954.064 302.628" /><polygon id="e3776b84-9a9a-4488-9971-ef3f709bb1ad" data-name="pfeil2" class="a3ff56e8-366a-498a-9d49-9aa93e64ce67" points="790.221 329.144 780.596 327.137 796.296 317.342 785.386 315.057 817.924 307.685 816.569 321.481 805.82 319.286 790.221 329.144" /><polyline class="a632a06d-31a6-42a1-aff0-77e83785e959" points="755.654 267.807 755.65 189.431 950.867 221.266 950.866 304.98" /><polyline class="ebf611bf-df41-4926-9013-23c0aabc4593" points="785.411 328.141 785.411 241.376 914.841 171.166 914.851 248.141" /><g><path class="a8b4a19f-46a3-4b24-a36c-185d0487b020" d="M897.63543,186.28327c15.1609,4.54791,24.7873,11.34459,24.7873,18.93884,0,3.64153-2.21353,7.09977-6.18947,10.21465" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="894.07 188.941 891.604 184.663 905.191 184.698 894.07 188.941" /></g><g><path class="a8b4a19f-46a3-4b24-a36c-185d0487b020" d="M795.79056,190.73349c12.69386-6.24167,33.37439-10.30443,56.73031-10.30443a170.52109,170.52109,0,0,1,37.96233,3.96567" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="803.776 191.206 790.385 193.853 792.872 188.05 803.776 191.206" /></g><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="877.61239" y1="191.38289" x2="903.36236" y2="177.42075" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="775.07358" y1="192.60132" x2="814.10809" y2="198.96635" /><text id="a1f046df-9316-4afe-b706-3578054fc055" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(756.10985 168.3031)">@P15</text><text id="b6856dd8-b830-4ebe-b9ae-0c6edec58a6c" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(939.48778 198.63366)">@P14</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="739.54723" y1="243.56321" x2="852.50913" y2="243.56321" /><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="739.54984" y1="205.19653" x2="852.37003" y2="205.20262" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="711.5792" y1="205.20262" x2="736.80712" y2="205.20262" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="711.57911" y1="243.56147" x2="736.80703" y2="243.56147" /><g><line class="a8b4a19f-46a3-4b24-a36c-185d0487b020" x1="724.18989" y1="205.24411" x2="724.19825" y2="236.84481" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="719.86 235.577 724.2 243.087 728.536 235.574 719.86 235.577" /></g><text id="ed75e8bf-3999-4fef-8fa2-de1a20d486a5" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(653.43993 231.60632)">@P6</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="950.84844" y1="306.34946" x2="950.84844" y2="334.50088" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="908.88477" y1="326.35206" x2="908.88477" y2="343.77731" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="950.84844" y1="334.68409" x2="950.84844" y2="352.34126" /><text id="b55c4400-9b17-444f-bb18-51590c14bdea" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(965.60399 353.203)">@P13</text><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="908.88477" y1="449.67654" x2="908.88477" y2="467.4722" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="796.1073" y1="423.66063" x2="796.1073" y2="440.81994" /><g><line class="a8b4a19f-46a3-4b24-a36c-185d0487b020" x1="909.01979" y1="334.91279" x2="944.07159" y2="341.96254" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="942.834 345.968 950.19 343.199 942.844 337.486 942.834 345.968" /></g><g><line class="a8b4a19f-46a3-4b24-a36c-185d0487b020" x1="796.1073" y1="432.17778" x2="901.15526" y2="456.75099" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="900.899 461.148 908.255 458.378 900.909 452.666 900.899 461.148" /></g><text id="f58adda5-d00f-4d63-b6b0-8693d6efd6f0" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(803.93114 476.21667)">@P87</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="796.17802" y1="296.76525" x2="796.1073" y2="420.62829" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="888.76056" y1="364.37641" x2="888.76056" y2="382.53405" /><line class="a9528d60-6828-4fb8-b3c3-ff8ca09313a6" x1="908.88477" y1="368.58053" x2="908.87294" y2="386.85231" /><g><line class="a8b4a19f-46a3-4b24-a36c-185d0487b020" x1="908.88477" y1="377.36379" x2="895.48374" y2="374.52686" /><polygon class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="896.692 370.304 889.377 373.234 896.72 379.392 896.692 370.304" /></g><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="888.76056" y1="362.20802" x2="888.76056" y2="330.83542" /><text id="ad49ddbd-c5da-48cd-888e-c503acb8fa90" data-name="p7" class="b0f0c86b-2b50-460e-b49c-7ed2dc4458c8" transform="translate(921.82469 390.27722)">@P33</text><polygon id="e1716fc0-e4e8-4484-9b67-38404e1a888f" data-name="pfeil2" class="fe077a89-50f4-4219-8668-9b35b31eed0c" points="233.534 219.599 240.086 216.287 254.705 218.533 262.334 214.608 268.617 222.746 239.409 226.386 248.215 221.872 233.534 219.599" /><polygon id="bf1a98e3-d663-4670-81e1-eab830ebbcc8" data-name="pfeil2" class="ee1df2b6-c4b7-4165-9f3d-24cb250ade72" points="308.058 165.569 313.979 166.378 313.85 181.076 322.685 182.319 310.842 194.913 299.91 179.122 308.055 180.26 308.058 165.569" /><polygon id="e2cac953-445a-4026-adf1-3af72c628339" data-name="pfeil2" class="be41f21a-373f-48a3-bee5-981c4b7b2c38" points="388.618 239.1 382.782 242.661 368.259 240.456 360.192 245.284 354.232 235.906 381.218 232.698 374.218 236.889 388.618 239.1" /><polygon id="f7ff911b-d879-4fcb-a5ed-b487e351ca25" data-name="pfeil2" class="b8eed06f-0409-4f2b-9a05-79935bc07031" points="262.914 259.129 255.241 257.866 268.314 250.655 259.434 249.217 285.435 243.817 284.376 253.257 275.921 251.888 262.914 259.129" /><polygon id="ab7a8cc6-da40-434a-bb86-226cfbdaf9cb" data-name="pfeil2" class="e9d09c85-b728-4f59-938a-6c6c6fbf0368" points="328.251 311.893 333.547 308.337 347.403 310.994 353.371 306.847 361.661 315.944 335.131 319.31 342.138 314.566 328.251 311.893" /><polygon id="e02cd244-2f9e-46cb-8ea7-4f527dde4655" data-name="pfeil2" class="e4487c91-1a57-454a-a1d1-d89729bd7688" points="399.937 262.296 405.844 263.266 405.736 278.116 414.421 279.672 402.713 291.768 391.795 275.61 399.937 277.066 399.937 262.296" /><polygon id="a2086612-73c9-4a32-b1a2-f02b8133823e" data-name="pfeil2" class="aedb77d9-b315-4a01-8102-269004b829a7" points="479.213 336.27 474.48 340.12 460.678 337.456 454.333 342.52 446.346 332.217 470.985 329.229 465.467 333.634 479.213 336.27" /><polygon id="a1d9e2f4-9489-4c77-b808-c80a98386944" data-name="pfeil2" class="e9909d88-6858-4b7e-a3ae-4b67a2eeb9bc" points="357.068 356.542 349.744 355.049 360.319 347.338 352.165 345.728 375.783 339.351 375.813 350.484 367.566 348.825 357.068 356.542" /><polygon id="b0176451-5dab-402f-b2fc-67f0e87b2bcd" data-name="pfeil2" class="aa5eae45-de86-40f0-a807-a141ae07e40e" points="37.152 282.688 43.627 279.421 57.458 282.085 65.013 278.255 70.023 286.836 42.104 289.868 50.928 285.395 37.152 282.688" /><polygon id="fb641bf6-1ba6-4f6a-87d5-1e199b2974c3" data-name="pfeil2" class="eca8381e-c93c-47c4-9054-15d8223e92d1" points="108.046 233.418 113.948 234.469 113.828 249.23 122.535 250.827 110.819 262.955 99.911 246.704 108.044 248.171 108.046 233.418" /><polygon id="b08008e6-7182-45fe-8292-1e44cad4a6b1" data-name="pfeil2" class="f914d2fd-a51d-4066-a436-800251a1f077" points="62.576 327.21 55.12 325.657 68.388 318.496 60.256 316.827 85.555 311.929 83.8 321.661 75.796 320.018 62.576 327.21" /><polygon id="e03c72f3-95c4-478b-ac09-258db4c62337" data-name="pfeil2" class="eeb49b82-c765-40ae-9445-2f925dd66977" points="187.863 307.859 181.763 311.433 167.989 308.726 159.679 313.52 154.314 303.633 181.215 301.052 174.137 305.181 187.863 307.859" /><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="49.19263" y1="258.06837" x2="334.22132" y2="119.72295" /><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="312.47853" y1="158.53928" x2="378.04269" y2="124.93381" /><g id="ade42df0-79d9-4e1a-9962-311ac4e323df" data-name="gruppe pfeil"><line id="ffb399bd-1236-4f3f-acbf-b14a6053b4f7" data-name="pfeil1" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="349.73952" y1="112.17808" x2="387.9452" y2="117.19655" /><polygon id="a135eebf-f800-43f1-b053-ed924e82d5dd" data-name="pfeil2" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="368.086 120.216 391.067 117.623 384.571 111.822 368.086 120.216" /></g><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="379.27279" y1="124.46924" x2="404.16366" y2="111.60706" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="336.43254" y1="118.66713" x2="362.39213" y2="106.04297" /><text id="e73d907e-2818-49c5-95f5-6920f984e9fe" data-name="p7" class="e25d7185-41b3-4452-b129-f7dc35338443" transform="translate(384.77839 91.40868)">@P42</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="53.04356" y1="217.98702" x2="477.40684" y2="292.7046" /><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="409.23228" y1="257.85227" x2="501.4736" y2="273.54433" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="477.40684" y1="292.7046" x2="505.86004" y2="297.46537" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="501.49361" y1="273.54258" x2="529.13756" y2="278.23487" /><line id="aa93cfec-1db6-40be-8574-39478dc43317" data-name="pfeil1" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="491.14442" y1="295.41358" x2="508.39645" y2="281.97637" /><polygon id="ba427d55-5bf6-4e5c-92d8-fff8a3d93f5c" data-name="pfeil3" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="513.534 285.895 514.243 276.797 495.131 282.587 513.534 285.895" /><text id="e68dfbd1-7eac-4fb8-bad5-60f71660ba86" data-name="p7" class="e25d7185-41b3-4452-b129-f7dc35338443" transform="translate(531.99083 303.87574)">@P43</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="309.58802" y1="159.19493" x2="212.43484" y2="144.8981" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="182.28803" y1="140.46085" x2="210.0706" y2="144.50806" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="19.40362" y1="211.96259" x2="49.61494" y2="217.38335" /><line id="ae06ae44-541a-4bb9-90bc-5c0f65ff0e21" data-name="pfeil1" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="34.29759" y1="214.68642" x2="184.77442" y2="147.4344" /><polygon id="a61abd31-0dcc-4be7-bcea-0e9f40141d26" data-name="pfeil3" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="189.441 151.035 194.207 143.364 170.354 148.173 189.441 151.035" /><text id="b46d3e02-3520-4bfd-961e-38f35caebf6b" data-name="p7" class="e25d7185-41b3-4452-b129-f7dc35338443" transform="translate(180.96204 114.89095)">@P44</text><line class="e0ea7acd-9828-4275-a030-48b576cb0f1a" x1="403.09136" y1="256.80901" x2="322.83881" y2="310.13855" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="21.90621" y1="271.05932" x2="44.56245" y2="260.18129" /><line class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="300.56065" y1="324.90464" x2="319.93523" y2="312.14095" /><g id="e227baac-6c52-4183-bf01-d939dd6d8d0a" data-name="gruppe pfeil"><line id="e67a0e07-1ad8-4fce-b982-c54c5da8f955" data-name="pfeil1" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="33.93816" y1="265.33311" x2="300.14776" y2="316.2973" /><polygon id="b344fb7c-710e-47d6-8dd9-f0d860a80246" data-name="pfeil2" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="288.33 320.375 309.04 318.083 303.097 310.728 288.33 320.375" /></g><text id="a3fda093-bb81-4434-8714-76142c419f55" data-name="p7" class="e25d7185-41b3-4452-b129-f7dc35338443" transform="translate(180.08629 345.15768)">@P41</text></g><g id="e5893bf3-de02-404e-bf8b-860ac546be2a" data-name="messtaster"><path id="f25ce439-3b13-4981-8178-34cc36a16626" data-name="messtaster1" class="b4026ad2-21d1-4118-8676-14fcc1339f59" d="M856.01,205.21567a3.50075,3.50075,0,1,1-3.51244-3.51008A3.49973,3.49973,0,0,1,856.01,205.21567Z" /><path id="b75b36eb-33c9-4d88-8d0c-b9da24fe26d8" data-name="messtaster2" class="b83dea45-6007-4fa2-98bf-99c1e563ea77" d="M854.72,202.4599a4.69891,4.69891,0,0,1-2.31741.44567c-1.60624.0013-2.03137-.44567-2.03137-.44567l-1.59772-35.63709,7.45853.26751Z" /><path id="fea88fed-d066-4568-bae4-dad1b23e908a" data-name="messtaster3" class="bc9749fd-0ed5-4371-a332-fa999988b01f" d="M847.046,145.65408l10.65022.112-.85471,19.94849a3.08662,3.08662,0,0,1-.56571,1.10333,4.53746,4.53746,0,0,1-3.84379,1.55875,4.63232,4.63232,0,0,1-3.882-1.55388,3.13537,3.13537,0,0,1-.57-1.1082Z" /><path id="a9837f28-2b6c-4a7d-bde7-21eecce5fbfb" data-name="messtaster4" class="a5a1374b-9d72-4ee5-a4af-ebc11438d277" d="M839.14394,142.66221a11.67947,11.67947,0,0,1-.89333-1.808h28.10844a5.57139,5.57139,0,0,1-2.45,3.70139s-2.02137,1.56953-11.18775,1.56953c-9.90722,0-11.98557-1.74187-11.98557-1.74187A5.74142,5.74142,0,0,1,839.14394,142.66221Z" /><path id="afae98f2-fba7-4a48-a692-1709ab6c4940" data-name="messtaster5" class="f018f765-ebc8-4189-9ecb-fec04c791427" d="M823.99382,134.79532C819.641,130.9846,819.342,127.965,819.342,127.965a8.38708,8.38708,0,0,1,0-3.121,5.06139,5.06139,0,0,1,1.42068-2.24877H884.33a3.71853,3.71853,0,0,1,1.34483,1.99745,6.41945,6.41945,0,0,1,.09,3.20578,14.88833,14.88833,0,0,1-3.73758,6.14094,22.43952,22.43952,0,0,1-7.76431,4.98749s-5.35451,3.00309-21.15995,3.00848c-17.21612.00653-23.10781-3.25006-23.10781-3.25006A29.598,29.598,0,0,1,823.99382,134.79532Z" /><path id="bf60a381-22e0-4dad-a21a-e13927ba93a2" data-name="messtaster6" class="a29d9a07-3b7e-4b68-a0b8-1f3cddf43e2a" d="M851.92993,112.43383c-23.76105,0-31.25394-7.63913-31.25394-7.63913v21.88635s1.40181,8.334,29.956,8.3362c31.03681.00305,33.612-8.3362,33.612-8.3362V104.7947S875.70515,112.43383,851.92993,112.43383Z" /><path id="f716b991-da82-435c-9309-3a7bc5bc5b04" data-name="messtaster7" class="bb3453f6-0139-4606-aed9-b272fe77c3e8" d="M851.87791,59.91625c-25.97833,0-34.17778-6.90595-34.17778-6.90595l.10317,51.07515s2.25591,8.48862,32.64931,8.37048c34.94732-.14363,36.84013-8.37048,36.84013-8.37048V52.987S877.85171,59.91625,851.87791,59.91625Z" /><path id="a18ff40d-e739-43e4-bd95-cbd218fc1e59" data-name="messtaster9" class="f9e92449-75e4-43b2-b13d-e8af9fcdc075" d="M887.29274,53.15905c0,3.73262-15.57579,6.75963-34.794,6.75963-19.21992,0-34.79482-3.027-34.79482-6.75963,0-3.73322,15.5749-6.75989,34.79482-6.75989C871.717,46.39916,887.29274,49.42583,887.29274,53.15905Z" /><path id="bffa1934-e0d8-4359-9d81-50f96650acbc" data-name="messtaster10" class="bdf4da03-0b44-452b-9f3d-ad4f8d437c0e" d="M861.36059,53.05162c0,1.0313-3.9206,1.85173-8.7489,1.85173-4.8423,0-8.762-.82043-8.762-1.85173,0-1.017,3.91973-1.85244,8.762-1.85244C857.44,51.19918,861.36059,52.03467,861.36059,53.05162Z" /><path id="a5e3ecf7-a166-4866-a96f-14f993345580" data-name="messtaster11" class="ba84f345-ef5d-41b0-ba61-c0f5820fc0f4" d="M844.86234,28.57234s1.48019,1.03132,7.63635,1.03132c5.62793,0,7.67984-1.03132,7.67984-1.03132l-.14319,24.69145s-1.76822.91778-7.53665.94658c-5.80966.02287-7.7771-1.11466-7.7771-1.11466Z" /><path id="e7d4a624-91cb-4bb1-96b4-1c5c08524a6e" data-name="messtaster12" class="f7a3291c-157f-49aa-8dbd-ac4fea0b171a" d="M860.1555,28.28115c0,.736-3.4284,1.34787-7.64226,1.34787-4.22246,0-7.64278-.61191-7.64278-1.34787,0-.74945,3.42032-1.34849,7.64278-1.34849C856.7271,26.93266,860.1555,27.5317,860.1555,28.28115Z" /><path id="f2822269-3dca-41b3-b676-45698950a68d" data-name="messtaster1" class="e365ccfd-cbfa-44a9-8c1e-6078f69dde29" d="M918.47829,246.4847a3.50074,3.50074,0,1,1-3.51243-3.51A3.49973,3.49973,0,0,1,918.47829,246.4847Z" /><path id="b2fc8687-eb28-4eac-a408-bf6b26521aa6" data-name="messtaster1" class="b00464e2-0534-4abf-bf77-81bdba4cba58" d="M954.509,304.9554a3.50075,3.50075,0,1,1-3.51243-3.51009A3.49972,3.49972,0,0,1,954.509,304.9554Z" /><path id="bf1e1a8d-9006-464d-bce1-bb10af5cf6eb" data-name="messtaster1" class="ea34eb35-3ba1-4c41-8e9f-b2a094a98a87" d="M789.20187,328.27983a3.50075,3.50075,0,1,1-3.51243-3.51009A3.49973,3.49973,0,0,1,789.20187,328.27983Z" /><path id="a4efc00c-6db0-473f-9acf-eabe6f70121e" data-name="messtaster1" class="ed0437cd-a1e3-4d7b-85f0-a58712e978f5" d="M759.28867,267.58488a3.50075,3.50075,0,1,1-3.51244-3.51008A3.49973,3.49973,0,0,1,759.28867,267.58488Z" /><g><path class="f0fccb00-189d-454b-a58f-11b9d92a0c1a" d="M746.36011,402.84979l.0141-23.44128,250.50586,55.36474c42.26862-43.96972,68.754-107.4345,68.754-179.42547,0-134.0636-95.50666-242.74359-213.32013-242.74359-117.81342,0-213.32007,108.68-213.32007,242.74359,0,134.06354,95.50665,242.74353,213.32007,242.74353,45.50586,0,87.67627-15.8277,122.30792-43.12128Z" /><path class="b05710ca-86bd-4716-b669-ce6a740af576" d="M746.36011,402.84979,974.62183,454.97a218.46953,218.46953,0,0,0,22.25824-20.19678L746.37421,379.40851Z" /></g><path class="a0b0684a-c699-4ccd-82ca-24a93775d750" d="M680.71427,399.57742c-26.218-40.32484-41.72044-90.21714-41.72044-144.22965,0-134.06358,95.50667-242.74357,213.32011-242.74357s213.3201,108.68,213.3201,242.74357c0,136.73024-95.50666,242.74356-213.3201,242.74356-54.195,0-103.66978-22.99739-141.299-60.88407" /><path class="a2633784-398c-4ef7-a079-efaba2978bc4" d="M711.015,437.20724c37.62917,37.88667,87.10392,60.88407,141.29893,60.88407,45.50586,0,87.67627-15.8277,122.30792-43.12128L746.36011,402.84979l.0141-23.44128,250.50586,55.36474c42.26862-43.96972,68.754-107.4345,68.754-179.42547,0-134.0636-95.50666-242.74359-213.32013-242.74359-117.81342,0-213.32007,108.68-213.32007,242.74359,0,54.0125,15.50247,103.90479,41.72043,144.22962,0,0-15.2267,20.37538-35.22724,30.37565s-43.663,12.68846-43.663,12.68846,25.49322,20.08513,60.98379,12.27381A185.12544,185.12544,0,0,0,711.015,437.20724Z" /></g><g id="a662e3c9-d0ce-424f-b347-eb0b64dceb79" data-name="messtaster1"><path id="fe422b33-4af6-419e-b649-948d83a9c3f9" data-name="messtaster1" class="f9bf6c98-bfc0-41d8-82d7-b0a76d9ba09d" d="M114.809,227.68733a4.02417,4.02417,0,1,1-4.03761-4.0349A4.023,4.023,0,0,1,114.809,227.68733Z" /><path id="e401ffd3-2dfd-4963-97d2-b9c97e63018b" data-name="messtaster2" class="afb68741-e850-4ae8-b2bb-3bf841791e7a" d="M113.32606,224.51953a5.40159,5.40159,0,0,1-2.6639.5123c-1.8464.0015-2.3351-.5123-2.3351-.5123l-1.8366-40.9654,8.5737.3075Z" /><path id="ae99323b-825d-49e7-9b57-065d34d8ae02" data-name="messtaster3" class="f10d4d5b-8853-4a4e-ac0b-b5f7d5ad9734" d="M104.50466,159.22033l12.2426.1288-.9825,22.9311a3.54825,3.54825,0,0,1-.6503,1.2683,5.21589,5.21589,0,0,1-4.41849,1.7918,5.32493,5.32493,0,0,1-4.46241-1.7862,3.60414,3.60414,0,0,1-.6552-1.2739Z" /><path id="ba21c627-e025-4405-84b9-3bba04267a12" data-name="messtaster4" class="b437e91f-e2f9-4321-a31e-32f9cd61294b" d="M95.42116,155.78113a13.42651,13.42651,0,0,1-1.0269-2.0783h32.3111a6.40439,6.40439,0,0,1-2.8163,4.2548s-2.3236,1.8042-12.8605,1.8042c-11.3885,0-13.77759-2.0023-13.77759-2.0023A6.59974,6.59974,0,0,1,95.42116,155.78113Z" /><path id="ea8bb0b6-bd22-4493-b467-f3134821fc3a" data-name="messtaster5" class="b51ce0a3-303e-4f70-8721-b20db5db530a" d="M78.00587,146.738c-5.0036-4.38049-5.3474-7.85159-5.3474-7.85159a9.641,9.641,0,0,1,0-3.5876,5.81815,5.81815,0,0,1,1.6331-2.585h73.07169a4.27452,4.27452,0,0,1,1.5459,2.2961,7.37917,7.37917,0,0,1,.1035,3.68509,17.11433,17.11433,0,0,1-4.2964,7.05911,25.79448,25.79448,0,0,1-8.9252,5.7332s-6.15509,3.4521-24.3237,3.4583c-19.7902.0075-26.5628-3.736-26.5628-3.736A34.0236,34.0236,0,0,1,78.00587,146.738Z" /><path id="bbd32c98-d668-4ab4-b229-883869c0c9a5" data-name="messtaster6" class="b77dd2c1-64a7-40c6-9e9f-77e2cdf96339" d="M110.11886,121.03313c-27.3137,0-35.92689-8.7813-35.92689-8.7813v25.1587s1.6114,9.5801,34.43489,9.5826c35.6773.0035,38.6375-9.5826,38.6375-9.5826v-25.1587S137.44886,121.03313,110.11886,121.03313Z" /><path id="aeaf449b-0148-404f-a12e-92d5c74f9988" data-name="messtaster7" class="eb464a0e-ec5c-4cdf-a7e1-82cc73ebf17e" d="M110.05906,60.66334c-29.8625,0-39.28789-7.9385-39.28789-7.9385l.1186,58.71169s2.5932,9.7578,37.53089,9.622c40.1725-.1651,42.34831-9.622,42.34831-9.622V52.698S139.91636,60.66334,110.05906,60.66334Z" /><path id="babf4b22-60ac-4fe6-bfea-44e017d0e377" data-name="messtaster9" class="b7e49c22-886c-4a52-9cf8-0577231fa5c2" d="M150.769,52.89584c0,4.2907-17.90461,7.7703-39.99631,7.7703-22.0936,0-39.99719-3.4796-39.99719-7.7703,0-4.2914,17.90359-7.7706,39.99719-7.7706C132.86436,45.12524,150.769,48.60444,150.769,52.89584Z" /><path id="b3b0391a-3d20-405a-af8d-1afb08bf6e81" data-name="messtaster10" class="bdf4da03-0b44-452b-9f3d-ad4f8d437c0e" d="M120.95956,52.77234c0,1.1855-4.5068,2.1286-10.057,2.1286-5.5663,0-10.0721-.9431-10.0721-2.1286,0-1.169,4.5058-2.1294,10.0721-2.1294C116.45276,50.64294,120.95956,51.60334,120.95956,52.77234Z" /><path id="b404c396-5efb-4054-9a7b-4fa16c60dc0e" data-name="messtaster11" class="ad06f011-8de1-44c2-b5dc-530e20450eb5" d="M101.99456,24.633s1.7015,1.18552,8.7781,1.18552c6.4694,0,8.8281-1.18552,8.8281-1.18552l-.1646,28.38322s-2.0326,1.055-8.6635,1.0881c-6.6783.0263-8.9399-1.28132-8.9399-1.28132Z" /><path id="e4b6990e-1fe6-4590-a725-0055f6d0f567" data-name="messtaster12" class="bdb4bf5d-3cd3-44db-b9db-a2d54bf29e38" d="M119.56466,24.25614c0,.846-3.941,1.5494-8.7849,1.5494-4.85379,0-8.7855-.7034-8.7855-1.5494,0-.8615,3.93171-1.55012,8.7855-1.55012C115.62366,22.706,119.56466,23.39464,119.56466,24.25614Z" /><path id="fd3018f4-4110-4f81-b8cd-58f76915c6f1" data-name="messtaster1" class="b1cc43f3-9619-4250-96e0-2ead201961a0" d="M315.00273,159.4447a4.02417,4.02417,0,1,1-4.03761-4.0349A4.023,4.023,0,0,1,315.00273,159.4447Z" /><path id="b7b8ed69-3246-4312-be65-b1c9f9dbb13b" data-name="messtaster1" class="e4c373b0-2225-4a0f-80a0-15f4cc3918dd" d="M406.97005,256.43237a4.02417,4.02417,0,1,1-4.03761-4.0349A4.023,4.023,0,0,1,406.97005,256.43237Z" /></g><g id="a9e3db12-1bce-4d11-801b-741230c2fb0d" data-name="koordinatenkreuz"><line id="bdec5607-a710-4ae2-97bd-28e5a96e798d" data-name="pfeilx2" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="23.19525" y1="482.70779" x2="59.98626" y2="492.20679" /><polygon id="b3d17253-9034-4f1e-9982-447b51953172" data-name="pfeilx1" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="49.278 495.042 65.055 493.391 60.111 488.125 49.278 495.042" /><line id="f30d4fae-97d6-46ef-87d6-38ea3ca9d46a" data-name="pfeily2" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="23.49066" y1="482.77419" x2="54.96576" y2="462.54079" /><polygon id="e6058cbc-b916-4dfa-9cea-ce09458cdcd0" data-name="pfeily1" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="56.945 467.208 59.135 460.134 43.428 463.767 56.945 467.208" /><line id="bf385091-ea7b-419c-af26-a41b4092c549" data-name="pfeilz2" class="b7ff049a-adc2-4405-934c-f35d6b45e981" x1="23.52826" y1="444.08279" x2="23.53851" y2="483.16579" /><polygon id="f1df9e16-a25e-49f6-84cc-40b23ef8d3f3" data-name="pfeilz1" class="a2c42c9a-a864-42a7-a38b-20f03c74420f" points="29.042 449.234 23.423 438.394 18.257 446.512 29.042 449.234" /><text id="b9602cd8-5ea6-4604-ad48-ed8546afd33d" data-name="z" class="ec5bff88-68b7-4eb5-9ab7-8f47f92d066f" transform="translate(17.73627 430.48561)">Z</text><text id="ae065122-39aa-4e93-9aae-ad9917a50b9e" data-name="x" class="ec5bff88-68b7-4eb5-9ab7-8f47f92d066f" transform="translate(70.36127 503.11063)">X</text><text id="a6ed2ec7-add6-4800-8a67-3d3de94369cb" data-name="y" class="f3ad72e8-d276-4ef7-bd78-b4acaa3baf49" transform="translate(63.36127 460.45241)">Y</text></g></svg><figcaption>Teach-in with 3 spheres</figcaption></div><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

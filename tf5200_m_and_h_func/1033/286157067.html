@@ -1,0 +1,403 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="286157067" /><meta name="releaseid" content="286157067" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-af4e-455d-b795-00a12e4cca33" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0df2-40ac-ab7f-e9b39d125dad" /><meta name="Microsoft.Help.TOCOrder" content="28769" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="Synchronisation definitions" /><meta name="Microsoft.Help.Keywords" content="Production time calculation" /><meta name="System.Keywords" content="Synchronisation definitions" /><meta name="System.Keywords" content="Production time calculation" /><meta name="Description" content="Description" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | M/H Functions" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="286157067" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="286157067" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-1769-4ac9-b6a3-0bb68c3a0ea8">TF5200 | M/H Functions</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-286157067"><h1 class="heading" style="color:black;">Description</h1><div class="textmodule" id="155651851"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00039</strong></p>
+</td><td><p><span class="index-entry" id="ID0EGIBK"></span><strong>Axis-specific M functions</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>User-specific M functions programmed in DIN syntax are processed and executed channel-specific.</p>
+<p>If the user forces axis-specific processing for specific M functions, it is possible to configure them using this parameter so that they have an axis-specific effect. An axis name can be assigned to each M function on which it should act. Both path axes and spindle axes are permissible.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>m_default_outp_ax_name[i] where i = 0 ... 999 (maximum number of M functions,<br /> application-specific)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>Maximum 16 characters (length of axis name, application-specific)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p><span class="variable"> *</span> </p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p>The user-specific M function M10 is to act on the Z axis when programmed in the DIN syntax.</p>
+<p>The user-specific M function M11 is act on the S2 spindle when programmed in the DIN syntax</p>
+<p><em>m_default_outp_ax_name[10]     Z</em></p>
+<p><em>m_default_outp_ax_name[11]     S2</em></p>
+<p><span class="variable">* Note: The default value of variables is a blank string.</span> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="155727243"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00025</strong></p>
+</td><td><p><span class="index-entry" id="ID0ETNBK"></span><strong>Axis-specific H functions</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>User-specific H functions programmed in DIN syntax are processed and executed channel-specific.</p>
+<p>If the user wishes to force axis-specific handling for specific H functions, it is possible to configure them using this parameter so that they have an axis-specific effect. Each H<em> </em>function can be assigned an axis name on which it is to act. Both path axes and spindle axes are permissible.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>h_default_outp_ax_name[i] where i = 0... 999 (maximum number of H functions,<br /> application-specific)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>Maximum 16 characters (length of axis name, application-specific)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p><span class="variable"> *</span> </p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p>The user-specific H function H10 is to be programmed in DIN syntax to act on the Z axis.</p>
+<p>The user-specific H function H11 is to be programmed in DIN syntax to act on the S2 spindle axis.</p>
+<p><em>h_default_outp_ax_name[10]     Z</em></p>
+<p><em>h_default_outp_ax_name[11]     S2</em></p>
+<p><span class="variable">* Note: The default value of variables is a blank string.</span> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156600459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00052</strong></p></td><td><p><span class="index-entry" id="ID0EBTBK"></span><strong>Enable mechanical gear change of main spindle</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter enables or disables gear changes for the main spindle.</p></td></tr><tr><td><p>Parameter</p></td><td><p>main_spindle_gear_change</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Spindle gear changes disabled for the main spindle</p><p>1: Spindle gear changes enabled for the main spindle</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>The M functions to select the gear speeds of the main spindle M40–45 are activated by the parameter P-CHAN-00052 in the channel parameter list. The M functions M40–45 can be freely used if gear changes are disabled.</p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156628235"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.44cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00069</strong></p>
+</td><td><p><span class="index-entry" id="ID0EFWBK"></span><strong>Spindle control by PLC via channel specific interface</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter is set to TRUE if a spindle is controlled directly by the PLC and not by a spindle interpolator in the NC channel. Note here that all synchronisations are no longer (spindle) axis-specific but are output and processed by the channel-specific HLI range. The axis-specific syntax for programming spindle commands is still allowed, but is limited to specifying the speed and the M functions M3/M4/M5/M19.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].plc_control</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0/1</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><figure class="img_fixed_column"><img src="/tf5200_m_and_h_func/1033/Images/png/286491915__en__Web.png" width="733" height="319" alt="13332691" /></figure><div class="p"></div><div class="textmodule" id="156510219"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00098</strong></p>
+</td><td><p><span class="index-entry" id="ID0EM1BK"></span><strong>Switching the meaning of M functions M3/M4/M5/M19</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>According to DIN66025, certain M functions have different meanings depending on the machining method and the type of machine.</p>
+<p>With metal-cutting machines (e.g. milling/turning/drilling), M3/M4/M5/M19 are permanently assigned  to the spindle functions (direction of rotation, stopping, positioning).</p>
+<p>With machining methods such as plasma/laser cutting or wire erosion, the mentioned M functions are used to control other technology functions. To ensure free assignment, the meaning of the M functions M3/M4/M5/M19 can be switched over with this parameter.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindle_m_fct_free</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: M3/M4/M5/M19 are permanently assigned to the spindle M functions (default when spindles are configured).</p>
+<p>1: M3/M4/M5/M19 are freely available for other technology functions. They must be defined in m_synch[i] in the channel parameters. Then the M functions are not spindle functions any more.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>When machining and cutting processes are combined on the same machine, it is possible to switch over the meaning of the M functions M3/M4/M5/M19 in the NC program using the variable V.SPDL.M_FCT_FREE [PROG]!</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading"><strong>Synchronisation definitions</strong></h2><div class="textmodule" id="155641227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00041</strong></p></td><td><p><span class="index-entry" id="ID0EU6BK"></span><strong>Synchronisation types of M functions</strong></p></td></tr><tr><td><p>Description</p></td><td><p>In the array m_synch[i], the synchronization type of the corresponding M function is defined. Here, the field index 'i' defines the number of the M function. The value indicates the synchronisation type of the M function, i.e. when a check is made for presence of a PLC acknowledgement. A motion is not executed, or is stopped at the latest towards the end of the block, if no acknowledgement has arrived from the PLC. The synchronisation type is defined as a string constant or a hexadecimal value.</p></td></tr><tr><td><p>Parameter</p></td><td><p>m_synch[i] where i = 0 ... 999 (maximum number of M functions, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>See the table below.</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>NOT_VALID <strong>*</strong></p></td></tr><tr><td><p>Remarks</p></td><td><p>M functions are consumption information and must be fetched (read) by the PLC. This also applies to M functions of the type MOS, MOS_TS, MEP_MOS and MET_MOS. Otherwise, this results in a blocked interface to the HLI in the CNC and as a consequence to an unexpected processing stop.</p><p class="text-left"> </p><p><strong>*Note:</strong></p><p><strong>The default value for internal M functions (M0, M1, M2, M17, M29, M30, M3, M4, M19)<br />is NO_SYNCH.</strong></p><p class="text-left"> </p><p><strong>Caution:</strong></p><p>The following applies to synchronisation types with associated time and path-related pre-output (MET_SVS, MET_MOS, MEP_SVS, MEP_MOS):</p><p>If one of these synchronisation types is later changed into one which requires no pre-output value, P-CHAN-00070 (m_pre_outp[i]) must be assigned to 0. Otherwise, a license error is generated in case of microjoints if this function is not licensed or not enabled (<a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33">P-CHAN-00600</a>; alternatively P-STUP-00060).</p><p>The time calculation model for the pre-output time of M functions can also be defined for the synchronisation types MET_MOS and MET_SVS <a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33">P-CHAN-00209</a>.</p><p>Example:</p><p>m_synch[12]         MVS_SVS     0x00000002</p><p class="text-left"> </p><p><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </p><p>Example: m_synch[12]         0x00000002</p></td></tr></tbody></table><div class="p"></div><div class="textmodule" id="437221899"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 3.0cm;"></col><col style="width: 12.06cm;"></col></colgroup><tbody><tr><td><p><strong>Constant</strong></p></td><td><p><strong>Value</strong></p></td><td><p><strong>Meaning</strong></p></td></tr><tr><td><p>NOT_VAILD</p></td><td><p>-1</p></td><td><p>No valid M function</p></td></tr><tr><td><p>NO_SYNCH</p></td><td><p>0x00000000</p></td><td><p>No output of M function to PLC</p></td></tr><tr><td><p>MOS</p></td><td><p>0x00000001</p></td><td><p>Output of M function to PLC without synchronisation. If the M function is programmed within a motion block, the output of the M function is executed before the movement. M function must be fetched from PLC!</p></td></tr><tr><td><p>MVS_SVS</p></td><td><p>0x00000002</p></td><td><p>Output of the M function to the PLC before the motion block,<br />synchronisation before the motion block</p></td></tr><tr><td><p>MVS_SNS</p></td><td><p>0x00000004</p></td><td><p>Output of the M function to the PLC before the motion block,<br />synchronisation after the motion block</p></td></tr><tr><td><p>MNS_SNS</p></td><td><p>0x00000008</p></td><td><p>Output of the M function to the PLC after the motion block,<br />synchronisation after the motion block</p></td></tr><tr><td><p>MNE_SNS</p></td><td><p>0x00000020</p></td><td><p>Output of M function to PLC after measurement event and removal of distance to go,<br />synchronisation after motion block (for edge banding option only)</p></td></tr><tr><td><p>MVS_SLM</p></td><td><p>0x00004000</p></td><td><p>Late synchronisation, output of M function to PLC within the block, synchronisation during transition to G01/G02/G03 (implicit synchronisation)</p></td></tr><tr><td><p>MVS_SLP</p></td><td><p>0x00008000</p></td><td><p>Late synchronisation, output of M function to PLC within the block, synchronisation by NC command #EXPL SYN (explicit synchronisation)</p></td></tr><tr><td><p>MOS_TS</p></td><td><p>0x00040000</p></td><td><p>Output of the M function to the PLC before motion block without synchronisation,<br />CNC calculates sampling time offset for high-precision time output in the PLC.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>MEP_MOS</p></td><td><p>0x00100000</p></td><td><p>Pre-output of M function with specified path, without synchronisation.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>MET_MOS</p></td><td><p>0x00200000</p></td><td><p>Pre-output of M function with specified time, without synchronisation.<br />M function must be fetched from PLC.</p></td></tr><tr><td><p>BWD_SYNCH</p></td><td><p>0x00400000</p></td><td><p>Synchronisation of M function during backward motion with MVS_SVS</p></td></tr><tr><td><p>FWD_SYNCH</p></td><td><p>0x00800000</p></td><td><p>Synchronisation of M function during 'Simulated forward motion' based on the defined synchronisation type</p></td></tr><tr><td><p>MEP_SVS</p></td><td><p>0x01000000</p></td><td><p>Output of M function with specified path, synchronisation before next block</p></td></tr><tr><td><p>MET_SVS</p></td><td><p>0x02000000</p></td><td><p>Pre-output of M function with specified time, synchronisation before next block</p></td></tr><tr><td><p>FAW_SYNCH</p></td><td><p>0x10000000</p></td><td><p>Decoding stop (Flush and Wait): Output of M function to PLC and stop of program decoding at block end until program run is completed. FAW_SYNCH can be set in addition to other synchronisation types. M functions with FAW_SYNCH may not be used when tool radius compensation (TRC), polynomial contouring and HSC mode are active.</p></td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a></div></div><div class="p"></div><div class="textmodule" id="155704075"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00027</strong></p></td><td><p><span class="index-entry" id="ID0ECOCK"></span><strong>Synchronisation type of H functions</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The synchronisation type of the corresponding H function is defined in the array ‘h_synch[i]’. Here, the field index ‘i’ defines the number of the H function. This value indicates the synchronisation type of the H function, i.e. when a check is made for the presence of a PLC acknowledgement. A motion is not executed, or is stopped at the latest towards the end of the block, if no acknowledgement has arrived from the PLC. The synchronisation type is defined as a string constant or a hexadecimal value.</p></td></tr><tr><td><p>Parameter</p></td><td><p>h_synch[i] where i = 0 999 (maximum number of H functions, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>See figure below</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>NOT_VALID</p></td></tr><tr><td><p>Remarks</p></td><td><p>H functions are consumption information and they must be fetched (read) from the PLC. This also applies to H functions of the type MOS, MEP_MOS and MET_MOS. Otherwise, this results in a blocked interface to the HLI in the CNC and as a consequence to an unexpected processing stop.</p><p class="text-left"> </p><p><strong>Caution:</strong></p><p>The following applies to synchronisation types with associated time and path-related pre-output (MET_SVS, MET_MOS, MEP_SVS, MEP_MOS):</p><p>If one of these synchronisation types is later changed into one which requires no pre-output value, P-CHAN-00107 (m_pre_outp[i]) must be assigned to 0. Otherwise, a license error is generated in case of microwebs if this function is not licensed or not enabled (see <a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33">P-CHAN-00600</a> Alternatively: P-STUP-00060) is inactive.</p><p class="text-left"> </p><p>Example</p><p>h_synch[12]         MVS_SVS     0x00000002</p><p class="text-left"> </p><p><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </p><p>Example: m_synch[12]         0x00000002</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a></div></div><div class="p"></div><div class="textmodule" id="158477323"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00045</strong></p>
+</td><td><p><span class="index-entry" id="ID0E1TCK"></span><strong>Synchronisation type for M03</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M03 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m3_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1', the spindle-specific M function M03 is assigned the synchronisation type MVS_SVS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m3_synch   0x00020002</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158496139"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00047</strong></p>
+</td><td><p><span class="index-entry" id="ID0EK1CK"></span><strong>Synchronisation type for M04</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M04 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m4_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1' the spindle-specific M function M04 is assigned the synchronisation type MVS_SNS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock">spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</div>
+<div class="cnc-codeblock"><strong>spindel[0].m4_synch     PLC_INFO | MVS_SNS    0x00020004</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m4_synch   0x00020004</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158500875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00049</strong></p>
+</td><td><p><span class="index-entry" id="ID0EVADK"></span><strong>Synchronisation type for M05</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M05 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m5_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1', the spindle-specific M function M05 is assigned the synchronisation type MVS_SVS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock">spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m5_synch     PLC_INFO | MVS_SVS    0x00020002</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">Example: spindel[0].m5_synch   0x00020002</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158472587"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00043</strong></p>
+</td><td><p><span class="index-entry" id="ID0EDHDK"></span><strong>Synchronisation type for M19</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M19 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m19_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1' the spindle-specific M function M19 is assigned the synchronisation type MNS_SNS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                          <em>0x00000001</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m19_synch    MNS_SNS               0x00000008</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m19_synch   0x00000008</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="155647115"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.25cm;"></col><col style="width: 14.25cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00070</strong></p></td><td><p><span class="index-entry" id="ID0EMNDK"></span><strong>Path or time-related pre-output of M functions</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter is used in connection with M functions</p><ul class="list-in-table"><li value="1">of synchronisation types MET_SVS, MET_MOS and MEP_SVS, MEP_MOS. The lead time is specified for MET_SVS, MET_MOS and the lead distance for the MEP_SVS or MEP_MOS type.</li><li value="2">of synchronisation types MOS, MVS_SVS, MVS_SNS, MNS_SNS, MOS_TS and the ‘microjoints’ function which requires a separate license (see [<a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7">FCT-C1</a>]). Path-related parameters make sense here.</li></ul><p>The field index 'i' defines the number of associated M functions. The value of m_pre_outp[i] defines the path and time-related output point before actual processing of the M function on the path.</p></td></tr><tr><td><p>Parameter</p></td><td><p>m_pre_outp[i] where i = 0 999 (maximum number of M functions, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ... MAX(UNS32)</p></td></tr><tr><td><p>Dimension</p></td><td><p>0.1 µm or µs</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>The pre-output value can also be defined in the NC program [PROG//section V.G. variables].</p><p><strong>Caution:</strong></p><p>If one of these synchronisation types is later changed into one which requires no pre-output value, P-CHAN-00070 (m_pre_outp[i]) must be assigned to 0. Otherwise, a license error is generated in case of microjoints if this function is not licensed or not enabled (see <a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33">P-CHAN-00600</a> alternatively P-STUP-00060).</p><p><strong>Parameterisation example:</strong></p><p>The user-specific M functions M96 and M98 must be output to the SPS 10 mm before reaching the synchronisation position in the block sequence.</p><p>The user-specific M functions M97 and M99 to SPS must be output 40 milliseconds before reaching the time of synchronisation in the block sequence.</p><p class="text-left"> </p><p><em># Definition of M functions and synchronisation types</em></p><p><em># ============================================</em></p><p><em>m_synch[96]</em>                           <em>0x01000000</em>    <em>MEP_SVS</em></p><p><em>m_synch[97]</em>                           <em>0x02000000</em>    <em>MET_SVS </em></p><p><em>m_synch[98]</em>                           <em>0x00100000</em>    <em>MEP_MOS</em></p><p><em>m_synch[99]                           0x00200000</em>    <em>MET_MOS</em></p><p><em>#</em></p><p><em># Definition of pre-output path, pre-output time</em></p><p><em>#=======================================</em></p><p><em>m_pre_outp[96]</em>                      <em>100000</em>    <em>in 0.1µm</em></p><p><em>m_pre_outp[97]</em>                        <em>40000</em>    <em>in µs</em></p><p><em>m_pre_outp[98]</em>                      <em>100000</em>    <em>in 0.1µm</em></p><p><em>m_pre_outp[99]</em>                       <em>40000</em>     <em>in µs</em></p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a></div></div><div class="p"></div><div class="textmodule" id="155709451"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00107</strong></p>
+</td><td><p><span class="index-entry" id="ID0ENVDK"></span><strong>Path or time-related pre-output of H functions</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter is used in connection with H functions</p>
+<ul class="list-in-table"><li value="1">of synchronisation types MET_SVS, MET_MOS and MEP_SVS, MEP_MOS. The lead time is specified for MET_SVS, MET_MOS and the lead distance for the MEP_SVS or MEP_MOS type.</li><li value="2">of synchronisation types MOS, MVS_SVS, MVS_SNS, MNS_SNS, MOS_TS and the ‘microwebs’ function which requires a separate license (see [<a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7">FCT-C1</a>]). Path-related parameters make sense here.</li></ul>
+
+<p>The field index 'i' defines the number of the associated H function. The value of h_pre_outp[i] defines the path and time-related output point before actual processing of the H function on the path.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>h_pre_outp[i] where i = 0 999 (maximum number of H functions, application-specific)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 ... MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>0.1µm or µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>The pre-output value can also be defined in the NC program [PROG//Chapter V.G. variables].</p>
+<p><strong>Caution:</strong></p>
+<p>If the synchronisation type of an H function is later changed into one which requires no pre-output value, h_pre_outp[i] must be assigned to 0. Otherwise, a license error is generated in case of microwebs if this function is not licensed or not enabled (see P-STUP-00060).</p>
+<p><strong>Parameterisation example:</strong></p>
+<p>User-specific H functions H96 and H98 must be output to the PLC 10 mm before reaching the synchronisation position in the block sequence.</p>
+<p>The output of the user specific H functions H97 and H99 to the PLC must be executed 40 milliseconds before reaching the time of synchronisation in the block sequence.</p>
+<p class="text-left"> </p>
+<p><em># Definition of H functions and synchronisation types</em></p>
+<p><em># ============================================</em></p>
+<p><em>h_synch[96]</em>                           <em>0x01000000</em>    <em>MEP_SVS</em></p>
+<p><em>h_synch[97]</em>                           <em>0x02000000</em>    <em>MET_SVS </em></p>
+<p><em>h_synch[98]</em>                           <em>0x00100000    MEP_MOS</em></p>
+<p><em>h_synch[99]                           0x00200000</em>    <em>MET_MOS</em></p>
+<p><em>#</em></p>
+<p><em># Definition of pre-output path, pre-output time</em></p>
+<p><em>#=======================================</em></p>
+<p><em>h_pre_outp[96]</em>                     <em>100000</em>     <em>in 0.1µm</em></p>
+<p><em>h_pre_outp[97]</em>                       <em>40000</em>     <em>in µs</em></p>
+<p><em>h_pre_outp[98]</em>                     <em>100000</em>    <em>in 0.1µm</em></p>
+<p><em>h_pre_outp[99]</em>                       <em>40000</em>    <em>in µs</em></p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7"></a></div></div><div class="p"></div><div class="textmodule" id="155777035"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00209</strong></p></td><td><p><span class="index-entry" id="ID0ES5DK"></span><strong>Calculation model for M/H pre-output time</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The time calculation function for the pre-output time can be controlled by means of this parameter for the M/H synchronisation types MET_SVS and MET_MOS.</p><p>If the parameter is set to 0, the pre-output time is calculated independently of the actually active slope profile with a linear profile model. If a non-linear slope profile is active, the profile time is then only estimated.</p><p>If the parameter is set to 1, the pre-output time is calculated depending on the active slope profile. Very precise time values are obtained by taking the ramp time into account in the non-linear profile. <br />Disadvantage: The more complex algorithms in the time calculation function require considerably more computing time in the CNC real-time part.</p></td></tr><tr><td><p>Parameter</p></td><td><p>m_h_pre_outp_time_calc_mode</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Time calculation model based on linear slope profile (default).</p><p>1: Time calculation model based on active slope profile</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>The HSC slope type is not supported.</p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="155781771"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00212</strong></p>
+</td><td><p><span class="index-entry" id="ID0E4BEK"></span><strong>Activate residual path/time calculation with M/H code look ahead</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter activates the calculation and provision of residual path or time for the M/H synchronisation types MEP_SVS and MET_SVS. If the parameter is set to 1, the residual path or time is calculated after output of all M functions of synchronisation types MEP_SVS and MET_SVS relative to the synchronisation point. CNC objects* support access to the values. The look-ahead function waits until the current active synchronisation point is crossed before it changes to the next synchronisation point.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>m_h_pre_outp_calc_value_to_go</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: No calculation of residual path or time. As soon as all M functions of one synchronisation point are output, the function changes to the next synchronisation point (default).</p>
+<p>1: M code look ahead with calculation of residual path or time. The function only changes to the next synchronisation point after the current active synchronisation point is crossed.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>* Accesses to CNC objects:</p>
+<p>Path to synchronisation point: [0.1 µm] Index Group: 0x21301 Offset: 0x27</p>
+<p>Time to synchronisation point: [1 µs] Index Group: 0x21301 Offset: 0x28</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="155792651"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00274</strong></p></td><td><p><span class="index-entry" id="ID0EFGEK"></span><strong>Number of NC blocks at M/H code look ahead</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter increases the number of NC blocks for look ahead for M/H synchronisation types MEP_SVS and MET_SVS. By default the number of blocks is 50. <br />Due to the additional required block buffer, the parameter P-CHAN-00653 and possibly P-CHAN-00650 (alternatively:start-up parameters P-STUP-00071 and possibly P-STUP-00070) must be adapted for values &gt; 70.</p><p>The increased number of blocks causes an increased cycle time in the real-time part of the CNC.</p></td></tr><tr><td><p>Parameter</p></td><td><p>m_h_pre_outp_nbr_block</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td><p>50 ≤ P-CHAN.00274 ≤ 200</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>50</p></td></tr><tr><td><p>Remarks</p></td><td><p>Configuration example:</p><ul class="list-in-table"><li value="1">Channel parameter list:</li></ul><div class="cnc-codeblock"><em>m_h_pre_outp_nbr_block     100     #100 blocks M code look ahead</em></div><div class="cnc-codeblock"><em># </em>P-CHAN-00653 - Large Look-Ahead buffer </div><div class="cnc-codeblock"><em>configuration.interpolator.parameter  100</em></div><div class="cnc-codeblock"># P-CHAN-00655 – Activate customer-specific<br /># setting for Look-Ahead</div><div class="cnc-codeblock"><em>configuration.interpolator.</em>fct_enable[0]<em>  FCT_LOOK_AHEAD_CUSTOM</em></div><p class="text-left"> </p><ul class="list-in-table"><li value="1">Alternatively - modify in the start-up parameter list: instead of P-CHAN-00653 and P-CHAN-00650</li></ul><div class="cnc-codeblock"><em>configuration.</em>channel[0].interpolator.parameter  100<br />configuration.cha<em>nnel[0].interpolator.function   FCT_LOOK_AHEAD_CUSTOM</em></div></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="157041035"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00033</strong></p>
+</td><td><p><span class="index-entry" id="ID0EBNEK"></span><strong>Default setting for 'Late synchronization at program end' at program start</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter is used in conjunction with synchronisation types MVS_SLM and MVS_SLP (Late Sync). It defines the reaction to open Late Sync M functions at program end. This may occur if there is no G01 block in the NC program until program end (with MVS_SLM) or if no explicit synchronisation was programmed (with MVS_SLP).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>prog_start.late_sync_ready</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: Open Late Sync M functions at the end of the program are still active the next time the program is started. This means that one or several Late Sync M functions of the first NC program are only triggered by a Late Sync event (G01 block or #EXPL SYN) of the second NC program.</p>
+<p>1: At program end, the program waits until all open Late Sync M functions are acknowledged by the PLC.</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: At program end, the program waits until all open Late Sync M functions are acknowledged by the PLC.</p>
+<p><em>prog_start.late_sync_ready 1</em></p>
+</td></tr></tbody></table></div><div class="p"></div><h2 class="subheading"><strong>Production time calculation</strong></h2><div class="p"></div><div class="textmodule" id="155675915"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00040</strong></p>
+</td><td><p><span class="index-entry" id="ID0EOREK"></span><strong>Timeout / process times of M functions for machining time calculation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The timeout times of M functions are set in the array ‘m_prozess_zeit[i]’. The field index ‘p’ defines the number of the M function. If the calculation of machining time is activated, the process times of the M functions are specified in this array.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>m_prozess_zeit[i] where i = 0 999 (maximum number of M functions,<br /> application-specific)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 ≤ m_prozess_zeit ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>This element is currently only used to calculate machining time.</p>
+<p>Parameterisation example: The timeout and process time of M function 'M15' to specified as 0.5 s.</p>
+<p><em>m_prozess_zeit[15]     500000</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="155732107"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00026</strong></p></td><td><p><span class="index-entry" id="ID0EXVEK"></span><strong>Timeout / process times of H functions for machining time calculation</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The timeout times of H functions are specified in the array ‘h_prozess_zeit[i]’. The field index ‘i’ defines the number of the H function. If the calculation of machining time is activated, the process times of H functions are specified in this array.</p></td></tr><tr><td><p>Parameter</p></td><td><p>h_prozess_zeit[i] here i = 0... 999 (maximum number of H functions, application-specific)</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td><p>0 &lt; P-CHAN-00026 &lt; MAX(UNS32)</p></td></tr><tr><td><p>Dimension</p></td><td><p><span class="variable">[µs]</span> </p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>This element is currently only used to calculate machining time.</p><p>Parameterisation example: The following example specifies the timeout and process time of H function 'H1' to 20 ms.</p><p><em>h_prozess_zeit[15]     20000</em></p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156633227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00080</strong></p>
+</td><td><p><span class="index-entry" id="ID0EOZEK"></span><strong>Timeout and process time of the spindle function S for the machining time calculation</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter specifies the timeout and the process time of a spindle S function when the machining time calculation is activated.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].s_prozess_zeit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; s_prozess_zeit &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Currently, the parameter is only used to calculate machining time.</p>
+<p>Parameterisation example: The process time of the spindle function is defined as 1 s for an ‘S1’ spindle.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>     <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindel[0].log_achs_nr</em>      <em>6</em></div>
+<div class="cnc-codeblock"><em>:</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].s_prozess_zeit      1000000</strong></div>
+<div class="cnc-codeblock"><em>spindel[0].m3_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m4_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m5_prozess_zeit</em>     <em>1500000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m19_prozess_zeit</em>    <em>2000000</em></div>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156638219"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00044</strong></p>
+</td><td><p><span class="index-entry" id="ID0EX5EK"></span><strong>Timeout and process time of M03 for calculation of machining time</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter specifies the timeout and the process time of the M function M03 when the machining time calculation is activated.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m3_prozess_zeit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; m3_prozess_zeit &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Currently, the parameter is only used to calculate machining time.</p>
+<p>Parameterisation example: The process time for M03 is set to 1s for the spindle 'S1'.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>     <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindel[0].log_achs_nr</em>      <em>6</em></div>
+<div class="cnc-codeblock"><em>:</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_prozess_zeit      1000000</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m3_prozess_zeit     1000000</strong></div>
+<div class="cnc-codeblock"><em>spindel[0].m4_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m5_prozess_zeit</em>     <em>1500000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m19_prozess_zeit</em>    <em>2000000</em></div>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156643211"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00046</strong></p>
+</td><td><p><span class="index-entry" id="ID0E5DFK"></span><strong>Timeout and process time of M04 to calculate machining time</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter specifies the timeout and the process time of the M function M04 when the machining time calculation is activated.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m4_prozess_zeit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; m4_prozess_zeit &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Currently, the parameter is only used to calculate machining time.</p>
+<p>Parameterisation example: The process time for M04 is set to 1s for the spindle 'S1'.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>     <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindel[0].log_achs_nr</em>      <em>6</em></div>
+<div class="cnc-codeblock"><em>:</em></div>
+<div class="cnc-codeblock">spindel[0].s_prozess_zeit      1000000</div>
+<div class="cnc-codeblock"><em>spindel[0].m3_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m4_prozess_zeit     1000000</strong></div>
+<div class="cnc-codeblock"><em>spindel[0].m5_prozess_zeit</em>     <em>1500000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m19_prozess_zeit</em>    <em>2000000</em></div>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156648203"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00048</strong></p>
+</td><td><p><span class="index-entry" id="ID0EEJFK"></span><strong>Timeout and process time of M05 to calculate machining time</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter specifies the timeout and the process time of the M function M05 when the machining time calculation is activated.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m5_prozess_zeit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; m5_prozess_zeit &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Currently, the parameter is only used to calculate machining time.</p>
+<p>Parameterisation example: For spindle 'S1' the process time for M05 is defined as 1 s.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>     <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindel[0].log_achs_nr</em>      <em>6</em></div>
+<div class="cnc-codeblock"><em>:</em></div>
+<div class="cnc-codeblock">spindel[0].s_prozess_zeit      1000000</div>
+<div class="cnc-codeblock"><em>spindel[0].m3_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m4_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m5_prozess_zeit     1500000</strong></div>
+<div class="cnc-codeblock"><em>spindel[0].m19_prozess_zeit</em>    <em>2000000</em></div>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156653195"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00042</strong></p>
+</td><td><p><strong><span class="index-entry" id="ID0ELOFK"></span>Timeout and process time of M19 to calculate machining time</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter specifies the timeout and the process time of the M function M19 when the machining time calculation is activated.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m19_prozess_zeit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 &lt; m19_prozess_zeit &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Currently, the parameter is only used to calculate machining time.</p>
+<p>Parameterisation example: The process time for M19 is set to 2s for the spindle 'S1'.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>     <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindel[0].log_achs_nr</em>      <em>6</em></div>
+<div class="cnc-codeblock"><em>:</em></div>
+<div class="cnc-codeblock">spindel[0].s_prozess_zeit      1000000</div>
+<div class="cnc-codeblock"><em>spindel[0].m3_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m4_prozess_zeit</em>     <em>1000000</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m5_prozess_zeit</em>     <em>1500000</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m19_prozess_zeit    2000000</strong></div>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="828766091"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00600</strong></p></td><td><p><span class="index-entry" id="ID0EOTFK"></span><strong>Defining functionalities for path preparation.</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the individual functionalities for path preparation. The individual functions can be enabled or disabled for testing or for performance reasons.</p></td></tr><tr><td><p>Parameter</p></td><td><p>configuration.path_preparation.function</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>See Path preparation function table</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>FCT_DEFAULT</p></td></tr><tr><td><p>Remarks</p></td><td><p><span class="variable">Parameter is available as of the following Builds: V2.11.2040.04 ; V2.11.2810.02 ; V3.1.3079.17 ; V3.1.3107.10</span> </p><p>Functions can be defined in P-CHAN-00605 and P-CHAN-00606 depending on the machining mode.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7"></a><a href="ms-xhelp:///?Id=beckhoff-af4e-455d-b795-00a12e4cca33"></a><a href="ms-xhelp:///?Id=beckhoff-f602-4445-b1f3-e067551206f7"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

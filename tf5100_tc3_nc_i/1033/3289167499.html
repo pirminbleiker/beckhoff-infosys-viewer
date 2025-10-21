@@ -1,0 +1,118 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3289167499" /><meta name="releaseid" content="18014401798649483" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Cyclic Channel Interface</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Cyclic Channel Interface" /><meta name="Microsoft.Help.Id" content="beckhoff-bbf8-4d8d-a7e9-bc1d257dd6ab" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-990a-474f-968d-16dbeb37814a" /><meta name="Microsoft.Help.TOCOrder" content="19695" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Cyclic Channel Interface" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Cyclic Channel Interface" /><meta name="Microsoft.Help.Keywords" content="From the NCI to the PLC (160 bytes)" /><meta name="Microsoft.Help.Keywords" content="From PLC to NCI (128 bytes)" /><meta name="System.Keywords" content="From the NCI to the PLC (160 bytes)" /><meta name="System.Keywords" content="From PLC to NCI (128 bytes)" /><meta name="Description" content="The channel interface is responsible for the cyclic data exchange between the PLC and the NCI ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5100 | NC I" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3289167499" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3289167499" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-3289167499"><h1 class="heading" style="color:black;">Cyclic Channel Interface</h1><div class="metalist"></div><p>The channel interface is responsible for the cyclic data exchange between the PLC and the NCI. </p><div class="textmodule" id="3289182091"><h2 class="subheading">From the NCI to the PLC (160 bytes)</h2><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3289182091-2cc')" id="3289182091-2cc_b"></button><code id="3289182091-2cc">TYPE NCTOPLC_NCICHANNEL_REF : <br />STRUCT<br />    BlockNo            : UDINT;<br />    FastMFuncMask      : ARRAY [1..5] OF DWORD;<br />    HskMFuncNo         : UINT;<br />    HskMFuncReq        : WORD;<br />    HFuncValue         : UDINT;<br />    SpindleRpm         : UINT;<br />    Tool               : UINT;<br />    ChnState           : NCTOPLC_NCICHANNEL_REF_CHN_STATE;<br />    IntParams          : ARRAY [0..3] OF UDINT;<br />    DoubleParams       : ARRAY [0..3] OF LREAL;<br />    PathVelo           : LREAL;<br />    LoadedProg         : UDINT;<br />    ItpMode            : WORD;<br />    ItpState           : UINT;<br />    ErrorCode          : UDINT;<br />    ChnId              : UINT;<br />    GrpId              : UINT;<br />    ItfVersion         : UINT;<br />    _reserved1         : UINT;<br />    ChnOperationState  : UDINT;<br />    McsAxisIDs         : ARRAY [0..7] OF USINT;<br />    AcsAxisIDs         : ARRAY [0..7] OF USINT;<br />    _reserved2         : ARRAY [1..24] OF USINT;<br />END_STRUCT<br />END_TYPE</code></pre><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Variable name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">BlockNo</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">block number</p>
+</td></tr><tr><td><p class="text-left">FastMFuncMask</p>
+</td><td><p class="text-left">ARRAY OF DWORD</p>
+</td><td><p class="text-left">Bit mask for evaluation of the fast <a href="ms-xhelp:///?Id=beckhoff-8d8c-4227-8825-97806fd7554b">M-functions</a></p>
+</td></tr><tr><td><p class="text-left">HskMFuncNo</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">Number of synchronous M-function present (M-function with handshake)</p>
+</td></tr><tr><td><p class="text-left">HskMFuncReq</p>
+</td><td><p class="text-left">WORD</p>
+</td><td><p class="text-left">Flag indicating that a synchronous M-function is present<br /> 0: no synchronous M-function is present<br /> 1: a synchronous M-function is present</p>
+</td></tr><tr><td><p class="text-left">HFuncValue</p>
+</td><td><p class="text-left">DINT</p>
+</td><td><p class="text-left">Value of the auxiliary function</p>
+</td></tr><tr><td><p class="text-left">SpindleRpm</p>
+</td><td><p class="text-left">WORD</p>
+</td><td><p class="text-left">Spindle rotation speed</p>
+</td></tr><tr><td><p class="text-left">Tool</p>
+</td><td><p class="text-left">WORD</p>
+</td><td><p class="text-left">Tool number</p>
+</td></tr><tr><td><p class="text-left">ChnState</p>
+</td><td><p class="text-left">NCTOPLC_NCICHANNEL_REF_CHN_STATE</p>
+</td><td><p class="text-left">DWORD with status information for the channel (see <a href="ms-xhelp:///?Id=beckhoff-bbf8-4d8d-a7e9-bc1d257dd6ab">status information for the channel (ChnState)</a></p>
+</td></tr><tr><td><p class="text-left">IntParams</p>
+</td><td><p class="text-left">ARRAY [0..3] OF UDINT</p>
+</td><td><p class="text-left">Data of the freely configurable channel interface (see <a href="ms-xhelp:///?Id=beckhoff-e5a1-4c4c-8852-15ae5c6ffc2a">ItpSetCyclicUDintOffsets</a>)</p>
+</td></tr><tr><td><p class="text-left">DoubleParams</p>
+</td><td><p class="text-left">ARRAY [0..3] OF LREAL</p>
+</td><td><p class="text-left">Data of the freely configurable channel interface (see <a href="ms-xhelp:///?Id=beckhoff-6a74-4b44-b964-2c81ccf8a41f">ItpSetCyclicLrealOffsets</a>)</p>
+</td></tr><tr><td><p class="text-left">PathVelo</p>
+</td><td><p class="text-left">LREAL</p>
+</td><td><p class="text-left">Current path set velocity</p>
+</td></tr><tr><td><p class="text-left">LoadedProg</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Name of the currently executed NC program. If the name is not a UDINT, this value is 0.</p>
+</td></tr><tr><td><p class="text-left">ItpMode</p>
+</td><td><p class="text-left">WORD</p>
+</td><td><p class="text-left">Bit mask that indicates execution in interpreter mode.</p>
+</td></tr><tr><td><p class="text-left">ItpState</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6271-4bf7-8050-566a99cf5798">Status</a> of the interpreter</p>
+</td></tr><tr><td><p class="text-left">ErrorCode</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Error code of the interpreter channel</p>
+</td></tr><tr><td><p class="text-left">ChnId</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">Channel ID</p>
+</td></tr><tr><td><p class="text-left">GrpId</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">group ID</p>
+</td></tr><tr><td><p class="text-left">ItfVersion</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">Version of this cyclic channel interface</p>
+</td></tr><tr><td><p class="text-left">ChnOperationState</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Channel state for a channel of the kinematic transformation; has no purpose for an interpolation channel.</p>
+</td></tr><tr><td><p class="text-left">McsAxisIDs</p>
+</td><td><p class="text-left">ARRAY [0..7] OF USINT</p>
+</td><td><p class="text-left">IDs of the MCS axes for a kinematic transformation channel; has no purpose for an interpolation channel.</p>
+</td></tr><tr><td><p class="text-left">AcsAxisIDs</p>
+</td><td><p class="text-left">ARRAY [0..7] OF USINT</p>
+</td><td><p class="text-left">IDs of the ACS axes for a kinematic transformation channel; has no purpose for an interpolation channel.</p>
+</td></tr></tbody></table><div class="p"></div><div class="textmodule" id="3439830283"><p><strong>Channel status information (ChnState)</strong> </p><p><strong>In the </strong> XAE <strong> the channel status information can only be read with a plain text name, from the PLC only via the bit number.</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Bit number (zero based)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">bIsInterpolationChannel</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Indicates that the linked channel is an interpolation channel.</p>
+</td></tr><tr><td><p class="text-left">bIsKinematicChannel</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Indicates that the structure is linked to a channel for the kinematic transformation.</p>
+</td></tr><tr><td><p class="text-left">bIsEStopRequested</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Indicates that an ItpEStop was called, without checking whether the axes are already at standstill.</p>
+</td></tr><tr><td><p class="text-left">bIsFeedFromBackupList</p>
+</td><td><p class="text-left">10</p>
+</td><td><p class="text-left">For retracing the current entries from the interpreter backup list are sent.</p>
+</td></tr><tr><td><p class="text-left">bIsMovingBackward</p>
+</td><td><p class="text-left">11</p>
+</td><td><p class="text-left">Indicates that the current motion is a reversing motion.</p>
+</td></tr><tr><td><p class="text-left">bRetraceStartPosReached</p>
+</td><td><p class="text-left">12</p>
+</td><td><p class="text-left">Indicates that the program start was reached during reversing.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="linklist"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-bbf8-4d8d-a7e9-bc1d257dd6ab"></a><a href="ms-xhelp:///?Id=beckhoff-6271-4bf7-8050-566a99cf5798"></a><a href="ms-xhelp:///?Id=beckhoff-8d8c-4227-8825-97806fd7554b"></a><a href="ms-xhelp:///?Id=beckhoff-e5a1-4c4c-8852-15ae5c6ffc2a"></a><a href="ms-xhelp:///?Id=beckhoff-6a74-4b44-b964-2c81ccf8a41f"></a><a href="ms-xhelp:///?Id=beckhoff-bbf8-4d8d-a7e9-bc1d257dd6ab"></a></div></div><div class="textmodule" id="3289199627"><h2 class="subheading">From PLC to NCI (128 bytes)</h2><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3289199627-2cc')" id="3289199627-2cc_b"></button><code id="3289199627-2cc">TYPE PLCTONC_NCICHANNEL_REF :<br />STRUCT<br />    SkipLine           : WORD; (* Mask to skip lines *)<br />    ItpMode            : WORD;<br />    MFuncGranted       : WORD; (* granted signal of the M-function *)<br />    _reserved1         : UINT;<br />    ChnAxesOvr         : UDINT; (* Channel override in percent * 100 *)<br />    ChnSpindleOvr      : UDINT;<br />    _reserved2         : ARRAY [1..112] OF USINT;<br />END_STRUCT<br />END_TYPE</code></pre><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Variable name</p>
+                </th><th>
+                  <p class="text-left">Data type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">SkipLine</p>
+                </td><td>
+                  <p class="text-left">WORD</p>
+                </td><td>
+                  <p class="text-left">Bit mask with which <a href="ms-xhelp:///?Id=beckhoff-9f97-4cd5-97c0-392dc4ce0485">block skipping</a> of the NCI is parameterized from the PLC</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ItpMode</p>
+                </td><td>
+                  <p class="text-left">WORD</p>
+                </td><td>
+                  <p class="text-left">Bit mask with which the interpreter execution mode can be altered. This is, for instance, required if the interpreter is to operate in <a href="ms-xhelp:///?Id=beckhoff-b28c-4cea-97aa-5ae41eb5fe4e">single block</a> mode.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">MFuncGranted</p>
+                </td><td>
+                  <p class="text-left">WORD</p>
+                </td><td>
+                  <p class="text-left">Flag with which an M-function of type 'Handshake' is confirmed.<br /> 0: Not acknowledged<br /> 1: Acknowledgement</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ChnAxesOvr</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Channel override for the axes from 0...1000000 (corresponds to 0 - 100%)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ChnSpindleOvr</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Channel override for the spindle between 0 and 1000000 (corresponds to 0 - 100%); currently not supported.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9f97-4cd5-97c0-392dc4ce0485"></a><a href="ms-xhelp:///?Id=beckhoff-b28c-4cea-97aa-5ae41eb5fe4e"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

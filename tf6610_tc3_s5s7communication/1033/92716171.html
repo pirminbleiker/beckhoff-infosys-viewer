@@ -1,0 +1,76 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="92716171" /><meta name="releaseid" content="92716171" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Troubleshooting/diagnostics</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Troubleshooting/diagnostics" /><meta name="Microsoft.Help.Id" content="beckhoff-a2a2-4346-85e6-396aa34a3df7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-77a2-4dd9-b5d5-366c4f0711ce" /><meta name="Microsoft.Help.TOCOrder" content="35629" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Troubleshooting/diagnostics" /><meta name="Microsoft.Help.Keywords" content="Troubleshooting/diagnostics" /><meta name="System.Keywords" content="Troubleshooting/diagnostics" /><meta name="Description" content="1 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6610 | S5/S7 Communication" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="92716171" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="92716171" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2ea2-4afa-8b35-0ba6a523e92b">TF6610 | TwinCAT 3 S5/S7 Communication</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-92716171"><h1 class="heading" style="color:black;">Troubleshooting/diagnostics</h1><p>1. In the event of connection problems the PING command can be used to ascertain whether the external controller can be reached via the network connection. If this is not the case, check the configuration/power supply and the network connection of the adapter module. Instructions for configuring the adapter module can be found in the manufacturer documentation for the adapter.</p><p>2. Sniffer tools such as Wireshark enable logging of the entire network communication. The log can then be analyzed by Beckhoff support staff.</p><p>3. Check the hardware and software requirements described in this documentation (adapter manufacturer, model, firmware version).</p><p>4. If you access the external controller via the IBH Link S5++ or IBH Link S7++ adapter in conjunction with TCP/IP as transport protocol, no connections have to be configured/parameterized in the external controller. In the event of data access problems, check whether the corresponding data areas (flags, data blocks etc. ) in the external controller are configured correctly and available.</p><p>5. Check the input parameters that are transferred to the function blocks (network address, MPI address, data block number etc.) for correctness. Check whether the function block issues an error code. The documentation for the error codes can be found here: <a href="ms-xhelp:///?Id=beckhoff-c3e1-4813-8f40-6a1564e465e5">Overview of error codes</a>.</p><p>6. A simple debug output is integrated in the TwinCAT PLC library. This must be activated before establishing the connection at the <a href="ms-xhelp:///?Id=beckhoff-ef53-4bd7-8b57-60d4b99aedfc">FB_NlinkOpen </a>function block. Open TwinCAT XAE and enable the error list window. The following image shows some debug output strings.</p><p><strong>Sample:</strong> </p><p>Communication via the IBH Link S7++ (NL-MPI protocol via TCP/IP). Only complete frames are logged (16 byte header + PLC data from the corresponding data area), i.e. byte 16 is followed by the read and written PLC data.</p><p><img style="vertical-align: baseline;" src="/tf6610_tc3_s5s7communication/1033/Images/gif/92747019__Web.gif" alt="62679731" /> </p><div class="p"></div><p>Some explanations regarding the messages:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 2.6%;"></col><col style="width: 54.9%;"></col><col style="width: 42.4%;"></col></colgroup><thead><tr><th>
+<p class="text-left">No</p></th><th>
+<p class="text-left">Message</p></th><th>
+<p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">1</p>
+</td><td>
+<p class="text-left">Tc2_TcpIp.library::FB_SocketConnect(CLIENT), Handle:0x6010001 Local:172.17.60.233:25309 Remote:172.17.60.243:1099, error:0x00000000</p>
+</td><td>
+<p class="text-left">TCP/IP connection (internal handle: 0x100D) is established error-free.</p>
+</td></tr><tr><td>
+<p class="text-left">2</p>
+</td><td>
+<p class="text-left">NLink.TX[0x6010001]=&gt;03 FF 12 00 00 00 31 00 02 00 01 00 00 0A 05 02 01 02 03 04 05 06 07 08 09 0A</p>
+</td><td>
+<p class="text-left">WRITE request was sent... (10 bytes: 01 02 03 04 05 06 07 08 09 0A are written to the external controller).</p>
+</td></tr><tr><td>
+<p class="text-left">3</p>
+</td><td>
+<p class="text-left">NLink.RX[0x6010001]&lt;=FF 03 08 00 31 00 00 00 02 00 01 00 00 0A 05 02</p>
+</td><td>
+<p class="text-left">WRITE response was received... (only acknowledgement).</p>
+</td></tr><tr><td>
+<p class="text-left">4</p>
+</td><td>
+<p class="text-left">NLink.MG[0x6010001]&lt;=MPI-CONNECT: 2</p>
+</td><td>
+<p class="text-left">The internal MPI connection to the device with MPI address 2 is opened.</p>
+</td></tr><tr><td>
+<p class="text-left">5</p>
+</td><td>
+<p class="text-left">NLink.TX[0x6010001]=&gt;03 FF 08 01 00 00 31 00 02 00 01 00 00 0A 05 01</p>
+</td><td>
+<p class="text-left">READ request was sent.</p>
+</td></tr><tr><td>
+<p class="text-left">6</p>
+</td><td>
+<p class="text-left">NLink.RX[0x6010001]&lt;=FF 03 12 01 31 00 00 00 02 00 01 00 00 0A 05 01 01 02 03 04 05 06 07 08 09 0A</p>
+</td><td>
+<p class="text-left">READ response was received... (10 bytes: 01 02 03 04 05 06 07 08 09 0A received successfully).</p>
+</td></tr><tr><td>
+<p class="text-left">7</p>
+</td><td>
+<p class="text-left">NLink.TX[0x6010001]=&gt;03 FF 12 02 00 00 31 00 02 00 01 00 00 0A 05 02 01 02 03 04 05 06 07 08 09 0A</p>
+</td><td>
+<p class="text-left">WRITE request was sent...</p>
+</td></tr><tr><td>
+<p class="text-left">8</p>
+</td><td>
+<p class="text-left">NLink.RX[0x6010001]&lt;=FF 03 08 00 31 00 00 00 02 00 01 00 00 0A 05 02</p>
+</td><td>
+<p class="text-left">WRITE response was received...</p>
+</td></tr><tr><td>
+<p class="text-left">9</p>
+</td><td>
+<p class="text-left">NLink.TX[0x6010001]=&gt;03 FF 08 03 00 00 31 00 02 00 01 00 00 0A 05 01</p>
+</td><td>
+<p class="text-left">READ request was sent…</p>
+</td></tr><tr><td>
+<p class="text-left">10</p>
+</td><td>
+<p class="text-left">NLink.RX[0x6010001]&lt;=FF 03 12 01 31 00 00 00 02 00 01 00 00 0A 05 01 01 02 03 04 05 06 07 08 09 0A</p>
+</td><td>
+<p class="text-left">READ response was received.</p>
+</td></tr><tr><td>
+<p class="text-left">11</p>
+</td><td>
+<p class="text-left">NLink.MG[0x6010001]=&gt;MPI-DISCONNECT: 2</p>
+</td><td>
+<p class="text-left">The internal MPI connection to the device with MPI address 2 is closed.</p>
+</td></tr><tr><td>
+<p class="text-left">12</p>
+</td><td>
+<p class="text-left">Tc2_TcpIp.library::FB_SocketClose(CLIENT), Handle:0x6010001 Local:172.17.60.233:25309 Remote:172.17.60.243:1099, error:0x00000000</p>
+</td><td>
+<p class="text-left">TCP/IP connection (internal handle: 0x100D) is closed error-free.</p>
+</td></tr></tbody></table><div class="p"></div><div class="p"></div><div class="p"></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

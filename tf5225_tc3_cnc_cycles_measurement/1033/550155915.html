@@ -1,0 +1,54 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="550155915" /><meta name="releaseid" content="550155915" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-178b-46e8-a006-2c85a6933b7f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-acb3-4530-867c-066a701cf941" /><meta name="Microsoft.Help.TOCOrder" content="29874" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameters" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="The touch probe must be configured in addition to supplying the input parameters described here ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Disabled (Disabled collision detection when @P64 is active.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="550155915" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="550155915" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5aed-4721-ac9c-63c7f8d1c4d6">TF5225 | Measurement</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-550155915"><h1 class="heading" style="color:black;">Parameters</h1><p>The touch probe must be configured in addition to supplying the input parameters described here. For more information on this function, see the section <a href="ms-xhelp:///?Id=beckhoff-003c-4079-af0f-37b04457d685">Configuration file</a>.</p><p>The (calibrated) parameters of the touch probe (radius, length and offset in X and Y directions) are specified via the tool parameters.</p><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 16.4%;"></col><col style="width: 83.6%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Measurement path in the direction of the negative Z axis</p>
+</td></tr><tr><td><p>@P39</p>
+</td><td><p>Select the required CS to be written.</p>
+<p>Value range: 1-10</p>
+</td></tr><tr><td><p>@P41</p>
+</td><td><p>Pre-position in X of the second measuring point relative to the start point</p>
+</td></tr><tr><td><p>@P42</p>
+</td><td><p>Pre-position in X of the third measuring point relative to the start point</p>
+</td></tr><tr><td><p>@P43</p>
+</td><td><p>Pre-position in Y of the second measuring point relative to the start point</p>
+</td></tr><tr><td><p>@P44</p>
+</td><td><p>Pre-position in Y of the third measuring point relative to the start point</p>
+</td></tr><tr><td><p>@P87</p>
+</td><td><p>Estimated diameter of the spheres. Here, an approximate parameter is sufficient. It is used to calculate the pre-positions.</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 18.7%;"></col><col style="width: 81.3%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Input parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P9</p>
+</td><td><p>Shift the measurement result along the 1st axis (shifts origin of the calculated coordinate system)</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P10</p>
+</td><td><p>Shift the measurement result along the 2nd axis (shifts origin of the calculated coordinate system)</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P11</p>
+</td><td><p>Shift the measurement result along the Z axis (shifts origin of the calculated coordinate system)</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P13</p>
+</td><td><p>Safety clearance for pre-positioning</p>
+<p>Default value = diameter of touch probe</p>
+</td></tr><tr><td><p>@P14</p>
+</td><td><p>Probe angle of the first lateral measurement in relation to the positive 1st axis [degrees]</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P15</p>
+</td><td><p>Difference of the probe angle between the lateral measurements [degrees]</p>
+<p>Default value = 90</p>
+</td></tr><tr><td><p>@P33</p>
+</td><td><p>Crossover range during measurement process</p>
+<p>Additional motion path that exceeds the expected workpiece edge/workpiece surface</p>
+<p>Default value = @P87/4</p>
+</td></tr><tr><td><p>@P64</p>
+</td><td><p>Definition of the path to approach to pre-position</p>
+<p>0: linear (default value)</p>
+<p>1: circular (Caution: collision detection is disabled)</p>
+</td></tr><tr><td><p>@P88</p>
+</td><td><p>Measurement repetition at the height of the equator using calculated parameters from the first pass for enhanced accuracy</p>
+<p>1: yes</p>
+<p>2: no (default value)</p>
+</td></tr></tbody></table><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">Disabled collision detection when @P64 is active.</p></td></tr></tbody></table><p>If circular approach of the pre-position was selected in @P64, collision detection is disabled. This option may only be enabled if safe approach to the pre-position is ensured.</p><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-003c-4079-af0f-37b04457d685"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

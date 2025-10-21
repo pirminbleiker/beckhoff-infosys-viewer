@@ -1,0 +1,143 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="2528526219" /><meta name="releaseid" content="2528526219" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Modifiers and Operators in IL</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Modifiers and Operators in IL" /><meta name="Microsoft.Help.Id" content="beckhoff-d0cf-457b-a1c7-816c85abb69a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-54de-46eb-8668-108a036f2abc" /><meta name="Microsoft.Help.TOCOrder" content="1310" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Modifiers and Operators in IL" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Modifiers and Operators in IL" /><meta name="Microsoft.Help.Keywords" content="Modifiers" /><meta name="Microsoft.Help.Keywords" content="and" /><meta name="Microsoft.Help.Keywords" content="Operators" /><meta name="Microsoft.Help.Keywords" content="in" /><meta name="Microsoft.Help.Keywords" content="IL" /><meta name="System.Keywords" content="Modifiers" /><meta name="System.Keywords" content="and" /><meta name="System.Keywords" content="Operators" /><meta name="System.Keywords" content="in" /><meta name="System.Keywords" content="IL" /><meta name="Description" content="The instruction is only executed if the result of the preceding expression is TRUE ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="PLC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="2528526219" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="2528526219" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7e98-4b63-8b59-7583db450b29"><span>TwinCAT 3 | PLC</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-2528526219"><h1 class="heading" style="color:black;">Modifiers and Operators in IL</h1><p><strong>Modifiers:</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 29.9%;"></col><col style="width: 29.9%;"></col><col style="width: 40.0%;"></col></colgroup><thead><tr><th><p class="text-left">Modifier</p></th><th><p class="text-left">Combined with operator</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">C</p>
+</td><td><p class="text-left">JMP, CAL, RET</p>
+</td><td><p class="text-left">The instruction is only executed if the result of the preceding expression is TRUE.</p>
+</td></tr><tr><td><p class="text-left">N</p>
+</td><td><p class="text-left">JMPC, CALC, RETC</p>
+</td><td><p class="text-left">The instruction is only executed if the result of the preceding expression is FALSE.</p>
+</td></tr><tr><td><p class="text-left">N</p>
+</td><td><p class="text-left">otherwise</p>
+</td><td><p class="text-left">Negation of the operand (not the accumulator).</p>
+</td></tr></tbody></table><p><strong>Operators with the possible modifiers:</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 12.4%;"></col><col style="width: 12.4%;"></col><col style="width: 50.2%;"></col><col style="width: 24.9%;"></col></colgroup><thead><tr><th><p class="text-left">Operator</p></th><th><p class="text-left">N</p></th><th><p class="text-left">Meaning</p></th><th><p class="text-left">Example</p></th></tr></thead><tbody><tr><td><p class="text-left">LD</p>
+</td><td><p class="text-left">N</p>
+</td><td><p class="text-left">Loads the (negated) value of the operand into the accumulator.</p>
+</td><td><p class="text-left">LD ivar</p>
+</td></tr><tr><td><p class="text-left">ST</p>
+</td><td><p class="text-left">N</p>
+</td><td><p class="text-left">Stores the (negated) content of the accumulator in the operands.</p>
+</td><td><p class="text-left">ST iErg</p>
+</td></tr><tr><td><p class="text-left">S</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Sets the operand (type BOOL) to TRUE, if the content of the accumulator is TRUE.</p>
+</td><td><p class="text-left">S bVar1</p>
+</td></tr><tr><td><p class="text-left">R</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Sets the operand (type BOOL) to FALSE, if the content of the accumulator is TRUE.</p>
+</td><td><p class="text-left">R bVar1</p>
+</td></tr><tr><td><p class="text-left">AND</p>
+</td><td><p class="text-left">N,(</p>
+</td><td><p class="text-left">Bitwise AND of the accumulator value and the (negated) operand</p>
+</td><td><p class="text-left">AND bVar2</p>
+</td></tr><tr><td><p class="text-left">OR</p>
+</td><td><p class="text-left">N,(</p>
+</td><td><p class="text-left">Bitwise OR of the accumulator value and the (negated) operand</p>
+</td><td><p class="text-left">OR xVar</p>
+</td></tr><tr><td><p class="text-left">XOR</p>
+</td><td><p class="text-left">N,(</p>
+</td><td><p class="text-left">Bitwise, exclusive OR of the accumulator value and the (negated) operand</p>
+</td><td><p class="text-left">XOR N,(bVar1,bVar2)</p>
+</td></tr><tr><td><p class="text-left">NOT</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Bitwise negation of the accumulator value</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p class="text-left">ADD</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Addition of the accumulator value and the operand. The result is written into the accumulator.</p>
+</td><td><p class="text-left">ADD ivar1</p>
+</td></tr><tr><td><p class="text-left">SUB</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Subtraction of the operand from the accumulator value. The result is written into the accumulator.</p>
+</td><td><p class="text-left">SUB iVar2</p>
+</td></tr><tr><td><p class="text-left">MUL</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Multiplication of the accumulator value and the operand. The result is written into the accumulator.</p>
+</td><td><p class="text-left">MUL ivar2</p>
+</td></tr><tr><td><p class="text-left">DIV</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Division of the accumulator value by the operand. The result is written into the accumulator.</p>
+</td><td><p class="text-left">DIV 44</p>
+</td></tr><tr><td><p class="text-left">GT</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is greater than the value of the operand. The result (BOOL) is written into the accumulator. &gt;</p>
+</td><td><p class="text-left">GT 23</p>
+</td></tr><tr><td><p class="text-left">GE</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is greater than or equal to the value of the operand. The result (BOOL) is written into the accumulator.</p>
+</td><td><p class="text-left">GE iVar2</p>
+</td></tr><tr><td><p class="text-left">EQ</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is equal to the value of the operand. The result (BOOL) is written into the accumulator.</p>
+</td><td><p class="text-left">EQ iVar2</p>
+</td></tr><tr><td><p class="text-left">NE</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is equal to the value of the operand. The result (BOOL) is written into the accumulator.</p>
+</td><td><p class="text-left">NE iVar1</p>
+</td></tr><tr><td><p class="text-left">LE</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is greater than or equal to the value of the operand. The result (BOOL) is written into the accumulator.</p>
+</td><td><p class="text-left">LE 5</p>
+</td></tr><tr><td><p class="text-left">LT</p>
+</td><td><p class="text-left">(</p>
+</td><td><p class="text-left">Checks whether the accumulator value is less than the value of the operand. The result (BOOL) is written into the accumulator.</p>
+</td><td><p class="text-left">LT cVar1</p>
+</td></tr><tr><td><p class="text-left">JMP</p>
+</td><td><p class="text-left">CN</p>
+</td><td><p class="text-left">Unconditional (conditional) jump to the specified label</p>
+</td><td><p class="text-left">JMPN next</p>
+</td></tr><tr><td><p class="text-left">CAL</p>
+</td><td><p class="text-left">CN</p>
+</td><td><p class="text-left">(Conditional) call of a program or function block (if the accumulator value is TRUE)</p>
+</td><td><p class="text-left">CAL prog1</p>
+</td></tr><tr><td><p class="text-left">RET</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Exits the block and returns to the calling function block</p>
+</td><td><p class="text-left">RET</p>
+</td></tr><tr><td><p class="text-left">RET</p>
+</td><td><p class="text-left">C</p>
+</td><td><p class="text-left">If the accumulator value is TRUE: Exits the function block and returns to the calling function block</p>
+</td><td><p class="text-left">RETC</p>
+</td></tr><tr><td><p class="text-left">RET</p>
+</td><td><p class="text-left">CN</p>
+</td><td><p class="text-left">If the accumulator value is FALSE: Exits the function block and returns to the calling function block</p>
+</td><td><p class="text-left">RETCN</p>
+</td></tr><tr><td><p class="text-left">)</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Evaluates the deferred operation</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table><p><strong>Example:</strong></p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/2430058763__en-US__Web.png" width="640" height="200" alt="28274094" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 24.9%;"></col><col style="width: 45.0%;"></col><col style="width: 29.9%;"></col></colgroup><thead><tr><th><p class="text-left">Application</p></th><th><p class="text-left">Description</p></th><th><p class="text-left">Example</p></th></tr></thead><tbody><tr><td><p class="text-left">Multiple operands for 1 operator</p>
+</td><td><p class="text-left">Possibilities </p>
+<ul class="list-in-table"><li value="1">You enter the operands in successive lines, separated by a comma in the 2<sup>nd</sup> column.</li><li value="2">You repeat the operator in successive lines.</li></ul>
+
+</td><td><p class="text-left">Version 1:</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153734027__Web.png" alt="53140254" /></p>
+<p class="text-left">Version 2:</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153735947__Web.png" alt="8500244" /></p>
+</td></tr><tr><td><p class="text-left">Complex operands</p>
+</td><td><p class="text-left">For a complex operand, specify the opening bracket ( in the first column. Enter the closing bracket in the first column in a separate line after the operand entries for the following lines.</p>
+</td><td><p class="text-left">A string is rotated by one character each cycle:</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153737867__Web.png" alt="9393336" /></p>
+</td></tr><tr><td><p class="text-left">Function block call, subroutine call</p>
+</td><td><p class="text-left">Column 1: Operator CAL or CALC</p>
+<p class="text-left">Column 2: Name of the function block instance or program and opening bracket (. If no parameters follow, the closing bracket ) is entered here.</p>
+<p class="text-left">Subsequent lines:</p>
+<p class="text-left">Column 1: Parameter name followed by: = for input parameters or =&gt; for output parameters</p>
+<p class="text-left">Column 2: Parameter value followed by comma, if followed by other parameters. After the last parameter the closing bracket ) is entered.</p>
+<p class="text-left">Complex expressions cannot be used here, which is a restriction with regard to the IEC standard. You must assign such constructs to the function block or the program before the call.</p>
+</td><td><p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153739787__Web.png" alt="17431163" /></p>
+</td></tr><tr><td><p class="text-left">Function call</p>
+</td><td><p class="text-left">Line 1: Column 1: LD</p>
+<p class="text-left">Column 2: Input Variable</p>
+<p class="text-left">Line 2: Column 1: Function name column 2: further input parameters, separated by commas.</p>
+<p class="text-left">TwinCAT writes the return value to the accumulator.</p>
+<p class="text-left">Line 3: Column 1: ST column 2: Variable to which the return value is written</p>
+</td><td><p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153741707__Web.png" alt="22662742" /></p>
+</td></tr><tr><td><p class="text-left">Action call</p>
+</td><td><p class="text-left">Like function block or program call.</p>
+<p class="text-left">The action name is appended to the FB instance or program name.</p>
+</td><td><p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153824523__Web.png" alt="2638090" /></p>
+</td></tr><tr><td><p class="text-left">Jump</p>
+</td><td><p class="text-left">Column 1: Operator JMP or JMPC.</p>
+<p class="text-left">Column 2: Name of the label of the destination network.</p>
+<p class="text-left">For an unconditional jump, the preceding instruction sequence must end with one of the following commands: ST,STN, S, R, CAL, RET, JMP</p>
+<p class="text-left">For a conditional jump, the execution depends on the loaded value.</p>
+</td><td><p class="text-left"><img style="vertical-align: baseline;" src="/tc3_plc_intro/1033/Images/png/3153822603__Web.png" alt="23742817" /></p>
+</td></tr></tbody></table><p><strong>See also:</strong></p><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-f6c7-49e3-8b19-bbb1bc27c550">Instruction list (IL)</a></li><li value="2"><a href="ms-xhelp:///?Id=beckhoff-fa0f-4396-b694-7e0a1b1906db">Programming Instruction Lists (IL)</a></li></ul></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

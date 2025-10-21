@@ -1,0 +1,105 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1145507083" /><meta name="releaseid" content="1145507083" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Transformation of PCS positions (#TRAFO PCS ON/OFF)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Transformation of PCS positions (#TRAFO PCS ON/OFF)" /><meta name="Microsoft.Help.Id" content="beckhoff-ac3c-40cc-9580-6bfd5866acc7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5456-421a-85f7-7e7947b559b4" /><meta name="Microsoft.Help.TOCOrder" content="20411" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Transformation of PCS positions (#TRAFO PCS ON/OFF)" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="The use of this feature requires a license for the &quot;Transformations” extension package ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Programming manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1145507083" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1145507083" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9afa-4829-bb5f-56e3dc6b99d1">TF5200 | Programming manual</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1145507083"><h1 class="heading" style="color:black;">Transformation of PCS positions (#TRAFO PCS ON/OFF)</h1><p>Function available as of V3.1.3110.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_programming_manual/1033/Images/bk_infosymbol.png" alt="22776712" /></td><td class="info-content"><p class="safety-consequence">The use of this feature requires a license for the "Transformations” extension package. It is not included in the scope of the standard license.</p></td></tr></tbody></table><div class="p"></div><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 5.69cm;"></col><col style="width: 12.31cm;"></col></colgroup><tbody><tr><td colspan="2"><div class="cnc-codeblock">Syntax:</div></td></tr><tr><td><p><strong>#TRAFO PCS ON</strong></p></td><td><p>Selection</p></td></tr><tr><td><p><strong>#TRAFO PCS OFF</strong></p></td><td><p>Deselection</p></td></tr></tbody></table><div class="p"></div><p>The #TRAFO PCS ON/OFF command enables and disables a transformation of the programming coordinates. The transformation data is defined by the configuration parameters trafo_pcs.type (P-CHAN-00829) and trafo_pcs.param[i] (P-CHAN-00263).</p><p>In addition to <a href="ms-xhelp:///?Id=beckhoff-c924-4e15-9168-5dc8fcc7620c">Cartesian</a> and kinematic transformations, it is also possible to add this transformation as a topmost additional programming coordinate system on top of Cartesian transformations. These transformations map the programmed coordinates in the NC program based on their transformation type and only then are these positions mapped using the Cartesian and/or kinematic transformation.</p><p>The only difference to the #TRAFO ON/OFF command is the input and output positions of the transformations. Conventional machine kinematics programmed with <a href="ms-xhelp:///?Id=beckhoff-1574-4c8d-a477-08235be45bf8">#TRAFO ON/OFF</a> are applied after the <a href="ms-xhelp:///?Id=beckhoff-c924-4e15-9168-5dc8fcc7620c">Cartesian transformations</a> and have a physical relationship. The transformation activated here acts directly on the positions programmed in the NC program and represents more of a mathematical mapping. </p><div class="p"></div><p>The figure below shows the individual levels of the position in the CNC transformation chain. The programming coordinate system formed by #TRAFO PCD bears the fixed name of TPCS. The is always placed on top of the coordinate system last activated by #CD ON or #CD SELECT: A configured TRAFO PCS transformation can also be used in the calculation function #TRANSFORM.</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 396 855"><defs><style>
+      .an {
+        font-family: Arial-Black, Arial;
+        font-weight: 800;
+      }
+
+      .ao {
+        font-size: 31.4286px;
+      }
+
+      .ao, .ap, .aq, .ar {
+        font-family: ArialMT, Arial;
+      }
+
+      .ao, .aq, .as {
+        fill: #666;
+      }
+
+      .at {
+        filter: url(#t);
+      }
+
+      .at, .au, .av, .aw, .ax, .ay, .az, .ba, .bb {
+        stroke: #8c8c8c;
+        stroke-linejoin: round;
+      }
+
+      .at, .au, .av, .aw, .ax, .ay, .az, .bb {
+        fill: #b2b2b2;
+      }
+
+      .bc {
+        filter: url(#g);
+      }
+
+      .bc, .bd, .be, .bf, .bg {
+        fill: #fafafa;
+        stroke-miterlimit: 1;
+      }
+
+      .bc, .bd, .be, .bf, .bg, .bh {
+        stroke: #666;
+      }
+
+      .au {
+        filter: url(#al);
+      }
+
+      .av {
+        filter: url(#ab);
+      }
+
+      .bd {
+        filter: url(#d);
+      }
+
+      .aw {
+        filter: url(#ad);
+      }
+
+      .ap, .bi {
+        fill: #fff;
+        font-size: 22px;
+      }
+
+      .ax {
+        filter: url(#ai);
+      }
+
+      .aq {
+        font-size: 28.2857px;
+      }
+
+      .ay {
+        filter: url(#w);
+      }
+
+      .az {
+        filter: url(#y);
+      }
+
+      .ba {
+        fill: #d3d3d3;
+      }
+
+      .be {
+        filter: url(#p);
+      }
+
+      .bf {
+        filter: url(#m);
+      }
+
+      .bb {
+        filter: url(#ag);
+      }
+
+      .bg {
+        filter: url(#j);
+      }
+
+      .bh {
+        fill: none;
+      }
+    </style><filter id="d" data-name="drop-shadow-6" x="13" y="13" width="182" height="101" filterUnits="userSpaceOnUse"><feOffset dx="5" dy="5" /><feGaussianBlur result="e" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".5" /><feComposite in2="e" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="g" data-name="drop-shadow-7" x="13" y="193" width="182" height="101" filterUnits="userSpaceOnUse"><feOffset dx="5" dy="5" /><feGaussianBlur result="h" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".5" /><feComposite in2="h" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="j" data-name="drop-shadow-8" x="13" y="373" width="182" height="101" filterUnits="userSpaceOnUse"><feOffset dx="5" dy="5" /><feGaussianBlur result="k" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".5" /><feComposite in2="k" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="m" data-name="drop-shadow-9" x="13" y="553" width="182" height="101" filterUnits="userSpaceOnUse"><feOffset dx="5" dy="5" /><feGaussianBlur result="n" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".5" /><feComposite in2="n" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="p" data-name="drop-shadow-10" x="13" y="733" width="182" height="110" filterUnits="userSpaceOnUse"><feOffset dx="5" dy="5" /><feGaussianBlur result="q" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".5" /><feComposite in2="q" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="t" data-name="drop-shadow-11" x="137" y="138.5863" width="245" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="u" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="u" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="w" data-name="drop-shadow-12" x="74" y="129.5863" width="92" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="x" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="x" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="y" data-name="drop-shadow-13" x="137" y="319" width="245" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="z" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="z" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="ab" data-name="drop-shadow-14" x="74" y="310" width="92" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="ac" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="ac" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="ad" data-name="drop-shadow-15" x="137" y="499" width="245" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="ae" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="ae" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="ag" data-name="drop-shadow-16" x="74" y="490" width="92" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="ah" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="ah" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="ai" data-name="drop-shadow-17" x="137" y="679" width="245" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="aj" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="aj" operator="in" /><feComposite in="SourceGraphic" /></filter><filter id="al" data-name="drop-shadow-18" x="74" y="670" width="92" height="65" filterUnits="userSpaceOnUse"><feOffset dx="3" dy="5" /><feGaussianBlur result="am" stdDeviation="3" /><feFlood flood-color="#656665" flood-opacity=".36" /><feComposite in2="am" operator="in" /><feComposite in="SourceGraphic" /></filter></defs><g id="c" data-name="wkz 1"><path class="bd" d="M166.6812,99H31.3188c-7.3253,0-13.3188-5.4106-13.3188-12.0236V30.0236c0-6.613,5.9935-12.0236,13.3188-12.0236h135.3624c7.3253,0,13.3188,5.4106,13.3188,12.0236v56.9528c0,6.613-5.9935,12.0236-13.3188,12.0236Z" /><g id="f" data-name="p9"><text class="aq" transform="translate(61.2819 68.3214)"><tspan x="0" y="0">TPCS</tspan></text></g><path class="bc" d="M166.6812,279H31.3188c-7.3253,0-13.3188-5.4106-13.3188-12.0236v-56.9528c0-6.613,5.9935-12.0236,13.3188-12.0236h135.3624c7.3253,0,13.3188,5.4106,13.3188,12.0236v56.9528c0,6.613-5.9935,12.0236-13.3188,12.0236Z" /><g id="i" data-name="p9"><text class="aq" transform="translate(40.8551 248.3214)"><tspan x="0" y="0">CS(PCS)</tspan></text></g><g><line class="bh" x1="99" y1="198" x2="99" y2="113.9255" /><polygon class="as" points="109.3716 116.9602 99 99 88.6284 116.9602 109.3716 116.9602" /></g><path class="bg" d="M166.6812,459H31.3188c-7.3253,0-13.3188-5.4106-13.3188-12.0236v-56.9528c0-6.613,5.9935-12.0236,13.3188-12.0236h135.3624c7.3253,0,13.3188,5.4106,13.3188,12.0236v56.9528c0,6.613-5.9935,12.0236-13.3188,12.0236Z" /><g id="l" data-name="p9"><text class="aq" transform="translate(67.5719 428.3209)"><tspan x="0" y="0">MCS</tspan></text></g><g><line class="bh" x1="99" y1="378" x2="99" y2="293.9255" /><polygon class="as" points="109.3716 296.9602 99 279 88.6284 296.9602 109.3716 296.9602" /></g><path class="bf" d="M166.6812,639H31.3188c-7.3253,0-13.3188-5.4106-13.3188-12.0236v-56.9528c0-6.613,5.9935-12.0236,13.3188-12.0236h135.3624c7.3253,0,13.3188,5.4106,13.3188,12.0236v56.9528c0,6.613-5.9935,12.0236-13.3188,12.0236Z" /><g id="o" data-name="p9"><text class="aq" transform="translate(63.6422 608.3209)"><tspan x="0" y="0">IMCS</tspan></text></g><g><line class="bh" x1="99" y1="558" x2="99" y2="473.9255" /><polygon class="as" points="109.3716 476.9602 99 459 88.6284 476.9602 109.3716 476.9602" /></g><path class="be" d="M166.6812,828H31.3188c-7.3253,0-13.3188-6.0118-13.3188-13.3596v-63.2809c0-7.3478,5.9935-13.3596,13.3188-13.3596h135.3624c7.3253,0,13.3188,6.0118,13.3188,13.3596v63.2809c0,7.3478-5.9935,13.3596-13.3188,13.3596Z" /><g id="r" data-name="p9"><text class="ao" transform="translate(69.9196 793.9127) scale(.9 1)"><tspan x="0" y="0">ACS</tspan></text></g><g><line class="bh" x1="99" y1="738" x2="99" y2="653.9255" /><polygon class="as" points="109.3716 656.9602 99 639 88.6284 656.9602 109.3716 656.9602" /></g></g><g id="s" data-name="spindel"><polygon class="at" points="351 189 144 189 144 144 351 144 369 166.5 351 189" /><g id="v" data-name="p9"><text class="ap" transform="translate(182.9335 174.2545)"><tspan x="0" y="0">#TRAFO PCS</tspan></text></g><rect class="ay" x="81" y="134.5863" width="72" height="45" /><polygon class="ba" points="153 179.5863 144 179.5863 144 188.5863 153 179.5863" /><polygon class="az" points="351 369 144 369 144 324 351 324 369 346.5 351 369" /><g id="aa" data-name="p9"><text class="ap" transform="translate(230.6015 354.2545)"><tspan x="0" y="0">#CS</tspan></text></g><rect class="av" x="81" y="315" width="72" height="45" /><polygon class="aw" points="351 549 144 549 144 504 351 504 369 526.5 351 549" /><g id="af" data-name="p9"><text class="bi" transform="translate(175.5907 534.2545)"><tspan class="ar" x="0" y="0">#TRAFO </tspan><tspan class="ar" x="92.8984" y="-2">[</tspan><tspan class="ar" x="99.0107" y="0">9,</tspan><tspan class="an" x="117.3584" y="0">18</tspan><tspan class="ar" x="146.7061" y="-2">]</tspan></text></g><rect class="bb" x="81" y="494.5863" width="72" height="45.4137" /><polygon class="ax" points="351 729 144 729 144 684 351 684 369 706.5 351 729" /><g id="ak" data-name="p9"><text class="bi" transform="translate(176.8104 714.2545)"><tspan class="ar" x="0" y="0">#TRAFO </tspan><tspan class="ar" x="92.8984" y="-2">[</tspan><tspan class="an" x="99.0098" y="0">9</tspan><tspan class="ar" x="113.6836" y="0">,18</tspan><tspan class="ar" x="144.2676" y="-2">]</tspan></text></g><rect class="au" x="81" y="674.5863" width="72" height="45.4137" /><polygon class="ba" points="153 360 144 360 144 369 153 360" /><polygon class="ba" points="153 540 144 540 144 549 153 540" /><polygon class="ba" points="153 720 144 720 144 729 153 720" /></g></svg><figcaption>TPCS transformation in the system</figcaption></div><div class="p"></div><div class="p"></div><h2 class="subheading">Programming Example</h2><p>#TRAFO PCS ON / OFF</p><div class="cnc-codeblock">;Condition:</div><div class="cnc-codeblock">;trafo_pcs.type 212 axis coupling transformation</div><div class="cnc-codeblock">,master axis is Z, slave axis C, coupling factor 0.5</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 #CS ON [0, 0, 20, 0, 0, 0]</div><div class="cnc-codeblock">N20 G01 F1000 Z100 C0  ;Z-ACS-Pos=120 C-ACS-Pos=0</div><div class="cnc-codeblock">N30 #TRAFO PCS ON      ;select PCS transformation</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N40 G01 Z200           ;Z-ACS-Pos=220 C-ACS-Pos=50</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N50 #TRAFO PCS OFF     ;deselect PCS transformation</div><div class="cnc-codeblock">N60 G01 Z100 C0        ;Z-ACS-Pos=120 C-ACS-Pos=0</div><div class="cnc-codeblock">N70 M30</div><div class="cnc-codeblock"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1574-4c8d-a477-08235be45bf8"></a><a href="ms-xhelp:///?Id=beckhoff-c924-4e15-9168-5dc8fcc7620c"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,199 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="10570995083" /><meta name="releaseid" content="10570995083" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ResolveHandler.T. Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ResolveHandler.T. Class" /><meta name="Microsoft.Help.Id" content="beckhoff-a8cc-440c-86ec-21077434e5be" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7501-43ea-a689-884494e3e416" /><meta name="Microsoft.Help.TOCOrder" content="12820" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ResolveHandler.T. Class" /><meta name="Microsoft.Help.F1" content="Class ResolveHandler.T." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ResolveHandler.T. Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class ResolveHandler.T." /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Type Parameters" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Type Parameters" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Provides methods to handle resolving instances of a specified type ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE2000 | HMI Engineering" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="10570995083" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="10570995083" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4a71-4629-a7e8-6db2231ecb8c"><span>TE2000 | TwinCAT 3 HMI Engineering</span></a></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-10570995083"><h1 class="heading" style="color:black;">ResolveHandler.T. Class</h1><p>Provides methods to handle resolving instances
+of a specified type.</p><div class="textmodule" id="10577029771"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">System.Object</a>
+          <br />
+  TcHmiSrv.Core.Tools.Resolving.Handlers.ResolveHandler.T.<br />
+    <a href="ms-xhelp:///?Id=beckhoff-8e70-4d50-9f72-86604b057a88">TcHmiSrv.Core.Tools.Resolving.Handlers.RecursiveResolveHandler.T.</a><br />
+    <a href="ms-xhelp:///?Id=beckhoff-eec8-499a-9ee5-59b3c5944653">TcHmiSrv.Core.Tools.Resolving.Handlers.ResolveHandler</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-7501-43ea-a689-884494e3e416">TcHmiSrv.Core.Tools.Resolving.Handlers</a><br /><strong>Assembly:</strong>  TcHmiSrvExtNet.Core (in
+TcHmiSrvExtNet.Core.dll) Version: 1.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8e70-4d50-9f72-86604b057a88"></a><a href="ms-xhelp:///?Id=beckhoff-eec8-499a-9ee5-59b3c5944653"></a><a href="ms-xhelp:///?Id=beckhoff-7501-43ea-a689-884494e3e416"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="10577030795"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('10577030795-3cc')" id="10577030795-3cc_b"></button><code id="10577030795-3cc">public abstract class ResolveHandler&lt;T&gt;</code></pre></div><div class="textmodule" id="10577032587"><h2 class="subheading">Type Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 12.9%;"></col><col style="width: 86.9%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">T</p>
+                </td><td>
+                  <p class="text-left">The type of the instances to resolve.</p>
+                </td></tr></tbody></table><p>The ResolveHandler.T. type exposes the following members.</p></div><div class="textmodule" id="10577034123"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-scaled"><colgroup><col style="width: 1.31cm;"></col><col style="width: 2.31cm;"></col><col style="width: 8.31cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571107339__Web.gif" alt="56295396" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9a7f-4c22-8705-8c9932d21620">ResolveHandler.T.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the ResolveHandler.T. class</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9a7f-4c22-8705-8c9932d21620"></a></div></div><div class="textmodule" id="10577035147"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-scaled"><colgroup><col style="width: 1.31cm;"></col><col style="width: 2.31cm;"></col><col style="width: 8.31cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571105675__Web.gif" alt="36896521" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5621-419b-b960-c094dc2a8714">CanRead</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value that indicates whether this
+ResolveHandler.T. can read elements.<br />
+The default value is true.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571105675__Web.gif" alt="63633233" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-369a-4f51-9af7-f097f7a3a0e6">CanWrite</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value that indicates whether this
+ResolveHandler.T. can write elements.<br />
+The default value is true.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571118987__Web.gif" alt="35828191" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6a34-4533-8d1a-6c7d66942b09">Description</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a description that is used in <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.exception">Exception</a> messages to display what was tried to
+resolve.<br />
+If <a href="ms-xhelp:///?Id=beckhoff-6a34-4533-8d1a-6c7d66942b09">Description</a> is null,
+the <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.type">Type</a> of the instance that is actually resolved
+is displayed.<br />
+If the instance that is actually resolved is also null, the type of
+T is displayed.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5621-419b-b960-c094dc2a8714"></a><a href="ms-xhelp:///?Id=beckhoff-369a-4f51-9af7-f097f7a3a0e6"></a><a href="ms-xhelp:///?Id=beckhoff-6a34-4533-8d1a-6c7d66942b09"></a></div></div><div class="textmodule" id="10577036171"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-scaled"><colgroup><col style="width: 1.31cm;"></col><col style="width: 2.31cm;"></col><col style="width: 8.31cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="54018267" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.equals#System_Object_Equals_System_Object_">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571107339__Web.gif" alt="16402358" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.finalize#System_Object_Finalize">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="13403497" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.gethashcode#System_Object_GetHashCode">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="53522613" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.gettype#System_Object_GetType">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.type">Type</a> of the current instance.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571107339__Web.gif" alt="11941476" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.memberwiseclone#System_Object_MemberwiseClone">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571107339__Web.gif" alt="40364421" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f6fe-4efc-a818-aed04a6ae5be">ReadElement</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the specified element from the current
+instance.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="27735475" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8dc2-4f17-b3f1-b98b7dbccd90">ReadElements</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reads the specified elements from the current
+instance.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="48292686" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object.tostring#System_Object_ToString">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a class="externallink" target="_blank" href="https://docs.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571107339__Web.gif" alt="31980991" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f054-4919-9303-8e05d0d267f9">WriteElement</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the specified value to the specified
+element of the current instance.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/te2000_tc3_hmi_engineering/1033/Images/gif/10571104011__Web.gif" alt="19393463" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0a18-4fe1-aeeb-a323f89748cb">WriteElements</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the specified value at the specified
+elements to the current instance.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f6fe-4efc-a818-aed04a6ae5be"></a><a href="ms-xhelp:///?Id=beckhoff-8dc2-4f17-b3f1-b98b7dbccd90"></a><a href="ms-xhelp:///?Id=beckhoff-f054-4919-9303-8e05d0d267f9"></a><a href="ms-xhelp:///?Id=beckhoff-0a18-4fe1-aeeb-a323f89748cb"></a></div></div><div class="textmodule" id="10577037195"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7501-43ea-a689-884494e3e416">TcHmiSrv.Core.Tools.Resolving.Handlers
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7501-43ea-a689-884494e3e416"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-9a7f-4c22-8705-8c9932d21620">ResolveHandler.T. Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-780b-4c1d-978a-b27c804ae7d7">ResolveHandler.T. Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-7ce6-487d-8772-b19ae10272f4">ResolveHandler.T. Methods</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

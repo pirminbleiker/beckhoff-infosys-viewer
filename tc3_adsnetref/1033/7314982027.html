@@ -1,0 +1,358 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7314982027" /><meta name="releaseid" content="7314982027" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>DataTypeCollection.T. Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="DataTypeCollection.T. Class" /><meta name="Microsoft.Help.Id" content="beckhoff-4e28-441a-b921-4d07158d71e3" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7744-440e-9b65-51fb5d05e6ef" /><meta name="Microsoft.Help.TOCOrder" content="50469" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="DataTypeCollection.T. Class" /><meta name="Microsoft.Help.F1" content="Class DataTypeCollection.T." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.DataTypeCollection.T. Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class DataTypeCollection.T." /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Type Parameters" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Fields" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Type Parameters" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Fields" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="System ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7314982027" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7314982027" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7314982027"><h1 class="heading" style="color:black;">DataTypeCollection.T. Class</h1><p>Data type collection</p><div class="textmodule" id="7329126667"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a>
+          <br />
+  TwinCAT.TypeSystem.Generic.DataTypeCollection.T.<br />
+    <a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106">TwinCAT.TypeSystem.DataTypeCollection</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef">TwinCAT.TypeSystem.Generic</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106"></a><a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="7329127691"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class DataTypeCollection&lt;T&gt; : IList&lt;T&gt;, <br />    ICollection&lt;T&gt;, IEnumerable&lt;T&gt;, IEnumerable, IDataTypeContainer&lt;T&gt;<br />where T : IDataType</pre></div><div class="textmodule" id="7329129483"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Class DataTypeCollection(Of T As IDataType)<br />    Implements IList(Of T), ICollection(Of T), <br />    IEnumerable(Of T), IEnumerable, IDataTypeContainer(Of T)</pre></div><div class="textmodule" id="7329131275"><h2 class="subheading">Type Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 99.8%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">T</p>
+                </td></tr></tbody></table><p>The DataTypeCollection.T. type exposes the following members.</p></div><div class="textmodule" id="7329132811"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="12600988" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3d81-4485-994c-13f6dc4b6488">DataTypeCollection.T..</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the <a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106">DataTypeCollection</a>
+class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="46300031" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0d92-495f-8aba-d5b4a82115c1">DataTypeCollection.T.(IEnumerable.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the DataTypeCollection.T. class.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3d81-4485-994c-13f6dc4b6488"></a><a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106"></a><a href="ms-xhelp:///?Id=beckhoff-0d92-495f-8aba-d5b4a82115c1"></a></div></div><div class="textmodule" id="7329133835"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="14047101" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a27e-4af3-9197-f6068fd4703d">Count</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the count of contained <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a>s.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="59315045" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6d22-4ac0-86bf-ad307a97b888">IsReadOnly</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is read only.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="64073362" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0a20-4ed2-b879-1da7e4fff4df">Item.Int32.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets or sets the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> at the
+specified index.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="39789347" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c854-4ffe-851a-042aec15acb9">Item.String.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> with the
+specified name.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a27e-4af3-9197-f6068fd4703d"></a><a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5"></a><a href="ms-xhelp:///?Id=beckhoff-6d22-4ac0-86bf-ad307a97b888"></a><a href="ms-xhelp:///?Id=beckhoff-0a20-4ed2-b879-1da7e4fff4df"></a><a href="ms-xhelp:///?Id=beckhoff-c854-4ffe-851a-042aec15acb9"></a></div></div><div class="textmodule" id="7329134859"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="22559811" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a0f4-4c70-8d65-b7e91f24c645">Add</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Adds the specified item to the
+collection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="1711714" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7f84-4334-b82e-3ba889c332a8">AddRange</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Adds a range of types</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="15405434" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0a00-4390-aa2c-3fd12bbf9a31">AsReadOnly</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Converts the DataTypeCollection.T. into a <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="4431178" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6fae-40f3-93dd-108d7ff9a989">Clear</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Clears the collection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="39880604" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fd19-456e-957b-8b74a3cca972">Clone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Clones this instance.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="23381122" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c008-4d0a-bf65-446f1ddab45c">Contains</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether this <a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106">DataTypeCollection</a>
+contains the specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="9103507" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-616f-4657-a8e3-7dfb48c78536">ContainsType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the container contains the
+specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="14822706" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d369-42b4-8a60-657d872985cd">CopyTo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Copies the data types to the specified array,
+starting at the array index.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66295495" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/bsc2ak47">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="59788547" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/4k87zsw7">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="1226015" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-206f-4219-ae5a-760751c4488b">GetEnumerator</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the enumerator.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="11034140" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/zdee4b3y">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="32198404" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dfwy45w9">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">Type</a> of the current instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="21350182" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c55f-4aae-9675-56cf3a51ed35">IndexOf</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines the Index of the specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="57933917" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ff1f-42ce-a469-2e104a2e8f12">Insert</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Inserts an <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> into the
+<a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106">DataTypeCollection</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="51643209" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ba35-4004-9962-7a1d0bae2a85">LookupType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines the specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a></p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="62135699" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/57ctke0a">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="22350380" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-267c-475c-9b74-ced42c940d5a">Remove</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Removes the specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a>.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="66935693" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3897-48d9-b64c-a6ef34a47d74">RemoveAt</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Removes the <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> object at
+the specified index.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="65550327" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="53082035" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa08-4075-a36b-75e2e2783d33">TryGetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Tries to get the specified <a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5">IDataType</a> from the
+<a href="ms-xhelp:///?Id=beckhoff-6327-4787-b09f-d6d7ca5ec333">IDataTypeContainer.T.</a>.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a0f4-4c70-8d65-b7e91f24c645"></a><a href="ms-xhelp:///?Id=beckhoff-7f84-4334-b82e-3ba889c332a8"></a><a href="ms-xhelp:///?Id=beckhoff-0a00-4390-aa2c-3fd12bbf9a31"></a><a href="ms-xhelp:///?Id=beckhoff-6fae-40f3-93dd-108d7ff9a989"></a><a href="ms-xhelp:///?Id=beckhoff-fd19-456e-957b-8b74a3cca972"></a><a href="ms-xhelp:///?Id=beckhoff-c008-4d0a-bf65-446f1ddab45c"></a><a href="ms-xhelp:///?Id=beckhoff-6442-401a-8dae-3176229a2106"></a><a href="ms-xhelp:///?Id=beckhoff-0b20-40a3-a6a3-de2d435889f5"></a><a href="ms-xhelp:///?Id=beckhoff-616f-4657-a8e3-7dfb48c78536"></a><a href="ms-xhelp:///?Id=beckhoff-d369-42b4-8a60-657d872985cd"></a><a href="ms-xhelp:///?Id=beckhoff-206f-4219-ae5a-760751c4488b"></a><a href="ms-xhelp:///?Id=beckhoff-c55f-4aae-9675-56cf3a51ed35"></a><a href="ms-xhelp:///?Id=beckhoff-ff1f-42ce-a469-2e104a2e8f12"></a><a href="ms-xhelp:///?Id=beckhoff-ba35-4004-9962-7a1d0bae2a85"></a><a href="ms-xhelp:///?Id=beckhoff-267c-475c-9b74-ced42c940d5a"></a><a href="ms-xhelp:///?Id=beckhoff-3897-48d9-b64c-a6ef34a47d74"></a><a href="ms-xhelp:///?Id=beckhoff-fa08-4075-a36b-75e2e2783d33"></a><a href="ms-xhelp:///?Id=beckhoff-6327-4787-b09f-d6d7ca5ec333"></a></div></div><div class="textmodule" id="7329135883"><h2 class="subheading">Fields</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="7976275" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f3ec-4987-88b6-9b3be4ad7e61">list</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Internal list of data types</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="4677615" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-695b-4665-8f37-f57e38a658bc">nameDict</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Dictionary (Type Name --&gt; DataType)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315193739__Web.gif" alt="42098535" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cf62-44f0-8ed0-bf2334089d13">readOnly</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Indicates that the DataTypeCollection.T. is readonly</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f3ec-4987-88b6-9b3be4ad7e61"></a><a href="ms-xhelp:///?Id=beckhoff-695b-4665-8f37-f57e38a658bc"></a><a href="ms-xhelp:///?Id=beckhoff-cf62-44f0-8ed0-bf2334089d13"></a></div></div><div class="textmodule" id="7329136907"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef">TwinCAT.TypeSystem.Generic
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-7194-4edf-90f8-c0205792c12f">DataTypeCollection.T. Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-af28-40fe-a543-ac7c8c765c3c">DataTypeCollection.T. Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-722a-4295-b489-8106aac21b5c">DataTypeCollection.T. Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-fc3b-4f4e-83ce-f3b3ca3e1aa4">DataTypeCollection.T. Fields</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

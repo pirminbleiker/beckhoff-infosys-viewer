@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="322103563" /><meta name="releaseid" content="322103563" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Configuration file</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Configuration file" /><meta name="Microsoft.Help.Id" content="beckhoff-367a-4163-ae6f-0f2f504e4123" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-139b-4c3d-9159-fe8313335f07" /><meta name="Microsoft.Help.TOCOrder" content="29735" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Configuration file" /><meta name="Microsoft.Help.F1" content="file Configuration" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Configuration file" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.file Configuration" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="The following items are required to successfully configure the touch probe: ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5225 | Measurement" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="322103563" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="322103563" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5aed-4721-ac9c-63c7f8d1c4d6">TF5225 | Measurement</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-322103563"><h1 class="heading" style="color:black;">Configuration file</h1><p>The following items are required to successfully configure the touch probe:</p><ul class="list"><li value="1">the radius of the touch probe sphere, the offsets in X and Y and the length of the touch probe must be defined using the tool data.</li><li value="2">The configuration file SysCalibConfigTouchprobe.nc was created, containing at least the measuring and positioning feed rates.</li></ul><p><strong>Detailed description</strong></p><p>The SysCalibConfigTouchprobe.nc file is executed before each cycle to identify the touch probe parameters. The following variables must then be defined.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 23.4%;"></col><col style="width: 76.6%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Variable</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_feed</p>
+</td><td><p>Measuring feed during measurement.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_feed_max</p>
+</td><td><p>Positioning feed rate between measuring points.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Spindle_orientation</p>
+</td><td><p>Definition whether the touch probe is to be positioned in the measurement direction before every measurement run.</p>
+<p>0 = touch probe is not positioned (default value). Touch probe must be in initial position before the start of the cycle.</p>
+<p>1 = touch probe is positioned</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_feed_repeat</p>
+</td><td><p>Measuring feed for a second probing at a slow speed.</p>
+<p>If defined with a value &gt; 0, the probe is retracted slightly after the first probing and the measurement is repeated.</p>
+<p>Default value = 0.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_dist_repeat</p>
+</td><td><p>Retraction distance in the measuring direction for the second probing at a slow speed.</p>
+<p>Only used if V.CYC.SysConf_Probes_feed_repeat is greater than zero.</p>
+<p>Default value = 2.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Spindle_angle</p>
+</td><td><p>Definition of the basic angle specified to position the touch probe.</p>
+<p>Only used if V.CYC.SysConf_Spindle_orientation = 1.</p>
+<p>Corresponds to the spindle position (M19) required for measuring in the positive X direction.</p>
+<p>Default value = 0.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Spindle_Pos_Dir</p>
+</td><td><p>Position of the spindle final position when positioned with M19.</p>
+<p>Only used if V.CYC.SysConf_Spindle_orientation = 1.</p>
+<p>0 = The spindle positions the touch probe clockwise when the touch probe tip is viewed from below (default value).</p>
+<p>1 = The spindle positions the touch probe counter clockwise when the touch probe tip is viewed from below.</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_spdl_feed</p>
+</td><td><p>Spindle feed rate for spindle positioning of the touch probe.</p>
+<p>Default value = 200</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Probes_spdl_wait</p>
+</td><td><p>Time in seconds to wait for the spindle to reposition before a corresponding measurement run.</p>
+<p>Default value = 1</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Retract_PrePos_feed</p>
+</td><td><p>Feed rate from pre-positioning to start position.</p>
+<p>If 0 is specified, the pre-positioning velocity is used.</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>V.CYC.SysConf_Retract_Meas_feed</p>
+</td><td><p>Retract velocity after measurement event</p>
+<p>If 0 is specified, the measuring feed is used.</p>
+<p>Default value = 0</p>
+</td></tr></tbody></table><p>Additional configuration data for the touch probe is read from the current tool data. The touch probe must therefore be defined as a current tool and its tool data must be saved (except for calibration).</p><p>The tool data to be considered includes:</p><ul class="list"><li value="1">The radius of the touch probe sphere (V.G.WZ_AKT.R)</li><li value="2">The length of the touch probe (V.G.WZ_AKT.L)</li><li value="3">Horizontal offsets of the touch probe tip relative to the spindle flange (V.G.WZ_AKT.V.X and W.G.WZ_AKT.V.Y)</li></ul><p>The measurement results are calculated to include the offsets between the touch probe tip and the spindle flange and the radius of the touch probe sphere.</p><p>For example, the configuration file SysCalibConfigTouchprobe.nc may look like this:</p><h2 class="subheading">Programming Example</h2><p>Configuration file</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">%SysCalibConfigTouchprobe.nc</div><div class="cnc-codeblock"> </div><div class="cnc-codeblock">V.CYC.SysConf_Probes_feed         =  500   (measuring feed rate)</div><div class="cnc-codeblock">V.CYC.SysConf_Probes_feed_max     = 1000   (positioning feed rate)</div><div class="cnc-codeblock">V.CYC.SysConf_Spindle_orientation =    0   (positioning of probe)</div><div class="cnc-codeblock">V.CYC.SysConf_Spindle_angle       =    0   (probe basic angle)</div><div class="cnc-codeblock">V.CYC.SysConf_Probes_feed_repeat  =    0   (repetition feed rate)</div><div class="cnc-codeblock">V.CYC.SysConf_Probes_dist_repeat  =    2   (distance of repetition)</div><div class="cnc-codeblock">V.CYC.SysConf_Probes_spdl_feed    =  200   (spindle speed)</div><div class="cnc-codeblock">V.CYC.SysConf_Probes_spdl_wait    =    1   (dwell time)</div><div class="cnc-codeblock">V.CYC.SysConf_Spindle_Pos_Dir     =    0   (spindle pos. direction)</div><div class="cnc-codeblock">V.CYC.SysConf_Retract_PrePos_feed =    0   (retract pre pos.feed rate)</div><div class="cnc-codeblock">V.CYC.SysConf_Retract_Meas_feed   =    0   (retract meas. feed rate)</div><div class="cnc-codeblock"> </div><div class="cnc-codeblock">M17</div><div class="cnc-codeblock"></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

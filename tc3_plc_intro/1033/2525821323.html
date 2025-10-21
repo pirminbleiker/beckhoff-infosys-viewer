@@ -1,0 +1,378 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="2525821323" /><meta name="releaseid" content="2525821323" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Library Recipe Management - RecipeManCommands</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Library Recipe Management - RecipeManCommands" /><meta name="Microsoft.Help.Id" content="beckhoff-9a53-4744-80ed-a46f091f2ef6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-bc86-4587-8299-f6a23c2d5ca0" /><meta name="Microsoft.Help.TOCOrder" content="1063" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Library Recipe Management - RecipeManCommands" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Library Recipe Management - RecipeManCommands" /><meta name="Microsoft.Help.Keywords" content="Method CreateRecipe" /><meta name="Microsoft.Help.Keywords" content="Method CreateRecipeNoSave" /><meta name="Microsoft.Help.Keywords" content="Method DeleteRecipe" /><meta name="Microsoft.Help.Keywords" content="Method DeleteRecipeFile" /><meta name="Microsoft.Help.Keywords" content="Method LoadAndWriteRecipe" /><meta name="Microsoft.Help.Keywords" content="Method LoadFromAndWriteRecipe" /><meta name="Microsoft.Help.Keywords" content="Method LoadRecipe" /><meta name="Microsoft.Help.Keywords" content="Method ReadAndSaveAs" /><meta name="Microsoft.Help.Keywords" content="Method ReadAndSaveRecipe" /><meta name="Microsoft.Help.Keywords" content="Method ReadAndSaveRecipeAs" /><meta name="Microsoft.Help.Keywords" content="Method SaveRecipe" /><meta name="Microsoft.Help.Keywords" content="Method ReadRecipe" /><meta name="Microsoft.Help.Keywords" content="Method WriteRecipe" /><meta name="Microsoft.Help.Keywords" content="Method ReloadRecipes" /><meta name="Microsoft.Help.Keywords" content="Method GetRecipeCount" /><meta name="Microsoft.Help.Keywords" content="Method GetRecipeNames" /><meta name="Microsoft.Help.Keywords" content="Method GetRecipeValues" /><meta name="Microsoft.Help.Keywords" content="Method GetRecipeVariableNames" /><meta name="Microsoft.Help.Keywords" content="Method SetRecipeValues" /><meta name="Microsoft.Help.Keywords" content="Method GetLastError" /><meta name="Microsoft.Help.Keywords" content="Method ResetLastError" /><meta name="Microsoft.Help.Keywords" content="Method SetStoragePath" /><meta name="Microsoft.Help.Keywords" content="Return values" /><meta name="System.Keywords" content="Method CreateRecipe" /><meta name="System.Keywords" content="Method CreateRecipeNoSave" /><meta name="System.Keywords" content="Method DeleteRecipe" /><meta name="System.Keywords" content="Method DeleteRecipeFile" /><meta name="System.Keywords" content="Method LoadAndWriteRecipe" /><meta name="System.Keywords" content="Method LoadFromAndWriteRecipe" /><meta name="System.Keywords" content="Method LoadRecipe" /><meta name="System.Keywords" content="Method ReadAndSaveAs" /><meta name="System.Keywords" content="Method ReadAndSaveRecipe" /><meta name="System.Keywords" content="Method ReadAndSaveRecipeAs" /><meta name="System.Keywords" content="Method SaveRecipe" /><meta name="System.Keywords" content="Method ReadRecipe" /><meta name="System.Keywords" content="Method WriteRecipe" /><meta name="System.Keywords" content="Method ReloadRecipes" /><meta name="System.Keywords" content="Method GetRecipeCount" /><meta name="System.Keywords" content="Method GetRecipeNames" /><meta name="System.Keywords" content="Method GetRecipeValues" /><meta name="System.Keywords" content="Method GetRecipeVariableNames" /><meta name="System.Keywords" content="Method SetRecipeValues" /><meta name="System.Keywords" content="Method GetLastError" /><meta name="System.Keywords" content="Method ResetLastError" /><meta name="System.Keywords" content="Method SetStoragePath" /><meta name="System.Keywords" content="Return values" /><meta name="Description" content="The methods of the function block RecipeManCommands from the library &quot;Recipe Management&quot; enable the recipes to be managed programmatically ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="PLC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="2525821323" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="2525821323" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-7e98-4b63-8b59-7583db450b29"><span>TwinCAT 3 | PLC</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-2525821323"><h1 class="heading" style="color:black;">Library Recipe Management - RecipeManCommands</h1><p>The methods of the function block RecipeManCommands from the library "Recipe Management" enable the recipes to be managed programmatically.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_plc_intro/1033/safety/notice_bk_infosymbol.png" alt="2491394" /></td><td class="info-content"><p class="safety-consequence">The application automatically creates recipe files with the name <em>&lt;Recipe&gt;.&lt;Recipe definition&gt;.txtrecipe</em> on the controller. They serve as a clipboard for reading and writing recipe variables. The option <strong>Save recipe changes to recipe files automatically</strong> on the tab <strong>Recipe Manager &gt; General</strong> influences access to these files.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_plc_intro/1033/safety/notice_bk_infosymbol.png" alt="22422552" /></td><td class="info-content"><p class="safety-consequence">If the option <strong>Save recipe changes to recipe files automatically </strong>is activated, the recipes of the definition in TwinCAT and the implicit recipe files on the controller are automatically kept identical. The changing of recipes then also leads to file accesses.</p></td></tr></tbody></table><div class="textmodule" id="2525826699"><div class="metalist"></div><h2 class="subheading">Method CreateRecipe</h2><p>This method creates a new recipe in the specified recipe definition. It subsequently reads the current PLC values into the new recipe and saves it as a recipe file with a standard name. The standard name is &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119066507__Web.png" width="466" height="67" alt="476380" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">CreateRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_ALREADY_EXIST</p>
+<p class="text-left">ERR_RECIPE_NOMEMORY</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525832587"><div class="metalist"></div><h2 class="subheading">Method CreateRecipeNoSave</h2><p>This method creates a new recipe in the specified recipe definition. It subsequently reads the actual values into the new recipe.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119068427__Web.png" width="470" height="66" alt="4287423" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">CreateRecipeNoSave</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_ALREADY_EXIST</p>
+<p class="text-left">ERR_RECIPE_NOMEMORY</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525838475"><div class="metalist"></div><h2 class="subheading">Method DeleteRecipe</h2><p>This method deletes a recipe from the recipe definition.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119083147__Web.png" width="466" height="64" alt="38586810" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">DeleteRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525844363"><div class="metalist"></div><h2 class="subheading">Method DeleteRecipeFile</h2><p>This method deletes the specified recipe file of a recipe. The recipe file must be stored under the standard name &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119085067__Web.png" width="468" height="68" alt="11736974" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">DeleteRecipeFile</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_FILE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525850251"><div class="metalist"></div><h2 class="subheading">Method LoadAndWriteRecipe</h2><p>The method loads a recipe from the specified recipe file. The recipe file must be stored under the standard name &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;. It subsequently writes the recipe into the PLC variables.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_plc_intro/1033/safety/notice_bk_infosymbol.png" alt="38523909" /></td><td class="info-content"><p class="safety-consequence">Entries in the recipe file that contain no value assignment are not loaded and written. Refer to the description of the menu command <strong>Load and write Recipe</strong>.</p></td></tr></tbody></table><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119096587__Web.png" width="469" height="71" alt="11170862" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+<p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">LoadAndWriteRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_FILE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_MISMATCH</p>
+<p class="text-left">ERR_RECIPE_NOT_ALL_VARIABLES_WERE_LOADED</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525856139"><div class="metalist"></div><h2 class="subheading">Method LoadFromAndWriteRecipe</h2><p>This method loads the specified recipe file into a recipe. It subsequently writes the recipe into the PLC variables.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_plc_intro/1033/safety/notice_bk_infosymbol.png" alt="33428900" /></td><td class="info-content"><p class="safety-consequence">Entries in the recipe file that contain no value assignment are not loaded and written. Refer to the description of the menu command <strong>Load and write Recipe</strong>.</p></td></tr></tbody></table><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119098507__Web.png" width="520" height="83" alt="32424647" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr><tr><td><p class="text-left">FileName</p>
+</td><td><p class="text-left">STRING (255)</p>
+</td><td><p class="text-left">Name of the file</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">LoadFromAndWriteRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_FILE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_MISMATCH</p>
+<p class="text-left">ERR_RECIPE_NOT_ALL_VARIABLES_WERE_LOADED</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>See also:</strong></p><ul class="list"><li value="1">TC3 User Interface documentation: <a href="ms-xhelp:///?Id=beckhoff-3114-4435-a72b-5a0efd91fd4a">Command Load and Write Recipe</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3114-4435-a72b-5a0efd91fd4a"></a></div></div><div class="textmodule" id="2525862027"><div class="metalist"></div><h2 class="subheading">Method LoadRecipe</h2><p>The method loads a recipe from a recipe file. The recipe file must be stored under the standard name &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tc3_plc_intro/1033/safety/notice_bk_infosymbol.png" alt="23386368" /></td><td class="info-content"><p class="safety-consequence">Entries in the recipe file that contain no value assignment are not loaded and written. Refer to the description of the menu command <strong>Load and write Recipe</strong>.</p></td></tr></tbody></table><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119100427__Web.png" width="469" height="67" alt="9150720" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">LoadRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_FILE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_MISMATCH</p>
+<p class="text-left">ERR_RECIPE_NOT_ALL_VARIABLES_WERE_LOADED</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>See also:</strong></p><ul class="list"><li value="1">TC3 User Interface documentation: <a href="ms-xhelp:///?Id=beckhoff-3114-4435-a72b-5a0efd91fd4a">Command Load and Write Recipe</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3114-4435-a72b-5a0efd91fd4a"></a></div></div><div class="textmodule" id="2525867915"><div class="metalist"></div><h2 class="subheading">Method ReadAndSaveAs</h2><p>This method reads the current PLC values from the variables of the recipe definition and saves this data set in a recipe file without changing the existing standard recipe file &lt;recipe.recipedefinition.extension&gt;.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119102347__Web.png" width="465" height="65" alt="15247616" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition The variables specified in the recipe definition are read out.</p>
+</td></tr><tr><td><p class="text-left">FileName</p>
+</td><td><p class="text-left">STRING(255)</p>
+</td><td><p class="text-left">Name of the file. The currently read-out data set is saved as a recipe in the file.</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ReadAndSaveAs</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_SAVE_ERR</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525873803"><div class="metalist"></div><h2 class="subheading">Method ReadAndSaveRecipe</h2><p>This method reads the current PLC values into the recipe. It subsequently saves the recipe to a recipe file with a standard name. The standard name is &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;. The contents of any existing file are overwritten.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119104267__Web.png" width="468" height="65" alt="3010817" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ReadAndSaveRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">Return value, possible values: </p>
+<p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_SAVE_ERR</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525879691"><div class="metalist"></div><h2 class="subheading">Method ReadAndSaveRecipeAs</h2><p>This method reads the current PLC values into the recipe. It subsequently saves the recipe to a specified recipe file. The contents of any existing file are overwritten.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119106187__Web.png" width="480" height="85" alt="27097356" /></figure><p><strong>Inputs (VAR_INPUT)</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr><tr><td><p class="text-left">FileName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the file</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ReadAndSaveRecipeAs</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">Return value, possible values: </p>
+<p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_SAVE_ERR</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525885579"><div class="metalist"></div><h2 class="subheading">Method SaveRecipe</h2><p>This method saves the recipe to a recipe file with a standard name. The standard name is &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt;. The contents of any existing file are overwritten.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119113867__Web.png" width="467" height="65" alt="42549619" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">SaveRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_SAVE_ERR</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525891467"><div class="metalist"></div><h2 class="subheading">Method ReadRecipe</h2><p>This method reads the current PLC values into the recipe.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119108107__Web.png" width="472" height="66" alt="47402253" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ReadRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+<p class="text-left">Data server error from 16#2000 to 16#20FF</p>
+<p class="text-left">Data source driver error from 16#2100 to 16#21FF</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525897355"><div class="metalist"></div><h2 class="subheading">Method WriteRecipe</h2><p>This method writes the recipe into the PLC variables.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119119627__Web.png" width="470" height="66" alt="23967101" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">WriteRecipe</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525903243"><div class="metalist"></div><h2 class="subheading">Method ReloadRecipes</h2><p>This method reads the list of recipes from a file system. Recipes with the standard name &lt;Recipe&gt;.&lt;Recipe definition&gt;.&lt;Recipe extension&gt; located in the path defined in the recipe manager are thereby considered.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119110027__Web.png" width="467" height="66" alt="14377323" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ReloadRecipes</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525909131"><div class="metalist"></div><h2 class="subheading">Method GetRecipeCount</h2><p>This method returns the number of recipes in a recipe definition.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119088907__Web.png" width="470" height="65" alt="62287048" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetRecipeCount</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525915019"><div class="metalist"></div><h2 class="subheading">Method GetRecipeNames</h2><p>This method returns the recipe names in a recipe definition.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119090827__Web.png" width="684" height="102" alt="23712525" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">pStrings</p>
+</td><td><p class="text-left">POINTER TO ARRAY [] OF STRING</p>
+</td><td><p class="text-left">Pointer to the array containing the recipe names.</p>
+</td></tr><tr><td><p class="text-left">iSize</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">Number of elements in the STRING array</p>
+</td></tr><tr><td><p class="text-left">iStartIndex</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">Start index</p>
+<p class="text-left">Example: 1</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetRecipeNames</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">Return value, possible values: </p>
+<p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>Example:</strong></p><p>There are 50 recipes, for example. If you wish to generate a table that displays 10 recipe names simultaneously, you must define a STRING array:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525915019-11cc')" id="2525915019-11cc_b"></button><code id="2525915019-11cc">strArr: ARRAY[0..9] OF STRING;</code></pre><p>Corresponding to the iStartIndex you then obtain the recipe names for the specified range.</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525915019-13cc')" id="2525915019-13cc_b"></button><code id="2525915019-13cc">iStartIndex := 0; die Namen 0..9 werden zurückgegeben<br />iStartIndex := 20; die Namen 20..29 werden zurückgegeben</code></pre><p>The following applies in this example:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525915019-15cc')" id="2525915019-15cc_b"></button><code id="2525915019-15cc">iSize := 10;</code></pre><div class="linklist"></div></div><div class="textmodule" id="2525920907"><div class="metalist"></div><h2 class="subheading">Method GetRecipeValues</h2><p>This method returns the values of a recipe.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119092747__Web.png" width="681" height="142" alt="12086140" /></figure><p><strong>Inputs (VAR_INPUT)</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr><tr><td><p class="text-left">pStrings</p>
+</td><td><p class="text-left">POINTER TO ARRAY [] OF STRINGS</p>
+</td><td><p class="text-left">Pointer to a string in which the recipe values are stored.</p>
+</td></tr><tr><td><p class="text-left">iSize</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">Size of the string array.</p>
+</td></tr><tr><td><p class="text-left">iStartIndex</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">The start index.</p>
+</td></tr><tr><td><p class="text-left">iStringLength</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">The length of the string in the array.</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetRecipeValues</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>Example:</strong></p><p>There are 50 recipes, for example. If you wish to generate a table that displays 10 recipe values simultaneously, you must define a STRING array:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525920907-11cc')" id="2525920907-11cc_b"></button><code id="2525920907-11cc">strArr: ARRAY[0..9] OF STRING;</code></pre><p>Corresponding to the iStartIndex you then obtain the recipe values for a specified range.</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525920907-13cc')" id="2525920907-13cc_b"></button><code id="2525920907-13cc">iStartIndex := 0; die Werte 0..9 werden zurückgegeben<br />iStartIndex := 20; die Namen 20..29 werden zurückgegeben</code></pre><p>The following applies in this example:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525920907-15cc')" id="2525920907-15cc_b"></button><code id="2525920907-15cc">iStringLength := 80;<br />iSize := 10;</code></pre><div class="linklist"></div></div><div class="textmodule" id="2525926795"><div class="metalist"></div><h2 class="subheading">Method GetRecipeVariableNames</h2><p>This method returns the names of the recipe variables of a recipe.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119094667__Web.png" width="682" height="126" alt="41666396" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr><tr><td><p class="text-left">pStrings</p>
+</td><td><p class="text-left">POINTER TO ARRAY [] OF STRINGS</p>
+</td><td><p class="text-left">Pointer to STRING data types in which the names of the recipe variables are stored.</p>
+</td></tr><tr><td><p class="text-left">iSize</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">Size of the STRING array.</p>
+</td></tr><tr><td><p class="text-left">iStartIndex</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">The start index.</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetRecipeVariableNames</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>Example:</strong></p><p>There are 50 recipes, for example. If you wish to generate a table that displays 10 variable names of a recipe simultaneously, you must define a STRING array:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525926795-11cc')" id="2525926795-11cc_b"></button><code id="2525926795-11cc">strArr: ARRAY[0..9] OF STRING;</code></pre><p>Corresponding to the iStartIndex you then obtain the variable names of the recipe for the specified range.</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525926795-13cc')" id="2525926795-13cc_b"></button><code id="2525926795-13cc">iStartIndex := 0; die Namen 0..9 werden zurückgegeben<br />iStartIndex := 20; die Namen 20..29 werden zurückgegeben</code></pre><p>The following applies in this example:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525926795-15cc')" id="2525926795-15cc_b"></button><code id="2525926795-15cc">iSize := 10;</code></pre><div class="linklist"></div></div><div class="textmodule" id="2525932683"><div class="metalist"></div><h2 class="subheading">Method SetRecipeValues</h2><p>This method sets the recipe values of a recipe.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119115787__Web.png" width="681" height="118" alt="39453247" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">RecipeDefinitionName</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">Name of the recipe definition</p>
+</td></tr><tr><td><p class="text-left">RecipeName</p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">Name of the recipe</p>
+</td></tr><tr><td><p class="text-left">pStrings</p>
+</td><td><p class="text-left">POINTER TO ARRAY [] OF STRINGS</p>
+</td><td><p class="text-left">Pointer to STRING data types in which the recipe values are stored.</p>
+</td></tr><tr><td><p class="text-left">iSize</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">Size of the STRING array.</p>
+</td></tr><tr><td><p class="text-left">iStartIndex</p>
+</td><td><p class="text-left">INT</p>
+</td><td><p class="text-left">The start index.</p>
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">SetRecipeValues</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+<p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><p><strong>Example:</strong></p><p>There are 50 recipes, for example. If you wish to generate a table that sets 10 recipe values simultaneously, you must define a STRING array:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525932683-11cc')" id="2525932683-11cc_b"></button><code id="2525932683-11cc">strArr: ARRAY[0..9] OF STRING;</code></pre><p>Corresponding to the iStartIndex you can then set the recipe values for a specified range.</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525932683-13cc')" id="2525932683-13cc_b"></button><code id="2525932683-13cc">iStartIndex := 0; Die Werte 0..9 werden gesetzt<br />iStartIndex := 20; Die Werte 20..29 werden gesetzt</code></pre><p>The following applies in this example:</p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('2525932683-15cc')" id="2525932683-15cc_b"></button><code id="2525932683-15cc">iStringLength := 80;<br />iSize := 10;</code></pre><div class="linklist"></div></div><div class="textmodule" id="2525938571"><div class="metalist"></div><h2 class="subheading">Method GetLastError</h2><p>This method returns the last error of the preceding operation.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119086987__Web.png" width="345" height="68" alt="19534911" /></figure><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetLastError</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">Return value, possible values: </p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525944459"><div class="metalist"></div><h2 class="subheading">Method ResetLastError</h2><p>This method resets the last error.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119111947__Web.png" width="367" height="66" alt="41596476" /></figure><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ResetLastError</p>
+</td><td><p class="text-left">DWORD</p>
+</td><td><p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+<p class="text-left">ERR_OK</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525950347"><div class="metalist"></div><h2 class="subheading">Method SetStoragePath</h2><p>This method is for setting the storage path for the recipe file. It overwrites the path specification in the dialog Storage of the recipe manager.</p><figure class="img_original"><img src="/tc3_plc_intro/1033/Images/png/3119117707__Web.png" width="353" height="68" alt="38823967" /></figure><p><strong>Inputs (VAR_INPUT)</strong> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">stPath</p>
+</td><td><p class="text-left">STRING</p>
+</td><td><p class="text-left">File path, example: </p>
+<ul class="list-in-table"><li value="1">D:/recipefiles/</li></ul>
+
+</td></tr></tbody></table><p><strong>Return value</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 31.8%;"></col><col style="width: 17.7%;"></col><col style="width: 50.3%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Data type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">stPath</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE (path was set)</p>
+<p class="text-left">FALSE</p>
+<p class="text-left">Possible errors:</p>
+<p class="text-left">ERR_OK</p>
+<p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="2525956235"><div class="metalist"></div><h2 class="subheading">Return values</h2><p>The return values of the functions described above are contained in the GVL ReturnValues.</p><p>These are InOut constants of the data type UDINT.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 34.0%;"></col><col style="width: 21.4%;"></col><col style="width: 44.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Initialization value</p></th><th><p class="text-left">Comment</p></th></tr></thead><tbody><tr><td><p class="text-left">ERR_OK</p>
+</td><td><p class="text-left">16#0</p>
+</td><td><p class="text-left">The operation was carried out successfully.</p>
+</td></tr><tr><td><p class="text-left">ERR_FAILED</p>
+</td><td><p class="text-left">16#1</p>
+</td><td><p class="text-left">The operation failed.</p>
+</td></tr><tr><td><p class="text-left">ERR_PARAMETER</p>
+</td><td><p class="text-left">16#2</p>
+</td><td><p class="text-left">Incorrect parameter</p>
+</td></tr><tr><td><p class="text-left">ERR_NOTINITIALIZED</p>
+</td><td><p class="text-left">16#3</p>
+</td><td><p class="text-left">The data server object is not initialized. The data server is required if the recipe management is used in combination with TwinCAT HMI.</p>
+</td></tr><tr><td><p class="text-left">ERR_NOTIMPLEMENTED</p>
+</td><td><p class="text-left">16#C</p>
+</td><td><p class="text-left">The data server does not implement the interface IDataServer4 that is required if the recipe management is used in combination with TwinCAT HMI.</p>
+</td></tr><tr><td><p class="text-left">ERR_NO_OBJECT</p>
+</td><td><p class="text-left">16#10</p>
+</td><td><p class="text-left">Not all variables of a recipe definition can be written via the data server. Only the valid variables are written.</p>
+</td></tr><tr><td><p class="text-left">ERR_NOMEMORY</p>
+</td><td><p class="text-left">16#11</p>
+</td><td><p class="text-left">The data server does not have sufficient memory.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_FILE_NOT_FOUND</p>
+</td><td><p class="text-left">16#4000</p>
+</td><td><p class="text-left">The recipe file was not found.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_MISMATCH</p>
+</td><td><p class="text-left">16#4001</p>
+</td><td><p class="text-left">The contents of the recipe file do not match the current recipe. This error is only output if the storage type is <strong>textual</strong> (see editor <strong>Recipe Manager</strong>, tab <strong>Storage</strong>, <strong>Storage Type</strong>) and if a variable name in the file does not correspond to the variable name in the recipe definition. The recipe file is not loaded if this error occurs.</p>
+<p class="text-left">Possible causes:</p>
+<p class="text-left">A variable was removed from the recipe definition in the project.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_SAVE_ERR</p>
+</td><td><p class="text-left">16#4002</p>
+</td><td><p class="text-left">The storage procedure failed.</p>
+<p class="text-left">Possible causes</p>
+<ul class="list-in-table"><li value="1">The file could not be created or opened because the hard disk is full.</li><li value="2">The configured file path does not exist (see editor <strong>Recipe Manager</strong>, tab <strong>Storage</strong>, <strong>File Path</strong>).</li><li value="3">The configured file extension is not permitted by the runtime system (see editor <strong>Recipe Manager</strong>, tab <strong>Storage, File Extension</strong>).</li></ul>
+
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_NOT_FOUND</p>
+</td><td><p class="text-left">16#4003</p>
+</td><td><p class="text-left">The recipe does not exist.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_DEFINITION_NOT_FOUND</p>
+</td><td><p class="text-left">16#4004</p>
+</td><td><p class="text-left">The recipe definition does not exist.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_ALREADY_EXIST</p>
+</td><td><p class="text-left">16#4005</p>
+</td><td><p class="text-left">The recipe already exists in the recipe definition. Create a new recipe under a different name.</p>
+</td></tr><tr><td><p class="text-left">ERR_NO_RECIPE_MANAGER_SET</p>
+</td><td><p class="text-left">16#4006</p>
+</td><td><p class="text-left">The global recipe manager has not been created.</p>
+<p class="text-left">Possible cause:</p>
+<ul class="list-in-table"><li value="1">The option <strong>Recipe management in the PLC</strong> is not set in the editor of the recipe manager, tab <strong>General</strong> of the current PLC project.</li></ul>
+
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_NOT_ALL_VARIABLES_WERE_LOADED</p>
+</td><td><p class="text-left">16#4007</p>
+</td><td><p class="text-left">The recipe definition contains more variables than the recipe file. In this case the variable values of the recipe file will be written in any case. This is only for information, not actually an error.</p>
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_NOMEMORY</p>
+</td><td><p class="text-left">16#4008</p>
+</td><td><p class="text-left">The recipe definition has no free memory to create a new recipe.</p>
+<p class="text-left">Possible causes</p>
+<ul class="list-in-table"><li value="1">The option <strong>Save recipe changes to recipe files automatically</strong> is not set in the editor of the recipe manager, tab <strong>General </strong>of the current PLC project.</li><li value="2">In this case only 50 recipes are possible per recipe definition. The error cannot occur if the option <strong>Save recipe changes to recipe files automatically</strong> is set. If the hard disk is full the error ERR_RECIPE_SAVE_ERR will be output.</li></ul>
+
+</td></tr><tr><td><p class="text-left">ERR_RECIPE_MANAGER_LOCKED_DURING_ONLINE_CHANGE</p>
+</td><td><p class="text-left">16#4009</p>
+</td><td><p class="text-left">The recipe manager was blocked during the online change.</p>
+<p class="text-left">Possible causes:</p>
+<p class="text-left">Some of the RecipeMan commands that should have been executed during an online change were not executed.</p>
+</td></tr><tr><td><p class="text-left">ERR_SOURCE_EXHAUSTED</p>
+</td><td><p class="text-left">16#40A0</p>
+</td><td><p class="text-left">Used for UTF8 Helper</p>
+</td></tr><tr><td><p class="text-left">ERR_TARGET_EXHAUSTED</p>
+</td><td><p class="text-left">16#40A1</p>
+</td><td><p class="text-left">Used for UTF8 Helper</p>
+</td></tr><tr><td><p class="text-left">ERR_SOURCE_ILLEGAL</p>
+</td><td><p class="text-left">16#40A2</p>
+</td><td><p class="text-left">Used for UTF8 Helper</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

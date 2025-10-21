@@ -1,0 +1,139 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242779659" /><meta name="releaseid" content="45035996516484619" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSmTreeItem</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSmTreeItem" /><meta name="Microsoft.Help.Id" content="beckhoff-24f9-4ba5-a7b2-dfa23958a008" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a9b6-40e6-9019-e8a96e31923a" /><meta name="Microsoft.Help.TOCOrder" content="50928" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSmTreeItem" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ITcSmTreeItem" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Version information" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Version information" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="Each tree item in a TwinCAT XAE configuration is represented by an instance of the ITcSmTreeItem interface, which enables various interactions with the tree item ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="This (This interface is supported in TwinCAT 2.11 and above)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242779659" lang="en-US" data-node-id="242779659" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242779659"><h1 class="heading" style="color:black;">ITcSmTreeItem</h1><p>Each tree item in a TwinCAT XAE configuration is represented by an instance of the <em>ITcSmTreeItem</em> interface, which enables various interactions with the tree item.</p><p>A tree item of this interface will be, for example, returned by calling the ITCatSysManager::LookupTreeItem method, which is used to navigate through the tree.</p><div class="textmodule" id="243356299"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19.6%;"></col><col style="width: 10.7%;"></col><col style="width: 10.7%;"></col><col style="width: 58.9%;"></col></colgroup><thead><tr><th>
+<p class="text-left">ITcSmTreeItem Property</p></th><th>
+<p class="text-left">Type</p></th><th>
+<p class="text-left">Access</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Name</p>
+</td><td>
+<p class="text-left">BSTR</p>
+</td><td>
+<p class="text-left">RW</p>
+</td><td>
+<p class="text-left">Name of tree item</p>
+</td></tr><tr><td>
+<p class="text-left">Comment</p>
+</td><td>
+<p class="text-left">BSTR</p>
+</td><td>
+<p class="text-left">RW</p>
+</td><td>
+<p class="text-left">Comment.</p>
+</td></tr><tr><td>
+<p class="text-left">Disabled </p>
+</td><td>
+<p class="text-left">BOOL</p>
+</td><td>
+<p class="text-left">RW</p>
+</td><td>
+<p class="text-left">Get/Set state of tree item which can be one of the following enum values: </p>
+<ul class="list-in-table"><li value="1">SMDS_NOT_DISABLED (item is enabled)</li><li value="2">SMDS_DISABLED (item is disabled)</li><li value="3">SMDS_PARENT_DISABLED (<strong>read only</strong>, set if one of its parent is disabled)</li></ul>
+
+</td></tr><tr><td>
+<p class="text-left">PathName</p>
+</td><td>
+<p class="text-left">BSTR</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Path of tree item in TwinCAT XAE. The branches are separated by '^'. The PathName may be used in other method calls, e.g. <a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6">ITCatSysManager::LookupTreeItem</a>. Please note that this property uniquely identifies a tree item in TwinCAT XAE.</p>
+</td></tr><tr><td>
+<p class="text-left">ItemType </p>
+</td><td>
+<p class="text-left">ENUM</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Categorization of a tree item, e.g. Devices, Boxes, PLC, ... . As defined by <a href="ms-xhelp:///?Id=beckhoff-0b8b-4d1f-8073-f8d21ccb67a6">item types</a>.</p>
+</td></tr><tr><td>
+<p class="text-left">ItemSubType </p>
+</td><td>
+<p class="text-left">LONG</p>
+</td><td>
+<p class="text-left">RW</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66">Sub type</a> of a tree item.</p>
+</td></tr><tr><td>
+<p class="text-left">Parent</p>
+</td><td>
+<p class="text-left">ITcSmTreeItem*</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Pointer to the parent tree item.</p>
+</td></tr><tr><td>
+<p class="text-left">ChildCount </p>
+</td><td>
+<p class="text-left">LONG</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Number of childs. Childs counted by this property enclose only main childs of the tree item (e.g. boxes are main childs of a device but not the device process image). To access all childs use the _NewEnum property.</p>
+</td></tr><tr><td>
+<p class="text-left">Child(LONG n)</p>
+</td><td>
+<p class="text-left">ITcSmTreeItem*</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">ITcSmTreeItem pointer of the n-th child</p>
+</td></tr><tr><td>
+<p class="text-left">VarCount((LONG x)</p>
+</td><td>
+<p class="text-left">LONG</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Number of variables belonging to the tree item. x = 0 counted the input variables, x = 1 the outputs</p>
+</td></tr><tr><td>
+<p class="text-left">Var(LONG x, LONG n)</p>
+</td><td>
+<p class="text-left">ITcSmTreeItem*</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">ITcSmTreeItem pointer of the n-th variable. x = 0 uses the input variables, x = 1 the outputs</p>
+</td></tr><tr><td>
+<p class="text-left">_NewEnum</p>
+</td><td>
+<p class="text-left">IUnknown* (IEnumVariant*)</p>
+</td><td>
+<p class="text-left">R</p>
+</td><td>
+<p class="text-left">Returns a enum interface that enumerates <strong>all</strong> child tree items of the current tree item. This property may be used, for example, by a For-Each statement. </p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-21ce-4f23-b39a-64cb2db452d6"></a><a href="ms-xhelp:///?Id=beckhoff-0b8b-4d1f-8073-f8d21ccb67a6"></a><a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66"></a></div></div><div class="textmodule" id="243357835"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">ITcSmTreeItem Methods</p></th><th><p class="text-left">Description</p></th><th><p class="text-left">Available since</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a">CreateChild</a> </p>
+</td><td><p class="text-left">Creates a child tree item.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1917-4521-8cb7-7a81b8ce9834">DeleteChild</a> </p>
+</td><td><p class="text-left">Deletes a child tree item.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b6d4-47f6-ab3a-012d086d5926">ImportChild</a> </p>
+</td><td><p class="text-left">Imports a child item from the clipboard or a previously exported file.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7e87-4066-9cd7-58c1d4bf5534">ExportChild</a> </p>
+</td><td><p class="text-left">Exports a child item to the clipboard or a file.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c3e2-4122-b247-07e5217d8274">ProduceXml</a> </p>
+</td><td><p class="text-left">Returns a String containing the XML representation of the item, with all its item-specific data and parameters.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2767-4c57-92ef-44e51535cafb">ConsumeXml</a> </p>
+</td><td><p class="text-left">Consumes a String containing the XML representation of the tree item, with all its item-specific data and parameters.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1618-40eb-a159-9737572b10e9">GetLastXmlError</a> </p>
+</td><td><p class="text-left">Gets the error message of the last erroneous ConsumeXml() call.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-cf38-4901-8115-e269ff3191fb">LookupChild</a> </p>
+</td><td><p class="text-left">Searches for a child with the specified relative path.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">ITcSmTreeItem2 Methods</p></th><th><p class="text-left">Description</p></th><th><p class="text-left">Available since</p></th></tr></thead><tbody><tr><td><p class="text-left">ResoucesCount </p>
+</td><td><p class="text-left">For interal use only</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left">ChangeChildSubType </p>
+</td><td><p class="text-left">Changes the SubType of the ITcSmTreeItem.</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td><p class="text-left">ClaimResources </p>
+</td><td><p class="text-left">For internal use only</p>
+</td><td><p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2926-4e82-abf1-02059fdd5d0a"></a><a href="ms-xhelp:///?Id=beckhoff-1917-4521-8cb7-7a81b8ce9834"></a><a href="ms-xhelp:///?Id=beckhoff-b6d4-47f6-ab3a-012d086d5926"></a><a href="ms-xhelp:///?Id=beckhoff-7e87-4066-9cd7-58c1d4bf5534"></a><a href="ms-xhelp:///?Id=beckhoff-c3e2-4122-b247-07e5217d8274"></a><a href="ms-xhelp:///?Id=beckhoff-2767-4c57-92ef-44e51535cafb"></a><a href="ms-xhelp:///?Id=beckhoff-1618-40eb-a159-9737572b10e9"></a><a href="ms-xhelp:///?Id=beckhoff-cf38-4901-8115-e269ff3191fb"></a></div></div><h2 class="subheading">Version information</h2><div class="textmodule" id="243359371"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left"><strong>Required TwinCAT version </strong> </p></th></tr></thead><tbody><tr><td>
+<p class="text-left">This interface is supported in TwinCAT 2.11 and above</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

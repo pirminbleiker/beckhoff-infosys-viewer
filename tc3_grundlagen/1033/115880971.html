@@ -1,0 +1,61 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="115880971" /><meta name="releaseid" content="9007199370621963" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ADS Add Device Notification</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-24T20:46:48.4766893+02:00" /><meta name="Title" content="ADS Add Device Notification" /><meta name="Microsoft.Help.Id" content="beckhoff-1938-4f7c-b24c-fe7cc98099b7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8acc-426c-83f5-0db6c0520f68" /><meta name="Microsoft.Help.TOCOrder" content="155" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ADS Add Device Notification" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ADS Add Device Notification" /><meta name="Microsoft.Help.Keywords" content="Request" /><meta name="Microsoft.Help.Keywords" content="Response" /><meta name="System.Keywords" content="Request" /><meta name="System.Keywords" content="Response" /><meta name="Description" content="A notification is created in an ADS device ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="115880971" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="115880971" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e53b-49b5-8c0c-cf832352e39f"><span>TwinCAT 3 | Basics</span></a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-115880971"><h1 class="heading" style="color:black;">ADS Add Device Notification</h1><p>A notification is created in an ADS device.</p><p>Note: We recommend to announce not more than 550 notifications per device. Otherwise increase the payload by working with structures or use sum commands.</p><div class="textmodule" id="115965451"><h2 class="subheading">Request</h2><div class="p"></div><figure class="img_80"><img src="/tc3_grundlagen/1033/Images/jpg/9007199370658699__en-US__Web.jpg" width="520" height="360" alt="28414304" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 16.0%;"></col><col style="width: 60.7%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data array</p></th><th>
+<p class="text-left">Size</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Index Group</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Index Group of the data, which should be sent per notification.</p>
+</td></tr><tr><td>
+<p class="text-left">Index Offset</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Index Offset of the data, which should be sent per notification.</p>
+</td></tr><tr><td>
+<p class="text-left">Length</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Length of data in bytes, which should be sent per notification.</p>
+</td></tr><tr><td>
+<p class="text-left">Transmission Mode</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">See description of the structure ADSTRANSMODE at the ADS-DLL.</p>
+</td></tr><tr><td>
+<p class="text-left">Max Delay</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">At the latest after this time, the <em>ADS Device Notification</em> is called. The unit is 1ms.</p>
+</td></tr><tr><td>
+<p class="text-left">Cycle Time</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">The ADS server checks if the value changes in this time slice. The unit is 1ms</p>
+</td></tr><tr><td>
+<p class="text-left">reserved</p>
+</td><td>
+<p class="text-left">16bytes</p>
+</td><td>
+<p class="text-left">Must be set to 0 </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="115966475"><h2 class="subheading">Response</h2><div class="p"></div><figure class="img_80"><img src="/tc3_grundlagen/1033/Images/jpg/9007199370661131__en-US__Web.jpg" width="520" height="90" alt="54402144" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.2%;"></col><col style="width: 16.0%;"></col><col style="width: 60.7%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data array</p></th><th>
+<p class="text-left">Size</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Result</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">ADS error number</p>
+</td></tr><tr><td>
+<p class="text-left">Notification Handle</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Handle of notification</p>
+</td></tr></tbody></table><div class="linklist"></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

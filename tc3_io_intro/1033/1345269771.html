@@ -1,0 +1,62 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1345269771" /><meta name="releaseid" content="1345269771" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Online</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Online" /><meta name="Microsoft.Help.Id" content="beckhoff-d44b-4005-92c2-24b659e874df" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2ebb-435f-bea0-1f1c46bddbd1" /><meta name="Microsoft.Help.TOCOrder" content="6995" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Online" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Online" /><meta name="Microsoft.Help.Keywords" content="Online" /><meta name="System.Keywords" content="Online" /><meta name="Description" content="Online" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="I/O" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1345269771" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1345269771" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-556a-4fbc-9da2-fd45ed62ac3e"><span>TwinCAT 3 | I/O</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1345269771"><h1 class="heading" style="color:black;">Online</h1><figure class="img_original"><img src="/tc3_io_intro/1033/Images/png/1345163531__en-US__Web.png" width="668" height="487" alt="26422695" /></figure><p><strong>State Machine</strong></p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 22.2%;"></col><col style="width: 77.7%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Init</p>
+</td><td>
+<p class="text-left">This button tries to set the EtherCAT device to the "Init" state.</p>
+</td></tr><tr><td>
+<p class="text-left">Pre-Op</p>
+</td><td>
+<p class="text-left">This button tries to set the EtherCAT device to the "Pre-Operational" state.</p>
+</td></tr><tr><td>
+<p class="text-left">Op</p>
+</td><td>
+<p class="text-left">This button tries to set the EtherCAT device to the "Operational" state.</p>
+</td></tr><tr><td>
+<p class="text-left">Bootstrap</p>
+</td><td>
+<p class="text-left">This button tries to set the EtherCAT device to the "Bootstrap" state.</p>
+</td></tr><tr><td>
+<p class="text-left">Safe-Op</p>
+</td><td>
+<p class="text-left">This button tries to set the EtherCAT device to the "Safe-Operational" state.</p>
+</td></tr><tr><td>
+<p class="text-left">Clear Error</p>
+</td><td>
+<p class="text-left">This button attempts to delete the fault display. If an EtherCAT slave fails during change of state it sets an error flag.</p>
+<p class="text-left">Example: An EtherCAT slave is in PREOP state (pre-operational). The master now requests the SAFEOP state (safe-operational). If the slave fails during change of state it sets the error flag. The current state is now displayed as ERR PREOP. Clicking the "Clear Error" button clears the error flag, and the current state is displayed again as PREOP.</p>
+</td></tr><tr><td>
+<p class="text-left">Current State</p>
+</td><td>
+<p class="text-left">Indicates the current state of the EtherCAT device.</p>
+</td></tr><tr><td>
+<p class="text-left">Requested State</p>
+</td><td>
+<p class="text-left">Indicates the state requested for the EtherCAT device.</p>
+</td></tr></tbody></table><div class="p"></div><p><strong>DLL Status</strong></p><p>The text boxes indicate the DLL Status (Data Link Layer Status) of the individual ports of the EtherCAT slave. The DLL Status can have four different states:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 22.2%;"></col><col style="width: 77.7%;"></col></colgroup><thead><tr><th>
+<p class="text-left">State</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">No Carrier / Open</p>
+</td><td>
+<p class="text-left">No carrier signal is available at the port, but the port is open.</p>
+</td></tr><tr><td>
+<p class="text-left">No Carrier / Closed</p>
+</td><td>
+<p class="text-left">No carrier signal is available at the port, and the port is closed.</p>
+</td></tr><tr><td>
+<p class="text-left">Carrier / Open</p>
+</td><td>
+<p class="text-left">A carrier signal is available at the port, and the port is open.</p>
+</td></tr><tr><td>
+<p class="text-left">Carrier / Closed</p>
+</td><td>
+<p class="text-left">A carrier signal is available at the port, but the port is closed.</p>
+</td></tr></tbody></table><p><strong>File Access over EtherCAT</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 22.2%;"></col><col style="width: 77.7%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Button</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Download…</p>
+</td><td>
+<p class="text-left">With this button a file can be written to the EtherCAT device.</p>
+</td></tr><tr><td>
+<p class="text-left">Upload…</p>
+</td><td>
+<p class="text-left">With this button a file can be read from the EtherCAT device.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

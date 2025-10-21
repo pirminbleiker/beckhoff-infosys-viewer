@@ -1,0 +1,66 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="76748811" /><meta name="releaseid" content="18014398586230795" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Overview</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Overview" /><meta name="Microsoft.Help.Id" content="beckhoff-4677-4bb7-9b3c-71f20f1e1ef2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5d7d-48c7-a1eb-df3002ed60ca" /><meta name="Microsoft.Help.TOCOrder" content="18875" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Overview" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Overview" /><meta name="Microsoft.Help.Keywords" content="Sun angles" /><meta name="Microsoft.Help.Keywords" content="Longitude and latitude" /><meta name="Microsoft.Help.Keywords" content="Time scale" /><meta name="System.Keywords" content="Sun angles" /><meta name="System.Keywords" content="Longitude and latitude" /><meta name="System.Keywords" content="Time scale" /><meta name="Description" content="The TwinCAT PLC Solar Position Algorithm library (SPA) offers an option for calculating the sun position exactly at almost any time ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF3900 | Solar Position Algorithm" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="76748811" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="76748811" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5d7d-48c7-a1eb-df3002ed60ca">TF3900 | TwinCAT 3 Solar Position Algorithm</a></li></ol></header><article role="main" aria-labelledby="heading-76748811"><h1 class="heading" style="color:black;">Overview</h1><p>The TwinCAT PLC Solar Position Algorithm library (SPA) offers an option for calculating the sun position exactly at almost any time.<br /> The times for sunrise, solar apex and sunset can also be determined.<br /> In addition to the sun angles an angle of incidence can be issued, if the point of reference has a certain inclination. The sun angles themselves refer to the horizontal at the point of reference.</p><p>The algorithm is based on a technical report by the U.S. National Renewable Energy Laboratory (NREL). The theoretical inaccuracy of the sun angles between the year -2000 and 6000 is specified as +/-0.0003°.<br /> Based on this the function block of the TwinCAT Solar Position Algorithm library assumes an inaccuracy of +/-0.001° for the sun angles.</p><div class="textmodule" id="76808331"><h2 class="subheading">Sun angles</h2><p>The position of the sun at a fixed observation point is normally determined by specifying two angles.<br /> In order to calculated the sun angles using the TwinCAT Solar Position Algorithm library, the date, time, longitude, latitude and further parameters have to be specified, depending on the required accuracy.<br /> The graphic illustrates the meaning of the main terms in this context:</p><figure class="img_80"><img src="/tf3900_tc3_solar_position_algorithm/1033/Images/png/9007199331519883__Web.png" width="500" height="338" alt="28939455" /></figure><div class="p"></div><p>The sun position represented by two angles.</p><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 2.40cm;"></col><col style="width: 15.10cm;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Zenith</strong> </p>
+</td><td>
+<p class="text-left">The zenith angle of the sun is defined as the angle between the vertical above the observer and the connecting line between the observer and the sun.<br /> In some cases the altitude is as used to indicate the sun elevation angle. The following applies: 90° - zenith angle = altitude</p>
+</td></tr><tr><td>
+<p class="text-left"><strong>Azimuth</strong> </p>
+</td><td>
+<p class="text-left">The azimuth coincides with the horizon. North is 0°, with the value increasing in clockwise direction (east = 90°, south=180°, west=270°).</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="76809867"><h2 class="subheading">Longitude and latitude</h2><p>The latitude is specified as the distance of a place on the surface of the earth from the equator to the north or to the south in degrees. The latitude can assume a value from 0° (at the equator) to ±90° (at the poles). A positive sign thereby indicates a northern direction and a negative sign a southern direction. The longitude is an angle that can assume values up to ±180° starting from the prime meridian 0° (an artificially determined North-South line). A positive sign indicates a longitude in an eastern direction and a negative sign in a western direction. Examples:</p><table class="table tabletype-header table-scaled"><colgroup><col style="width: 6.25cm;"></col><col style="width: 5.00cm;"></col><col style="width: 6.25cm;"></col></colgroup><thead><tr><th>
+<p class="text-left">Place</p></th><th>
+<p class="text-left">Longitude</p></th><th>
+<p class="text-left">Latitude</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Sydney, Australia</p>
+</td><td>
+<p class="text-center">151.2°</p>
+</td><td>
+<p class="text-center">-33.9°</p>
+</td></tr><tr><td>
+<p class="text-left">New York, USA</p>
+</td><td>
+<p class="text-center">-74.0°</p>
+</td><td>
+<p class="text-center">40.7°</p>
+</td></tr><tr><td>
+<p class="text-left">London, England</p>
+</td><td>
+<p class="text-center">-0.1°</p>
+</td><td>
+<p class="text-center">51.5°</p>
+</td></tr><tr><td>
+<p class="text-left">Moscow, Russia</p>
+</td><td>
+<p class="text-center">37.6°</p>
+</td><td>
+<p class="text-center">55.7°</p>
+</td></tr><tr><td>
+<p class="text-left">Peking, China</p>
+</td><td>
+<p class="text-center">116.3°</p>
+</td><td>
+<p class="text-center">39.9°</p>
+</td></tr><tr><td>
+<p class="text-left">Dubai, United Arab Emirates</p>
+</td><td>
+<p class="text-center">55.3°</p>
+</td><td>
+<p class="text-center">25.4°</p>
+</td></tr><tr><td>
+<p class="text-left">Rio de Janeiro, Brazil</p>
+</td><td>
+<p class="text-center">-43.2°</p>
+</td><td>
+<p class="text-center">-22.9°</p>
+</td></tr><tr><td>
+<p class="text-left">Hawaii, USA</p>
+</td><td>
+<p class="text-center">-155.8°</p>
+</td><td>
+<p class="text-center">20.2°</p>
+</td></tr><tr><td>
+<p class="text-left">Verl, Germany</p>
+</td><td>
+<p class="text-center">8.5°</p>
+</td><td>
+<p class="text-center">51.9°</p>
+</td></tr></tbody></table></div><div class="textmodule" id="76811403"><h2 class="subheading">Time scale</h2><p>Specification of the correct time is particularly important. Various time scales are in use. The Solar Position Algorithm is based on Universal Time (UT1).</p><p><strong>Universal Time (UT1)</strong> </p><p>Between 1928 and 1968 was the UT was the accepted world time. It is also referred to as universal solar time. It is determined through astronomic observation of the angle of rotation of the earth and corresponds to the mean local time of the observatory at Greenwich (prime meridian). This parameter is derived from the earth's rotation and takes into account fluctuations and long-term slowdown and is therefore not strictly a uniform measure of time. On the other hand, it is always synchronised with the actual change-over between day and night.</p><p><strong>International Atomic Time (TAI)</strong> </p><p>The International Atomic Time is specified by more than 50 time institutes worldwide, based on their atomic clocks. An atomic time is based on an atomic standard time that can be assumed to be exactly uniform.</p><p><strong>Coordinated Universal Time (UTC)</strong> </p><p>The coordinated world time UTC has been used as the standard world time since 1968. This is the time referred to by GMT in everyday usage. Greenwich Mean Time (GMT) was the original world time before 1928.<br /> UTC continues to use the observatory at Greenwich (prime meridian) as point of reference. The earth's time zones are derived from the coordinated world time (UTC+1 = Central European Time). In contrast to UT1, its second cycle matches the exactly uniform second cycle of the International Atomic Time (TAI). Leap seconds are used to compensate the difference between UTC and UT1. The difference between the UT1 reference time is always less than one second.<br /> The coordinated world time UTC is therefore a compromise between UT1 and TAI.<br /> The following formula is used to convert a time from UTC to UT1: UT1 = UTC + DUT1</p><p><strong>Terrestrial Time (TT)</strong> </p><p>Also referred to as Terrestrial Dynamical Time (TDT). This time is used as the basis for calculating astronomic events and is based on the exactly uniform seconds of the International Atomic Time (TAI). The following applies: TT = TAI + 32.184</p><div class="p"></div><p><strong>Leap Seconds</strong> </p><p>To synchronise the coordinated world time UTC with UT1, a leap second is added when required. This additional second is specified by the International Earth Rotation and Reference Systems Service (IERS) at irregular, non-predictable intervals. It ensures that the difference between the two time scales is always less than one second. (In the past such additional leap seconds have always been added on 31 December or 30 June after 23:59:59 UTC.)<br /> DUT1 denotes the remaining difference. The following applies: DUT1 = UT1 - UTC<br /> This value is derived from observations that are continuously <a target="_blank" href="http://maia.usno.navy.mil/ser7/ser7.dat">reported</a>.</p><p><strong>Delta T</strong> </p><p>Delta T is the difference between Terrestrial Time and Universal Time. The following applies: Delta_t = TT - UT1<br /> This parameter can be specified as <em>fDelta_t</em> at the input for function block <a href="ms-xhelp:///?Id=beckhoff-f4e3-4c2f-aaca-068f8c8a1ed4">FB_SPA</a>. It is derived from observations that are continuously <a target="_blank" href="http://maia.usno.navy.mil/ser7/ser7.dat">reported</a>. A standard value is 66 seconds.<br /></p><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f4e3-4c2f-aaca-068f8c8a1ed4"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-5c71-4ba9-8ba7-4917dc3fecb3">Copyright</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

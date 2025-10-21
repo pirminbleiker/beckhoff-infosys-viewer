@@ -1,0 +1,101 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3288697227" /><meta name="releaseid" content="3288697227" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Display of the parts program</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Display of the parts program" /><meta name="Microsoft.Help.Id" content="beckhoff-697b-4120-a56f-ea84625700ad" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-990a-474f-968d-16dbeb37814a" /><meta name="Microsoft.Help.TOCOrder" content="19690" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Display of the parts program" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Display of the parts program" /><meta name="Microsoft.Help.Keywords" content="Reading of the current NC line via ADS" /><meta name="Microsoft.Help.Keywords" content="Reading of the current program name" /><meta name="Microsoft.Help.Keywords" content="Reading of the current file information" /><meta name="System.Keywords" content="Reading of the current NC line via ADS" /><meta name="System.Keywords" content="Reading of the current program name" /><meta name="System.Keywords" content="Reading of the current file information" /><meta name="Description" content="This ADS Read command returns a maximum of three lines of the current parts program, i ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5100 | NC I" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3288697227" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3288697227" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-3288697227"><h1 class="heading" style="color:black;">Display of the parts program</h1><div class="textmodule" id="3288707467"><h2 class="subheading">Reading of the current NC line via ADS</h2><p>This ADS Read command returns a maximum of three lines of the current parts program, i.e. the current line of code and perhaps two previously processed lines.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 24.2%;"></col><col style="width: 75.7%;"></col></colgroup><tbody><tr><td>
+                <p class="text-left">
+                  <strong>Function</strong>
+                </p>
+              </td><td>
+                <p class="text-left">ADS-Read</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Port</strong>
+                </p>
+              </td><td>
+                <p class="text-left">500 (dec)</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Group</strong>
+                </p>
+              </td><td>
+                <p class="text-left">0x2300 + channel ID</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Offset</strong>
+                </p>
+              </td><td>
+                <p class="text-left">0x2000 0001</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Data</strong>
+                </p>
+              </td><td>
+                <p class="text-left">string (30 bytes min.)</p>
+              </td></tr></tbody></table><div class="p"></div><figure class="img_original"><img src="/tf5100_tc3_nc_i/1033/Images/png/3293624715__Web.png" width="477" height="734" alt="39942251" /></figure><div class="p"></div><div class="linklist"></div></div><div class="textmodule" id="3288721163"><h2 class="subheading">Reading of the current program name</h2><p>This ADS Read command returns the program name of the current main NC program (in this case 1_1.nc).</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 24.2%;"></col><col style="width: 75.7%;"></col></colgroup><tbody><tr><td>
+                <p class="text-left">
+                  <strong>Function</strong>
+                </p>
+              </td><td>
+                <p class="text-left">ADS-Read</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Port</strong>
+                </p>
+              </td><td>
+                <p class="text-left">500 (dec)</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Group</strong>
+                </p>
+              </td><td>
+                <p class="text-left">0x2100 + channel ID</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Offset</strong>
+                </p>
+              </td><td>
+                <p class="text-left">0x7</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Data</strong>
+                </p>
+              </td><td>
+                <p class="text-left">string, 100 characters max.</p>
+              </td></tr></tbody></table></div><div class="textmodule" id="3288734475"><h2 class="subheading">Reading of the current file information</h2><p>In contrast to the 'Reading the current NC line' function, in this case not the line itself is read, but associated line information. The return value is the current program name (e.g. file name of the subroutine) and a file offset. Based on this information, the user interface can open the associated file and highlight the respective line. The display is no longer limited to 3 rows, i.e. any number of lines can be displayed.</p><p>In the event of an NCI load or runtime error, information about the associated line of code can be obtained via this route.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 24.2%;"></col><col style="width: 37.8%;"></col><col style="width: 37.8%;"></col></colgroup><tbody><tr><td>
+                <p class="text-left">
+                  <strong>Function</strong>
+                </p>
+              </td><td colspan="2">
+                <p class="text-left">ADS-Read</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Port</strong>
+                </p>
+              </td><td colspan="2">
+                <p class="text-left">500 (dec)</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Group</strong>
+                </p>
+              </td><td colspan="2">
+                <p class="text-left">0x2100 + channel ID</p>
+              </td></tr><tr><td>
+                <p class="text-left">
+                  <strong>Index Offset</strong>
+                </p>
+              </td><td colspan="2">
+                <p class="text-left">0x12</p>
+              </td></tr><tr><td rowspan="3">
+                <p class="text-left">
+                  <strong>Data</strong>
+                </p>
+              </td><td>
+                <p class="text-left">UINT32</p>
+              </td><td>
+                <p class="text-left">Current display of<br /> 1: SAF-<br /> 2: Interpreter<br /> 3: Error offset</p>
+              </td></tr><tr><td>
+                <p class="text-left">UINT32</p>
+              </td><td>
+                <p class="text-left">File offset</p>
+              </td></tr><tr><td>
+                <p class="text-left">char[260]</p>
+              </td><td>
+                <p class="text-left">path + program name</p>
+              </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

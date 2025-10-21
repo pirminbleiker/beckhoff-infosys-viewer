@@ -1,0 +1,305 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="952106891" /><meta name="releaseid" content="952106891" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Commanding via the PLC</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Commanding via the PLC" /><meta name="Microsoft.Help.Id" content="beckhoff-b523-4741-bfee-a32f7e5d2a1c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-cda2-4129-a07d-c480f2d91500" /><meta name="Microsoft.Help.TOCOrder" content="29573" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Commanding via the PLC" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Commanding via the PLC" /><meta name="Microsoft.Help.Keywords" content="Commanding" /><meta name="Microsoft.Help.Keywords" content="via" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="PLC" /><meta name="System.Keywords" content="Commanding" /><meta name="System.Keywords" content="via" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="PLC" /><meta name="Description" content="The PLC can control the upload start or trigger it itself via the control unit (CU) on the PLC interface (HLI) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis Upload" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="952106891" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="952106891" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-6a37-4576-9310-baafe7f2beb8">TF5200 | Diagnosis Upload</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-952106891"><h1 class="heading" style="color:black;">Commanding via the PLC</h1><p>The PLC can control the upload start or trigger it itself via the <a href="ms-xhelp:///?Id=beckhoff-eab8-4759-8fd4-9f7dc7de4aa0">control unit (CU)</a> on the PLC interface (HLI). To do this, the PLC must enable the control unit using the enable_w signal.</p><div class="p"></div><div class="textmodule" id="953468043"><div class="metalist"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_diagnosis_upload/1033/Images/bk_infosymbol.png" alt="40638475" /></td><td class="info-content"><p class="safety-cause">HLI syntax for CNC Builds as of V2.11.20xx</p><p class="safety-consequence">The explanations and graphics below are compiled for CNC Builds as of V2.11.28xx.<br />The behaviour in CNC Builds up to V2.11.20xx is analogous except for the related HLI syntax.</p></td></tr></tbody></table></div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" width="1302.8058" height="803.6981" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1302.8058 803.6981"><defs><style>.cls-1{fill:url(#Unbenannter_Verlauf_214);}.cls-1,.cls-2,.cls-3,.cls-4{stroke:#666;}.cls-1,.cls-3{stroke-width:.75px;}.cls-5{fill:url(#Unbenannter_Verlauf_9);}.cls-5,.cls-6,.cls-7,.cls-8,.cls-9,.cls-3{fill-rule:evenodd;}.cls-10,.cls-11,.cls-2{fill:#fff;}.cls-12{stroke:#bc804a;}.cls-12,.cls-13,.cls-14,.cls-9,.cls-15{fill:none;}.cls-16{font-size:24px;}.cls-16,.cls-17,.cls-18,.cls-19,.cls-20,.cls-21,.cls-22{font-family:ArialMT, Arial;}.cls-16,.cls-19,.cls-23,.cls-3,.cls-24{fill:#666;}.cls-25{fill:#8c8c8c;}.cls-17,.cls-18,.cls-26{font-size:28px;}.cls-17,.cls-20{fill:#447893;}.cls-11{opacity:.8;}.cls-6{fill:url(#Unbenannter_Verlauf_238);}.cls-18{fill:#9b6868;}.cls-13,.cls-14,.cls-27,.cls-28{stroke:#8c8c8c;}.cls-14{stroke-linecap:round;}.cls-7{fill:url(#Unbenannter_Verlauf_58);}.cls-2,.cls-4{opacity:.72;}.cls-19,.cls-20,.cls-22,.cls-29{font-size:34px;}.cls-30{fill:#f2bbbb;opacity:.6;}.cls-21,.cls-22{fill:#bc804a;}.cls-8{fill:url(#Unbenannter_Verlauf_261);}.cls-31{fill:url(#Unbenannter_Verlauf_49);mix-blend-mode:multiply;}.cls-31,.cls-23{stroke:#fff;}.cls-32{fill:#88d2d0;}.cls-32,.cls-33{opacity:.47;}.cls-27{fill:url(#Unbenannter_Verlauf_46);}.cls-28{fill:#c8c8c8;}.cls-23{stroke-width:2px;}.cls-34{fill:#fdefc2;opacity:.7;}.cls-35{filter:url(#luminosity-noclip);}.cls-36{mask:url(#mask-1);}.cls-37{mask:url(#mask);}.cls-15{stroke:#9b6868;}.cls-4{fill:url(#Unbenannter_Verlauf_25);}.cls-33{fill:#b2b2b2;}</style><linearGradient id="Unbenannter_Verlauf_25" x1="559.6576" y1="575.4431" x2="635.675" y2="491.0173" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#bdbdbd" /><stop offset=".1401" stop-color="silver" /><stop offset=".2523" stop-color="#cacaca" /><stop offset=".355" stop-color="#dbdbdb" /><stop offset=".4513" stop-color="#f2f2f2" /><stop offset=".4918" stop-color="#fff" /><stop offset=".6171" stop-color="#e3e3e3" /><stop offset=".7504" stop-color="#cecece" /><stop offset=".8799" stop-color="#c1c1c1" /><stop offset="1" stop-color="#bdbdbd" /></linearGradient><filter id="luminosity-noclip" x="551.5376" y="490.1665" width="92.2574" height="86.1274" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-color="#fff" result="bg" /><feBlend in="SourceGraphic" in2="bg" /></filter><filter id="luminosity-noclip-2" x="551.5376" y="-8594" width="92.2574" height="32766" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-color="#fff" result="bg" /><feBlend in="SourceGraphic" in2="bg" /></filter><mask id="mask-1" x="551.5376" y="-8594" width="92.2574" height="32766" maskUnits="userSpaceOnUse" /><linearGradient id="Unbenannter_Verlauf_49" x1="557.3777" y1="492.9416" x2="637.9549" y2="573.5188" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#000" /><stop offset=".188" stop-color="#010101" /><stop offset=".2629" stop-color="#080808" /><stop offset=".3176" stop-color="#151515" /><stop offset=".3626" stop-color="#262626" /><stop offset=".4015" stop-color="#3d3d3d" /><stop offset=".4361" stop-color="#595959" /><stop offset=".467" stop-color="#797979" /><stop offset=".4914" stop-color="#999" /><stop offset=".5173" stop-color="#767676" /><stop offset=".5465" stop-color="#565656" /><stop offset=".5795" stop-color="#3b3b3b" /><stop offset=".6169" stop-color="#252525" /><stop offset=".6605" stop-color="#141414" /><stop offset=".7144" stop-color="#080808" /><stop offset=".79" stop-color="#010101" /><stop offset="1" stop-color="#000" /></linearGradient><mask id="mask" x="551.5376" y="490.1665" width="92.2574" height="86.1274" maskUnits="userSpaceOnUse"><g class="cls-35"><g class="cls-36"><rect class="cls-31" x="552.0376" y="490.6665" width="91.2574" height="85.1274" rx="13" ry="13" /></g></g></mask><linearGradient id="Unbenannter_Verlauf_46" x1="557.3777" y1="492.9416" x2="637.9549" y2="573.5188" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff" /><stop offset=".4203" stop-color="#fff" /><stop offset=".4914" stop-color="#fff" /><stop offset=".5633" stop-color="#fff" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="Unbenannter_Verlauf_238" x1="443.2641" y1="195.3045" x2="499.6567" y2="138.9119" gradientUnits="userSpaceOnUse"><stop offset=".0013" stop-color="#8f8f8f" /><stop offset=".4369" stop-color="#e5e5e5" /><stop offset=".4646" stop-color="#ebebeb" /><stop offset=".6812" stop-color="#bfbfbf" /><stop offset=".8888" stop-color="#9c9c9c" /><stop offset="1" stop-color="#8f8f8f" /></linearGradient><linearGradient id="Unbenannter_Verlauf_261" x1="472.4722" y1="156.4445" x2="472.4722" y2="130.7124" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#707070" /><stop offset=".3293" stop-color="#c6c6c6" /><stop offset=".4646" stop-color="#ebebeb" /><stop offset=".5483" stop-color="#d2d2d2" /><stop offset=".7593" stop-color="#999" /><stop offset=".9161" stop-color="#767676" /><stop offset="1" stop-color="#696969" /></linearGradient><linearGradient id="Unbenannter_Verlauf_214" x1="405.1493" y1="143.4646" x2="539.2169" y2="9.3969" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f5f5f5" /><stop offset=".1175" stop-color="gray" /><stop offset=".2275" stop-color="#f7f7f7" /><stop offset=".2383" stop-color="#ebebeb" /><stop offset=".289" stop-color="#bababa" /><stop offset=".3393" stop-color="#929292" /><stop offset=".3883" stop-color="#727272" /><stop offset=".4356" stop-color="#5c5c5c" /><stop offset=".4805" stop-color="#4e4e4e" /><stop offset=".5204" stop-color="#4a4a4a" /><stop offset=".5746" stop-color="#505050" /><stop offset=".6504" stop-color="#626262" /><stop offset=".7389" stop-color="gray" /><stop offset=".8369" stop-color="#a9a9a9" /><stop offset=".9417" stop-color="#dedede" /><stop offset="1" stop-color="#fff" /></linearGradient><linearGradient id="Unbenannter_Verlauf_58" x1="408.4464" y1="140.1674" x2="535.9198" y2="12.6941" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5c5c5c" /><stop offset=".4154" stop-color="#fff" /><stop offset=".5911" stop-color="#a8a8a8" /><stop offset=".7449" stop-color="#dbdbdb" /><stop offset="1" stop-color="#5c5c5c" /></linearGradient><radialGradient id="Unbenannter_Verlauf_9" cx="472.5434" cy="76.4272" fx="442.0072" fy="64.6249" r="62.1951" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbfdf9" /><stop offset=".1706" stop-color="#f1f9f7" /><stop offset=".4502" stop-color="#d9eff4" /><stop offset=".8018" stop-color="#b1dfee" /><stop offset="1" stop-color="#98d5eb" /></radialGradient></defs><g id="grafik"><rect class="cls-33" x="1125.0144" y="341.895" width="158" height="444.6549" /><g id="p9"><text class="cls-19" transform="translate(1170.4303 586.3984)"><tspan x="0" y="0">PLC</tspan></text></g><rect class="cls-33" x="19.3527" y="341.895" width="800.6772" height="444.6549" /><g id="p9-2"><text class="cls-19" transform="translate(271.8987 398.8894)"><tspan x="0" y="0">MC</tspan></text></g><rect class="cls-2" x="417.6951" y="389.6415" width="273.8267" height="371.3603" /><rect class="cls-32" x="418.478" y="390.45" width="273.8267" height="371.3603" /><rect class="cls-4" x="552.0376" y="490.6665" width="91.2574" height="85.1274" rx="13" ry="13" /><g class="cls-37"><rect class="cls-27" x="552.0376" y="490.6665" width="91.2574" height="85.1274" rx="13" ry="13" /></g><g><polyline class="cls-13" points="1104.964 473.062 525.0727 473.062 489.0222 473.062 489.0222 196.9643" /><polygon class="cls-25" points="1098.587 488.021 1124.4912 473.062 1098.587 458.103 1098.587 488.021" /></g><g><line class="cls-13" x1="1124.4912" y1="558.062" x2="927.5494" y2="558.062" /><polygon class="cls-25" points="933.9264 573.021 908.0222 558.062 933.9264 543.103 933.9264 573.021" /></g><g><line class="cls-13" x1="572.6012" y1="558.062" x2="201.7644" y2="558.062" /><line class="cls-13" x1="915.4717" y1="558.062" x2="630.7347" y2="558.062" /><polygon class="cls-25" points="208.1414 573.021 182.2372 558.062 208.1414 543.103 208.1414 573.021" /></g><g><line class="cls-13" x1="1124.4912" y1="644.062" x2="927.5494" y2="644.062" /><polygon class="cls-25" points="933.9264 659.021 908.0222 644.062 933.9264 629.103 933.9264 659.021" /></g><g><line class="cls-14" x1="571.5028" y1="644.0302" x2="571.5028" y2="600.4222" /><polygon class="cls-25" points="556.5438 607.7992 571.5028 581.895 586.4618 607.7992 556.5438 607.7992" /></g><g><line class="cls-13" x1="180.4717" y1="730.062" x2="1104.964" y2="730.062" /><polygon class="cls-25" points="1098.587 745.021 1124.4912 730.062 1098.587 715.103 1098.587 745.021" /></g><g id="p9-3"><text class="cls-16" transform="translate(963.9059 460.043)"><tspan x="0" y="0">request_r</tspan></text></g><g id="p9-4"><text class="cls-16" transform="translate(946.5739 545.043)"><tspan x="0" y="0">command_w</tspan></text></g><g id="p9-5"><text class="cls-16" transform="translate(962.9752 632.043)"><tspan x="0" y="0">enable_w</tspan></text></g><g id="p9-6"><text class="cls-16" transform="translate(977.6647 718.043)"><tspan x="0" y="0">state_r</tspan></text></g><line class="cls-13" x1="571.5028" y1="644.0302" x2="910.5316" y2="644.0302" /><rect class="cls-34" x="736.385" y="389.6415" width="167.6107" height="371.3603" /><rect class="cls-12" x="736.385" y="389.6415" width="167.6107" height="371.3603" /><g id="p9-7"><text class="cls-21" transform="translate(787.8497 440.3978)"><tspan class="cls-29" x="0" y="0">CH</tspan><tspan class="cls-26" x="49.1074" y="6">n</tspan></text></g><rect class="cls-34" x="48.6904" y="389.6415" width="131" height="371.3603" /><rect class="cls-12" x="48.6904" y="389.6415" width="131" height="371.3603" /><g id="p9-8"><text class="cls-22" transform="translate(89.3555 587.3973)"><tspan x="0" y="0">CH</tspan></text></g><g><rect class="cls-30" x="756.6904" y="464.6038" width="127" height="276.1572" /><rect class="cls-15" x="756.6904" y="464.6038" width="127" height="276.1572" /><g id="p9-9"><text class="cls-18" transform="translate(798.4622 577.0148)"><tspan x="0" y="0">MC</tspan><tspan x="-23.3584" y="33.5996">Control</tspan><tspan x="-3.124" y="67.1997">Unit</tspan></text></g></g><g id="p9-10"><text class="cls-16" transform="translate(259.3921 517.3046)"><tspan x="0" y="0">Control</tspan><tspan x="-20.0039" y="28.8003">commands</tspan></text></g><g id="p9-11"><text class="cls-16" transform="translate(270.0562 689.3046)"><tspan x="0" y="0">State</tspan><tspan x="-31.3418" y="28.8003">information</tspan></text></g><g><line class="cls-13" x1="456.3623" y1="218.5851" x2="456.3623" y2="724.066" /><polygon class="cls-25" points="441.4033 222.962 456.3623 197.0579 471.3213 222.962 441.4033 222.962" /></g><polygon class="cls-25" points="504.0067 362.0492 489.0477 387.9534 474.0887 362.0492 504.0067 362.0492" /><circle class="cls-25" cx="456.3893" cy="730.0733" r="7" /><circle class="cls-28" cx="571.5062" cy="508.8918" r="7" /><circle class="cls-25" cx="571.5062" cy="472.8918" r="7" /><circle class="cls-28" cx="623.7347" cy="558.0066" r="7" /><line class="cls-13" x1="571.5062" y1="473.0567" x2="571.5062" y2="501.9808" /><rect class="cls-11" x="369.7728" y="242.9908" width="205.2946" height="53" /><g id="p9-12"><text class="cls-17" transform="translate(393.8923 279.3524)"><tspan x="0" y="0">CNC objects</tspan></text></g><circle class="cls-24" cx="571.5062" cy="558.012" r="21.4992" transform="translate(-32.1337 1081.0948) rotate(-85.226)" /><path class="cls-23" d="m570.6313,570.982c-7.1631-.4832-12.5783-6.6818-12.0951-13.8449.4831-7.1632,6.6817-12.5783,13.8449-12.0952,7.1631.4832,12.5783,6.6818,12.0951,13.8449-.4831,7.1632-6.6817,12.5784-13.8449,12.0952Z" /><path class="cls-24" d="m621.9085,550.7562s-42.9226,16.1755-48.3819,17.0109-10.5622-2.913-11.3976-8.3723,2.913-10.5621,8.3723-11.3975,51.4072,2.7589,51.4072,2.7589Z" /><rect class="cls-10" x="583.258" y="551.0101" width="2.0833" height="10.4221" transform="translate(1050.1992 -102.3573) rotate(81.6871)" /></g><g id="HMI"><path class="cls-3" d="m440.2109,145.4578h60.705c2.0165,0,4.2443.8479,5.0025,1.932l17.1836,24.5721c1.6702,2.3882.5093,4.4323-2.686,4.4323h-96.1856c-3.1952,0-4.5886-2.0441-3.1903-4.4323l14.3881-24.5721c.6347-1.0841,2.7661-1.932,4.7827-1.932Z" /><path class="cls-6" d="m440.2109,143.2893h60.705c2.0165,0,4.2443.8479,5.0025,1.932l17.1836,24.5721c1.6702,2.3882.5093,4.4324-2.686,4.4324h-96.1856c-3.1952,0-4.5886-2.0442-3.1903-4.4324l14.3881-24.5721c.6347-1.0841,2.7661-1.932,4.7827-1.932Z" /><image width="99" height="92" transform="translate(398.5192 91.2744) scale(1.4855)" xlink:href="data:image/png;base64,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" /><path class="cls-8" d="m453.4615,130.7124h38.0215v25.7321h-38.0215v-25.7321Z" /><path class="cls-9" d="m398.8558,24.6809h146.6546c3.1949,0,5.785,2.59,5.785,5.7851v91.9296c0,3.1949-2.5901,5.785-5.785,5.785h-146.6546c-3.1949,0-5.785-2.5901-5.785-5.785V30.466c0-3.1951,2.5901-5.7851,5.785-5.7851Z" /><rect class="cls-1" x="388.4937" y="20.0874" width="167.3788" height="112.6867" rx="10.1532" ry="10.1532" /><path class="cls-7" d="m398.8558,24.6809h146.6546c3.1949,0,5.785,2.59,5.785,5.7851v91.9296c0,3.1949-2.5901,5.785-5.785,5.785h-146.6546c-3.1949,0-5.785-2.5901-5.785-5.785V30.466c0-3.1951,2.5901-5.7851,5.785-5.7851Z" /><path class="cls-5" d="m400.8372,32.1186h143.4125v88.6172h-143.4125V32.1186Z" /><text id="p9-13" class="cls-20" transform="translate(442.3669 89.1919)"><tspan x="0" y="0">GUI</tspan></text></g></svg></div><div class="p"></div><p><strong>Starting point – control unit enabled</strong></p><p>Every request is forwarded to the HLI. The data item request_r is set to TRUE on the CU. It is then possible to determine in the PLC whether the upload process is started. A start requires setting command_w to TRUE. As soon as state_r reverts to FALSE, the PLC must set command_w to FALSE. This completes writing of the diagnosis data.</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="6.28391in" height="5.17513in" viewBox="0 0 452.441 372.609" xml:space="preserve" color-interpolation-filters="sRGB" class="st14">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ccffcc;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st2 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st3 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st4 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st5 {font-size:1em}
+		.st6 {marker-end:url(#mrkr13-25);stroke:#000000;stroke-dasharray:3.6,2.16;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st7 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.08695652173913}
+		.st8 {marker-end:url(#mrkr13-45);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st9 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.46153846153846}
+		.st10 {fill:#ff0000;font-family:Calibri;font-size:1.00001em;font-weight:bold}
+		.st11 {marker-end:url(#mrkr13-87);stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st12 {fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-opacity:1;stroke-width:0.47169811320755}
+		.st13 {marker-start:url(#mrkr13-96);stroke:#000000;stroke-dasharray:3.6,2.16;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st14 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-25" class="st7" v:arrowType="13" v:arrowSize="2" v:setback="34.5" refX="-34.5" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-11.5,-11.5) " />
+		</marker>
+		<marker id="mrkr13-45" class="st9" v:arrowType="13" v:arrowSize="2" v:setback="6.5" refX="-6.5" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.1666666666667,-2.1666666666667) " />
+		</marker>
+		<marker id="mrkr13-87" class="st12" v:arrowType="13" v:arrowSize="2" v:setback="6.36" refX="-6.36" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.12,-2.12) " />
+		</marker>
+		<marker id="mrkr13-96" class="st7" v:arrowType="13" v:arrowSize="2" v:setback="33" refX="33" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(11.5) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="group26-1" transform="translate(0.36,-0.36)" v:mID="26" v:groupContext="group">
+			<title>Tabelle.26</title>
+			<g id="shape1-2" v:mID="1" v:groupContext="shape" transform="translate(151.243,-45.3543)">
+				<title>Tabelle.1</title>
+				<rect x="0" y="145.838" width="70.8661" height="226.772" class="st1" />
+			</g>
+			<g id="shape2-4" v:mID="2" v:groupContext="shape" transform="translate(66.2039,-215.433)">
+				<title>Tabelle.2</title>
+				<path d="M0 372.59 L56.69 372.59 L56.69 315.9 L155.91 315.92 L155.91 372.61 L337.32 372.59" class="st2" />
+			</g>
+			<g id="shape3-7" v:mID="3" v:groupContext="shape" transform="translate(2.23551,-233.858)">
+				<title>Tabelle.3</title>
+				<desc>HLI.request</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="42.9921" cy="362.688" width="85.99" height="19.8425" />
+				<rect x="0" y="352.767" width="85.9843" height="19.8425" class="st3" />
+				<text x="14.98" y="366.29" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />HLI.request</text>			</g>
+			<g id="shape4-10" v:mID="4" v:groupContext="shape" transform="translate(9.25919,-59.2005)">
+				<title>Tabelle.4</title>
+				<desc>HLI.state</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="29.4803" cy="361.816" width="58.97" height="21.5869" />
+				<rect x="0" y="351.022" width="58.9606" height="21.5869" class="st3" />
+				<text x="7.97" y="365.42" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />HLI.state</text>			</g>
+			<g id="shape5-13" v:mID="5" v:groupContext="shape" transform="translate(52.0306,-45.3543)">
+				<title>Tabelle.5</title>
+				<path d="M0 372.61 L99.21 372.61 L99.21 315.96 L170.08 315.92 L170.08 372.11 L269.29 372.45" class="st2" />
+			</g>
+			<g id="shape6-16" v:mID="6" v:groupContext="shape" transform="translate(0,-311.811)">
+				<title>Tabelle.6</title>
+				<desc>Request via CNC object</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="46.7717" cy="355.602" width="93.55" height="34.0157" />
+				<rect x="0" y="338.594" width="93.5433" height="34.0157" class="st3" />
+				<text x="18.56" y="352" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Request via <v:lf /><tspan x="19.86" dy="1.2em" class="st5">CNC object</tspan></text>			</g>
+			<g id="shape7-20" v:mID="7" v:groupContext="shape" transform="translate(443.466,-94.4135) rotate(63.4531)">
+				<title>Tabelle.7</title>
+				<path d="M0 372.61 L20.26 372.61" class="st6" />
+			</g>
+			<g id="shape8-26" v:mID="8" v:groupContext="shape" transform="translate(-120.948,162.735) rotate(-77.6837)">
+				<title>Tabelle.8</title>
+				<path d="M0 372.61 L165.81 372.61" class="st6" />
+			</g>
+			<g id="shape9-31" v:mID="9" v:groupContext="shape" transform="translate(7.08968,-290.551)">
+				<title>Tabelle.9</title>
+				<desc>0</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="9.50787" cy="362.688" width="19.02" height="19.8425" />
+				<rect x="0" y="352.767" width="19.0157" height="19.8425" class="st3" />
+				<text x="6.47" y="366.29" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />0</text>			</g>
+			<g id="shape10-34" v:mID="10" v:groupContext="shape" transform="translate(7.08968,-347.244)">
+				<title>Tabelle.10</title>
+				<desc>1</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="9.50787" cy="362.688" width="19.02" height="19.8425" />
+				<rect x="0" y="352.767" width="19.0157" height="19.8425" class="st3" />
+				<text x="6.47" y="366.29" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />1</text>			</g>
+			<g id="shape11-37" v:mID="11" v:groupContext="shape" transform="translate(149.103,-53.0401)">
+				<title>Tabelle.11</title>
+				<desc>Upload</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="35.4331" cy="355.602" width="70.87" height="34.0157" />
+				<rect x="0" y="338.594" width="70.8661" height="34.0157" class="st3" />
+				<text x="17.86" y="359.2" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Upload</text>			</g>
+			<g id="shape12-40" v:mID="12" v:groupContext="shape" transform="translate(35.0282,-16.7447)">
+				<title>Tabelle.12</title>
+				<path d="M0 372.61 L350.21 372.47" class="st8" />
+			</g>
+			<g id="shape13-46" v:mID="13" v:groupContext="shape" transform="translate(392.194,0)">
+				<title>Tabelle.13</title>
+				<desc>time</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="29.7638" cy="355.602" width="59.53" height="34.0157" />
+				<rect x="0" y="338.594" width="59.5276" height="34.0157" class="st3" />
+				<text x="18.6" y="359.2" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />time</text>			</g>
+			<g id="shape14-49" v:mID="14" v:groupContext="shape" transform="translate(523.094,-62.4731) rotate(53.8792)">
+				<title>Tabelle.14</title>
+				<path d="M0 372.61 L26.94 372.61" class="st6" />
+			</g>
+			<g id="shape15-54" v:mID="15" v:groupContext="shape" transform="translate(-221.366,298.909) rotate(-90)">
+				<title>Tabelle.15</title>
+				<desc>start</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="36.8504" cy="355.602" width="73.71" height="34.0157" />
+				<rect x="0" y="338.594" width="73.7008" height="34.0157" class="st3" />
+				<text x="25.2" y="359.2" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />start</text>			</g>
+			<g id="shape16-57" v:mID="16" v:groupContext="shape" transform="translate(53.4479,-300.472)">
+				<title>Tabelle.16</title>
+				<path d="M0 372.59 L56.69 372.59 L56.69 315.9 L226.77 316.06 L226.77 372.61 L337.32 372.59" class="st2" />
+			</g>
+			<g id="shape17-60" v:mID="17" v:groupContext="shape" transform="translate(53.4479,-130.394)">
+				<title>Tabelle.17</title>
+				<path d="M0 372.59 L83.63 372.61 L83.62 315.92 L189.42 316.02 L189.92 372.61 L337.32 372.59" class="st2" />
+			</g>
+			<g id="shape18-63" v:mID="18" v:groupContext="shape" transform="translate(8.40912,-151.654)">
+				<title>Tabelle.18</title>
+				<desc>HLI.command</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="42.9921" cy="362.688" width="85.99" height="19.8425" />
+				<rect x="0" y="352.767" width="85.9843" height="19.8425" class="st3" />
+				<text x="9.24" y="366.29" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />HLI.command</text>			</g>
+			<g id="shape19-66" v:mID="19" v:groupContext="shape" transform="translate(457.639,-6.53947) rotate(63.4531)">
+				<title>Tabelle.19</title>
+				<path d="M0 372.61 L20.26 372.61" class="st6" />
+			</g>
+			<g id="shape20-71" v:mID="20" v:groupContext="shape" transform="translate(471.812,78.4999) rotate(63.4531)">
+				<title>Tabelle.20</title>
+				<path d="M0 372.61 L20.26 372.61" class="st6" />
+			</g>
+			<g id="shape21-76" v:mID="21" v:groupContext="shape" transform="translate(56.6452,-181.417)">
+				<title>Tabelle.21</title>
+				<desc>wait for PLC</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="42.5197" cy="355.602" width="85.04" height="34.0157" />
+				<rect x="0" y="338.594" width="85.0394" height="34.0157" class="st3" />
+				<text x="13.35" y="359.2" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />wait for PLC</text>			</g>
+			<g id="shape22-79" v:mID="22" v:groupContext="shape" transform="translate(-133.492,121.743) rotate(-90)">
+				<title>Tabelle.22</title>
+				<desc>finish</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="36.8504" cy="355.602" width="73.71" height="34.0157" />
+				<rect x="0" y="338.594" width="73.7008" height="34.0157" class="st3" />
+				<text x="23.17" y="359.2" class="st10" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />finish</text>			</g>
+			<g id="shape23-82" v:mID="23" v:groupContext="shape" transform="translate(-262.469,72.137) rotate(-90)">
+				<title>Tabelle.23</title>
+				<path d="M0 372.61 L42.38 372.61" class="st11" />
+			</g>
+			<g id="shape24-88" v:mID="24" v:groupContext="shape" transform="translate(219.969,-185.387)">
+				<title>Tabelle.24</title>
+				<desc>wait for PLC</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="42.5197" cy="355.602" width="85.04" height="34.0157" />
+				<rect x="0" y="338.594" width="85.0394" height="34.0157" class="st3" />
+				<text x="13.35" y="359.2" class="st4" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />wait for PLC</text>			</g>
+			<g id="shape25-91" v:mID="25" v:groupContext="shape" transform="translate(195.464,-102.047)">
+				<title>Tabelle.25</title>
+				<path d="M19.2 262.42 L18.86 262.55 A64.9151 26.6457 -90 0 0 0 324.63 A47.9763 26.6457 -90 0 0 26.65 372.61" class="st13" />
+			</g>
+		</g>
+	</g>
+</svg><figcaption>Upload signal profile with control unit enabled </figcaption></div><div class="p"></div><p><strong>Starting point – control unit disabled</strong></p><p>Every request commands the upload process directly, provided no other upload is active. The request command comes either via the NC command or via the CNC object.</p><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="5.71369in" height="2.9776in" viewBox="0 0 411.386 214.387" xml:space="preserve" color-interpolation-filters="sRGB" class="st13">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ccffcc;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st2 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st3 {fill:#000000;font-family:Calibri;font-size:1.00001em}
+		.st4 {font-size:1em}
+		.st5 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st6 {marker-end:url(#mrkr13-29);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st7 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.46153846153846}
+		.st8 {fill:#ff0000;font-family:Calibri;font-size:1.00001em;font-weight:bold}
+		.st9 {marker-end:url(#mrkr13-44);stroke:#000000;stroke-dasharray:3.6,2.16;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.24}
+		.st10 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.08695652173913}
+		.st11 {marker-end:url(#mrkr13-53);stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st12 {fill:#ff0000;fill-opacity:1;stroke:#ff0000;stroke-opacity:1;stroke-width:0.47169811320755}
+		.st13 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-29" class="st7" v:arrowType="13" v:arrowSize="2" v:setback="6.5" refX="-6.5" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.1666666666667,-2.1666666666667) " />
+		</marker>
+		<marker id="mrkr13-44" class="st10" v:arrowType="13" v:arrowSize="2" v:setback="34.5" refX="-34.5" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-11.5,-11.5) " />
+		</marker>
+		<marker id="mrkr13-53" class="st12" v:arrowType="13" v:arrowSize="2" v:setback="6.36" refX="-6.36" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.12,-2.12) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="group29-1" transform="translate(0.36,-0.36)" v:mID="29" v:groupContext="group">
+			<title>Tabelle.29</title>
+			<g id="shape1-2" v:mID="1" v:groupContext="shape" transform="translate(144.154,-53.4767)">
+				<title>Tabelle.1</title>
+				<rect x="0" y="157.694" width="70.8661" height="56.6929" class="st1" />
+			</g>
+			<g id="shape4-4" v:mID="4" v:groupContext="shape" transform="translate(5.31116,-70.8661)">
+				<title>Tabelle.4</title>
+				<desc>Upload state via object diag_upload_state_r</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="60.2362" cy="200.405" width="120.48" height="27.9649" />
+				<rect x="0" y="186.422" width="120.472" height="27.9649" class="st2" />
+				<text x="4" y="196.8" class="st3" v:langID="1031"><v:paragraph /><v:tabList />Upload state via object <tspan x="4" dy="1.2em" class="st4">diag_upload_state_r</tspan></text>			</g>
+			<g id="shape5-8" v:mID="5" v:groupContext="shape" transform="translate(44.9409,-53.4767)">
+				<title>Tabelle.5</title>
+				<path d="M0 214.39 L99.21 214.39 L99.21 157.73 L170.08 157.69 L170.08 213.89 L269.29 214.23" class="st5" />
+			</g>
+			<g id="shape6-11" v:mID="6" v:groupContext="shape" transform="translate(5.31116,-153.589)">
+				<title>Tabelle.6</title>
+				<desc>Request via CNC object</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="35.4331" cy="197.379" width="70.87" height="34.0157" />
+				<rect x="0" y="180.371" width="70.8661" height="34.0157" class="st2" />
+				<text x="4" y="193.78" class="st3" v:langID="1031"><v:paragraph /><v:tabList />Request via<v:lf /><tspan x="4" dy="1.2em" class="st4">CNC object</tspan></text>			</g>
+			<g id="shape9-15" v:mID="9" v:groupContext="shape" transform="translate(-7.99361E-15,-132.329)">
+				<title>Tabelle.9</title>
+				<desc>0</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="9.50787" cy="204.466" width="19.02" height="19.8425" />
+				<rect x="0" y="194.545" width="19.0157" height="19.8425" class="st2" />
+				<text x="6.47" y="208.07" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />0</text>			</g>
+			<g id="shape10-18" v:mID="10" v:groupContext="shape" transform="translate(-7.99361E-15,-189.022)">
+				<title>Tabelle.10</title>
+				<desc>1</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="9.50787" cy="204.466" width="19.02" height="19.8425" />
+				<rect x="0" y="194.545" width="19.0157" height="19.8425" class="st2" />
+				<text x="6.47" y="208.07" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />1</text>			</g>
+			<g id="shape11-21" v:mID="11" v:groupContext="shape" transform="translate(142.014,-61.1624)">
+				<title>Tabelle.11</title>
+				<desc>Upload</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="35.4331" cy="197.379" width="70.87" height="34.0157" />
+				<rect x="0" y="180.371" width="70.8661" height="34.0157" class="st2" />
+				<text x="17.86" y="200.98" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Upload</text>			</g>
+			<g id="shape12-24" v:mID="12" v:groupContext="shape" transform="translate(27.9386,-24.867)">
+				<title>Tabelle.12</title>
+				<path d="M0 214.39 L350.21 214.25" class="st6" />
+			</g>
+			<g id="shape13-30" v:mID="13" v:groupContext="shape" transform="translate(351.138,-1.13687E-13)">
+				<title>Tabelle.13</title>
+				<desc>t</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="29.7638" cy="203.594" width="59.53" height="21.5869" />
+				<rect x="0" y="192.8" width="59.5276" height="21.5869" class="st2" />
+				<text x="27.75" y="207.19" class="st3" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />t</text>			</g>
+			<g id="shape15-33" v:mID="15" v:groupContext="shape" transform="translate(-60.2571,108.088) rotate(-90)">
+				<title>Tabelle.15</title>
+				<desc>Start</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="22.868" cy="204.879" width="45.74" height="19.0157" />
+				<rect x="0" y="195.371" width="45.7359" height="19.0157" class="st2" />
+				<text x="10.78" y="208.48" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Start</text>			</g>
+			<g id="shape16-36" v:mID="16" v:groupContext="shape" transform="translate(46.3583,-142.25)">
+				<title>Tabelle.16</title>
+				<path d="M0 214.37 L56.69 214.37 L56.69 157.67 L226.77 157.84 L226.77 214.39 L337.32 214.37" class="st5" />
+			</g>
+			<g id="shape20-39" v:mID="20" v:groupContext="shape" transform="translate(234.959,-96.8664) rotate(37.9722)">
+				<title>Tabelle.20</title>
+				<path d="M0 214.39 L43.86 214.39" class="st9" />
+			</g>
+			<g id="shape22-45" v:mID="22" v:groupContext="shape" transform="translate(10.6091,108.088) rotate(-90)">
+				<title>Tabelle.22</title>
+				<desc>Finish</desc>
+				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+				<v:textRect cx="22.868" cy="201.631" width="45.74" height="25.5118" />
+				<rect x="0" y="188.875" width="45.7359" height="25.5118" class="st2" />
+				<text x="8.33" y="205.23" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Finish</text>			</g>
+			<g id="shape23-48" v:mID="23" v:groupContext="shape" transform="translate(-111.336,72.137) rotate(-90)">
+				<title>Tabelle.23</title>
+				<path d="M0 214.39 L42.38 214.39" class="st11" />
+			</g>
+		</g>
+	</g>
+</svg><figcaption>Upload signal profile with control unit disabled</figcaption></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b523-4741-bfee-a32f7e5d2a1c"></a><a href="ms-xhelp:///?Id=beckhoff-eab8-4759-8fd4-9f7dc7de4aa0"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

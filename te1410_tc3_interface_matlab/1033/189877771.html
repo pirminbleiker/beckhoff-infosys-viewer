@@ -1,0 +1,62 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="189877771" /><meta name="releaseid" content="9007199444618763" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>TC ADS Module Interface</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TC ADS Module Interface" /><meta name="Microsoft.Help.Id" content="beckhoff-8ba8-4b58-8364-025f578c1585" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e016-43a2-a660-2442cd7a3eee" /><meta name="Microsoft.Help.TOCOrder" content="7811" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TC ADS Module Interface" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TC ADS Module Interface" /><meta name="Microsoft.Help.Keywords" content="Block input and output ports" /><meta name="Microsoft.Help.Keywords" content="Block parameters" /><meta name="Microsoft.Help.Keywords" content="Interface module configuration" /><meta name="Microsoft.Help.Keywords" content="Code generation" /><meta name="System.Keywords" content="Block input and output ports" /><meta name="System.Keywords" content="Block parameters" /><meta name="System.Keywords" content="Interface module configuration" /><meta name="System.Keywords" content="Code generation" /><meta name="Description" content="The block &quot;TC ADS Module Interface&quot; provides synchronous read and write access to a special TwinCAT module ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE1410 | Interface for MATLAB®/Simulink®" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="189877771" lang="en-US" data-node-id="189877771" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-3a37-4b21-913e-a7e8be29fa20">TE1410 | TwinCAT 3 Interface for MATLAB®/Simulink®</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-189877771"><h1 class="heading" style="color:black;">TC ADS Module Interface</h1><p>The block "TC ADS Module Interface" provides synchronous read and write access to a special TwinCAT module. You can find this block beneath the subfolder "Synchronous" of the Beckhoff ADS Library inside the "Simulink Library Browser". </p><p><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/189994635__Web.png" alt="66668648" /> </p><div class="textmodule" id="190140939"><h2 class="subheading">Block input and output ports</h2><p>The number of ports and the data types of the ports depend on the block configuration. There are no fix input or output ports. </p></div><div class="textmodule" id="190143499"><h2 class="subheading">Block parameters</h2><p><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/189997835__Web.png" alt="63146927" /> </p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th colspan="3">
+<p class="text-left">Target module</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>NetId</strong> </p>
+</td><td>
+<p class="text-left">The NetId of the target system, where the interface module instance is running.</p>
+</td></tr><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>OID</strong> </p>
+</td><td>
+<p class="text-left">The object ID of the module instance.</p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Module settings</strong> </p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>Module instance definition file</strong> </p>
+</td><td>
+<p class="text-left">Create or open a TMI (TwinCAT module instance) file, containing the interface module configuration. This file can be imported to the TwinCAT project.</p>
+</td></tr><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>Default module sample time</strong> </p>
+</td><td>
+<p class="text-left">The default sample time of the interface module.</p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Module in-/outputs</strong> </p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Define the input and output ports of the Simulink block. These settings are saved to the selected TMI (TwinCAT module instance) file. The signals can be of any base type or a Simulink Bus Object, which is defined in the MATLAB workspace.</p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>General Simulink block settings</strong> </p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>Block sample time</strong> </p>
+</td><td>
+<p class="text-left">The Simulink block sample time, which is the ADS request interval (referred to the Simulink time but not to the real time)</p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 100.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"><strong>Synchronisation</strong> </p>
+</td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><tbody><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>No synchronization / Synchronized data exchange</strong> </p>
+</td><td>
+<p class="text-left">The real time span from the start of the simulation is transmitted from the interface module to Simulink and can optionally be used to slow down the simulation time to the real time.</p>
+</td></tr><tr><td>
+<p class="text-left"> </p>
+</td><td>
+<p class="text-left"><strong>Provide TwinCAT time output port</strong> </p>
+</td><td>
+<p class="text-left">Provide the real time span from the start of the simulation as an output port.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="190145035"><h2 class="subheading">Interface module configuration</h2><div class="procedural-instructions">
+<dl class="instructions">
+<dd class="schema-instruction"><span class="schema-instruction-number">1. </span>Open the TwinCAT project you want to connect to</dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">2. </span>Create a new instance of the <strong>MatlabInterfaceModule</strong> at the TwinCAT projects node <strong>"System / TcCom Objects"</strong> via its context menu item <strong>"Add new item..."<br /></strong><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/190001035__Web.png" alt="31451435" /></dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">3. </span>Open the context menu of the newly created object node and <strong>Reload the TMI file</strong>. Open the TMI file that was configured in the Simulink block configurator.<br /><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/190004235__Web.png" alt="14627461" /></dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">4. </span>Link the process image variables of the interface module to the desired process images of other TwinCAT modules (PLC, C++, MATLAB/Simulink, IOs). The objects input Data Area contains the Simulink block outputs and vice versa.<br /><img style="vertical-align: baseline;" src="/te1410_tc3_interface_matlab/1033/Images/png/190007435__Web.png" alt="64538286" /></dd>
+</dl>
+
+</div><div class="linklist"></div></div><div class="textmodule" id="190146571"><h2 class="subheading">Code generation</h2><p>Code generation from models using this block is supported for the TwinCAT Target. The generated TwinCAT module gets additional Data Areas (Process Images), which have the same structures as the Data Areas of the interface module instance. </p></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,169 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16956036747" /><meta name="releaseid" content="16956036747" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>CalibrateLinescanCamera</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="CalibrateLinescanCamera" /><meta name="Microsoft.Help.Id" content="beckhoff-c673-4304-a27d-90d8eb344b7d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a10e-4831-ac82-b519aa6a043a" /><meta name="Microsoft.Help.TOCOrder" content="39913" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="CalibrateLinescanCamera" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CalibrateLinescanCamera" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Compute the camera parameters (intrinsic + extrinsic) by evaluating images containing a line calibration pattern ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16956036747" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16956036747" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16956036747"><h1 class="heading" style="color:black;">CalibrateLinescanCamera</h1><div class="textmodule" id="10847419275"></div><p>Compute the camera parameters (intrinsic + extrinsic) by evaluating images containing a line calibration pattern. The pattern must consist of alternating vertical and diagonal lines, with each diagonal having the same constant slope: |\|\|...\|. The results are only valid for the x-direction of a line scan image. To get accurate x-values for a transformation into world coordinates, the y-coordinate must be set to half the sensor width and so equal to the cy-value of the camera matrix. For other y-values, the results are approximated and can be inaccurate. The extrinsic parameters are computed for the first image in the array. <br />Can use available TwinCAT Job Tasks for executing parallel code regions.</p><div class="textmodule" id="16956037771"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16956037771-4cc')" id="16956037771-4cc_b"></button><code id="16956037771-4cc">HRESULT CalibrateLinescanCamera(<br />    HRESULT                       hrPrev,<br />    PVOID                         pSrcImages,<br />    USHORT                        nSrcArraySize,<br />    ITcVnContainer*               ipPatternLineOrigins,<br />    double                        fSlopeRad,<br />    TcVnMatrix3x3_LREAL&amp;          aCameraMatrix,<br />    TcVnArray8_LREAL&amp;             aDistortionCoefficients,<br />    TcVnMatrix3x3_LREAL&amp;          aRotationMatrix,<br />    TcVnVector3_LREAL&amp;            aTranslationVector,<br />    double&amp;                       fReprojError,<br />    TcVnCameraCalibrationOptions&amp; stCalibrationOptions,<br />    ETcVnEdgeDirection            eEdgeDirection,<br />    float                         fMinStrength = 100,<br />    ULONG                         nMaxSearchLines = 11,<br />    ULONG                         nMaxThickness = 5,<br />    ULONG                         nSubpixelsIterations = 50,<br />    float                         fApproxPrecision = 0.001f,<br />    ETcVnEdgeDetectionAlgorithm   eAlgorithm = EDA_APPROX_ERF<br />)</code></pre></div><div class="textmodule" id="16956039563"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pSrcImages</p>
+                </td><td>
+                  <p class="text-left">PVOID</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Pointer to an array of 1 or more source images (1 channel). If the images have more than 1 row, each row must contain an image of the same pattern position.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSrcArraySize</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">pSrcImages array size</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipPatternLineOrigins</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4">ITcVnContainer*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">X position of the pattern line origins (ContainerType_Vector_REAL, usually same origin for vertical and following diagonal line)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fSlopeRad</p>
+                </td><td>
+                  <p class="text-left">double</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Slope of the diagonal line in rad (&gt; 0, &lt; PI/2), relative to the vertical line (i.e., 0 would be a vertical line, PI/2 a horizontal line)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aCameraMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the camera matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aDistortionCoefficients</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnArray8_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the lens distortion coefficients [k1, k2, p1, p2, k3, k4, k5, k6]</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aRotationMatrix</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnMatrix3x3_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the rotation matrix</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aTranslationVector</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd">TcVnVector3_LREAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the translation vector</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fReprojError</p>
+                </td><td>
+                  <p class="text-left">double&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the reprojection error</p>
+                </td></tr><tr><td>
+                  <p class="text-left">stCalibrationOptions</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-529a-44f2-8fb7-97c21922b76d">TcVnCameraCalibrationOptions</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Calibration options (recommended to set bFixAspectRatio, bFixPrincipalPoint, bZeroTangentDist)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eEdgeDirection</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-836a-4be5-a23b-50a43e0dc1f6">ETcVnEdgeDirection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Specification of the edge direction to search for</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinStrength</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">100</p>
+                </td><td>
+                  <p class="text-left">Specification of the minimum strength (intensity difference) of the edge to search for</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMaxSearchLines</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">11</p>
+                </td><td>
+                  <p class="text-left">Maximum number of search lines (equally distributed over the image height, at most 1 searchline per image row)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMaxThickness</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">5</p>
+                </td><td>
+                  <p class="text-left">Specification of the maximum thickness of the edge to search for, which means fMinStrength must be reached within nMaxThickness pixels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSubpixelsIterations</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">50</p>
+                </td><td>
+                  <p class="text-left">Specifies the number of subpixels (for INTERPOLATION, 10 - 20 usually is sufficient) or maximum number of iterations for optimizing the parameters (for APPROX_ERF and APPROX_GAUSSIAN, 50 - 100 usually is sufficient)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fApproxPrecision</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0.001f</p>
+                </td><td>
+                  <p class="text-left">Specifies the approximation precision for APPROX_ERF and APPROX_GAUSSIAN (0.001 usually is sufficient, unused for INTERPOLATION)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eAlgorithm</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-345a-4afc-9a44-3f140bfdb922">ETcVnEdgeDetectionAlgorithm</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">EDA_APPROX_ERF</p>
+                </td><td>
+                  <p class="text-left">Selection of the edge detection algorithm</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4"></a><a href="ms-xhelp:///?Id=beckhoff-3b4b-4798-baac-b389eeb42bbd"></a><a href="ms-xhelp:///?Id=beckhoff-529a-44f2-8fb7-97c21922b76d"></a><a href="ms-xhelp:///?Id=beckhoff-836a-4be5-a23b-50a43e0dc1f6"></a><a href="ms-xhelp:///?Id=beckhoff-345a-4afc-9a44-3f140bfdb922"></a></div></div><div class="textmodule" id="16956040587"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="36867838" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16956041611"><h2 class="subheading">Required License</h2><p>TC3 Vision Metrology 2D</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

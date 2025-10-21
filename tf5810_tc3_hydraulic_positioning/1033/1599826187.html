@@ -1,0 +1,644 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1599826187" /><meta name="releaseid" content="36028798618790155" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Global constants (from V3.0)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Global constants (from V3.0)" /><meta name="Microsoft.Help.Id" content="beckhoff-c148-4a90-9d44-83271619db06" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-77e0-4bc4-a2dd-21add9983677" /><meta name="Microsoft.Help.TOCOrder" content="31736" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Global constants (from V3.0)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Global constants (from V3.0)" /><meta name="Microsoft.Help.Keywords" content="Bit-masks for position cams" /><meta name="Microsoft.Help.Keywords" content="Bit-masks for axis status information" /><meta name="Microsoft.Help.Keywords" content="Bit-masks for axis enable information" /><meta name="Microsoft.Help.Keywords" content="Error Codes" /><meta name="Microsoft.Help.Keywords" content="Device-specific error codes of function block MC_Power_BkPlcMc" /><meta name="Microsoft.Help.Keywords" content="ADS Codes" /><meta name="Microsoft.Help.Keywords" content="Array Dimensions" /><meta name="Microsoft.Help.Keywords" content="Logger Levels" /><meta name="Microsoft.Help.Keywords" content="Logger Sources" /><meta name="Microsoft.Help.Keywords" content="Logger Argument Types" /><meta name="System.Keywords" content="Bit-masks for position cams" /><meta name="System.Keywords" content="Bit-masks for axis status information" /><meta name="System.Keywords" content="Bit-masks for axis enable information" /><meta name="System.Keywords" content="Error Codes" /><meta name="System.Keywords" content="Device-specific error codes of function block MC_Power_BkPlcMc" /><meta name="System.Keywords" content="ADS Codes" /><meta name="System.Keywords" content="Array Dimensions" /><meta name="System.Keywords" content="Logger Levels" /><meta name="System.Keywords" content="Logger Sources" /><meta name="System.Keywords" content="Logger Argument Types" /><meta name="Description" content="These masks are to be used by the application to provide digital movement cams for bActPosCams in ST_TcHydAxRtData ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5810 | Hydraulic Positioning" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1599826187" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1599826187" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f6c-4288-b211-06dab948a92a"><span>TF5810 | TwinCAT 3  Hydraulic Positioning</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1599826187"><h1 class="heading" style="color:black;">Global constants (from V3.0)</h1><div class="textmodule" id="1600424587"><h2 class="subheading">Bit-masks for position cams</h2><p>These masks are to be used by the application to provide digital movement cams for bActPosCams in ST_TcHydAxRtData.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">bTcHydActPosCamPos</p>
+</td><td><p class="text-left">Summary of bTcHydActPosCamHigh and bTcHydActPosCamUp.</p>
+</td></tr><tr><td><p class="text-left">bTcHydActPosCamHigh</p>
+</td><td><p class="text-left">The axis has reached the upper target position.</p>
+</td></tr><tr><td><p class="text-left">bTcHydActPosCamUp</p>
+</td><td><p class="text-left">The axis is located close to the upper target position.</p>
+</td></tr><tr><td><p class="text-left">bTcHydActPosCamDown</p>
+</td><td><p class="text-left">The axis is located close to the lower target position.</p>
+</td></tr><tr><td><p class="text-left">bTcHydActPosCamLow</p>
+</td><td><p class="text-left">The axis has reached the lower target position.</p>
+</td></tr><tr><td><p class="text-left">bTcHydActPosCamNeg</p>
+</td><td><p class="text-left">Summary of bTcHydActPosCamLow and bTcHydActPosCamDown.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600426123"><h2 class="subheading">Bit-masks for axis status information</h2><p>These masks are to be used by the application to interrogate status signals in nStateDWord in ST_TcHydAxRtData.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydNsDwFunctional</p>
+</td><td><p class="text-left">Axis is ready for operation.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwReferenced</p>
+</td><td><p class="text-left">Axis has been referenced.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwSteady</p>
+</td><td><p class="text-left">Axis is not active.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwInTargRng</p>
+</td><td><p class="text-left">The axis is located within a distance from the target position specified by fMonPositionRange in ST_TcHydAxParam.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwInTarget</p>
+</td><td><p class="text-left">The axis has been located without interruption since a time specified by fMonTargetFilter within a distance from the target position specified by fMonTargetRange in ST_TcHydAxParam.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwDontTouchProtected</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwStopped</p>
+</td><td><p class="text-left">The last movement of the axis was stopped without reaching the specified target position.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwBusy</p>
+</td><td><p class="text-left">The axis is active.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwMoveUp</p>
+</td><td><p class="text-left">The axis is moving in the direction of increasing positions.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwMoveDown</p>
+</td><td><p class="text-left">The axis is moving in the direction of decreasing positions.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwReferencing</p>
+</td><td><p class="text-left">Axis is homing.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwConstVelo</p>
+</td><td><p class="text-left">The axis is moving with constant velocity.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwExtSetpointActive</p>
+</td><td><p class="text-left">The axis is controlled by an <a href="ms-xhelp:///?Id=beckhoff-5715-4ce9-ad61-78ef5f71b5e8">MC_AxRtSetExtGenValues_BkPlcMc</a> function block.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwStartedOver</p>
+</td><td><p class="text-left">The axis was started, i.e. the last accepted command took effect while the axis was still in motion.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwControlActive</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydNsDwErrState</p>
+</td><td><p class="text-left">The axis is in an error state.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5715-4ce9-ad61-78ef5f71b5e8"></a></div></div><div class="textmodule" id="1600427147"><h2 class="subheading">Bit-masks for axis enable information</h2><p>These masks are to be used by the application to provide enable signals in nDeCtrlDWord in ST_TcHydAxRtData.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydDcDwCtrlEnable</p>
+</td><td><p class="text-left">Controller enable. This enable is a precondition for the output of control value and controller outputs.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwFdPosEna</p>
+</td><td><p class="text-left">Advance movement enable in positive direction. This enable is a precondition for the output of control value and controller outputs in the direction of increasing values of position.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwCtrlPosEna</p>
+</td><td><p class="text-left">Combination of dwTcHydDcDwCtrlEnable and dwTcHydDcDwFdPosEna.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwFdNegEna</p>
+</td><td><p class="text-left">Advance movement enable in negative direction. This enable is a precondition for the output of control value and controller outputs in the direction of decreasing values of position.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwCtrlNegEna</p>
+</td><td><p class="text-left">Combination of dwTcHydDcDwCtrlEnable and dwTcHydDcDwFdNegEna.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwRefIndex</p>
+</td><td><p class="text-left">Referencing cam.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwAcceptBlockedDrive</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydDcDwBlockedDriveDetected</p>
+</td><td><p class="text-left">Reserved. Not fully supported. <br />This signal suppresses any active velocity controller.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600428683"><h2 class="subheading">Error Codes</h2><p>These constants are to be used for the outputs of ErrorID from function blocks and for nErrorCode in ST_TcHydAxRtData.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 26.8%;"></col><col style="width: 12.5%;"></col><col style="width: 10.6%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Hexadecimal</p></th><th><p class="text-left">Decimal</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydAdsErrNoError</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">No error.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrUnknownPort</p>
+</td><td><p class="text-left">16#0006</p>
+</td><td><p class="text-left">6</p>
+</td><td><p class="text-left">ADS port unknown. Possible causes: </p>
+<ul class="list-in-table"><li value="1">AMS NetID / ADS port address the wrong runtime system or the wrong computer</li><li value="2">another project is running in the addressed PLC</li><li value="3">the application does not call a <a href="ms-xhelp:///?Id=beckhoff-dfa4-4ad6-b507-a57145183c03">MC_AxAdsCommServer_BkPlcMc</a>() function block</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrUnknownTarget</p>
+</td><td><p class="text-left">16#0007</p>
+</td><td><p class="text-left">7</p>
+</td><td><p class="text-left">Target machine unknown. Possible causes: </p>
+<ul class="list-in-table"><li value="1">AMS NetID / ADS port address the wrong runtime system or the wrong computer</li><li value="2">the target system has not been started</li><li value="3">TwinCAT has not been started</li><li value="4">the connection is electrically / mechanically interrupted</li><li value="5">for communication via Ethernet: the TCP/IP connection is not working</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrInvalidIdxGroup</p>
+</td><td><p class="text-left">16#0702</p>
+</td><td><p class="text-left">1794</p>
+</td><td><p class="text-left">Invalid IndexGroup. Possible causes: </p>
+<ul class="list-in-table"><li value="1">AMS NetID / ADS port address the wrong runtime system or the wrong computer</li><li value="2">another project is running in the addressed PLC</li><li value="3">application software error (incorrect combination of ADS port / IdxGroup / IdxOffset)</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrInvalidIdxOffset</p>
+</td><td><p class="text-left">16#0703</p>
+</td><td><p class="text-left">1795</p>
+</td><td><p class="text-left">Invalid IndexOffset. Possible causes: </p>
+<ul class="list-in-table"><li value="1">AMS NetID / ADS port address the wrong runtime system or the wrong computer</li><li value="2">another project is running in the addressed PLC</li><li value="3">application software error (incorrect combination of ADS port / IdxGroup / IdxOffset)</li><li value="4">attempted access to an array element with invalid index (out of bounds)</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrRdWrNotPermitted</p>
+</td><td><p class="text-left">16#0704</p>
+</td><td><p class="text-left">1796</p>
+</td><td><p class="text-left">Access (write, read) not permitted. Possible causes: </p>
+<ul class="list-in-table"><li value="1">a write access to a variable without write permission was requested</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrInvalidSize</p>
+</td><td><p class="text-left">16#0705</p>
+</td><td><p class="text-left">1797</p>
+</td><td><p class="text-left">Size (number of bytes) not permitted. Possible causes: </p>
+<ul class="list-in-table"><li value="1">application software error (incorrect combination of ADS port / IdxGroup / IdxOffset)</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrIllegalValue</p>
+</td><td><p class="text-left">16#0706</p>
+</td><td><p class="text-left">1798</p>
+</td><td><p class="text-left">Value not permitted. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the transferred value is outside absolute parameter limits</li><li value="2">the transferred value is outside parameter limits, which have been specified by other already applicable parameters</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrNotReady</p>
+</td><td><p class="text-left">16#0707</p>
+</td><td><p class="text-left">1799</p>
+</td><td><p class="text-left">Not ready for operation. Possible causes: </p>
+<ul class="list-in-table"><li value="1">an MC_Power_BkPlcMc function block was prompted by its Enable input to activate an axis that is not ready for operation</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrBusy</p>
+</td><td><p class="text-left">16#0708</p>
+</td><td><p class="text-left">1800</p>
+</td><td><p class="text-left">Already active. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the axis could not accept an instruction because it is already dealing with another task</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrNoFile</p>
+</td><td><p class="text-left">16#070C</p>
+</td><td><p class="text-left">1804</p>
+</td><td><p class="text-left">Reserved: File is missing / not accessible.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrSyntax</p>
+</td><td><p class="text-left">16#070D</p>
+</td><td><p class="text-left">1805</p>
+</td><td><p class="text-left">Syntax in command or file invalid. Possible causes: </p>
+<ul class="list-in-table"><li value="1">invalid characters or character combinations were detected while reading a characteristic curve file stored in ASCII format</li><li value="2">incomplete information was detected while reading a characteristic curve file stored in ASCII format</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrTimeout</p>
+</td><td><p class="text-left">16#0745</p>
+</td><td><p class="text-left">1861</p>
+</td><td><p class="text-left">Timeout. Possible causes: </p>
+<ul class="list-in-table"><li value="1">during a communication the response did not arrive within a designed time </li><ul class="lv2-list"><li value="1">the chosen time is too short</li><li value="2">the connection is interrupted</li></ul><li value="2">the process has prevented processing of the command or delayed it beyond the designated time</li><li value="3">the specified commands parameters have increased the time requirement beyond the designated value</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydAdsErrNoAmsAddr</p>
+</td><td><p class="text-left">16#0749</p>
+</td><td><p class="text-left">1865</p>
+</td><td><p class="text-left">AMS/ADS address missing:</p>
+<ul class="list-in-table"><li value="1">The ADS address of the device was not mapped to the corresponding variable of the input structure.</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNotCompatible</p>
+</td><td><p class="text-left">16#4040</p>
+</td><td><p class="text-left">16448</p>
+</td><td><p class="text-left">The axis is incompatible with the required function. Possible causes: </p>
+<ul class="list-in-table"><li value="1">application software error</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdIllegalOutputNumber</p>
+</td><td><p class="text-left">16#4104</p>
+</td><td><p class="text-left">16644</p>
+</td><td><p class="text-left">The output number is outside the permitted range. Possible causes: </p>
+<ul class="list-in-table"><li value="1">an MC_ReadDigitalOutput_BkPlcMc or MC_WriteDigitalOutput_BkPlcMc function block was called with an invalid parameter.</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNotSupport</p>
+</td><td><p class="text-left">16#4107</p>
+</td><td><p class="text-left">16647</p>
+</td><td><p class="text-left">Function or command not supported. Possible causes: </p>
+<ul class="list-in-table"><li value="1">application software error</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdCycleTime</p>
+</td><td><p class="text-left">16#4205</p>
+</td><td><p class="text-left">16901</p>
+</td><td><p class="text-left">Cycle time (fCycletime in ST_TcHydAxParam) not permitted. Possible causes: </p>
+<ul class="list-in-table"><li value="1">Parameterization error</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdMissingEnc</p>
+</td><td><p class="text-left">16#4210</p>
+</td><td><p class="text-left">16912</p>
+</td><td><p class="text-left">There is no connection to an encoder interface (pStDeviceInput and/or pStDeviceOutput in <a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">Axis_Ref_BkPlcMc</a>). Possible causes: </p>
+<ul class="list-in-table"><li value="1">Application software error (the MC_AxUtiStandardInit_BkPlcMc function block was not called or not provided with the address of an ST_TcPlcDeviceInput and an ST_TcPlcDeviceOutput structure)</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdMissingDrive</p>
+</td><td><p class="text-left">16#4212</p>
+</td><td><p class="text-left">16914</p>
+</td><td><p class="text-left">There is no connection to a drive interface (pStDeviceInput and/or pStDeviceOutput in <a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">Axis_Ref_BkPlcMc</a>). Possible causes: </p>
+<ul class="list-in-table"><li value="1">Application software error (the MC_AxUtiStandardInit_BkPlcMc function block was not called or not provided with the address of an ST_TcPlcDeviceInput and an ST_TcPlcDeviceOutput structure)</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdCannotSynchronize</p>
+</td><td><p class="text-left">16#421A</p>
+</td><td><p class="text-left">16922</p>
+</td><td><p class="text-left">Start distance inadequate when an MC_GearInPos_BkPlcMc() function block is called. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the axis is too close to the sync point when the function block is activated</li><li value="2">the dynamic axis parameters are inadequate</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdIllegalGearFactor</p>
+</td><td><p class="text-left">16#421B</p>
+</td><td><p class="text-left">16923</p>
+</td><td><p class="text-left">The parameters of a gear coupling are not permitted. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the parameter of the function block is not permitted</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdSoftEnd</p>
+</td><td><p class="text-left">16#4222</p>
+</td><td><p class="text-left">16930</p>
+</td><td><p class="text-left">The target position is located on the far side of an active software limit switch, and is therefore not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdLowDist</p>
+</td><td><p class="text-left">16#4228</p>
+</td><td><p class="text-left">16936</p>
+</td><td><p class="text-left">The travel distance is unacceptably small.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdIllegalStartType</p>
+</td><td><p class="text-left">16#4239</p>
+</td><td><p class="text-left">16953</p>
+</td><td><p class="text-left">Invalid start type.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdCommandBufferOverflow</p>
+</td><td><p class="text-left">16#423F</p>
+</td><td><p class="text-left">16959</p>
+</td><td><p class="text-left">Command buffer is full.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncLostCamm</p>
+</td><td><p class="text-left">16#4253</p>
+</td><td><p class="text-left">16979</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdCtrlEnaLost</p>
+</td><td><p class="text-left">16#4260</p>
+</td><td><p class="text-left">16992</p>
+</td><td><p class="text-left">Controller enable was withdrawn during the motion. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the axis enable was withdrawn at an unexpected time due to a machine logic signal</li><li value="2">application software error</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncNoCammFound</p>
+</td><td><p class="text-left">16#429C</p>
+</td><td><p class="text-left">17052</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncNoCammEnd</p>
+</td><td><p class="text-left">16#429D</p>
+</td><td><p class="text-left">17053</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncNoSyncPulse</p>
+</td><td><p class="text-left">16#429E</p>
+</td><td><p class="text-left">17054</p>
+</td><td><p class="text-left">Reserved. Not supported.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAcc</p>
+</td><td><p class="text-left">16#4309</p>
+</td><td><p class="text-left">17161</p>
+</td><td><p class="text-left">The acceleration is not acceptable.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdDec</p>
+</td><td><p class="text-left">16#430A</p>
+</td><td><p class="text-left">17162</p>
+</td><td><p class="text-left">The deceleration is not acceptable.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdJerk</p>
+</td><td><p class="text-left">16#430B</p>
+</td><td><p class="text-left">17163</p>
+</td><td><p class="text-left">The jerk limitation is invalid.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrPlcMc</p>
+</td><td><p class="text-left">16#4345</p>
+</td><td><p class="text-left">17221</p>
+</td><td><p class="text-left">No connection to one of the required axis interfaces (pStDeviceInput or pStDeviceOutput in <a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">Axis_Ref_BkPlcMc</a>).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrMcPlc</p>
+</td><td><p class="text-left">16#4346</p>
+</td><td><p class="text-left">17222</p>
+</td><td><p class="text-left">No connection to one of the required axis interfaces (pStDeviceInput or pStDeviceOutput in <a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">Axis_Ref_BkPlcMc</a>).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdCtrlEna</p>
+</td><td><p class="text-left">16#4356</p>
+</td><td><p class="text-left">17238</p>
+</td><td><p class="text-left">Movement without controller enable is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNegFdEna</p>
+</td><td><p class="text-left">16#4357</p>
+</td><td><p class="text-left">17239</p>
+</td><td><p class="text-left">Movement in the direction of reducing positions without the negative direction advance enable is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPosFdEna</p>
+</td><td><p class="text-left">16#4358</p>
+</td><td><p class="text-left">17240</p>
+</td><td><p class="text-left">Movement in the direction of increasing positions without positive direction advance enable is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdSetVelo</p>
+</td><td><p class="text-left">16#4359</p>
+</td><td><p class="text-left">17241</p>
+</td><td><p class="text-left">The required velocity is not acceptable.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPehTimeout</p>
+</td><td><p class="text-left">16#435C</p>
+</td><td><p class="text-left">17244</p>
+</td><td><p class="text-left">The axis does not reach the target window within the specified time.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNotMoving</p>
+</td><td><p class="text-left">16#435D</p>
+</td><td><p class="text-left">17245</p>
+</td><td><p class="text-left">The axis is not moving, or not in the correct direction.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdConsequential</p>
+</td><td><p class="text-left">16#43A0</p>
+</td><td><p class="text-left">17312</p>
+</td><td><p class="text-left">Consequential error: The axis was put in an error state due to a problem with another axis.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncType</p>
+</td><td><p class="text-left">16#4401</p>
+</td><td><p class="text-left">17409</p>
+</td><td><p class="text-left">The parameter type is invalid.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncScaling</p>
+</td><td><p class="text-left">16#4406</p>
+</td><td><p class="text-left">17414</p>
+</td><td><p class="text-left">The increment scaling is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncSyncDist</p>
+</td><td><p class="text-left">16#4414</p>
+</td><td><p class="text-left">17428</p>
+</td><td><p class="text-left">The distance between Latch_Enable and the sync pulse is too small.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncSetActPos</p>
+</td><td><p class="text-left">16#4422</p>
+</td><td><p class="text-left">17442</p>
+</td><td><p class="text-left">A problem occurred during actual value setting.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrPlcEncIn</p>
+</td><td><p class="text-left">16#4442</p>
+</td><td><p class="text-left">17474</p>
+</td><td><p class="text-left">The axis does not have a pointer to an encoder input interface</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrPlcEncOut</p>
+</td><td><p class="text-left">16#4443</p>
+</td><td><p class="text-left">17475</p>
+</td><td><p class="text-left">The axis does not have a pointer to an encoder output interface.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncUnderrun</p>
+</td><td><p class="text-left">16#4450</p>
+</td><td><p class="text-left">17488</p>
+</td><td><p class="text-left">Reported by some encoder types: The actual position has passed the lower count limit of the encoder.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncOverrun</p>
+</td><td><p class="text-left">16#4451</p>
+</td><td><p class="text-left">17489</p>
+</td><td><p class="text-left">Reported by some encoder types: The actual position has passed the upper count limit of the encoder.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncHdwFailed</p>
+</td><td><p class="text-left">16#4464</p>
+</td><td><p class="text-left">17508</p>
+</td><td><p class="text-left">Drive actuator or encoder report a hardware fault.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdSsi</p>
+</td><td><p class="text-left">16#4470</p>
+</td><td><p class="text-left">17520</p>
+</td><td><p class="text-left">An error was detected when operating an SSI encoder.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPosLag</p>
+</td><td><p class="text-left">16#4550</p>
+</td><td><p class="text-left">17744</p>
+</td><td><p class="text-left">The lag error exceeds an active limit.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdDriveType</p>
+</td><td><p class="text-left">16#4601</p>
+</td><td><p class="text-left">17921</p>
+</td><td><p class="text-left">The value set in nDrive_Type is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdRefVelo</p>
+</td><td><p class="text-left">16#4605</p>
+</td><td><p class="text-left">17925</p>
+</td><td><p class="text-left">Reference velocity (fRefVelo in ST_TcHydAxParam) is invalid.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdStepperStalled</p>
+</td><td><p class="text-left">16#4636</p>
+</td><td><p class="text-left">17974</p>
+</td><td><p class="text-left">A stall situation was detected.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrPlcDriveIn</p>
+</td><td><p class="text-left">16#4642</p>
+</td><td><p class="text-left">17986</p>
+</td><td><p class="text-left">The axis does not have a pointer to a drive input interface.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdPtrPlcDriveOut</p>
+</td><td><p class="text-left">16#4643</p>
+</td><td><p class="text-left">17987</p>
+</td><td><p class="text-left">The axis does not have a pointer to a drive output interface.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdDriveNotReady</p>
+</td><td><p class="text-left">16#4650</p>
+</td><td><p class="text-left">18000</p>
+</td><td><p class="text-left">Power section not ready for operation.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdTblEntryCount</p>
+</td><td><p class="text-left">16#4A02</p>
+</td><td><p class="text-left">18946</p>
+</td><td><p class="text-left">The number of table entries (rows) is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdTblInvalidMasterStep</p>
+</td><td><p class="text-left">16#4A04</p>
+</td><td><p class="text-left">18948</p>
+</td><td><p class="text-left">The table contains entries with invalid master step size.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdTblNoInit</p>
+</td><td><p class="text-left">16#4A10</p>
+</td><td><p class="text-left">18960</p>
+</td><td><p class="text-left">The table is not initialized.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdTblIllegalIndex</p>
+</td><td><p class="text-left">16#4A13</p>
+</td><td><p class="text-left">18963</p>
+</td><td><p class="text-left">Table index not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdTblLineCount</p>
+</td><td><p class="text-left">16#4A15</p>
+</td><td><p class="text-left">18965</p>
+</td><td><p class="text-left">The number of table entries is too large.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNotStartable</p>
+</td><td><p class="text-left">16#4B01</p>
+</td><td><p class="text-left">19201</p>
+</td><td><p class="text-left">Axis in a state that does not allow it to start.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdFuncTimeout</p>
+</td><td><p class="text-left">16#4B07</p>
+</td><td><p class="text-left">19207</p>
+</td><td><p class="text-left">The function was not reported as complete within the specified time.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdNotReady</p>
+</td><td><p class="text-left">16#4B09</p>
+</td><td><p class="text-left">19209</p>
+</td><td><p class="text-left">The axis is not in an operable state.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdHomingType</p>
+</td><td><p class="text-left">16#4F00</p>
+</td><td><p class="text-left">20224</p>
+</td><td><p class="text-left">Referencing method (nEnc_HomingType in ST_TcHydAxParam) is not permitted.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdEncCutOff</p>
+</td><td><p class="text-left">16#4F01</p>
+</td><td><p class="text-left">20225</p>
+</td><td><p class="text-left">The limit frequency for the actual value acquisition has been exceeded.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdIllegalDistance</p>
+</td><td><p class="text-left">16#4F02</p>
+</td><td><p class="text-left">20226</p>
+</td><td><p class="text-left">Distance is invalid: zero or negative.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrEncDisconected</p>
+</td><td><p class="text-left">16#4FF0</p>
+</td><td><p class="text-left">20464</p>
+</td><td><p class="text-left">Encoder hardware is uncoupled. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the fieldbus connection is interrupted</li><li value="2">the power supply for the device is not available</li><li value="3">the device is faulty</li><li value="4">another device, which is located in the fieldbus connection between the controller and the device, has no power supply or is faulty</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrDriveDisconected</p>
+</td><td><p class="text-left">16#4FF1</p>
+</td><td><p class="text-left">20465</p>
+</td><td><p class="text-left">Drive hardware is uncoupled. Possible causes: </p>
+<ul class="list-in-table"><li value="1">the fieldbus connection is interrupted</li><li value="2">the power supply for the device is not available</li><li value="3">the device is faulty</li><li value="4">another device, which is located in the fieldbus connection between the controller and the device, has no power supply or is faulty</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrDistanceInsufficient</p>
+</td><td><p class="text-left">16#4FF2</p>
+</td><td><p class="text-left">20466</p>
+</td><td><p class="text-left">The travel path is inadequate.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrIllegalAreas</p>
+</td><td><p class="text-left">16#4FF3</p>
+</td><td><p class="text-left">20467</p>
+</td><td><p class="text-left">Inadmissible effective areas:</p>
+<ul class="list-in-table"><li value="1">inadmissible values have been entered for the cylinder areas on the valve tab</li><li value="2">the combination of the registered areas is not permitted in this way</li></ul>
+
+</td></tr><tr><td><p class="text-left">dwTcHydErrIncompleteImplementation</p>
+</td><td><p class="text-left">16#4FF4</p>
+</td><td><p class="text-left">20468</p>
+</td><td><p class="text-left">The axis implementation is incomplete:</p>
+<ul class="list-in-table"><li value="1">although the axis is marked with bDriveIsHybrid in its parameters, no MC_AxRtHybridAxisActuals_BkPlcMc function block is called</li><li value="2">the same instance of type ST_TcPlcDeviceInput is also transferred to the MC_AxUtiStandardInit_BkPlcMc function block of another axis</li><li value="3">the same instance of type ST_TcPlcDeviceOutput is also transferred to the MC_AxUtiStandardInit_BkPlcMc function block of another axis</li><li value="4">another instance of ST_TcPlcMcLogBuffer is passed to another axis</li><li value="5">the same valid pointer to an instance of ST_TcPlcCmdBuffer_BkPlcMc was passed to another axis</li><li value="6">the same valid pointer to an instance of ST_TcMcAutoIdent was passed to another axis</li></ul>
+
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-dfa4-4ad6-b507-a57145183c03"></a><a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df"></a></div></div><div class="textmodule" id="1600429707"><h2 class="subheading">Device-specific error codes of function block MC_Power_BkPlcMc</h2><p>These values appear at the <strong>ErrorID</strong> output of an MC_Power_BkPlcMc function block, if an error is reported by the external device.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 26.8%;"></col><col style="width: 12.5%;"></col><col style="width: 10.6%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Hexadecimal</p></th><th><p class="text-left">Decimal</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydErrCdAX2000MainPwrTmOut</p>
+</td><td><p class="text-left">16#0001</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Only for AX2000: no feedback by the mains contactor (timeout during waiting for ST_TcPlcMcAx2000In.bPowerOk).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000MainPwrFault</p>
+</td><td><p class="text-left">16#0002</p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">Only for AX2000: negative edge on feedback from mains contactor (ST_TcPlcMcAx2000In.bPowerOk).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000PwrStageTmOut</p>
+</td><td><p class="text-left">16#0003</p>
+</td><td><p class="text-left">3</p>
+</td><td><p class="text-left">Only for AX2000: no feedback from AX output stage (timeout during waiting for ST_TcPlcMcAx2000In.DriveState[3].6, no Ready).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000PwrStageFault</p>
+</td><td><p class="text-left">16#0004</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Only for AX2000: Negative edge of AX output stage (ST_TcPlcMcAx2000In.DriveState[3].6, no Ready).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ReportsError</p>
+</td><td><p class="text-left">16#0005</p>
+</td><td><p class="text-left">5</p>
+</td><td><p class="text-left">Only for AX2000: error message from AX device (ST_TcPlcMcAx2000In.DriveState[3].7 or ST_TcPlcMcAx2000In.DriveError&lt;&gt;0).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ErrorI2T</p>
+</td><td><p class="text-left">16#0006</p>
+</td><td><p class="text-left">6</p>
+</td><td><p class="text-left">Only for AX2000: I<sup>2</sup>T error message from AX output stage (ST_TcPlcMcAx2000In.DriveState[0].0).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ErrorChopper</p>
+</td><td><p class="text-left">16#0007</p>
+</td><td><p class="text-left">7</p>
+</td><td><p class="text-left">Only for AX2000: brake resistor of the AX output stage faulty (ST_TcPlcMcAx2000In.DriveState[0].1).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ErrorWatchDog</p>
+</td><td><p class="text-left">16#0008</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Only for AX2000: watchdog (timeout during communication) of the AX output stage was triggered (ST_TcPlcMcAx2000In.DriveState[0].3).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ErrorPwrLine</p>
+</td><td><p class="text-left">16#0009</p>
+</td><td><p class="text-left">9</p>
+</td><td><p class="text-left">Only for AX2000: supply error reported by AX output stage (ST_TcPlcMcAx2000In.DriveState[0].4).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ConnectionLost</p>
+</td><td><p class="text-left">16#000A</p>
+</td><td><p class="text-left">10</p>
+</td><td><p class="text-left">Only for AX2000: The connection to the AX device is broken or substantially disrupted (ST_TcPlcMcAx2000In.BoxState&lt;&gt;0).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdAX2000ConnectionTmOut</p>
+</td><td><p class="text-left">16#000B</p>
+</td><td><p class="text-left">11</p>
+</td><td><p class="text-left">Only for AX2000: The communication with the AX device could not be established (timeout).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531OverTemp</p>
+</td><td><p class="text-left">16#0001</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports overtemperature alarm.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531UnderVoltage</p>
+</td><td><p class="text-left">16#0002</p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports inadequate supply voltage on the power rail.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#0003</p>
+</td><td><p class="text-left">3</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: Reserved.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531OpenLoadA</p>
+</td><td><p class="text-left">16#0004</p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports broken wire on the A-side.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531OpenLoadB</p>
+</td><td><p class="text-left">16#0005</p>
+</td><td><p class="text-left">5</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports broken wire on the B-side.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531OverCurrentA</p>
+</td><td><p class="text-left">16#0006</p>
+</td><td><p class="text-left">6</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports overcurrent at output stage A.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531OverCurrentB</p>
+</td><td><p class="text-left">16#0007</p>
+</td><td><p class="text-left">7</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The KL2531/KL2541 terminal reports overcurrent at output stage B.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531NotReady</p>
+</td><td><p class="text-left">16#0008</p>
+</td><td><p class="text-left">8</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The terminal reports a output stage problem (enabled, not ready).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531ConnectionLost</p>
+</td><td><p class="text-left">16#000A</p>
+</td><td><p class="text-left">10</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The connection to the terminal is broken or substantially disrupted (ST_TcPlcMcDriveIn.uiBoxState&lt;&gt;0).</p>
+</td></tr><tr><td><p class="text-left">dwTcHydErrCdKL2531ConnectionTmOut</p>
+</td><td><p class="text-left">16#000B</p>
+</td><td><p class="text-left">11</p>
+</td><td><p class="text-left">Only for KL2531/KL2541: The communication with the terminal could not be established (timeout).</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600431243"><h2 class="subheading">ADS Codes</h2><p>These constants are accepted by the MC_AxAdsReadDecoder and MC_AxAdsWriteDecoder function blocks.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20.0%;"></col><col style="width: 20.0%;"></col><col style="width: 20.0%;"></col><col style="width: 7.2%;"></col><col style="width: 32.7%;"></col></colgroup><thead><tr><th><p class="text-left">IndexGroup</p></th><th><p class="text-left">IndexOffset</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">R/W</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">16#4000 + axis index</p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">STRING()</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Axis name in text form.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Cycle time in microseconds.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#10003</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Encoder type: nEnc_Type from ST_TcHydAxParam.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#10006</p>
+</td><td><p class="text-left">LREAL</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Incremental evaluation: fEnc_IncWeighting from ST_TcHydAxParam.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#30003</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Drive type: nDrive_Type from ST_TcHydAxParam.</p>
+</td></tr><tr><td><p class="text-left">16#4100 + axis index</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Error code: nErrorCode from ST_TcHydAxRtData.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#10002</p>
+</td><td><p class="text-left">LREAL</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Actual position: fActPos from ST_TcHydAxRtData.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#10005</p>
+</td><td><p class="text-left">LREAL</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Actual velocity: fActVelo from ST_TcHydAxRtData.</p>
+</td></tr><tr><td><p class="text-left">16#4200 + axis index</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">-</p>
+</td><td><p class="text-left">W</p>
+</td><td><p class="text-left">Execute axis reset.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#10</p>
+</td><td><p class="text-left">-</p>
+</td><td><p class="text-left">W</p>
+</td><td><p class="text-left">Start homing.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#21</p>
+</td><td><p class="text-left">Structure</p>
+</td><td><p class="text-left">W</p>
+</td><td><p class="text-left">Start axis movement.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#FFFF0001</p>
+</td><td><p class="text-left">-</p>
+</td><td><p class="text-left">W</p>
+</td><td><p class="text-left">Save parameters.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#FFFF0002</p>
+</td><td><p class="text-left">-</p>
+</td><td><p class="text-left">W</p>
+</td><td><p class="text-left">Load parameters.</p>
+</td></tr><tr><td><p class="text-left">16#4300 + axis index</p>
+</td><td><p class="text-left">16#81</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Status double word: nStateDWord from ST_TcHydAxRtData.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">16#B1</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Error code: nErrorCode from ST_TcHydAxRtData.</p>
+</td></tr><tr><td><p class="text-left">16#F000 + axis index</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Structure</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">The ST_TcHydAxRtData variable for the axis.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">Structure</p>
+</td><td><p class="text-left">R/W</p>
+</td><td><p class="text-left">The ST_TcHydAxParam variable for the axis.</p>
+</td></tr><tr><td><p class="text-left">16#800F0000 + axis index</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-167b-4821-a1cf-b2036d99bf77">E_TcMCParameter</a> </p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left">R/W</p>
+</td><td><p class="text-left">Parameters and actual values of the axis.</p>
+</td></tr><tr><td><p class="text-left">16#FFFFFFFF</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">String()</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Identification of the server.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Major version of the library.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Minor version of the library.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">3</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Release of the library.</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left">4</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">R</p>
+</td><td><p class="text-left">Number of axes supported</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-167b-4821-a1cf-b2036d99bf77"></a></div></div><div class="textmodule" id="1600432267"><h2 class="subheading">Array Dimensions</h2><p>The following constants used for dimensioning of fields and can be used by the application.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ciBkPlcMc_CamSwitchRef_MinIdx</p>
+</td><td><p class="text-left">Lower boundary index on an array[] of <a href="ms-xhelp:///?Id=beckhoff-e77f-4591-9849-b7b1d764a2b8">CAMSWITCH_REF_BkPlcMc</a>, supplied to blocks of type <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a></p>
+</td></tr><tr><td><p class="text-left">ciBkPlcMc_CamSwitchRef_MaxIdx</p>
+</td><td><p class="text-left">Upper boundary index on an array[] of <a href="ms-xhelp:///?Id=beckhoff-e77f-4591-9849-b7b1d764a2b8">CAMSWITCH_REF_BkPlcMc</a>, supplied to blocks of type <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a></p>
+</td></tr><tr><td><p class="text-left">ciBkPlcMc_TrackRef_MinIdx</p>
+</td><td><p class="text-left">Lower boundary index on an array[] of <a href="ms-xhelp:///?Id=beckhoff-2b54-4357-9f08-50ac6d3d4936">TRACK_REF_BkPlcMc</a>, supplied to blocks of type <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a></p>
+</td></tr><tr><td><p class="text-left">ciBkPlcMc_TrackRef_MaxIdx</p>
+</td><td><p class="text-left">Upper boundary index on an array[] of <a href="ms-xhelp:///?Id=beckhoff-2b54-4357-9f08-50ac6d3d4936">TRACK_REF_BkPlcMc</a>, supplied to blocks of type <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a></p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e77f-4591-9849-b7b1d764a2b8"></a><a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13"></a><a href="ms-xhelp:///?Id=beckhoff-2b54-4357-9f08-50ac6d3d4936"></a></div></div><div class="textmodule" id="1600433291"><h2 class="subheading">Logger Levels</h2><p>The following constants are used for the specification of the level, from which messages are included in the logger function of the library.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydLogLevel_None</p>
+</td><td><p class="text-left">No logging</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogLevel_Errors</p>
+</td><td><p class="text-left">Only error messages</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogLevel_Warnings</p>
+</td><td><p class="text-left">Error messages and warnings</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogLevel_Actions</p>
+</td><td><p class="text-left">Error messages, warnings and activities</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600434827"><h2 class="subheading">Logger Sources</h2><p>The following constants are used to specify the source of messages in the logger function of the library.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydLogSource_Library</p>
+</td><td><p class="text-left">A function block of the hydraulics library</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogSource_LibExt_2R2V</p>
+</td><td><p class="text-left">A function block of the 2R2V library</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogSource_Application</p>
+</td><td><p class="text-left">A function block of the application</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogSource_ApplicationFramework</p>
+</td><td><p class="text-left">A function block of an application platform</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600436363"><h2 class="subheading">Logger Argument Types</h2><p>The following constants are used to specify the type of an optional parameter for a message in the logger function of the library.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 35.7%;"></col><col style="width: 64.2%;"></col></colgroup><thead><tr><th><p class="text-left">Constant</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">dwTcHydLogArgType_DInt</p>
+</td><td><p class="text-left">The message contains a parameter of type DINT. The message text must include a placeholder in the form %d.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogArgType_LReal</p>
+</td><td><p class="text-left">The message contains a parameter of type LREAL. The message text must include a placeholder in the form %f.</p>
+</td></tr><tr><td><p class="text-left">dwTcHydLogArgType_String</p>
+</td><td><p class="text-left">The message contains a parameter of type STRING. The message text must include a placeholder in the form %s.</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,46 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6835233035" /><meta name="releaseid" content="9007206089974027" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>FB_ALY_IotSymbol_SINT</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="FB_ALY_IotSymbol_SINT" /><meta name="Microsoft.Help.Id" content="beckhoff-30ca-401c-ac7a-56b263b05dcd" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4f2a-4c4b-97bf-5fe8d866b08a" /><meta name="Microsoft.Help.TOCOrder" content="17781" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="FB_ALY_IotSymbol_SINT" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.FB_ALY_IotSymbol_SINT" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content=" Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content=" Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Requirements" /><meta name="Description" content="FB_ALY_IotSymbol_SINT" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Analytics (TwinCAT v3.1.4024.0)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6835233035" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6835233035" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8f48-433c-8b37-3d4f530577a6"><span>TF3510 | TwinCAT 3 Analytics Library</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6835233035"><h1 class="heading" style="color:black;">FB_ALY_IotSymbol_SINT</h1><div class="metalist"></div><div class="textmodule" id="6835246475"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('6835246475-4cc')" id="6835246475-4cc_b"></button><code id="6835246475-4cc">FUNCTION_BLOCK FB_ALY_IotSymbol_SINT<br />VAR_INPUT<br />    stConfig : ST_ALY_IotSymbol_Config;<br />END_VAR<br />VAR_OUTPUT<br />    ipResultMessage: I_TcMessage;<br />    bError: BOOL;<br />    bNewResult: BOOL;<br />    bConfigured: BOOL;<br />    bSymbolHandlerAssigned: BOOL;<br />    bVariableFound: BOOL;<br />    sSymbolPath: STRING(255);<br />    tCycleTime: LTIME;<br />    nMaxNumElements: UDINT;<br />    nNumElements: UDINT;<br />END_VAR</code></pre></div><div class="textmodule" id="6834823051"><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf3510_tc3_analytics_library/1033/Images/jpg/9007203453831051__Web.jpg" alt="7837682" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20.7%;"></col><col style="width: 30.2%;"></col><col style="width: 49.0%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">stConfig</p>
+</td><td><p class="text-left">ST_ALY_IotSymbol_Config</p>
+</td><td><p class="text-left">Struct to configure the FB</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6834794507"><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf3510_tc3_analytics_library/1033/Images/jpg/18014402708575755__Web.jpg" alt="3430276" />Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19.9%;"></col><col style="width: 25.0%;"></col><col style="width: 55.0%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ipResultMessage</p>
+</td><td><p class="text-left">I_TcMessage</p>
+</td><td><p class="text-left">Eventlogger</p>
+</td></tr><tr><td><p class="text-left">bError</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE if an error has been occurred</p>
+</td></tr><tr><td><p class="text-left">bNewResult</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE if a new result has been calculated</p>
+</td></tr><tr><td><p class="text-left">bConfigured</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE if FB is configured successfully</p>
+</td></tr><tr><td><p class="text-left">bSymbolHandlerAssigned</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE if symbol handler assigned</p>
+</td></tr><tr><td><p class="text-left">bVariableFound</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">TRUE if variable found in stream</p>
+</td></tr><tr><td><p class="text-left">sSymbolPath</p>
+</td><td><p class="text-left">STRING(255)</p>
+</td><td><p class="text-left">Topic/Stream.Symbol</p>
+</td></tr><tr><td><p class="text-left">tCycleTime</p>
+</td><td><p class="text-left">LTIME</p>
+</td><td><p class="text-left">Cycle time of publishing system</p>
+</td></tr><tr><td><p class="text-left">nMaxNumElements</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Maximum number of Symbols stored affected by StreamHelper</p>
+</td></tr><tr><td><p class="text-left">nNumElements</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Number of elements received last call</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6834749451"><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf3510_tc3_analytics_library/1033/Images/gif/4199082635__Web.gif" alt="30872487" />Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.1%;"></col><col style="width: 21.8%;"></col><col style="width: 55.0%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Definition Location</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">GetValue</p>
+</td><td><p class="text-left">Local</p>
+</td><td><p class="text-left">Get the value of the specified element</p>
+</td></tr><tr><td><p class="text-left">GetOversamplingValues</p>
+</td><td><p class="text-left">Local</p>
+</td><td><p class="text-left">Get the oversampling values of the specified element</p>
+</td></tr><tr><td><p class="text-left">GetArrayValues</p>
+</td><td><p class="text-left">Local</p>
+</td><td><p class="text-left">Get the array values of the specified element</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6783618059"><h2 class="subheading">Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">Plc libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT v3.1.4024.0</p>
+</td><td><p class="text-left">PC or CX (x64, x86)</p>
+</td><td><p class="text-left">Tc3_Analytics</p>
+</td></tr></tbody></table></div><div class="p"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

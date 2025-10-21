@@ -1,0 +1,585 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408789259" /><meta name="releaseid" content="9408789259" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AnyTypeExtensions Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AnyTypeExtensions Class" /><meta name="Microsoft.Help.Id" content="beckhoff-5787-4c6f-81ba-2ffb85e76f43" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-0603-4553-90b6-46a0085e5332" /><meta name="Microsoft.Help.TOCOrder" content="45249" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AnyTypeExtensions Class" /><meta name="Microsoft.Help.F1" content="Class AnyTypeExtensions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AnyTypeExtensions Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class AnyTypeExtensions" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Examples" /><meta name="Microsoft.Help.Keywords" content="Observe a single changing ADS Symbols (Extended AdsNotifications,&#xD;&#xA;ANY_TYPE)" /><meta name="Microsoft.Help.Keywords" content="Observe changing ADS Symbols by polling (Read Polling)&#xD;&#xA;(ANY_TYPE)" /><meta name="Microsoft.Help.Keywords" content="Write sequences of values to the target (ANY_TYPE)" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Examples" /><meta name="System.Keywords" content="Observe a single changing ADS Symbols (Extended AdsNotifications,&#xD;&#xA;ANY_TYPE)" /><meta name="System.Keywords" content="Observe changing ADS Symbols by polling (Read Polling)&#xD;&#xA;(ANY_TYPE)" /><meta name="System.Keywords" content="Write sequences of values to the target (ANY_TYPE)" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Extension class for IAdsConnection to provide reactive ADS extensions (accessing ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408789259" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408789259" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408789259"><h1 class="heading" style="color:black;">AnyTypeExtensions Class</h1><p>Extension class for <a href="ms-xhelp:///?Id=beckhoff-ffbd-4dbe-816f-ba6f6e890a57">IAdsConnection</a> to
+provide reactive ADS extensions (accessing symbol value sequences
+with the ANY_TYPE concept)</p><div class="textmodule" id="9417221131"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">System.Object</a>
+          <br />
+  TwinCAT.Ads.Reactive.AnyTypeExtensions<br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-0603-4553-90b6-46a0085e5332">TwinCAT.Ads.Reactive</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Reactive (in
+TwinCAT.Ads.Reactive.dll) Version: 6.0.328+39e3229
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0603-4553-90b6-46a0085e5332"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="9417222155"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public static class AnyTypeExtensions</pre></div><div class="textmodule" id="9417223947"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="47059448" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="20881848" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dc00-4ccd-9286-8648cb2eabb4">PollValues(IAdsConnection,
+String, Type, IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="53718904" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="13708089" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e83d-412f-a899-6c4af1b23806">PollValues(IAdsConnection,
+String, Type, TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="56263940" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="36613419" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ba35-4250-9620-224897371804">PollValues(IAdsConnection,
+ISymbol, Type, IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="61085317" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="12896949" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4f74-45a3-8bbd-1f945ba80ae9">PollValues(IAdsConnection,
+ISymbol, Type, TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="48963683" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="38019968" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e90b-4171-9690-ada1fe38bcad">PollValues(IAdsConnection,
+String, Type, .Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6635397" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="59718580" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-44ac-4bd1-be32-e8eff5fe76d4">PollValues(IAdsConnection,
+String, Type, IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="596308" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="5366775" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4162-4217-ab13-f56804560c78">PollValues(IAdsConnection,
+String, Type, TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="48300983" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="32055668" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d6e1-4cb6-b991-2cf32cfbf6f5">PollValues(IAdsConnection,
+ISymbol, Type, .Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="20065559" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="46372305" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f8ce-41fb-a3e2-ede4a19dc0da">PollValues(IAdsConnection,
+ISymbol, Type, IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="14697563" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="65169206" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c387-4871-8531-ae6dd3e81ee8">PollValues(IAdsConnection,
+ISymbol, Type, TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="49651948" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="44214348" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-765b-450a-b275-c98fe137d9d5">PollValues(IAdsConnection,
+String, Type, .Int32., IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="62384817" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="24592442" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa82-4712-ac89-5ba18a035421">PollValues(IAdsConnection,
+String, Type, .Int32., TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="20005394" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="45830825" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-71f6-45d2-bdc1-41cbb70091c3">PollValues(IAdsConnection,
+ISymbol, Type, .Int32., IObservable.Unit., Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="9824249" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="21309377" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7d64-4056-8d0d-44fbe0ab905f">PollValues(IAdsConnection,
+ISymbol, Type, .Int32., TimeSpan, Func.Exception, Object.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="57566667" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="48337961" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d8cf-4712-af8a-3c122843722f">PollValues.T.(IAdsConnection, String, IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="32388466" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="23060745" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7d90-4a7b-9a65-41853cdfde18">PollValues.T.(IAdsConnection, String, TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6220118" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="55981066" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-131a-4b77-8e73-bab131070def">PollValues.T.(IAdsConnection, ISymbol, IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="34067550" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="38172499" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fd95-4cae-8019-59adfe7643f6">PollValues.T.(IAdsConnection, ISymbol, TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="8008179" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="4964749" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b86b-4e36-a08e-64e0dba00c8d">PollValues.T.(IAdsConnection, String, .Int32., IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="44682748" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="66600416" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="62532834" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0145-4a6c-a7dc-fefcac4751d2">PollValues.T.(IAdsConnection, String, .Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="25924595" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="31994764" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8854-4eb2-b687-3ccbff730f98">PollValues.T.(IAdsConnection, String, IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="19517422" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="41439074" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0f6d-4cca-87bb-f741fa34787e">PollValues.T.(IAdsConnection, String, TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="37407354" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="1121870" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-62e9-4862-a565-b35a5a56e2fc">PollValues.T.(IAdsConnection, ISymbol, .Int32., IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="10096830" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="23762613" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="12536931" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-15d8-42e4-8e34-19bc9552e090">PollValues.T.(IAdsConnection, ISymbol, .Int32., TimeSpan)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="45723521" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="8858513" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fa77-4cfc-adf7-a3e3b0ce6f2e">PollValues.T.(IAdsConnection, ISymbol, IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="12617754" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="46450927" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8fb9-442d-a80c-eb1d500e7514">PollValues.T.(IAdsConnection, ISymbol, TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="15405159" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="4428709" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c049-488f-901a-bd8d4263ba7d">PollValues.T.(IAdsConnection, String, .Int32., IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="39858385" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="23181148" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="7303743" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fb01-4e09-9ab8-60b8069c3c15">PollValues.T.(IAdsConnection, String, .Int32., TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="65733691" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="54732314" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2053-4298-809b-4fb717eba51e">PollValues.T.(IAdsConnection, ISymbol, .Int32., IObservable.Unit., Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="22828779" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="4132425" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="37191828" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8ef4-4adb-acca-4871f6ec4178">PollValues.T.(IAdsConnection, ISymbol, .Int32., TimeSpan, Func.Exception, T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol as value sequence of object
+values with a specified period time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="66290997" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="59748061" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4b8a-4528-b98e-26065b35c6a7">PollValues2.T.(IAdsConnection, String, .Int32., IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on time points where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="861637" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="7754734" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d784-40ba-aaa1-294e710d5e06">PollValues2.T.(IAdsConnection, ISymbol, .Int32., IObservable.Unit.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Polls the symbol values on timepoints where
+the polling observable streams data / triggers</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="2683745" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="24153712" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="16056818" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1875-417a-8b04-e232a6af7716">WhenNotification(IAdsConnection,
+String, Type, NotificationSettings)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates an observable sequence of values that
+are created by ADS Notifications.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="10293642" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="25533920" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="28478693" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6d81-4733-ba10-e352498572c7">WhenNotification.T.(IAdsConnection, String, NotificationSettings)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates an observable sequence of values that
+are created by ADS Notifications.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="54981650" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="25072809" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="24328689" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-eebf-4f77-b5b2-03f97e52c4a0">WriteValues.T.(IAdsConnection, String, IObservable.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the sequence of values to the symbol
+specified by the instance path.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="17631612" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665737739__Web.gif" alt="24466788" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="18874505" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-40c3-4408-80a6-57a66d8c2155">WriteValues.T.(IAdsConnection, String, IObservable.T., Action.Exception.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Writes the sequence of values to the symbol
+specified by the instance path.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-dc00-4ccd-9286-8648cb2eabb4"></a><a href="ms-xhelp:///?Id=beckhoff-e83d-412f-a899-6c4af1b23806"></a><a href="ms-xhelp:///?Id=beckhoff-e90b-4171-9690-ada1fe38bcad"></a><a href="ms-xhelp:///?Id=beckhoff-44ac-4bd1-be32-e8eff5fe76d4"></a><a href="ms-xhelp:///?Id=beckhoff-4162-4217-ab13-f56804560c78"></a><a href="ms-xhelp:///?Id=beckhoff-765b-450a-b275-c98fe137d9d5"></a><a href="ms-xhelp:///?Id=beckhoff-fa82-4712-ac89-5ba18a035421"></a><a href="ms-xhelp:///?Id=beckhoff-d8cf-4712-af8a-3c122843722f"></a><a href="ms-xhelp:///?Id=beckhoff-7d90-4a7b-9a65-41853cdfde18"></a><a href="ms-xhelp:///?Id=beckhoff-b86b-4e36-a08e-64e0dba00c8d"></a><a href="ms-xhelp:///?Id=beckhoff-0145-4a6c-a7dc-fefcac4751d2"></a><a href="ms-xhelp:///?Id=beckhoff-8854-4eb2-b687-3ccbff730f98"></a><a href="ms-xhelp:///?Id=beckhoff-0f6d-4cca-87bb-f741fa34787e"></a><a href="ms-xhelp:///?Id=beckhoff-c049-488f-901a-bd8d4263ba7d"></a><a href="ms-xhelp:///?Id=beckhoff-fb01-4e09-9ab8-60b8069c3c15"></a><a href="ms-xhelp:///?Id=beckhoff-1875-417a-8b04-e232a6af7716"></a><a href="ms-xhelp:///?Id=beckhoff-6d81-4733-ba10-e352498572c7"></a><a href="ms-xhelp:///?Id=beckhoff-eebf-4f77-b5b2-03f97e52c4a0"></a><a href="ms-xhelp:///?Id=beckhoff-40c3-4408-80a6-57a66d8c2155"></a><a href="ms-xhelp:///?Id=beckhoff-ba35-4250-9620-224897371804"></a><a href="ms-xhelp:///?Id=beckhoff-4f74-45a3-8bbd-1f945ba80ae9"></a><a href="ms-xhelp:///?Id=beckhoff-d6e1-4cb6-b991-2cf32cfbf6f5"></a><a href="ms-xhelp:///?Id=beckhoff-f8ce-41fb-a3e2-ede4a19dc0da"></a><a href="ms-xhelp:///?Id=beckhoff-c387-4871-8531-ae6dd3e81ee8"></a><a href="ms-xhelp:///?Id=beckhoff-71f6-45d2-bdc1-41cbb70091c3"></a><a href="ms-xhelp:///?Id=beckhoff-7d64-4056-8d0d-44fbe0ab905f"></a><a href="ms-xhelp:///?Id=beckhoff-131a-4b77-8e73-bab131070def"></a><a href="ms-xhelp:///?Id=beckhoff-fd95-4cae-8019-59adfe7643f6"></a><a href="ms-xhelp:///?Id=beckhoff-62e9-4862-a565-b35a5a56e2fc"></a><a href="ms-xhelp:///?Id=beckhoff-15d8-42e4-8e34-19bc9552e090"></a><a href="ms-xhelp:///?Id=beckhoff-fa77-4cfc-adf7-a3e3b0ce6f2e"></a><a href="ms-xhelp:///?Id=beckhoff-8fb9-442d-a80c-eb1d500e7514"></a><a href="ms-xhelp:///?Id=beckhoff-2053-4298-809b-4fb717eba51e"></a><a href="ms-xhelp:///?Id=beckhoff-8ef4-4adb-acca-4871f6ec4178"></a><a href="ms-xhelp:///?Id=beckhoff-4b8a-4528-b98e-26065b35c6a7"></a><a href="ms-xhelp:///?Id=beckhoff-d784-40ba-aaa1-294e710d5e06"></a></div></div><div class="textmodule" id="9417224971"><h2 class="subheading">Remarks</h2><p>Reactive
+Extensions (Rx) are a library for composing asynchronous and
+event-based programs using observable sequences and LINQ-style
+query operators. Using Rx, developers represent asynchronous data
+streams with Observables, query asynchronous data streams using
+LINQ operators, and parameterize the concurrency in the
+asynchronous data streams using Schedulers. Simply put, Rx =
+Observables + LINQ + Schedulers. The ADS reactive extensions are
+build on top of this library to enable ADS Symbol and State
+Observables, seamlessly bound to the reactive extensions. To use
+the ADS reactive extensions the TwinCAT.Ads.Reactive Nuget package
+(or the included TwinCAT.Ads.Reactive.dll) must be referenced.
+(<a target="_blank" href="https://www.nuget.org/packages/Beckhoff.TwinCAT.Ads.Reactive/">Beckhoff.TwinCAT.Ads.Reactive
+package on Nuget</a>).</p></div><div class="textmodule" id="9417226507"><h2 class="subheading">Examples</h2><p>Example1: Observe
+Value changed Notifications with the reactive AnyTypeExtensions</p></div><div class="textmodule" id="9417228043"><div class="metalist"></div><h2 class="subheading">Observe a single changing ADS Symbols (Extended AdsNotifications,
+ANY_TYPE)</h2><pre class="prettyprint lang-cs">// To Test the Observer run a project on the local PLC System (Port 851)<br />using (AdsClient client = new AdsClient())<br />{<br />    // Connect to target<br />    client.Connect(new AmsAddress(AmsNetId.Local, 851));<br /><br />    // Reactive Notification Handler<br />    var valueObserver = Observer.Create&lt;ushort&gt;(val =&gt;<br />    {<br />    Console.WriteLine(string.Format("Value: {0}", val.ToString()));<br />    }<br />    );<br /><br />    // Turning ADS Notifications into sequences of Value Objects (Taking 20 Values)<br />    // and subscribe to them.<br />    IDisposable subscription = client.WhenNotification&lt;ushort&gt;("TwinCAT_SystemInfoVarList._TaskInfo.CycleCount", NotificationSettings.Default).Take(20).Subscribe(valueObserver);<br /><br />    Console.ReadKey(); // Wait for Key press<br />    subscription.Dispose(); // Dispose the Subscription<br />}</pre></div><div class="textmodule" id="9417229579"><h2 class="subheading">Examples</h2><p>Example2: Polling
+ANY_TYPE values.
+</p></div><div class="textmodule" id="9417231115"><div class="metalist"></div><h2 class="subheading">Observe changing ADS Symbols by polling (Read Polling)
+(ANY_TYPE)</h2><pre class="prettyprint lang-cs">// To Test the Observer run a project on the local PLC System (Port 851)<br />using (AdsClient client = new AdsClient())<br />{<br />    // Connect to target<br />    client.Connect(new AmsAddress(AmsNetId.Local, 851));<br /><br />    // Create Symbol information<br />    var symbolLoader = SymbolLoaderFactory.Create(client, SymbolLoaderSettings.Default);<br />    IValueSymbol cycleCount = (IValueSymbol)symbolLoader.Symbols["TwinCAT_SystemInfoVarList._TaskInfo.CycleCount"];<br /><br />    // Reactive Notification Handler<br />    var valueObserver = Observer.Create&lt;object&gt;(val =&gt;<br />    {<br />    Console.WriteLine(string.Format("Instance: {0}, Value: {1}", cycleCount.InstancePath, val.ToString()));<br />    }<br />    );<br /><br />    // Take 20 Values in an Interval of 500ms<br />    IDisposable subscription = cycleCount.PollValues(TimeSpan.FromMilliseconds(500)).Take(20).Subscribe(valueObserver);<br /><br />    Console.ReadKey(); // Wait for Key press<br />    subscription.Dispose(); // Dispose the Subscription<br />}</pre></div><div class="textmodule" id="9417232651"><h2 class="subheading">Examples</h2><p>Write values
+sequentially.
+</p></div><div class="textmodule" id="9417234187"><div class="metalist"></div><h2 class="subheading">Write sequences of values to the target (ANY_TYPE)</h2><pre class="prettyprint lang-cs">using (AdsClient client = new AdsClient())<br />{<br />    // Connect to target<br />    client.Connect(new AmsAddress(AmsNetId.Local, 851));<br /><br />    // Create Symbol information (Symbol 'i : INT' in PLC Global Variables list.<br />    var symbolLoader = SymbolLoaderFactory.Create(client, SymbolLoaderSettings.Default);<br />    IValueSymbol gvlIntSymbol = (IValueSymbol)symbolLoader.Symbols["GVL.i"];<br /><br />    // Produces object (short) Values 0,1,2,3 ... in seconds period<br />    IObservable&lt;object&gt; timerObservable = Observable.Interval(TimeSpan.FromSeconds(1.0)).Select(i =&gt; (object)(short)i);<br /><br />    // Take 10 Values (0..9) and write them to GVL.i<br />    IDisposable dispose = gvlIntSymbol.WriteValues(timerObservable.Take(10));<br /><br />    Console.ReadKey(); // Wait for Key press<br />    dispose.Dispose(); // Dispose the Subscription<br />}</pre></div><div class="textmodule" id="9417235723"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-0603-4553-90b6-46a0085e5332">TwinCAT.Ads.Reactive
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7184-4afe-9993-4b9e934cdfc0">TwinCAT.Ads.Reactive.AdsClientExtensions</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-fe56-496b-823d-dc243c0d3fad">TwinCAT.Ads.Reactive.ValueSymbolExtensions</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0603-4553-90b6-46a0085e5332"></a><a href="ms-xhelp:///?Id=beckhoff-7184-4afe-9993-4b9e934cdfc0"></a><a href="ms-xhelp:///?Id=beckhoff-fe56-496b-823d-dc243c0d3fad"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-53c8-4e32-aae1-e1c9ef5af822">AnyTypeExtensions Methods</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

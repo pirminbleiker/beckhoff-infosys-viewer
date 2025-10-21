@@ -1,0 +1,109 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287374475" /><meta name="releaseid" content="287374475" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Example: Configuring and programming an NC spindle</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Example: Configuring and programming an NC spindle" /><meta name="Microsoft.Help.Id" content="beckhoff-0efb-4a4f-8d77-971befb270eb" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-51b3-4c4b-8255-1f5022a79514" /><meta name="Microsoft.Help.TOCOrder" content="29632" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Example: Configuring and programming an NC spindle" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="Microsoft.Help.Keywords" content="Commanding an NC spindle externally" /><meta name="System.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Commanding an NC spindle externally" /><meta name="Description" content="Example: Configuring and programming an NC spindle" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287374475" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287374475" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287374475"><h1 class="heading" style="color:black;">Example: Configuring and programming an NC spindle</h1><p>Initialisation in the axis parameter list</p><div class="cnc-codeblock">kopf.achs_nr              1</div><div class="cnc-codeblock">achs_typ                  0x0004 Spindel</div><p>Initialisation in the channel parameter list (channel 1)</p><div class="cnc-codeblock">spdl_anzahl               1</div><div class="cnc-codeblock">main_spindle_ax_nr        1</div><div class="cnc-codeblock">main_spindle_name         S</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">spindel[0].bezeichnung    S1</div><div class="cnc-codeblock">spindel[0].log_achs_nr     1</div><h2 class="subheading">Programming Example</h2><p>Configuring and programming an NC spindle</p><div class="p"></div><p><strong>DIN syntax:</strong></p><div class="cnc-codeblock">N10 M03 S1000</div><div class="cnc-codeblock">N20 Z0</div><div class="cnc-codeblock">N30 M04 S1000</div><div class="cnc-codeblock">N40 Z100</div><div class="cnc-codeblock">N50  M05</div><div class="cnc-codeblock">N60 M19 S200 S.POS100</div><div class="cnc-codeblock">M30</div><p><strong>Axis-specific syntax:</strong></p><div class="cnc-codeblock">N10 S[M03 REV1000]</div><div class="cnc-codeblock">N20 Z0</div><div class="cnc-codeblock">N30 S[M04 REV1000]</div><div class="cnc-codeblock">N40 Z100</div><div class="cnc-codeblock">N50 S[M05]</div><div class="cnc-codeblock">N60 S[M19 REV200 POS100]</div><div class="cnc-codeblock">M30</div><h2 class="subheading"><strong>Commanding an NC spindle externally</strong></h2><p>The NC spindle can be commanded from the PLC process via an additional interface in the HLI. </p><ul class="list"><li value="1">The spindle processes the commands sequentially in their order of arrival. </li><li value="2">The PLC process receives the acknowledgements, e.g. about the speed reached.</li></ul><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="720" height="410" viewBox="0 0 720 410"><defs><style>
+      .bdafda80-7668-401b-857f-10b648d71132 {
+        fill: #d1d1d1;
+        stroke: #00a3d9;
+      }
+
+      .a389982a-63ff-43b7-a219-68f8389bbe64, .ef216ad1-363b-43d8-bcc9-97ab6b5bc54e {
+        font-size: 20px;
+        font-family: ArialMT, Arial;
+      }
+
+      .a389982a-63ff-43b7-a219-68f8389bbe64, .a72ace03-99f8-4ad2-a8ea-6e20c236fbbd {
+        fill: #00133f;
+      }
+
+      .ab4e9f44-9a36-4f8c-aceb-8e6b74549ede {
+        fill: #8c8c8c;
+      }
+
+      .ab4e9f44-9a36-4f8c-aceb-8e6b74549ede, .be57455c-415e-4220-89dc-cea0c043698b, .f1f502d7-20da-43f3-b53d-f8e75aabc89b, .fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898 {
+        stroke: #00133f;
+      }
+
+      .ef216ad1-363b-43d8-bcc9-97ab6b5bc54e {
+        fill: #fff;
+      }
+
+      .be57455c-415e-4220-89dc-cea0c043698b, .f1f502d7-20da-43f3-b53d-f8e75aabc89b, .fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898 {
+        fill: none;
+        stroke-width: 0.75px;
+      }
+
+      .be57455c-415e-4220-89dc-cea0c043698b, .fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898 {
+        stroke-miterlimit: 1;
+      }
+
+      .f1f502d7-20da-43f3-b53d-f8e75aabc89b, .fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898 {
+        stroke-dasharray: 4.943 4.943;
+      }
+
+      .a561aa82-713a-43d8-b7bd-bfe73da5979e, .bd50d33c-b4f0-40d1-b00f-019284ccaa07, .be19b5a9-e405-4c39-b740-bdfef603202a, .bf0f3a77-f77d-4b7c-b082-e8718be74b08, .fde7ce37-d31c-40f5-b791-0f56a8a90983 {
+        stroke: #666;
+      }
+
+      .a561aa82-713a-43d8-b7bd-bfe73da5979e, .a84912ad-58b7-44af-90b4-b886b77e61b8, .aac0cf04-659c-40d1-9497-29ee8049096f, .bab292de-aab4-4315-b23c-3111411025f0, .bd50d33c-b4f0-40d1-b00f-019284ccaa07, .be19b5a9-e405-4c39-b740-bdfef603202a, .be8c2714-38fd-4d71-bb94-9d3624b7412b, .bf0f3a77-f77d-4b7c-b082-e8718be74b08, .bff592ba-2ddc-435f-abf3-22c00cb3171f, .e685c0d5-1ae5-4887-b237-6e3c17bbe13d, .e7381f8b-7953-41ac-b8e7-cfbc404c5a8c, .f248393a-01c2-49cf-b4d7-4d1db7acb3ad, .f457f27c-1fdb-4eac-aca1-b78d6b00dedf, .fde7ce37-d31c-40f5-b791-0f56a8a90983 {
+        stroke-linejoin: round;
+        stroke-width: 0.5px;
+      }
+
+      .bd50d33c-b4f0-40d1-b00f-019284ccaa07 {
+        fill: url(#bd0490d1-cae1-4ff3-af1c-06b87d46cd12);
+      }
+
+      .a84912ad-58b7-44af-90b4-b886b77e61b8, .aac0cf04-659c-40d1-9497-29ee8049096f, .bab292de-aab4-4315-b23c-3111411025f0, .be8c2714-38fd-4d71-bb94-9d3624b7412b, .bff592ba-2ddc-435f-abf3-22c00cb3171f, .e685c0d5-1ae5-4887-b237-6e3c17bbe13d, .e7381f8b-7953-41ac-b8e7-cfbc404c5a8c, .f248393a-01c2-49cf-b4d7-4d1db7acb3ad, .f457f27c-1fdb-4eac-aca1-b78d6b00dedf {
+        stroke: #616161;
+      }
+
+      .be8c2714-38fd-4d71-bb94-9d3624b7412b {
+        fill: url(#a35208de-1317-42e9-aaa1-7788a38fab65);
+      }
+
+      .aac0cf04-659c-40d1-9497-29ee8049096f {
+        fill: url(#ab76fe20-7a1b-445a-911a-ee90902991ec);
+      }
+
+      .bab292de-aab4-4315-b23c-3111411025f0 {
+        fill: url(#b6f2b374-90fa-437e-bf88-186781b22ba9);
+      }
+
+      .a561aa82-713a-43d8-b7bd-bfe73da5979e {
+        fill: url(#a5a486ef-b00d-40f2-b466-8f763cc69658);
+      }
+
+      .bf0f3a77-f77d-4b7c-b082-e8718be74b08 {
+        fill: url(#ab3beb8c-aad4-42f4-8435-6d87c7e37b27);
+      }
+
+      .bff592ba-2ddc-435f-abf3-22c00cb3171f {
+        fill: url(#a6e42fff-6b47-45cc-882d-22521a3f3288);
+      }
+
+      .f248393a-01c2-49cf-b4d7-4d1db7acb3ad {
+        fill: url(#be17b7b4-f812-465f-bf4e-34b3d58ff255);
+      }
+
+      .a84912ad-58b7-44af-90b4-b886b77e61b8 {
+        fill: url(#b800d8ae-bb64-4fd4-a68e-26694b3e3f0e);
+      }
+
+      .be19b5a9-e405-4c39-b740-bdfef603202a {
+        fill: url(#afc7c1e1-a070-4c44-8967-ebeb83c02af3);
+      }
+
+      .e7381f8b-7953-41ac-b8e7-cfbc404c5a8c {
+        fill: url(#f6716cdd-5e11-4d1a-b151-b3eb53c29891);
+      }
+
+      .f457f27c-1fdb-4eac-aca1-b78d6b00dedf {
+        fill: url(#be7974ea-68cc-4251-ac87-0d3c2262388d);
+      }
+
+      .fde7ce37-d31c-40f5-b791-0f56a8a90983 {
+        fill: url(#fb4547c1-02af-4dc7-8422-5feeca96b5d2);
+      }
+
+      .e685c0d5-1ae5-4887-b237-6e3c17bbe13d {
+        fill: url(#a7759dc7-d1dc-4e97-90ca-a0457422107e);
+      }
+    </style><linearGradient id="bd0490d1-cae1-4ff3-af1c-06b87d46cd12" data-name="Unbenannter Verlauf 134" x1="202.987" y1="355.831" x2="202.987" y2="373.59" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0.004" stop-color="#5c5c5c" /><stop offset="1" stop-color="#212121" /></linearGradient><linearGradient id="a35208de-1317-42e9-aaa1-7788a38fab65" data-name="Unbenannter Verlauf 317" x1="218.991" y1="376.003" x2="218.991" y2="354.381" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#212121" /><stop offset="0.398" stop-color="#5d5d5d" /><stop offset="0.996" stop-color="#b3b3b3" /></linearGradient><linearGradient id="ab76fe20-7a1b-445a-911a-ee90902991ec" data-name="Neues Verlaufsfeld 19" x1="317.224" y1="335.684" x2="317.224" y2="395.02" gradientTransform="matrix(1, 0, 0, -1, 84.348, 730.704)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.066" stop-color="#e0e0e0" /><stop offset="0.13" stop-color="#fff" /><stop offset="0.323" stop-color="#666" /><stop offset="0.349" stop-color="#6b6b6b" /><stop offset="0.379" stop-color="#797979" /><stop offset="0.412" stop-color="#909090" /><stop offset="0.445" stop-color="#b1b1b1" /><stop offset="0.448" stop-color="#b3b3b3" /><stop offset="0.516" stop-color="#8f8f8f" /><stop offset="0.66" stop-color="#dbdbdb" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="b6f2b374-90fa-437e-bf88-186781b22ba9" data-name="Unbenannter Verlauf 7" x1="231.428" y1="357.989" x2="231.428" y2="372.571" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="gray" /><stop offset="0.513" stop-color="#fff" /><stop offset="1" stop-color="#383838" /></linearGradient><linearGradient id="a5a486ef-b00d-40f2-b466-8f763cc69658" data-name="Unbenannter Verlauf 208" x1="203.233" y1="372.899" x2="210.337" y2="372.899" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0.004" stop-color="#999" /><stop offset="0.727" stop-color="#434343" /><stop offset="1" stop-color="#212121" /></linearGradient><linearGradient id="ab3beb8c-aad4-42f4-8435-6d87c7e37b27" data-name="Unbenannter Verlauf 179" x1="203.369" y1="356.175" x2="209.922" y2="356.175" xlink:href="#a5a486ef-b00d-40f2-b466-8f763cc69658" /><linearGradient id="a6e42fff-6b47-45cc-882d-22521a3f3288" x1="244.024" y1="344.256" x2="244.024" y2="386.447" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" xlink:href="#ab76fe20-7a1b-445a-911a-ee90902991ec" /><linearGradient id="be17b7b4-f812-465f-bf4e-34b3d58ff255" data-name="Neues Verlaufsfeld 28" x1="374.835" y1="335.684" x2="374.835" y2="395.02" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#666" /><stop offset="0.13" stop-color="#ccc" /><stop offset="0.323" stop-color="#4d4d4d" /><stop offset="0.352" stop-color="#525252" /><stop offset="0.386" stop-color="#606060" /><stop offset="0.422" stop-color="#777" /><stop offset="0.448" stop-color="#8c8c8c" /><stop offset="0.516" stop-color="#757575" /><stop offset="0.66" stop-color="#a8a8a8" /><stop offset="1" stop-color="#1f1f1f" /></linearGradient><linearGradient id="b800d8ae-bb64-4fd4-a68e-26694b3e3f0e" x1="851.338" y1="335.684" x2="851.338" y2="395.02" gradientTransform="translate(-391.325)" xlink:href="#be17b7b4-f812-465f-bf4e-34b3d58ff255" /><linearGradient id="afc7c1e1-a070-4c44-8967-ebeb83c02af3" data-name="Neues Verlaufsfeld 29" x1="203.086" y1="363.976" x2="210.898" y2="363.976" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" gradientUnits="userSpaceOnUse"><stop offset="0.004" stop-color="#b3b3b3" /><stop offset="0.602" stop-color="#5d5d5d" /><stop offset="1" stop-color="#212121" /></linearGradient><linearGradient id="f6716cdd-5e11-4d1a-b151-b3eb53c29891" x1="213.486" y1="354.381" x2="213.486" y2="376.004" gradientTransform="matrix(-1, 0, 0, 1, 718.797, 0)" xlink:href="#ab76fe20-7a1b-445a-911a-ee90902991ec" /><linearGradient id="be7974ea-68cc-4251-ac87-0d3c2262388d" x1="383.83" y1="395.004" x2="383.83" y2="335.685" xlink:href="#a35208de-1317-42e9-aaa1-7788a38fab65" /><linearGradient id="fb4547c1-02af-4dc7-8422-5feeca96b5d2" data-name="Unbenannter Verlauf 9" x1="1086.532" y1="374.639" x2="1086.532" y2="355.712" gradientTransform="translate(-758.919)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3d3d3d" /><stop offset="0.117" stop-color="#676767" /><stop offset="0.313" stop-color="#a8a8a8" /><stop offset="0.478" stop-color="#d7d7d7" /><stop offset="0.605" stop-color="#f4f4f4" /><stop offset="0.677" stop-color="#fff" /><stop offset="0.756" stop-color="#dfdfdf" /><stop offset="0.93" stop-color="#8d8d8d" /><stop offset="1" stop-color="#6b6b6b" /></linearGradient><linearGradient id="a7759dc7-d1dc-4e97-90ca-a0457422107e" x1="398.848" y1="374.709" x2="398.848" y2="355.709" xlink:href="#a35208de-1317-42e9-aaa1-7788a38fab65" /></defs><g id="b3e01eb7-1e6b-4462-aecc-62c1e46e952f" data-name="grafik"><rect class="bdafda80-7668-401b-857f-10b648d71132" x="92.468" y="191.471" width="161.1" height="90" rx="8.046" /><text id="b2d25f34-6a6e-4d0a-8861-e37f7fc6620d" data-name="p9" class="a389982a-63ff-43b7-a219-68f8389bbe64" transform="translate(118.587 243.596)">NC Channel</text><rect class="bdafda80-7668-401b-857f-10b648d71132" x="319.468" y="191.471" width="161.1" height="90" rx="8.046" /><text id="b64f33df-1800-47a8-826e-3b871f305ba3" data-name="p9" class="a389982a-63ff-43b7-a219-68f8389bbe64" transform="translate(366.659 229.596)">Spindle<tspan x="-16.67" y="24">interpolator</tspan></text><text id="bd7c4d94-db6c-42a8-a010-79ca8449584b" data-name="p9" class="a389982a-63ff-43b7-a219-68f8389bbe64" transform="translate(670.164 96.411)">PLC</text><rect class="ab4e9f44-9a36-4f8c-aceb-8e6b74549ede" x="521.949" y="16.23" width="103.238" height="294.089" rx="11.644" /><text id="f4020800-7da3-4890-b2ea-131656858943" data-name="p9" class="ef216ad1-363b-43d8-bcc9-97ab6b5bc54e" transform="translate(557.869 96.411)">HLI</text><text id="a8036542-e325-461d-98e5-51e5744a352e" data-name="p9" class="a389982a-63ff-43b7-a219-68f8389bbe64" transform="translate(447.139 96.41)">NC</text><line class="be57455c-415e-4220-89dc-cea0c043698b" x1="521.812" y1="163.069" x2="625.049" y2="162.938" /><g><polyline class="fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898" points="80.091 236.471 18.82 236.471 18.772 6.388" /><polygon class="a72ace03-99f8-4ad2-a8ea-6e20c236fbbd" points="83.997 232.731 90.473 236.471 83.997 240.21 83.997 232.731" /></g><g><line class="fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898" x1="258.796" y1="229.971" x2="309.068" y2="229.971" /><polygon class="a72ace03-99f8-4ad2-a8ea-6e20c236fbbd" points="307.974 233.711 314.45 229.971 307.974 226.231 307.974 233.711" /></g><g><line class="fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898" x1="314.45" y1="242.971" x2="264.178" y2="242.971" /><polygon class="a72ace03-99f8-4ad2-a8ea-6e20c236fbbd" points="265.272 246.711 258.796 242.971 265.272 239.231 265.272 246.711" /></g><g><line class="fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898" x1="482.796" y1="242.971" x2="659.068" y2="242.971" /><polygon class="a72ace03-99f8-4ad2-a8ea-6e20c236fbbd" points="657.974 239.231 664.45 242.971 657.974 246.711 657.974 239.231" /></g><g><line class="fdfa75ee-bc18-4d8c-8b8a-83a29b7fc898" x1="664.45" y1="229.971" x2="488.178" y2="229.971" /><polygon class="a72ace03-99f8-4ad2-a8ea-6e20c236fbbd" points="489.272 226.231 482.796 229.971 489.272 233.711 489.272 226.231" /></g><line class="f1f502d7-20da-43f3-b53d-f8e75aabc89b" x1="400.018" y1="286.436" x2="400.213" y2="333" /></g><g id="b34eb54f-6d88-47b3-b55f-06808619c36b" data-name="spindel"><path class="bd50d33c-b4f0-40d1-b00f-019284ccaa07" d="M515.455,355.831l1.1,1.844s1.078,1.477,1.133,6.869c.057,5.673-1.239,7.628-1.239,7.628l-.957,1.418-1.312-3.828-.248-11.7Z" /><ellipse class="be8c2714-38fd-4d71-bb94-9d3624b7412b" cx="499.806" cy="365.192" rx="2.573" ry="10.811" /><rect class="aac0cf04-659c-40d1-9497-29ee8049096f" x="345.311" y="335.684" width="112.523" height="59.336" transform="translate(803.145 730.704) rotate(180)" /><path class="bab292de-aab4-4315-b23c-3111411025f0" d="M474.55,372.571H498.9s1.267-1.406,1.287-7.513-1.287-7.069-1.287-7.069H474.55Z" /><path class="a561aa82-713a-43d8-b7bd-bfe73da5979e" d="M510.317,376s-1.623.242-1.844-1.823,2.349-4.394,2.349-4.394l3.551.117a3.384,3.384,0,0,1,1.18,2.95,5.072,5.072,0,0,1-1.4,3.15Z" /><path class="bf0f3a77-f77d-4b7c-b082-e8718be74b08" d="M510.753,354.325s-1.776.033-1.875,1.48,1.817,2.22,1.817,2.22h3.4s1.427-.806,1.329-1.957a2.472,2.472,0,0,0-.987-1.743Z" /><path class="bff592ba-2ddc-435f-abf3-22c00cb3171f" d="M468.093,386.447h10.274s3.085-3.449,3.085-21.236-3.085-20.955-3.085-20.955H468.093Z" /><path class="f248393a-01c2-49cf-b4d7-4d1db7acb3ad" d="M334.973,395.02h15.858s2.119-3.075,2.119-30.177-2.119-29.159-2.119-29.159H334.973s1.753,3.94,1.845,28.785C336.916,390.773,334.973,395.02,334.973,395.02Z" /><path class="a84912ad-58b7-44af-90b4-b886b77e61b8" d="M466.365,395.02H450.507s3.154-3.222,3.154-30.324-3.154-29.012-3.154-29.012h15.858s3.155,2.481,3.155,28.785S466.365,395.02,466.365,395.02Z" /><path class="be19b5a9-e405-4c39-b740-bdfef603202a" d="M507.909,364.236a10.049,10.049,0,0,1,2.786-6.211h3.4a13.693,13.693,0,0,1,1.615,6.158,12.171,12.171,0,0,1-1.194,5.743l-3.693-.14A6.2,6.2,0,0,1,507.909,364.236Z" /><path class="e7381f8b-7953-41ac-b8e7-cfbc404c5a8c" d="M499.8,376h10.257a2.172,2.172,0,0,1-1.6-2.378c.064-2.047,2.367-3.839,2.367-3.839a7.267,7.267,0,0,1-2.692-5.862,8.572,8.572,0,0,1,2.565-5.9s-1.792-.842-1.792-1.866a2.563,2.563,0,0,1,1.152-1.778H499.8s2.6.483,2.58,10.567C502.354,376.341,499.8,376,499.8,376Z" /><ellipse class="f457f27c-1fdb-4eac-aca1-b78d6b00dedf" cx="334.967" cy="365.345" rx="2.573" ry="29.659" /><path class="fde7ce37-d31c-40f5-b791-0f56a8a90983" d="M332.957,374.639h-12.69s1.47.035,1.423-8.758-1.423-10.169-1.423-10.169h12.69s2.024,1.768,2,9.733C334.935,373.1,332.957,374.639,332.957,374.639Z" /><path class="e685c0d5-1ae5-4887-b237-6e3c17bbe13d" d="M317.789,365.209c0,5.247.967,9.5,2.16,9.5s2.16-4.253,2.16-9.5-.967-9.5-2.16-9.5S317.789,359.963,317.789,365.209Z" /></g></svg><figcaption>NC spindle with external commanding</figcaption></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

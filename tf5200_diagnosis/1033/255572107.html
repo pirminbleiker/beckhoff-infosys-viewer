@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="255572107" /><meta name="releaseid" content="255572107" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 21656</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 21656" /><meta name="Microsoft.Help.Id" content="beckhoff-d2f1-4399-93b9-fd3cad428e8a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-9fb1-407a-84b4-009716179cca" /><meta name="Microsoft.Help.TOCOrder" content="22269" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id21656" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id21656" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="21656" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="21656" /><meta name="Description" content="Only possible to copy several elements between array variables ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="255572107" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="255572107" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-255572107"><h1 class="heading" style="color:black;">ID 21656</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.82cm;"></col><col style="width: 1.49cm;"></col><col style="width: 0.47cm;"></col><col style="width: 11.45cm;"></col></colgroup><tbody><tr><td colspan="4"><p><span class="index-entry" id="ID0EQJXY"></span><strong>Only possible to copy several elements between array variables.</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>With external variables (see [EXTV]) complete field variables (array)can be assigned to each other. The condition is that a VE.Array variable of the same dimension and type is placed on the left and right sides.</p>
+<p class="text-left">?</p>
+<p>Example:</p>
+<p>Extract from the V.E. configuration list:</p>
+<p>var[0].name??????????????????????V_ARRAY_1</p>
+<p>var[0].type???????????????????????????????? UNS32</p>
+<p>var[0].array_elements?????????????????????? 10</p>
+<p class="text-left">?</p>
+<p>var[1].name??????????????????????V_ARRAY_2</p>
+<p>var[1].type???????????????????????????????? UNS32</p>
+<p>var[1].array_elements?????????????????????? 10</p>
+<p class="text-left">?</p>
+<p>var[2].name??????????????????????????V_UNS32</p>
+<p>var[2].type???????????????????????????????? UNS32</p>
+<p>var[2].array_elements???????????????????????? 0</p>
+<p class="text-left">?</p>
+<p>Excerpt from the NC program:</p>
+<p class="text-left">?</p>
+<p>V.E.V_ARRAY_1 = V.E.V_UNS32 (Error 21656, V.E.V_UNS32 is not an array variable)</p>
+<p>V.E.V_ARRAY_1 = V.E.V_ARRAY_2?? -&gt;??????(Correct, all 10 UNS32 elements of V_ARRAY_2 are copied)</p>
+</td></tr><tr><td><p>Response</p>
+</td><td><p>Class</p>
+</td><td><p>2</p>
+</td><td><p>Error message output and NC program abort</p>
+</td></tr><tr><td><p>Solution</p>
+</td><td><p>Class</p>
+</td><td><p>3</p>
+</td><td><p>Correct NC program</p>
+</td></tr><tr><td rowspan="2"><p>Error type</p>
+</td><td colspan="3"><p><span class="variable">1, Error message from NC program.</span></p>
+</td></tr><tr><td colspan="3"><p class="text-left">?</p>
+</td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

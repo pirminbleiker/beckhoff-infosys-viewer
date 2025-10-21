@@ -1,0 +1,161 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953700491" /><meta name="releaseid" content="16953700491" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcVnParamsSB</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcVnParamsSB" /><meta name="Microsoft.Help.Id" content="beckhoff-46cf-4f5e-9f1e-c3ec72eaa016" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38911" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcVnParamsSB" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcVnParamsSB" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Offers parameters for SB method (a simple blob detector with multiple thresholds) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953700491" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953700491" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953700491"><h1 class="heading" style="color:black;">TcVnParamsSB</h1><p>Offers parameters for SB method (a simple blob detector with multiple thresholds).</p><div class="textmodule" id="16953701515"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953701515-4cc')" id="16953701515-4cc_b"></button><code id="16953701515-4cc">struct TcVnParamsSB<br />{<br />    bool          bFilterByArea;<br />    bool          bFilterByCircularity;<br />    bool          bFilterByColor;<br />    bool          bFilterByConvexity;<br />    bool          bFilterByInertia;<br />    float         fMinArea;<br />    float         fMaxArea;<br />    float         fMinCircularity;<br />    float         fMaxCircularity;<br />    unsigned char nBlobColor;<br />    float         fMinConvexity;<br />    float         fMaxConvexity;<br />    float         fMinInertiaRatio;<br />    float         fMaxInertiaRatio;<br />    float         fMinBlobDist;<br />    ULONG         nMinRepeatability;<br />    float         fMinThreshold;<br />    float         fMaxThreshold;<br />    float         fThresholdStep;<br />};</code></pre></div><div class="textmodule" id="16953703307"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">bFilterByArea</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">true</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by area (fMinArea &lt;= area &lt; fMaxArea).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByCircularity</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by circularity (fMinCircularity &lt;= circularity(4pi * area / perimeter^2) &lt; fMaxCircularity).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByColor</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by color (thresholdedColor(0 or 255) = nBlobColor).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByConvexity</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by convexity (fMinConvexity &lt;= convexity(area / hullArea) &lt; fMaxConvexity).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bFilterByInertia</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">Enable filtering by inertia ratio (fMinInertiaRatio &lt;= inertia ratio &lt; fMaxInertiaRatio).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinArea</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">25</p>
+                </td><td>
+                  <p class="text-left">Min estimated blob area in pixel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxArea</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">15000</p>
+                </td><td>
+                  <p class="text-left">Max estimated blob area in pixel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinCircularity</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min circularity (1.0: ideal circle, &lt; 1: less circular, 0: not circular at all)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxCircularity</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max circularity (1.0: ideal circle, &lt; 1: less circular, 0: not circular at all)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nBlobColor</p>
+                </td><td>
+                  <p class="text-left">unsigned char</p>
+                </td><td>
+                  <p class="text-left">255</p>
+                </td><td>
+                  <p class="text-left">0 or 255</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinConvexity</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min convexity (1.0: blob fully convex, &lt; 1: less convex)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxConvexity</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max convexity (1.0: blob fully convex, &lt; 1: less convex)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinInertiaRatio</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Min inertia ratio (0.0 .. 1.0)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxInertiaRatio</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">1</p>
+                </td><td>
+                  <p class="text-left">Max inertia ratio (0.0 .. 1.0)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinBlobDist</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">5</p>
+                </td><td>
+                  <p class="text-left">Min distance between different blobs</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMinRepeatability</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">2</p>
+                </td><td>
+                  <p class="text-left">Min number of same detected blobs (dist &lt; fMinBlobDist) in different thresholds</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinThreshold</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">30</p>
+                </td><td>
+                  <p class="text-left">Min threshold (start)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMaxThreshold</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">225</p>
+                </td><td>
+                  <p class="text-left">Max threshold (stop)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fThresholdStep</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">10</p>
+                </td><td>
+                  <p class="text-left">Threshold step between min and max threshold</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

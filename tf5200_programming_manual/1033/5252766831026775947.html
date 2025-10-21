@@ -1,0 +1,73 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="525276683" /><meta name="releaseid" content="525276683" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Migrated NC commands</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Migrated NC commands" /><meta name="Microsoft.Help.Id" content="beckhoff-8efc-41a1-ad01-4ea78941a310" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-94dc-4e8a-946e-28fd83243bfc" /><meta name="Microsoft.Help.TOCOrder" content="20503" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Migrated NC commands" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Migrated NC commands" /><meta name="Microsoft.Help.Keywords" content="Migrated" /><meta name="Microsoft.Help.Keywords" content="NC" /><meta name="Microsoft.Help.Keywords" content="commands" /><meta name="System.Keywords" content="Migrated" /><meta name="System.Keywords" content="NC" /><meta name="System.Keywords" content="commands" /><meta name="Description" content="The table below lists commands which were transferred to a new NC syntax as a result of advanced functional developments or for syntax reasons ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Programming manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="525276683" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="5252766831026775947" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9afa-4829-bb5f-56e3dc6b99d1">TF5200 | Programming manual</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-5252766831026775947"><h1 class="heading" style="color:black;">Migrated NC commands</h1><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_programming_manual/1033/Images/bk_infosymbol.png" alt="5180912" /></td><td class="info-content"><p class="safety-consequence">The table below lists commands which were transferred to a new NC syntax as a result of advanced functional developments or for syntax reasons. </p><p class="safety-consequence">Previous commands may still be used for programming (downwards compatibility) but they should no longer be used to generate new NC programs.</p></td></tr></tbody></table><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 6.37cm;"></col><col style="width: 6.50cm;"></col><col style="width: 3.37cm;"></col></colgroup><tbody><tr><td><p><strong>Old syntax:</strong></p>
+</td><td><p><strong>New syntax</strong></p>
+</td><td><p><strong>from version</strong></p>
+</td></tr><tr><td><p><strong>#SET DEC LR SOLL</strong></p>
+<p><strong>#VECTORVEL ON / OFF</strong></p>
+<p><strong>#VECTORACC ON / OFF</strong></p>
+<p><strong>#INIT MAKRO TAB</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-416e-43af-895b-8a2c4996efa1">#CHANNEL INIT [...]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-8efe-41ed-a5c9-a74cbca3b22d">#VECTOR LIMIT ON / OFF [...]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-8efe-41ed-a5c9-a74cbca3b22d">#VECTOR LIMIT ON / OFF [...]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-1775-49a6-85aa-a5f281622bcb">#INIT MACRO TAB</a></p>
+</td><td><p><strong>V2.10.1504.00</strong></p>
+<p><strong>V2.10.1507.02</strong></p>
+<p><strong>V2.10.1507.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>G200 #ACHSE […]</strong></p>
+<p><strong>G201 #ACHSE […]</strong></p>
+<p><strong>G202 #ACHSE […]</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-7c89-4bba-9d83-c212669bf573">G200 X.. Y..</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-779e-4707-84a0-2f9cee2f875c">G201 X.. Y..</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-779e-4707-84a0-2f9cee2f875c">G202 X.. Y..</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#GET IPO OFFSET</strong></p>
+<p><strong>#SET OFFSET [...] X</strong></p>
+<p><strong>#SET HR [...] X</strong></p>
+<p><strong>#SET TIP [...] X</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-19a1-4f1c-b5de-51790614047a">#GET MANUAL OFFSETS</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-383e-42d9-8df3-7b5bfb72a795">#MANUAL LIMITS […]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-fdc0-4325-9f88-1e19ab717b31">#HANDWHEEL [...]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-c72a-475d-9f41-b90cdb1693d4">#JOG CONT [...]</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET JOG [...] X</strong></p>
+<p><strong>#SET IPO SOLLPOS […]</strong></p>
+<p><strong>#SET SLOPE PROFIL […]</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-76e3-4198-a386-cdba73228cef">#JOG INCR [...]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-d692-4bf8-b0fc-a6a7c104f2cf">#GET CMDPOS […]</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-411b-4f53-b61c-575f89dc663c">#SLOPE … […]</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET ASPLINE STARTTANG X.. Y..</strong></p>
+<p><strong>#SET ASPLINE ZIELTANG X.. Y..</strong></p>
+<p><strong>#SET ASPLINE MODE [...]</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-649f-4478-9b82-378311b92e67">#AKIMA STARTVECTOR X.. Y..</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-a32d-42c3-989e-fc877c86eb94">#AKIMA ENDVECTOR X.. Y..</a></p>
+<p><a href="ms-xhelp:///?Id=beckhoff-ad56-485d-9111-2a02071fe82a">#AKIMA TRANS [...]</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+<p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET CORNER PARAM [...]</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-5922-4927-90d4-7b2e36885812">#CORNER PARAM [...]</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET TANGFEED RMIN [...]</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-0c20-4a9b-b914-bfc65a1d8109">#TANGFEED [...]</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET SPLINE ON / OFF</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-d205-4a00-9676-cb8ba3b01596">#SPLINE ON</a><strong> / </strong><a href="ms-xhelp:///?Id=beckhoff-eae3-43c9-a7a8-1009f6923dc4">OFF</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET SPLINETYPE AKIMA</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-6cee-4087-9729-3e96b43a8d52">#SPLINE TYPE AKIMA</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#SET SPLINETYPE BSPLINE</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-5243-4bb4-ab89-f5cb5495f2af">#SPLINE TYPE BSPLINE</a></p>
+</td><td><p><strong>V2.11.2010.02</strong></p>
+</td></tr><tr><td><p><strong>#RTCP ON / OFF</strong></p>
+</td><td><p><a href="ms-xhelp:///?Id=beckhoff-1574-4c8d-a477-08235be45bf8">#TRAFO ON / OFF</a></p>
+</td><td><p><strong>all versions</strong></p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-416e-43af-895b-8a2c4996efa1"></a><a href="ms-xhelp:///?Id=beckhoff-1775-49a6-85aa-a5f281622bcb"></a><a href="ms-xhelp:///?Id=beckhoff-7c89-4bba-9d83-c212669bf573"></a><a href="ms-xhelp:///?Id=beckhoff-779e-4707-84a0-2f9cee2f875c"></a><a href="ms-xhelp:///?Id=beckhoff-383e-42d9-8df3-7b5bfb72a795"></a><a href="ms-xhelp:///?Id=beckhoff-fdc0-4325-9f88-1e19ab717b31"></a><a href="ms-xhelp:///?Id=beckhoff-c72a-475d-9f41-b90cdb1693d4"></a><a href="ms-xhelp:///?Id=beckhoff-76e3-4198-a386-cdba73228cef"></a><a href="ms-xhelp:///?Id=beckhoff-d692-4bf8-b0fc-a6a7c104f2cf"></a><a href="ms-xhelp:///?Id=beckhoff-411b-4f53-b61c-575f89dc663c"></a><a href="ms-xhelp:///?Id=beckhoff-649f-4478-9b82-378311b92e67"></a><a href="ms-xhelp:///?Id=beckhoff-a32d-42c3-989e-fc877c86eb94"></a><a href="ms-xhelp:///?Id=beckhoff-ad56-485d-9111-2a02071fe82a"></a><a href="ms-xhelp:///?Id=beckhoff-5922-4927-90d4-7b2e36885812"></a><a href="ms-xhelp:///?Id=beckhoff-0c20-4a9b-b914-bfc65a1d8109"></a><a href="ms-xhelp:///?Id=beckhoff-d205-4a00-9676-cb8ba3b01596"></a><a href="ms-xhelp:///?Id=beckhoff-eae3-43c9-a7a8-1009f6923dc4"></a><a href="ms-xhelp:///?Id=beckhoff-6cee-4087-9729-3e96b43a8d52"></a><a href="ms-xhelp:///?Id=beckhoff-5243-4bb4-ab89-f5cb5495f2af"></a><a href="ms-xhelp:///?Id=beckhoff-1574-4c8d-a477-08235be45bf8"></a><a href="ms-xhelp:///?Id=beckhoff-8efe-41ed-a5c9-a74cbca3b22d"></a><a href="ms-xhelp:///?Id=beckhoff-19a1-4f1c-b5de-51790614047a"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

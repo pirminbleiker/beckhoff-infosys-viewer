@@ -1,0 +1,43 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117386763" /><meta name="releaseid" content="117386763" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Gantry mode</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Gantry mode" /><meta name="Microsoft.Help.Id" content="beckhoff-466e-4a4a-a730-368e19bdac54" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ec61-4d8a-a331-f97b33ac38d9" /><meta name="Microsoft.Help.TOCOrder" content="27313" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Gantry mode" /><meta name="Microsoft.Help.F1" content="mode Gantry" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Gantry mode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.mode Gantry" /><meta name="Microsoft.Help.Keywords" content="Gantry" /><meta name="Microsoft.Help.Keywords" content="mode" /><meta name="System.Keywords" content="Gantry" /><meta name="System.Keywords" content="mode" /><meta name="Description" content="Additional monitoring mechanisms apply to gantry axes with regard to the deviation of axis positions and special strategies for compensating these deviations ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117386763" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117386763" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-117386763"><h1 class="heading" style="color:black;">Gantry mode</h1><p>Additional monitoring mechanisms apply to gantry axes with regard to the deviation of axis positions and special strategies for compensating these deviations. Static (also mechanical) gantry mode is defined by configuration because the axes are firmly coupled to one another due to the machine structure. Dynamic (also programmable) gantry mode can be defined in the NC program. The axis parameters listed in the following table must be assigned depending on the type of gantry mode:</p><div class="p"></div><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 44.2%;"></col><col style="width: 28.3%;"></col><col style="width: 27.4%;"></col></colgroup><tbody><tr><td><p><strong>Parameter</strong></p>
+</td><td><p><strong>Static</strong><br /><strong>gantry mode *</strong></p>
+</td><td><p><strong>Dynamic</strong><br /><strong>gantry operation</strong></p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-a189-470c-88b9-94ca9650d3af">gantry_ax_nr</a></p>
+</td><td><p><strong>X</strong></p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-154a-4714-88a4-8e57eccaaf40">gantry_max_diff_resetable</a></p>
+</td><td><p><strong>X</strong></p>
+</td><td><p><strong>X</strong></p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-cdb4-4028-bcdf-6fee587ed61b">gantry_max_diff_reset_locked</a></p>
+</td><td><p><strong>X</strong></p>
+</td><td><p><strong>X</strong></p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-1e97-46f5-801b-0846500e305e">gantry_offset</a></p>
+</td><td><p><strong>X</strong></p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-80f3-49ad-b1d1-fd021411adad">gantry_vb_korr</a></p>
+</td><td><p><strong>X</strong></p>
+</td><td><p><strong>X</strong></p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-25f4-4fed-8268-e2634e3af5f5">gantry_diff_check_without_homing</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-123b-43ef-a056-450fbfe9a068">gantry_synchronous_slave_homing</a><br />(only for SERCOS drives)</p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-10c6-458b-a007-0d7b6a3c2273">cnc_controlled_stop_after_error</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-f478-4142-80a4-66bc67f85e41">gantry_on_mode</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-f042-4000-9dd2-d132a1876843">gantry_max_homing_dist</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-e0b5-459d-975b-de7d0625276d">gantry_slave_no_homing</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-c4d6-49bc-8173-5b3b2d6ee2a9">gantry_independent_set_refpos</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p><a href="ms-xhelp:///?Id=beckhoff-ba3b-4882-8d96-27d459109157">gantry_slave_relative_homing</a></p>
+</td><td><p>X</p>
+</td><td><p class="text-center"> </p>
+</td></tr></tbody></table><p>*In static gantry mode the corresponding axis mode bit must additionally be set for the master and slave axes (<a href="ms-xhelp:///?Id=beckhoff-fe9e-45bf-853b-474ebf2529b9">P-AXIS-00018</a>).</p><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a189-470c-88b9-94ca9650d3af"></a><a href="ms-xhelp:///?Id=beckhoff-154a-4714-88a4-8e57eccaaf40"></a><a href="ms-xhelp:///?Id=beckhoff-cdb4-4028-bcdf-6fee587ed61b"></a><a href="ms-xhelp:///?Id=beckhoff-1e97-46f5-801b-0846500e305e"></a><a href="ms-xhelp:///?Id=beckhoff-80f3-49ad-b1d1-fd021411adad"></a><a href="ms-xhelp:///?Id=beckhoff-25f4-4fed-8268-e2634e3af5f5"></a><a href="ms-xhelp:///?Id=beckhoff-123b-43ef-a056-450fbfe9a068"></a><a href="ms-xhelp:///?Id=beckhoff-10c6-458b-a007-0d7b6a3c2273"></a><a href="ms-xhelp:///?Id=beckhoff-f478-4142-80a4-66bc67f85e41"></a><a href="ms-xhelp:///?Id=beckhoff-f042-4000-9dd2-d132a1876843"></a><a href="ms-xhelp:///?Id=beckhoff-e0b5-459d-975b-de7d0625276d"></a><a href="ms-xhelp:///?Id=beckhoff-ba3b-4882-8d96-27d459109157"></a><a href="ms-xhelp:///?Id=beckhoff-c4d6-49bc-8173-5b3b2d6ee2a9"></a><a href="ms-xhelp:///?Id=beckhoff-42f5-4fc5-92c6-5acd3ee8829e"></a><a href="ms-xhelp:///?Id=beckhoff-fe9e-45bf-853b-474ebf2529b9"></a><a href="ms-xhelp:///?Id=beckhoff-a189-470c-88b9-94ca9650d3af"></a><a href="ms-xhelp:///?Id=beckhoff-154a-4714-88a4-8e57eccaaf40"></a><a href="ms-xhelp:///?Id=beckhoff-cdb4-4028-bcdf-6fee587ed61b"></a><a href="ms-xhelp:///?Id=beckhoff-1e97-46f5-801b-0846500e305e"></a><a href="ms-xhelp:///?Id=beckhoff-80f3-49ad-b1d1-fd021411adad"></a><a href="ms-xhelp:///?Id=beckhoff-25f4-4fed-8268-e2634e3af5f5"></a><a href="ms-xhelp:///?Id=beckhoff-123b-43ef-a056-450fbfe9a068"></a><a href="ms-xhelp:///?Id=beckhoff-10c6-458b-a007-0d7b6a3c2273"></a><a href="ms-xhelp:///?Id=beckhoff-f478-4142-80a4-66bc67f85e41"></a><a href="ms-xhelp:///?Id=beckhoff-f042-4000-9dd2-d132a1876843"></a><a href="ms-xhelp:///?Id=beckhoff-e0b5-459d-975b-de7d0625276d"></a><a href="ms-xhelp:///?Id=beckhoff-ba3b-4882-8d96-27d459109157"></a><a href="ms-xhelp:///?Id=beckhoff-c4d6-49bc-8173-5b3b2d6ee2a9"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

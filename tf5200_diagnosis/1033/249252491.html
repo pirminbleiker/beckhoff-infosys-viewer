@@ -1,0 +1,55 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="249252491" /><meta name="releaseid" content="249252491" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Dimensions identifiers</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Dimensions identifiers" /><meta name="Microsoft.Help.Id" content="beckhoff-73fa-4a20-a20f-346e6ab90981" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-fb6c-411f-897e-d20135f4fe1c" /><meta name="Microsoft.Help.TOCOrder" content="20525" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Dimensions identifiers" /><meta name="Microsoft.Help.F1" content="identifiers Dimensions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Dimensions identifiers" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.identifiers Dimensions" /><meta name="Microsoft.Help.Keywords" content="Dimensions" /><meta name="Microsoft.Help.Keywords" content="identifiers" /><meta name="System.Keywords" content="Dimensions" /><meta name="System.Keywords" content="identifiers" /><meta name="Description" content="The following identifiers have been introduced to simplify the presentation ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="249252491" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="249252491" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-249252491"><h1 class="heading" style="color:black;">Dimensions identifiers</h1><p>The following identifiers have been introduced to simplify the presentation of diagnostic values: </p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 1.75cm;"></col><col style="width: 7.25cm;"></col><col style="width: 8.75cm;"></col></colgroup><tbody><tr><td><p><strong>Flag</strong></p>
+</td><td><p><strong>Description </strong></p>
+</td><td><p><strong>Example</strong></p>
+</td></tr><tr><td><p><strong>0</strong></p>
+</td><td><p><strong>Dimensionless</strong><br />No dimension is available for the value provided.</p>
+</td><td><p>Index, internal computing quantity</p>
+</td></tr><tr><td><p><strong>1</strong></p>
+</td><td><p><strong>Position</strong> in 0,1 µm or 0,0001 °</p>
+</td><td><p>Travel over a software limit switch</p>
+</td></tr><tr><td><p><strong>2</strong></p>
+</td><td><p><strong>Velocity</strong> <br />in µm / s or 0,001 ° / s</p>
+</td><td><p>Programming of a negative speed </p>
+</td></tr><tr><td><p><strong>3</strong></p>
+</td><td><p><strong>Acceleration</strong> <br />in mm / s^2 or ° / s^2</p>
+</td><td><p>Acceleration exceeds the maximum permitted axis acceleration</p>
+</td></tr><tr><td><p><strong>4</strong></p>
+</td><td><p><strong>Jerk</strong> in mm / s^3 or ° / s^3</p>
+</td><td><p>Exceeding of the maximum permitted axis jerk</p>
+</td></tr><tr><td><p><strong>5</strong></p>
+</td><td><p><strong>Time</strong> in µs</p>
+</td><td><p>Inadmissible assignment of the cycle or ramp time</p>
+</td></tr><tr><td><p><strong>6</strong></p>
+</td><td><p><strong>Percentage</strong> <br />as a percentage factor with in 0.1 %</p>
+</td><td><p>Negative percentage acceleration weighting specified</p>
+</td></tr><tr><td><p><strong>7</strong></p>
+</td><td><p><strong>Address</strong></p>
+</td><td><p>Inadmissible address, access to address</p>
+</td></tr><tr><td><p><strong>8</strong></p>
+</td><td><p><strong>Increments</strong><br />The value is a position in the dimension increments.</p>
+</td><td><p>Inadmissible grid of the compensation value intervals in the case of SSFK</p>
+</td></tr><tr><td><p><strong>9</strong></p>
+</td><td><p><strong>Feed rate per revolution</strong> in 0.1 µm / rev.</p>
+</td><td><p>Programmed feed rate per revolution low small</p>
+</td></tr><tr><td><p><strong>10</strong></p>
+</td><td><p><strong>Cutting speed</strong> in µm / s</p>
+</td><td><p>Programmed cutting speed too small</p>
+</td></tr><tr><td><p><strong>11</strong></p>
+</td><td><p><strong>Path resolution</strong> in increments / 0.1 µm</p>
+</td><td><p>Current path resolution of an axis</p>
+</td></tr><tr><td><p><strong>12</strong></p>
+</td><td><p><strong>Increments per revolution</strong><br />The value is the number of increments per revolution, the measurement system is providing</p>
+</td><td><p>Feed forward control of profibus drives</p>
+</td></tr><tr><td><p><strong>13</strong></p>
+</td><td><p><strong>Byte</strong><br />The value is the minimum number of bytes required for certain functionalities. </p>
+</td><td><p>Configurable memory for forward-/backward on path</p>
+</td></tr><tr><td><p><strong>14</strong></p>
+</td><td><p><strong>Proportional gain</strong></p>
+</td><td><p>Kv-factor in the position control loop</p>
+</td></tr><tr><td><p><strong>15</strong></p>
+</td><td><p><strong>Frequency</strong> in Hz</p>
+</td><td><p>Filter cut off frequency is zero (nil).</p>
+</td></tr><tr><td><p><strong>16</strong></p>
+</td><td><p><strong>Motor load</strong> in kg or kg*m^2</p>
+</td><td><p>Invalid value for motor load.</p>
+</td></tr></tbody></table><p>The specified units can be used to display error messages.</p><div class="p"></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

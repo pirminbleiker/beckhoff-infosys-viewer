@@ -1,0 +1,36 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="285654283" /><meta name="releaseid" content="285654283" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Configuration</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Configuration" /><meta name="Microsoft.Help.Id" content="beckhoff-a9be-4763-a934-167dbb0d068a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-10f8-4c0a-8f6e-77fc413391cc" /><meta name="Microsoft.Help.TOCOrder" content="28978" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Configuration" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Configuration" /><meta name="Microsoft.Help.Keywords" content="Dynamic gantry mode" /><meta name="System.Keywords" content="Dynamic gantry mode" /><meta name="Description" content="Additional monitoring mechanisms to monitor the deviation of axis positions and special strategies to compensate for these deviations apply to gantry axes ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Restore (P-CHAN-00105)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="285654283" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="285654283" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-422b-9299-1b314d79dbe0">TF5200 | Gantry operation</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-285654283"><h1 class="heading" style="color:black;">Configuration</h1><h2 class="subheading"><strong>Dynamic gantry mode</strong></h2><p>Additional monitoring mechanisms to monitor the deviation of axis positions and special strategies to compensate for these deviations apply to gantry axes.</p><p>Dynamic gantry mode can be defined in the NC program. In addition, the axis and channel parameters listed in the table below must be assigned:</p><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 4.00cm;"></col><col style="width: 7.50cm;"></col><col style="width: 6.50cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Parameter</strong></p>
+</td><td><p><strong>Required for dynamic</strong><br /><strong>Gantry mode</strong></p>
+</td></tr><tr><td><p>P-AXIS-00070</p>
+</td><td><p>gantry_ax_nr</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p>P-AXIS-00072</p>
+</td><td><p>gantry_max_diff_resetable</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>P-AXIS-00071</p>
+</td><td><p>gantry_max_diff_reset_locked</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>P-AXIS-00073</p>
+</td><td><p>gantry_offset</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p>P-AXIS-00074</p>
+</td><td><p>gantry_slave_no_homing</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p>P-AXIS-00075</p>
+</td><td><p>gantry_vb_korr</p>
+</td><td><p>X</p>
+</td></tr><tr><td><p>P-AXIS-00249</p>
+</td><td><p>gantry_diff_check_without_homing</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p>P-AXIS-00253</p>
+</td><td><p>gantry_synchronous_slave_homing **</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p>P-AXIS-00254</p>
+</td><td><p>cnc_controlled_stop_after_error **</p>
+</td><td><p class="text-center"> </p>
+</td></tr></tbody></table><p>**only for SERCOS-drives</p><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 4.00cm;"></col><col style="width: 7.50cm;"></col><col style="width: 6.50cm;"></col></colgroup><tbody><tr><td><p>P-CHAN-00104</p>
+</td><td><p>restore_coupling_after_reset</p>
+</td><td><p>Restore coupling after reset</p>
+</td></tr><tr><td><p>P-CHAN-00105</p>
+</td><td><p>preserve_coupling_after_prog_end</p>
+</td><td><p>Restore coupling at program end</p>
+</td></tr></tbody></table><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

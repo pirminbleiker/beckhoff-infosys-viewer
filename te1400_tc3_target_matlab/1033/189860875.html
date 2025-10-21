@@ -1,0 +1,54 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="189860875" /><meta name="releaseid" content="63050394973047819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Data exchange (Tc Interfaces)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Data exchange (Tc Interfaces)" /><meta name="Microsoft.Help.Id" content="beckhoff-f308-4847-8979-fdb9491a7536" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f11f-48c2-8dfe-2faacd1693ed" /><meta name="Microsoft.Help.TOCOrder" content="7637" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Data exchange (Tc Interfaces)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Data exchange (Tc Interfaces)" /><meta name="Microsoft.Help.Keywords" content="Configuration in Simulink" /><meta name="System.Keywords" content="Configuration in Simulink" /><meta name="Description" content="Depending on the Simulink model, there are several groups of internal variables in addition to the input and output variables ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE1400 | Target for Simulink®" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="189860875" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="189860875" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-0d90-439c-8c4b-a391fc5e4f62">TE1400 | TwinCAT 3 Target for Simulink®</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-189860875"><h1 class="heading" style="color:black;">Data exchange (Tc Interfaces)</h1><div class="textmodule" id="190090763"><h2 class="subheading">Configuration in Simulink</h2><p>Depending on the Simulink model, there are several groups of internal variables in addition to the input and output variables. ADS access and the process image type can be configured as required. These settings affect how the variables are linked with other process images in the TwinCAT development environment, and how they can exchange data. The following groups can be configured:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.6%;"></col><col style="width: 86.3%;"></col></colgroup><thead><tr><th><p class="text-left">Group</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Input</p>
+</td><td><p class="text-left">Model inputs</p>
+</td></tr><tr><td><p class="text-left">Output</p>
+</td><td><p class="text-left">Model outputs</p>
+</td></tr><tr><td><p class="text-left">Parameter</p>
+</td><td><p class="text-left">Model-specific parameters: Parameters of Simulink blocks that can be "set"</p>
+</td></tr><tr><td><p class="text-left">BlockIO</p>
+</td><td><p class="text-left">Global output signals of Simulink blocks: Internal signals for which a "test point" was set or which were declared as global due to code optimizations of the code generator.</p>
+</td></tr><tr><td><p class="text-left">ContState</p>
+</td><td><p class="text-left">Continuous state variables</p>
+</td></tr><tr><td><p class="text-left">DWork</p>
+</td><td><p class="text-left">Time-discrete state variables</p>
+</td></tr></tbody></table><div class="p"></div><p>On the configuration page <strong>TC Interface</strong> in the coder settings, there are several possible settings for each of these variable groups. The options available for selection depend on the group, i.e. not all the described options are available in all cases:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 16.6%;"></col><col style="width: 24.2%;"></col><col style="width: 59.1%;"></col></colgroup><thead><tr><th><p class="text-left">Parameter</p></th><th colspan="2"><p class="text-left">Options</p></th></tr></thead><tbody><tr><td rowspan="2"><p class="text-left"><em>GROUP </em>access</p>
+<p class="text-left">(checkbox)</p>
+</td><td><p class="text-left">TRUE</p>
+</td><td><p class="text-left">The module enables access to variables of this group.</p>
+</td></tr><tr><td><p class="text-left">FALSE</p>
+</td><td><p class="text-left">The module denies access to variables of this group.</p>
+</td></tr><tr><td rowspan="6"><p class="text-left">ADS access</p>
+</td><td colspan="2"><p class="text-left">Only relevant if "<em>GROUP </em>access"=TRUE</p>
+</td></tr><tr><td><p class="text-left">No ADS access</p>
+</td><td><p class="text-left">No ADS access</p>
+</td></tr><tr><td><p class="text-left">ReadOnly_NoSymbols</p>
+</td><td><p class="text-left">No ADS write access,</p>
+<p class="text-left">ADS communication is only possible via the Index group and the Index Offset information</p>
+</td></tr><tr><td><p class="text-left">ReadWrite_NoSymbols</p>
+</td><td><p class="text-left">Full ADS access,</p>
+<p class="text-left">ADS communication is only possible via the Index group and the Index Offset information</p>
+</td></tr><tr><td><p class="text-left">ReadOnly_CreateSymbols</p>
+</td><td><p class="text-left">No ADS write access,</p>
+<p class="text-left">ADS symbol information is generated</p>
+</td></tr><tr><td><p class="text-left">ReadWrite_CreateSymbols</p>
+</td><td><p class="text-left">Full ADS access,</p>
+<p class="text-left">ADS symbol information is generated</p>
+</td></tr><tr><td rowspan="7"><p class="text-left">Process image</p>
+</td><td colspan="2"><p class="text-left">Only relevant if "<em>GROUP </em>access"=TRUE</p>
+</td></tr><tr><td><p class="text-left">No DataArea</p>
+</td><td><p class="text-left">Link to DataArea or I/O: no</p>
+<p class="text-left">Link to DataPointer: no</p>
+</td></tr><tr><td><p class="text-left">Standard DataArea</p>
+</td><td><p class="text-left">Link to DataArea or I/O: no</p>
+<p class="text-left">Link to DataPointer: yes</p>
+</td></tr><tr><td><p class="text-left">Input-Destination DataArea</p>
+</td><td><p class="text-left">Link to DataArea or I/O: yes</p>
+<p class="text-left">Link to DataPointer: yes</p>
+</td></tr><tr><td><p class="text-left">Output-Source DataArea</p>
+</td><td><p class="text-left">Link to DataArea or I/O: yes</p>
+<p class="text-left">Link to DataPointer: yes</p>
+</td></tr><tr><td><p class="text-left">Internal DataArea</p>
+</td><td><p class="text-left">Link to DataArea or I/O: no</p>
+<p class="text-left">Link to DataPointer: no</p>
+</td></tr><tr><td><p class="text-left">Retain DataArea</p>
+</td><td><p class="text-left">Enables linking to a "retain handler" (see retain data) for remanent data management.</p>
+</td></tr></tbody></table><div class="p"></div><p>The above setting options can be realized in the following mask via the corresponding drop-down lists.</p><div class="p"></div><figure class="img_original"><img src="/te1400_tc3_target_matlab/1033/Images/png/18014398699406219__Web.png" width="1133" height="749" alt="50090271" /></figure><div class="p"></div><p>The <strong>restore default settings </strong>option can be used to undo all changes and reset the default settings. The default settings are shown in the diagram above.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-fd3d-4ccf-bcbc-eaddf7b4f4bb"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-fd3d-4ccf-bcbc-eaddf7b4f4bb">Retain data</a></li></ul></div><div class="linklist-container"><div class="linklist-title">See also</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-fd3d-4ccf-bcbc-eaddf7b4f4bb">Retain data</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

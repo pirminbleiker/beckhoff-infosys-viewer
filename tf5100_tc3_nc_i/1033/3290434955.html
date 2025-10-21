@@ -1,0 +1,82 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3290434955" /><meta name="releaseid" content="9007202545175947" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Tool Data</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Tool Data" /><meta name="Microsoft.Help.Id" content="beckhoff-8b94-4bb5-b094-eae1d6911054" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-fff6-4e95-b90f-da452162a0f3" /><meta name="Microsoft.Help.TOCOrder" content="19559" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Tool Data" /><meta name="Microsoft.Help.F1" content="Data Tool" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Tool Data" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Data Tool" /><meta name="Microsoft.Help.Keywords" content="Writing of tool data" /><meta name="Microsoft.Help.Keywords" content="Reading tool data from the parts program" /><meta name="System.Keywords" content="Writing of tool data" /><meta name="System.Keywords" content="Reading tool data from the parts program" /><meta name="Description" content="The NC has 255 memory locations (D1 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5100 | NC I" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3290434955" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3290434955" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-3290434955"><h1 class="heading" style="color:black;">Tool Data</h1><p>The NC has 255 memory locations (D1..D255) available for each channel for tool data. The parameters for the tool data can be written directly in the XAE. The data is saved as an ASCII file (&lt;channel ID&gt;.wz) which is kept in the TwinCAT\CNC directory. These files are automatically loaded when TwinCAT is started.</p><figure class="img_original"><img src="/tf5100_tc3_nc_i/1033/Images/jpg/9007202547281035__Web.jpg" width="197" height="281" alt="32715345" /></figure><div class="p"></div><figure class="img_original"><img src="/tf5100_tc3_nc_i/1033/Images/png/3292240395__Web.png" width="627" height="408" alt="26002650" /></figure><div class="p"></div><p>Currently two tool types are supported:</p><ul class="list"><li value="1">Drills</li><li value="2">Shaft Cutters</li></ul><p>The relevant columns (parameters) for this type of tool are described below.</p><p><strong>Drills</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Parameter</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0</p>
+</td><td><p class="text-left"><strong>Tool number</strong><br />When this D-word is called, a tool number that is specified here can be given at the same time.</p>
+</td></tr><tr><td><p class="text-left">1</p>
+</td><td><p class="text-left"><strong>Tool type</strong><br />The drill is <strong>type 10</strong>.</p>
+</td></tr><tr><td><p class="text-left">2</p>
+</td><td><p class="text-left"><strong>Geometry: Length</strong><br />Describes the length of the drill.</p>
+</td></tr><tr><td><p class="text-left">5</p>
+</td><td><p class="text-left"><strong>Wear: Length</strong><br />Describes the wear on the drill. The wear has to be given as a negative value, since it is added to the length.</p>
+</td></tr><tr><td><p class="text-left">8</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1494-4438-9f0f-82670acedff2">Cartesian tool displacement</a> in X direction</p>
+</td></tr><tr><td><p class="text-left">9</p>
+</td><td><p class="text-left">Cartesian tool displacement in Y direction</p>
+</td></tr><tr><td><p class="text-left">10</p>
+</td><td><p class="text-left">Cartesian tool displacement in Z direction</p>
+</td></tr></tbody></table><div class="p"></div><div class="p"></div><p><strong>Shaft Cutters</strong></p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Parameter</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">0</p>
+</td><td><p class="text-left"><strong>Tool number</strong><br />When this D-word is called, a tool number that is specified here can be given at the same time.</p>
+</td></tr><tr><td><p class="text-left">1</p>
+</td><td><p class="text-left"><strong>Tool type</strong><br />The shaft cutter is <strong>type 20</strong></p>
+</td></tr><tr><td><p class="text-left">2</p>
+</td><td><p class="text-left"><strong>Geometry: Length</strong><br />Length of the shaft cutter.</p>
+</td></tr><tr><td><p class="text-left">4</p>
+</td><td><p class="text-left"><strong>Geometry: Radius</strong></p>
+</td></tr><tr><td><p class="text-left">5</p>
+</td><td><p class="text-left"><strong>Wear: Length</strong></p>
+</td></tr><tr><td><p class="text-left">7</p>
+</td><td><p class="text-left"><strong>Wear: Radius</strong></p>
+</td></tr><tr><td><p class="text-left">8</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1494-4438-9f0f-82670acedff2">Cartesian tool displacement</a> in X direction</p>
+</td></tr><tr><td><p class="text-left">9</p>
+</td><td><p class="text-left">Cartesian tool displacement in Y direction</p>
+</td></tr><tr><td><p class="text-left">10</p>
+</td><td><p class="text-left">Cartesian tool displacement in Z direction</p>
+</td></tr></tbody></table><div class="p"></div><div class="textmodule" id="3290449291"><h2 class="subheading">Writing of tool data</h2><p>
+          <strong>Editing tool data with the </strong>
+          XAE
+        </p><p>As already mentioned, the tool data can be written directly from the XAE.<strong></strong> To do this, edit the window shown above.</p><p>
+          <strong>Parameterization of tool data via the PLC</strong>
+        </p><p>In addition, tool data can be read and written from the PLC with the function block <a href="ms-xhelp:///?Id=beckhoff-2cd2-422a-adba-a3e6d8c7676a">ItpWriteToolDescEx</a>.</p><p>
+          <strong>Writing tool data from the parts program</strong>
+        </p><p>In some applications, it is more convenient to write the tool data directly from the part program.</p><p>The tool set to be overwritten must not be active during the write process. This means, for example, if tool radius compensation with parameter set D10 is active, this cannot be overwritten, as long as D10 is still selected.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">Command</p>
+                </td><td>
+                  <p class="text-left">#set ToolParam(&lt;Zeile&gt;; &lt;Spalte&gt;;&lt;Wert&gt;)#</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;line&gt;</p>
+                </td><td>
+                  <p class="text-left">Describes the tool parameter line (1..255)<br />Corresponds to the D number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;column&gt;</p>
+                </td><td>
+                  <p class="text-left">Column to be written (0..15)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;value&gt;</p>
+                </td><td>
+                  <p class="text-left">Parameter value to be transmitted</p>
+                </td></tr></tbody></table><div class="p"></div><p>
+          <em>Sample:</em>
+        </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290449291-12cc')" id="3290449291-12cc_b"></button><code id="3290449291-12cc">N10 G0 X0 Y0 Z0<br />N20 G01 X100 F60000<br />N30 R1=10 R2=4 R3=20.3<br />N40 #set ToolParam(10; 0; 5)# #set ToolParam(10;1;20)#<br />N50 #set ToolParam(R1; R2; R3)#<br />N60 G41 X200 Y D10<br />... </code></pre><div class="p"></div><p>
+          <span class="embedded-safety"><span class="emb-safety-sig-notice">Notice</span> No formulas may be transmitted as parameters. Writing of the tool data does not require a decoder stop.</span>
+        </p><h2 class="subheading">Reading tool data from the parts program</h2><p>This command can be used to assign tool data to an R-parameter.</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">Command</p>
+                </td><td>
+                  <p class="text-left">#get ToolParam(&lt;line&gt;; &lt;column&gt;;&lt;R-Param&gt;)#</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;line&gt;</p>
+                </td><td>
+                  <p class="text-left">Writes to the tool parameter line (1..255); this corresponds to the D number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;column&gt;</p>
+                </td><td>
+                  <p class="text-left">Column to be written (0..15)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Parameter &lt;R-Param&gt;</p>
+                </td><td>
+                  <p class="text-left">R-parameter in which the date is entered</p>
+                </td></tr></tbody></table><div class="p"></div><p>
+          <em>Sample:</em>
+        </p><pre class="cc codeblock"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('3290449291-20cc')" id="3290449291-20cc_b"></button><code id="3290449291-20cc">N10 G0 X0 Y0 Z0<br />N20 G01 X100 F60000<br />N30 R1=10 R2=4<br />N40 #get ToolParam(10; 0; R5)# #getToolParam(10;1;R20)#<br />N50 #get ToolParam(R1; R2; R3)#<br />N60 G41 X200 Y D10<br />... </code></pre><div class="p"></div><p>
+          <em>Notes:</em>
+        </p><p>
+          <span class="embedded-safety"><span class="emb-safety-sig-notice">Notice</span> No formulas may be transmitted as parameters. Reading of the tool data does not require a decoder stop.</span>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2cd2-422a-adba-a3e6d8c7676a"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

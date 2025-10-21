@@ -1,0 +1,53 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242835851" /><meta name="releaseid" content="45035996516540811" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ITcSmTreeItem::CreateChild</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ITcSmTreeItem::CreateChild" /><meta name="Microsoft.Help.Id" content="beckhoff-2926-4e82-abf1-02059fdd5d0a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a9b6-40e6-9019-e8a96e31923a" /><meta name="Microsoft.Help.TOCOrder" content="50955" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ITcSmTreeItem::CreateChild" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Values" /><meta name="Microsoft.Help.Keywords" content="Optional vInfo parameter" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Values" /><meta name="System.Keywords" content="Optional vInfo parameter" /><meta name="Description" content="Creates a child item on a parent node ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Automation Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242835851" lang="en-US" data-node-id="242835851" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-242835851"><h1 class="heading" style="color:black;">ITcSmTreeItem::CreateChild</h1><p>Creates a child item on a parent node. The child is being specified by its <a href="ms-xhelp:///?Id=beckhoff-2840-45cd-b168-c39f2db773ff">subtype</a>.</p><div class="textmodule" id="394641547"><div class="metalist"></div><pre class="prettyprint lang-cpp"><code>HRESULT CreateChild(BSTRbstrName,long nSubType, BSTRbstrBefore, VARIANT vInfo, ITcSmTreeItem**pipItem);</code> </pre></div><p>The following example demonstrates this behavior in better detail.</p><p><img style="vertical-align: baseline;" src="/tc3_automationinterface/1033/Images/png/243084043__en-US__Web.png" alt="53525537" /> </p><p>In this example, an EK1100 coupler is being added to an EtherCAT Master device (Device 1) in TwinCAT XAE. In Automation Interface, this could be done with the CreateChild() method. The parent node (Device 1 EtherCAT) has the item type '2' (TREEITEMTYPE_DEVICE). The sub type specifies the child item and therefore the EK1100, which is sub type '9099' (BOXTYPE_EXXXXX).</p><div class="textmodule" id="243434635"><h2 class="subheading">Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td><p class="text-left">bstrName</p></td><td><p class="text-left">[in] Item name of the new child item.</p></td></tr><tr><td><p class="text-left">nSubtype:</p></td><td><p class="text-left">[in] <a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66">S</a><a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66">ub type</a> of the new child item. The usable sub type depends on the <a href="ms-xhelp:///?Id=beckhoff-0b8b-4d1f-8073-f8d21ccb67a6">item type</a> (the category)of the parent tree item. For example, a PLC Functionblock may only be added to the item type PLCFOLDER and not to a DEVICE.</p></td></tr><tr><td><p class="text-left">bstrBefore</p></td><td><p class="text-left">[in, defaultvalue("")] If set, the parameter contains the name of another child item before that the new item should be inserted.</p></td></tr><tr><td><p class="text-left">vInfo</p></td><td><p class="text-left">[in, optional] An optional parameter with additional creation information, which depends on the <a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66">sub type</a>. The different dependencies are listed in the table below.</p></td></tr><tr><td><p class="text-left">pipItem</p></td><td><p class="text-left">[out, retval] Points to the location of a <a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a> interface pointer that receives the result.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c7eb-4cc9-adab-d9dfb91aef66"></a><a href="ms-xhelp:///?Id=beckhoff-0b8b-4d1f-8073-f8d21ccb67a6"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a></div></div><div class="textmodule" id="243436171"><h2 class="subheading">Return Values</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">S_OK</p>
+</td><td>
+<p class="text-left">function returns successfully.</p>
+</td></tr><tr><td>
+<p class="text-left">E_POINTER</p>
+</td><td>
+<p class="text-left">the location of the returning pointer is invalid</p>
+</td></tr><tr><td>
+<p class="text-left">TSM_E_INVALIDITEMSUBTYPE (0x98510003)</p>
+</td><td>
+<p class="text-left">the given sub type is invalid.</p>
+</td></tr><tr><td>
+<p class="text-left">TSM_E_ITEMNOTFOUND (0x98510001)</p>
+</td><td>
+<p class="text-left">The item <em>bstrBefore</em> was not found.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="243438731"><h2 class="subheading">Optional vInfo parameter</h2><p>Depending on theitem subtypeof the new child item,someadditional informationmay berequiredto create the child item. This information can be provided via the <em>vInfo</em> parameter.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Untergeordnetes Element: Element-Subtyp</p></th><th>
+<p class="text-left">vInfo-Parameter</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">E-Bus Box / Klemme / Modul (Element-Subtyp 9099)</p>
+</td><td>
+<p class="text-left">Contains the Identity Object (CoE 1018h, VendorId, ProductCode and optional RevisionNo and SerialNo) of the EtherCAT box. The type of the variant must be an array of LONG (VT_I4|VT_ARRAY, 2-4 elements). Alternatively contains a BSTR of the following formats (with %X = value in hex notation, e.g. "V00000002_P044c2c52_R00000000"):<br />Especially for Beckhoff E-Bus terminals / modules, please read the corresponding <a href="ms-xhelp:///?Id=beckhoff-4aa0-4f9a-b969-549c5ba67930">E-Bus article</a>.</p>
+</td></tr><tr><td>
+<p class="text-left">Interbus-Box. (Element-Subtyp 2002)</p>
+</td><td>
+<p class="text-left">Contains the IdentCode and LengthCode of the Interbus box. The type of the variant must be an unsigned short (VT_I2), the low byte contains the IdentCode the high byte the LengthCode.</p>
+</td></tr><tr><td>
+<p class="text-left">AX2000 (Element-Subtyp 5007)<br /> CANDrive (Element-Subtyp 5006)</p>
+</td><td>
+<p class="text-left">Optionally contains a bool value (VT_BOOL) and if set an additional variable for the `Following Error`will be created.</p>
+</td></tr><tr><td>
+<p class="text-left">DeviceNET (Element-Subtyp 5203)<br /> TcDNSSlave (Element-Subtyp 5250)<br /> CX1500 (Element-Subtyp 1042)<br /> FC520X Slave (Element-Subtyp 1043)</p>
+</td><td>
+<p class="text-left">Optionally contains the file path to an EDS file (VT_BSTR).</p>
+</td></tr><tr><td>
+<p class="text-left">BK3000 und alle übrigen PROFIBUS-Box-Typen</p>
+</td><td>
+<p class="text-left">Optionally contains the file path to an GSD file (VT_BSTR).</p>
+</td></tr><tr><td>
+<p class="text-left">Variable</p>
+</td><td>
+<p class="text-left">Optionally contains the bit address of the new variable. The type of the variant can be a SHORT or a LONG (VT_I2 or VT_I4).</p>
+</td></tr><tr><td>
+<p class="text-left">SPS-POU Funktionsblock (Element-Subtyp 604)</p>
+</td><td>
+<p class="text-left">Contains IEC language type as Integer, as defined by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>.</p>
+</td></tr><tr><td>
+<p class="text-left">SPS-POU Funktion (Element-Subtyp 603)</p>
+</td><td>
+<p class="text-left">Contains a string[2] array, which hols the following values:</p>
+<ul class="list-in-table"><li value="1">array[0] = IEC language type as Integer, as defined by <a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730">IECLANGUAGETYPES</a>.</li><li value="2">array[1] = return data type of function. May be any PLC data type, for example DINT, BOOL, ...</li></ul>
+
+</td></tr></tbody></table><p><br /></p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4aa0-4f9a-b969-549c5ba67930"></a><a href="ms-xhelp:///?Id=beckhoff-374e-4a3e-b94c-32cff8743730"></a></div></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,118 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1521735947" /><meta name="releaseid" content="9007200776476939" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Online configuration of the TwinCAT EAP device</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Online configuration of the TwinCAT EAP device" /><meta name="Microsoft.Help.Id" content="beckhoff-6ec2-4274-8d87-9168fdf87b23" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b275-46d7-9688-00c5d276a9d8" /><meta name="Microsoft.Help.TOCOrder" content="51054" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Online configuration of the TwinCAT EAP device" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Online configuration of the TwinCAT EAP device" /><meta name="Microsoft.Help.Keywords" content="Online" /><meta name="Microsoft.Help.Keywords" content="configuration" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="the" /><meta name="Microsoft.Help.Keywords" content="TwinCAT" /><meta name="Microsoft.Help.Keywords" content="EAP" /><meta name="Microsoft.Help.Keywords" content="device" /><meta name="System.Keywords" content="Online" /><meta name="System.Keywords" content="configuration" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="the" /><meta name="System.Keywords" content="TwinCAT" /><meta name="System.Keywords" content="EAP" /><meta name="System.Keywords" content="device" /><meta name="Description" content="The CANopen OD offers the great advantage of allowing the virtually unlimited online configuration of a TwinCAT EAP device via a standardized interface ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="EAP" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1521735947" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1521735947" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e078-47a6-a1cf-2e2a17a2da9e"><span>TE1000 | TwinCAT 3 EAP </span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1521735947"><h1 class="heading" style="color:black;">Online configuration of the TwinCAT EAP device</h1><p>The <em>CANopen OD</em> offers the great advantage of allowing the virtually unlimited online configuration of a TwinCAT EAP device via a standardized interface. Carrying out an online configuration means that the TwinCAT EAP device is already active and needs to be switched to a safe state before changing the configuration. No process data communication takes place in the safe state. </p><p>The configuration is done by setting parameters and takes place</p><ul class="list"><li value="1">via TwinCAT: <br />the values are then changed directly in the online Object Dictionary. <br />This is useful for commissioning of the system. The new value is set in the respective parameter by clicking on the corresponding row of the index to be parameterized and entering an appropriate value in the <em>Set Value </em>dialog. </li><li value="2">or from an application via ADS or AoE:<br />This is recommended for changes when the system is running or if no TwinCAT or operator is available.</li></ul><p>On the one hand, a change can exclusively concern the entries in existing objects of the <em>OD</em>. On the other, a change can result in the generation of new objects or the deletion of existing ones.</p><p><strong>Changing existing objects</strong></p><p>A change that concerns only existing objects serves the adaptation of the current operating behavior (e.g. transmission cycle, destination address, etc.) or to assign purpose-related names to individual objects for a better understanding. The steps that are necessary for such a change can best be illustrated with an example:</p><p><em>Changing the time interval with which a Publisher Variable is transmitted.</em></p><p>Let's assume that the EAP device is configured with a <em>TxPD</em> (0xD000) in which an interval of 10000 µs is configured as the <em>Cycle</em> <em>Time</em> and this interval is now to be enlarged to 30000 µs. In this case the following steps have to be carried out:</p><div class="procedural-instructions">
+<dl class="instructions">
+<dd class="schema-instruction"><span class="schema-instruction-number">1. </span>Place the EAP device in a safe state.<br />Set the object entry 0xF200:01 (<em>Control Word</em>) to the value 2 (=PreOperational)<br />Check object entry 0xF100:01 to ascertain whether the state is 2 (=PreOperational)<br />Carry out this check several times (polling) with a timeout of, for example, 200 ms. </dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">2. </span>Change the time interval of the TxPD to the new value<br />Set the object entry <em>Cycle Time</em> of the <em>TxPD</em> (0xD000:07) to the value 30000</dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">3. </span>Place the EAP device in its operative state again.<br />Set the object entry 0xF200:01 (<em>Control Word</em>) to the value 4 (=SafeOperational)<br />Check object entry 0xF100:01 to ascertain whether the state is 4 (=SafeOperational)<br />Carry out this check several times (polling) with a timeout of, for example, 200 ms. <br />Set the object entry 0xF200:01 (<em>Control Word</em>) to the value 8 (=Operational)<br />Check object entry 0xF100:01 to ascertain whether the state is 8 (=Operational)<br />Carry out this check several times (polling) with a timeout of, for example, 200 ms. </dd>
+</dl>
+
+</div><p><strong>Generation and deletion of objects</strong></p><p>The generation of new objects serves the extension of existing communication connections or the addition of new communication connections. This function makes it possible, for example, to establish a temporary communication connection between two controllers. Only the transmission and reception of the EAP device are briefly interrupted during the configuration phase. The processes of other components and modules of the controller are unaffected by this and can remain active throughout. </p><p>Objects are generated or deleted with the help of the objects <em>Frame List</em> (index 0xF020 – 0xF022) and <em>Bitmap</em> (index 0xF801) <br />There are a total of 512 entries in the <em>Frame List</em> objects – exactly as many as the maximum possible number of <em>TxFrame</em> objects (see index 0xF020 in <a href="ms-xhelp:///?Id=beckhoff-abf9-4896-8a9c-3f76ffca80e4">The EAP Object Dictionary (subprofile 1000)</a>). Each entry is thus assigned precisely one <em>TxFrame</em> object. The value 1000 (sub-profile number) is then saved in the corresponding entry for each existing <em>TxFrame</em> object. All other entries have the value 0. Let's assume that there are three <em>TxFrames</em> with the indices 0x8000, 0x8008 and 0x87F0. The assignment is then to be understood as follows:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 8.9%;"></col><col style="width: 32.8%;"></col><col style="width: 15.6%;"></col><col style="width: 42.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">No.</p></th><th>
+<p class="text-left">Frame List entries  </p></th><th>
+<p class="text-left">Value</p></th><th>
+<p class="text-left">Assigned TxFrame object</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">1</p>
+</td><td>
+<p class="text-left">0xF020:01</p>
+</td><td>
+<p class="text-left">1000</p>
+</td><td>
+<p class="text-left">0x8000</p>
+</td></tr><tr><td>
+<p class="text-left">2</p>
+</td><td>
+<p class="text-left">0xF020:02</p>
+</td><td>
+<p class="text-left">1000</p>
+</td><td>
+<p class="text-left">0x8008</p>
+</td></tr><tr><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">…</p>
+</td></tr><tr><td>
+<p class="text-left">254</p>
+</td><td>
+<p class="text-left">0xF020:254</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">0x87E8</p>
+</td></tr><tr><td>
+<p class="text-left">255</p>
+</td><td>
+<p class="text-left">0xF021:01</p>
+</td><td>
+<p class="text-left">1000</p>
+</td><td>
+<p class="text-left">0x87F0</p>
+</td></tr><tr><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">…</p>
+</td></tr><tr><td>
+<p class="text-left">512</p>
+</td><td>
+<p class="text-left">0xF022:04</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">0x8FF8</p>
+</td></tr></tbody></table><p>The corresponding <em>TxFrame</em> objects are generated as soon as the value of an entry is set to 1000. The object is deleted again when the value is reset to 0. </p><p>With the exception of <em>TxFrames</em> a separate entry exists for each dynamic object type in the object <em>Bitmap</em>. Accordingly, six entries are to be found (excluding the entry 0 – see index 0xF801 in <a href="ms-xhelp:///?Id=beckhoff-abf9-4896-8a9c-3f76ffca80e4">The EAP Object Dictionary (subprofile 1000)</a>). An entry contains a bit field of a sufficient length to be able to save the maximum number of objects of the corresponding object type in unary notation.</p><p>Let's assume that there are three <em>TxPD</em> objects with the indices 0xD000, 0xD00C and 0xD014. Then the bit sequence 10010100000000…0 with the total length of 1024 bits is saved in the entry 0xF801:03. The sequence is to be interpreted as follows:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.0%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col><col style="width: 9.9%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Bit 1</p></th><th>
+<p class="text-left">Bit 2</p></th><th>
+<p class="text-left">Bit 3</p></th><th>
+<p class="text-left">Bit 4</p></th><th>
+<p class="text-left">Bit 5</p></th><th>
+<p class="text-left">Bit 6</p></th><th>
+<p class="text-left">Bit 7</p></th><th>
+<p class="text-left">Bit 8</p></th><th>
+<p class="text-left"> </p></th><th>
+<p class="text-left">Bit 1024</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">1</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">1</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">1</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">0</p>
+</td><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">0</p>
+</td></tr><tr><td>
+<p class="text-left">0xD000</p>
+</td><td>
+<p class="text-left">0x D004</p>
+</td><td>
+<p class="text-left">0x D008</p>
+</td><td>
+<p class="text-left">0x D00C</p>
+</td><td>
+<p class="text-left">0x D010</p>
+</td><td>
+<p class="text-left">0x D014</p>
+</td><td>
+<p class="text-left">0x D018</p>
+</td><td>
+<p class="text-left">0x D01C</p>
+</td><td>
+<p class="text-left">…</p>
+</td><td>
+<p class="text-left">0x DFFC</p>
+</td></tr></tbody></table><p><br />The corresponding object is generated as soon as a bit is set to 1. The object is deleted again on resetting.</p><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">Deletion of objects configured offline.</p><p class="safety-consequence">It is also possible to delete objects that were configured before commissioning by means of TwinCAT (offline configuration) and as a result are already generated on activating the controller. The following must be considered in this case:</p><p class="safety-consequence">Some objects manage variables (e.g. <em>CycleIndex</em>, <em>Quality</em>, <em>Status Word</em>, <em>Control Word</em> etc.) that are located in the process image of the EAP device. TwinCAT accesses the process image by <em>ADS</em> when displaying online values. The addresses of the respective variables in the process image that were generated and activated with the help of TwinCAT are calculated after the configuration. </p><p class="safety-consequence">If an object that was configured offline is now deleted during an online configuration, this change remains hidden from TwinCAT. It therefore still accesses the calculated addresses in order to display their contents in the online view. It should be clear at this point that the online values displayed no longer match the configuration generated in TwinCAT.</p><p class="safety-consequence">In this case, therefore, the online view, or the addresses of the process image respectively, are no longer a valid reference source for monitoring or even evaluating the values of the process image.</p><p class="safety-consequence">It is recommended that objects configured offline be deactivated and not deleted.</p></td></tr></tbody></table><p>If objects are deleted or added with the help of TwinCAT, new objects are not directly displayed in the Object Dictionary. Deleted objects remain in the <em>OD</em> and no values are displayed for their entries any longer. So that new objects are displayed and deleted objects are no longer displayed, the structure of the <em>OD</em> must be read again in TwinCAT. This can be done with the help of the <em>Advanced Settings</em> dialog (see fig. <em>CoEOnline</em> in chapter <a href="ms-xhelp:///?Id=beckhoff-fe22-42f9-9eaf-fb6618df30b6">The TwinCAT EAP device</a>).  </p><p><strong>Activation/deactivation of objects</strong></p><p>In case certain <em>Process Data/PDOs </em>or complete <em>Frames </em>are only to be temporarily removed from the existing EAP communication, it is advisable to deactivate the objects concerned instead of deleting them. </p><p>The objects <em>TxFrame</em> (0x8000), <em>TxPD Assignment</em> (0x8001), <em>TxPD</em> (0xD000), <em>TxPDO</em> (0x1A00), <em>RxPD</em> (0xE000) and <em>RxPDO</em> (0x1600) can be deactivated and reactivated by setting their subindex 0 to the value 0. The activation then takes place by setting the original value or any other value greater than 0. </p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/eap/1033/safety/notice_bk_infosymbol.png" alt="25229052" /></td><td class="info-content"><p class="safety-cause">List-based objects</p><p class="safety-consequence">Note with the list-based objects <em>TxPD Assignment</em> and <em>Rx/TxPDOs</em> that their entries always contain references to other objects. Any change made to subindex 0 will therefore affect which and how many other objects are actually referenced.</p></td></tr></tbody></table><p><strong>Linking of a variable from the EAP process image with a PLC variable.</strong></p><p>The linking of variables from the TwinCAT I/O level with variables from a PLC program takes place as standard in TwinCAT. If an <em>Input/Output Variable</em> from a PLC program is linked with a <em>Publisher or Subscriber Variable </em>of the EAP device, the symbol name of this variable is entered in the corresponding <em>CANopen</em> object of the EAP device (see next illustration). </p><div class="textmodule" id="1973953931"><figure class="img_original"><img src="/eap/1033/Images/png/1518174603__Web.png" width="681" height="331" alt="25734882" /></figure><figure class="img_original"><img src="/eap/1033/Images/png/1518176267__Web.png" width="771" height="270" alt="30287352" /></figure><div class="linklist"></div></div><p>As the previous illustration shows, the symbol name is made up of the <em>Object ID (OID)</em> of the PLC instance and the unique name of the PLC program variable, separated by a colon. Using the same syntax a symbol name can also be entered for an EAP object during the online configuration. The PLC variable is then linked accordingly with the <em>Rx/TxVariable.</em></p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/eap/1033/safety/notice_bk_infosymbol.png" alt="4150720" /></td><td class="info-content"><p class="safety-cause">Online configuration of offline links</p><p class="safety-consequence">Links that had already been generated during the offline configuration can neither be changed nor deleted during the online configuration. These symbol names are thus marked with the <em>Read-Only (RO)</em> flag.</p><p class="safety-consequence"><strong>Reason</strong>: <br />The linking of these variables is defined by TwinCAT with the help of a mapping object when creating a configuration. However, this mapping object cannot be changed during operation.</p></td></tr></tbody></table><p><strong>Access to the CANopen Object Dictionary by Single Access/Complete Access</strong></p><p>With the support of the communication channel <em>CANopen SDO</em> (see <a href="ms-xhelp:///?Id=beckhoff-49e9-46aa-bd67-7f3d9f318b9a">The TwinCAT ADS interface to the EAP device</a>), the <em>ADS interface</em> allows both the values of individual object entries and the data of a complete object to be read or written respectively. Access to the individual object entry (<em>Single Access</em>) is explained in the section <em>Changing existing objects</em> in the chapter <a href="ms-xhelp:///?Id=beckhoff-6ec2-4274-8d87-9168fdf87b23">Online configuration of the TwinCAT EAP device</a>. <br /><em>Complete Access</em> means access to the complete object. In this case the values of all object entries are transmitted in succession in binary in a block. For safety in the case of a write access, the correlation of the block length with the size of the object is checked before the access is enabled. To determine the necessary block length the documentation for the Object Dictionary can be consulted or an offline configuration can be exported to an <em>EAP Device Configuration</em> (EDC) file (see section Protocol in chapter <a href="ms-xhelp:///?Id=beckhoff-fe22-42f9-9eaf-fb6618df30b6">The TwinCAT EAP device</a>). The latter is a file in XML format containing the full Object Dictionary of the current configuration (see chapter <a href="ms-xhelp:///?Id=beckhoff-ccb6-469f-bc52-4fa3a27da31b">The EAP Device Configuration (EDC) File</a>).</p></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

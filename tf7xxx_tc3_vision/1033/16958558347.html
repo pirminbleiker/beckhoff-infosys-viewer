@@ -1,0 +1,143 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16958558347" /><meta name="releaseid" content="16958558347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>LocateEllipse</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="LocateEllipse" /><meta name="Microsoft.Help.Id" content="beckhoff-a82d-493e-a3bb-f8e4b12887d7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f5b5-49f9-9aae-bf43a34da3da" /><meta name="Microsoft.Help.TOCOrder" content="40109" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="LocateEllipse" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.LocateEllipse" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="Locate an ellipse ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16958558347" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16958558347" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16958558347"><h1 class="heading" style="color:black;">LocateEllipse</h1><div class="textmodule" id="5563004427"></div><p>Locate an ellipse. <br />Can use available TwinCAT Job Tasks for executing parallel code regions.<br />Can return partial results when canceled by Watchdog.</p><div class="textmodule" id="16958559371"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16958559371-4cc')" id="16958559371-4cc_b"></button><code id="16958559371-4cc">HRESULT LocateEllipse(<br />    HRESULT                     hrPrev,<br />    ITcVnImage*                 ipSrcImage,<br />    TcVnRotatedRectangle&amp;       stEllipse,<br />    TcVnPoint2_REAL&amp;            aCenter,<br />    float                       fSearchRadius,<br />    ETcVnEdgeDirection          eEdgeDirection,<br />    float                       fMinStrength,<br />    ULONG                       nMaxThickness = 10,<br />    bool                        bInvertSearchDirection = false,<br />    float                       fMinSearchRadius = 0,<br />    ULONG                       nSubpixelsIterations = 10,<br />    ULONG                       nSearchLines = 92,<br />    float                       fApproxPrecision = 0.001f,<br />    ETcVnEdgeDetectionAlgorithm eAlgorithm = EDA_INTERPOLATION,<br />    ITcVnContainer**            pipContourPoints = nullptr<br />)</code></pre></div><div class="textmodule" id="16958561163"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Default</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">hrPrev</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">HRESULT indicating the result of previous operations (If SUCCEEDED(hrPrev) equals false, no operation is executed.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ipSrcImage</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a">ITcVnImage*</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Source image (1 channel)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">stEllipse</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7e42-4e09-95f6-331e0b8db060">TcVnRotatedRectangle</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Returns the detected ellipse</p>
+                </td></tr><tr><td>
+                  <p class="text-left">aCenter</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d573-4e44-87be-d7d08742de30">TcVnPoint2_REAL</a>&amp;</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">The expected ellipse center</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fSearchRadius</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Radius around aCenter to search for edges</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eEdgeDirection</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-836a-4be5-a23b-50a43e0dc1f6">ETcVnEdgeDirection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Specification of the edge direction to search for (from center to outside ellipse or other way round, if bInvertSearchDirection is true)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinStrength</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left"> </p>
+                </td><td>
+                  <p class="text-left">Specification of the minimum strength (intensity difference) of the edge to search for</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMaxThickness</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">10</p>
+                </td><td>
+                  <p class="text-left">Specification of the maximum thickness of the edge to search for, which means fMinStrength must be reached within nMaxThickness pixels</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bInvertSearchDirection</p>
+                </td><td>
+                  <p class="text-left">bool</p>
+                </td><td>
+                  <p class="text-left">false</p>
+                </td><td>
+                  <p class="text-left">If true, the search starts from outside the ellipse in direction of the center</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fMinSearchRadius</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Radius around aCenter to skip before starting to search for edges (e.g. to save time or if the center contains edges that should be ignored)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSubpixelsIterations</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">10</p>
+                </td><td>
+                  <p class="text-left">Specifies the number of subpixels (for INTERPOLATION, 10 - 20 usually is sufficient) or maximum number of iterations for optimizing the parameters (for APPROX_ERF and APPROX_GAUSSIAN, 50 - 100 usually is sufficient)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSearchLines</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">92</p>
+                </td><td>
+                  <p class="text-left">Specifies the amount of search lines, which are equally distributed in all directions (must be &gt;= 8 and a multiple of 4)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fApproxPrecision</p>
+                </td><td>
+                  <p class="text-left">float</p>
+                </td><td>
+                  <p class="text-left">0.001f</p>
+                </td><td>
+                  <p class="text-left">Specifies the approximation precision for APPROX_ERF and APPROX_GAUSSIAN (0.001 usually is sufficient, unused for INTERPOLATION)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eAlgorithm</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-345a-4afc-9a44-3f140bfdb922">ETcVnEdgeDetectionAlgorithm</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">EDA_INTERPOLATION</p>
+                </td><td>
+                  <p class="text-left">Selection of the edge detection algorithm</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pipContourPoints</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4">ITcVnContainer*</a>*</p>
+                </td><td>
+                  <p class="text-left">nullptr</p>
+                </td><td>
+                  <p class="text-left">Returns the subpixel accurate ellipse contour (optional, set to 0 if not required; ContainerType_Vector_TcVnPoint2_REAL; Non-zero interface pointers are reused.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a><a href="ms-xhelp:///?Id=beckhoff-5331-41f8-8df4-2161fd0e0c5a"></a><a href="ms-xhelp:///?Id=beckhoff-7e42-4e09-95f6-331e0b8db060"></a><a href="ms-xhelp:///?Id=beckhoff-d573-4e44-87be-d7d08742de30"></a><a href="ms-xhelp:///?Id=beckhoff-836a-4be5-a23b-50a43e0dc1f6"></a><a href="ms-xhelp:///?Id=beckhoff-345a-4afc-9a44-3f140bfdb922"></a><a href="ms-xhelp:///?Id=beckhoff-dcbd-43c7-8f92-b6ceb542e2e4"></a></div></div><div class="textmodule" id="16958562187"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="1423108" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div><div class="textmodule" id="16958563211"><h2 class="subheading">Required License</h2><p>TC3 Vision Metrology 2D</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

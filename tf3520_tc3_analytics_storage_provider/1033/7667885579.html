@@ -1,0 +1,107 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7667885579" /><meta name="releaseid" content="72057601705813515" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Historicize data</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Historicize data" /><meta name="Microsoft.Help.Id" content="beckhoff-f222-4eb6-9aca-30d2394fb9bb" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5e96-48ce-9151-2f4e15eb5d33" /><meta name="Microsoft.Help.TOCOrder" content="17870" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Historicize data" /><meta name="Microsoft.Help.F1" content="data Historicize" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Historicize data" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.data Historicize" /><meta name="Microsoft.Help.Keywords" content="Historicize" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="System.Keywords" content="Historicize" /><meta name="System.Keywords" content="data" /><meta name="Description" content="After the TwinCAT Analytics Storage Provider has been installed, the service running in the background can be configured ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF3520 | Analytics Storage Provider" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7667885579" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7667885579" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e830-400c-be16-caa8414b8e51"><span>TF3520 | TwinCAT 3 Analytics Storage Provider</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-7667885579"><h1 class="heading" style="color:black;">Historicize data</h1><p>After the TwinCAT Analytics Storage Provider has been installed, the service running in the background can be configured. You will find the TwinCAT Analytics.StorageProvider.Configurator application in the folder <em>C:\TwinCAT\Functions\TF3520-Analytics-StorageProvider\Tools</em>.</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/18014404270253323__Web.png" width="643" height="615" alt="37015916" /></figure><p>The main part of the topic can be defined in the configuration as well as the comment, which is used for identification if more than one Storage Provider is registered with the message broker.</p><p>You can make the message broker settings and decide on a storage type:</p><ul class="list"><li value="1">Analytics File (binary file)</li><li value="2">CSV file</li><li value="3">Microsoft SQL (binary / plain text)</li><li value="4">InlfuxDB (plain text)</li><li value="5">Microsoft Azure Blob (Azure Cloud required)</li></ul><p>At last you can save the configuration and start the service. The next step is to configure the specific recording. For this you should select the <strong>Storage Provider Manager</strong> in your development environment.</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17021551627__Web.png" width="643" height="430" alt="64707792" /></figure><div class="p"></div><div class="textmodule" id="13926900363"><p>With the Storage Provider Recorder recording definitions can be created, started and managed. In addition, it is possible to manage the data memories of individual Analytics Storage Providers. All important properties of the found Analytics Storage Providers and historized data are clearly displayed. </p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/9007216279809035__Web.png" width="1143" height="844" alt="45499220" /></figure><p>
+    <strong>Toolbar Manager window ("OVERVIEW")</strong>
+  </p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17025064715__Web.png" width="166" height="93" alt="6839801" /></figure><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 5.2%;"></col><col style="width: 94.7%;"></col></colgroup><tbody><tr><td>
+            <p class="text-left">1</p>
+          </td><td>
+            <p class="text-left">Add new broker</p>
+          </td></tr><tr><td>
+            <p class="text-left">2</p>
+          </td><td>
+            <p class="text-left">Remove selected broker</p>
+          </td></tr><tr><td>
+            <p class="text-left">3</p>
+          </td><td>
+            <p class="text-left">Refresh display</p>
+          </td></tr><tr><td>
+            <p class="text-left">4</p>
+          </td><td>
+            <p class="text-left">Collapse all nodes</p>
+          </td></tr><tr><td>
+            <p class="text-left">5</p>
+          </td><td>
+            <p class="text-left">View switch between dark/light mode</p>
+          </td></tr></tbody></table><div class="p"></div><p>
+    <strong>Function Manager window ("OVERVIEW")</strong>
+  </p><p>First assign a <strong>RecorderAlias</strong>. This helps to group the started recordings and to find its self started ones again. </p><p>After that, one or more brokers can be set up. This is done via the already known input mask for MQTT connection properties.</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17025069707__Web.png" width="759" height="476" alt="61558217" /></figure><p>Once a connection to the broker could be established, all Analytics Storage Providers connected to it will be listed.</p><p>
+    <strong>"Storage" status</strong>
+  </p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17025063051__Web.png" width="264" height="185" alt="17153043" /></figure><div class="p"></div><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 5.2%;"></col><col style="width: 94.7%;"></col></colgroup><tbody><tr><td>
+            <p class="text-left">1</p>
+          </td><td>
+            <p class="text-left">Storage Online</p>
+          </td></tr><tr><td>
+            <p class="text-left">2</p>
+          </td><td>
+            <p class="text-left">Storage Offline</p>
+          </td></tr><tr><td>
+            <p class="text-left">3</p>
+          </td><td>
+            <p class="text-left">Storage starts</p>
+          </td></tr><tr><td>
+            <p class="text-left">4</p>
+          </td><td>
+            <p class="text-left">Storage starts with error. Still trying to start it</p>
+          </td></tr><tr><td>
+            <p class="text-left">5</p>
+          </td><td>
+            <p class="text-left">Storage is shut down</p>
+          </td></tr><tr><td>
+            <p class="text-left">6</p>
+          </td><td>
+            <p class="text-left">Storage is in the error state</p>
+          </td></tr></tbody></table><div class="p"></div><div class="p"></div><p>
+    <strong>Toolbar Manager window ("CONFIGURATIONS")</strong>
+  </p><div class="p"></div><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/9007216279807371__Web.png" width="259" height="148" alt="20159666" /></figure><div class="p"></div><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 5.2%;"></col><col style="width: 94.7%;"></col></colgroup><tbody><tr><td>
+            <p class="text-left">1</p>
+          </td><td>
+            <p class="text-left">Create a new pipeline</p>
+          </td></tr><tr><td>
+            <p class="text-left">2</p>
+          </td><td>
+            <p class="text-left">Create a new pipeline with Rule Engine</p>
+          </td></tr><tr><td>
+            <p class="text-left">3</p>
+          </td><td>
+            <p class="text-left">Open Target Browser for connecting simple pipelines</p>
+          </td></tr><tr><td>
+            <p class="text-left">4</p>
+          </td><td>
+            <p class="text-left">Edit a selected pipeline</p>
+          </td></tr><tr><td>
+            <p class="text-left">5</p>
+          </td><td>
+            <p class="text-left">Delete a selected pipeline</p>
+          </td></tr><tr><td>
+            <p class="text-left">6</p>
+          </td><td>
+            <p class="text-left">Start a selected pipeline</p>
+          </td></tr></tbody></table><div class="p"></div><p>
+    <strong>Function Manager window ("CONFIGURATIONS")</strong>
+  </p><p>The window is divided into two tabs. Pipelines and Live Status. Under Pipelines you will find the configurations of your pipelines. You can define new pipelines from here. Edit existing. Delete or start.</p><div class="p"></div><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17719277195__Web.png" width="547" height="268" alt="47219270" /></figure><div class="p"></div><p>To create a new simple pipeline, click the "Create new pipeline" button. The following dialog opens.</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17025232907__Web.png" width="710" height="450" alt="22320248" /></figure><p>You can now drag and drop the symbols you want to record from the Target Browser into the dialog. You also assign a Recording Alias and a Record Name. </p><p>Various placeholders are available for the Record Name:</p><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 20.9%;"></col><col style="width: 79.0%;"></col></colgroup><tbody><tr><td>
+            <p class="text-left">"{AutoID}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{Topic}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{SystemID}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{Layout}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{CycleTime}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{SampleSize}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr><tr><td>
+            <p class="text-left">"{RecordStart}"</p>
+          </td><td>
+            <p class="text-left"> </p>
+          </td></tr></tbody></table><p>You can also configure recording names and a duration (otherwise the recording will run endlessly until it is stopped manually). A ring buffer can be set according to storage space or time.</p><p>The entries are confirmed with <strong>OK</strong> and a new local recording definition is created.</p><p>It is now possible to start this definition directly via the toolbar or the context menu. </p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17719278219__Web.png" width="722" height="276" alt="66664505" /></figure><p>However, it is also possible to make the definition globally accessible. This can be done via the context menu with the entry <strong>Publish Recording</strong>.</p><p>The following dialog then opens:</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/9007216280491147__Web.png" width="494" height="248" alt="63109634" /></figure><p>Here you can now select the desired Analytics Storage Provider via which the definition is to be published. In addition, the definition is assigned a Storage and a Data Broker of the selected Analytics Storage Provider. After the selection, the recording definition is confirmed with <strong>OK</strong> and published to the selected Analytics Storage Provider. This means that it can be found by any Storage Provider Manager that is connected to the MQTT Broker. </p><div class="p"></div><p>After starting a pipeline, the view automatically jumps to the second tab, the Live Status.</p><div class="p"></div><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/17719277707__Web.png" width="550" height="274" alt="31115796" /></figure><p>All active recordings from all users are listed here. The recordings can be ended in this tab and it is also possible to jump to the resulting record.</p><div class="p"></div><div class="linklist"></div></div><div class="textmodule" id="14410440843"><p><strong>Use historized data</strong></p><p>After and also during recording, you can select the historical data as input for your analysis in Target Browser. In the Target Browser, you will find a new control on the right side for the historical data. There you can select the timespan for your data.</p><figure class="img_original"><img src="/tf3520_tc3_analytics_storage_provider/1033/Images/png/13927316235__Web.png" width="1204" height="868" alt="11606712" /></figure><div class="p"></div><div class="linklist"></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,273 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="855761803" /><meta name="releaseid" content="855761803" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Restrictions</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Restrictions" /><meta name="Microsoft.Help.Id" content="beckhoff-0944-4713-b706-837ec54c9d25" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-e096-45cf-8875-26ce8504a152" /><meta name="Microsoft.Help.TOCOrder" content="29195" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Restrictions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Restrictions" /><meta name="Microsoft.Help.Keywords" content="Example" /><meta name="System.Keywords" content="Example" /><meta name="Description" content="Not all NC commands with an end marker can be skipped ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Delete distance to go" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="855761803" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="855761803" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fd32-4c31-bd23-e99df483621b">TF5200 | Delete distance to go</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-855761803"><h1 class="heading" style="color:black;">Restrictions</h1><p>Not all NC commands with an end marker can be skipped. It is not permitted to skip the following commands. Error ID 51016 is output.</p><div class="textmodule" id="855765131"><ul class="list"><li value="1">Axis couplings, e.g. #AX LINK</li><li value="2">Axis exchange commands, e.g. #PUT AX</li><li value="3">#OTC ON/ OFF</li><li value="4">Special commands for turning, e.g. G96, G95, G33</li><li value="5">#SYNC IN/OUT</li><li value="6">General multipath programming</li><li value="7">Oscillating motions, e.g. Z [OSC_ON]</li><li value="8">Selecting and deselecting coordinate systems, e.g. #CS ON/OFF</li><li value="9">Lift commands, e.g. Z[LIFT_START] or Z[LIFT_END]</li><li value="10">Selecting and deselecting transformations, e.g. #TRAFO ON/OFF</li></ul><div class="p"></div></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_delete_distance_to_go/1033/Images/bk_infosymbol.png" alt="11966580" /></td><td class="info-content"><p class="safety-cause">With NC commands that require channel initialisation, the search for the end market is aborted. The short cut continues up to the position where the corresponding command is located. The warning with ID 51036 is output.<br />The programmed sequence is continued from this position.</p></td></tr></tbody></table><div class="p"></div><p>For example, channel initialisation is required with:</p><ul class="list"><li value="1">#CHANNEL INIT</li><li value="2">#TRACK CHAN OFF</li><li value="3">Homing G74</li><li value="4">Measuring functions G100, G310</li><li value="5">Edge banding G108</li><li value="6">#PTP ON</li></ul><div class="p"></div><div class="page-break"></div><h2 class="subheading">Example</h2><p>Interruption of “Delete distance to go” by measuring travel</p><div class="p"></div><p>The figure below represents the position sequence with a commanded short cut. The NC program contains a measurement block. The commanded short cut is interrupted by the measurement block. After the measuring travel, the programmed sequence is continued.</p><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="7.78602in" height="7.047in" viewBox="0 0 560.593 507.384" xml:space="preserve" color-interpolation-filters="sRGB" class="st25">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false" />
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st2 {fill:#4bacc6;font-family:Calibri;font-size:1.99999em;font-weight:bold}
+		.st3 {stroke:#4bacc6;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.12}
+		.st4 {marker-end:url(#mrkr13-15);marker-start:url(#mrkr13-13);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:4.08}
+		.st5 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.61818181818182}
+		.st6 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st7 {stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.12}
+		.st8 {marker-end:url(#mrkr13-27);stroke:#00ff00;stroke-linecap:round;stroke-linejoin:round;stroke-width:4.08}
+		.st9 {fill:#00ff00;fill-opacity:1;stroke:#00ff00;stroke-opacity:1;stroke-width:0.61818181818182}
+		.st10 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.72}
+		.st11 {fill:#000000;font-family:Calibri;font-size:1.16666em}
+		.st12 {fill:#000000;font-family:Calibri;font-size:1.99999em}
+		.st13 {stroke:#000000;stroke-dasharray:2.16,4.32;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st14 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.16}
+		.st15 {fill:#000000;font-family:Calibri;font-size:2.50001em}
+		.st16 {fill:#00ff00;font-family:Calibri;font-size:1.99999em}
+		.st17 {stroke:#ff0000;stroke-linecap:round;stroke-linejoin:round;stroke-width:4.08}
+		.st18 {fill:#ff0000;font-family:Calibri;font-size:1.99999em}
+		.st19 {font-size:1em}
+		.st20 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3.12}
+		.st21 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:3}
+		.st22 {marker-end:url(#mrkr13-124);stroke:#00ff00;stroke-dasharray:15.75,11.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:2.25}
+		.st23 {fill:#00ff00;fill-opacity:1;stroke:#00ff00;stroke-opacity:1;stroke-width:0.47169811320755}
+		.st24 {fill:#000000;font-family:Calibri;font-size:1.33333em}
+		.st25 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend13">
+			<path d="M 3 1 L 0 0 L 3 -1 L 3 1 " style="stroke:none" />
+		</g>
+		<marker id="mrkr13-13" class="st5" v:arrowType="13" v:arrowSize="2" v:setback="4.76471" refX="4.7647058823529" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(1.6176470588235) " />
+		</marker>
+		<marker id="mrkr13-15" class="st5" v:arrowType="13" v:arrowSize="2" v:setback="4.85294" refX="-4.8529411764706" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-1.6176470588235,-1.6176470588235) " />
+		</marker>
+		<marker id="mrkr13-27" class="st9" v:arrowType="13" v:arrowSize="2" v:setback="4.85294" refX="-4.8529411764706" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-1.6176470588235,-1.6176470588235) " />
+		</marker>
+		<marker id="mrkr13-124" class="st23" v:arrowType="13" v:arrowSize="2" v:setback="6.36" refX="-6.36" orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend13" transform="scale(-2.12,-2.12) " />
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394" v:shadowOffsetY="-8.50394" />
+		<g id="shape14-1" v:mID="14" v:groupContext="shape" transform="translate(450.674,-471.082)">
+			<title>Tabelle.14</title>
+			<desc>N30 G100</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="54.7795" cy="498.632" width="109.56" height="17.5051" />
+			<rect x="0" y="489.879" width="109.559" height="17.5051" class="st1" />
+			<text x="6.11" y="505.83" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N30 G100</text>		</g>
+		<g id="shape1-4" v:mID="1" v:groupContext="shape" transform="translate(776.496,-354.151) rotate(45)">
+			<title>Tabelle.1</title>
+			<path d="M0 507.38 L120.26 507.38" class="st3" />
+		</g>
+		<g id="shape2-7" v:mID="2" v:groupContext="shape" transform="translate(20.871,-20.871)">
+			<title>Tabelle.2</title>
+			<path d="M0 129.97 L0 130.33 L0 507.38 L462.09 507.38" class="st4" />
+		</g>
+		<g id="shape3-16" v:mID="3" v:groupContext="shape" transform="translate(77.5639,-105.91)">
+			<title>Tabelle.3</title>
+			<path d="M0 507.38 L226.77 507.38" class="st6" />
+		</g>
+		<g id="shape4-19" v:mID="4" v:groupContext="shape" transform="translate(-4.62331,401.474) rotate(-90)">
+			<title>Tabelle.4</title>
+			<path d="M0 507.38 L311.81 507.38" class="st7" />
+		</g>
+		<g id="shape5-22" v:mID="5" v:groupContext="shape" transform="translate(-124.535,130.349) rotate(-57.6996)">
+			<title>Tabelle.5</title>
+			<path d="M0 507.38 L344.9 507.38" class="st8" />
+		</g>
+		<g id="shape6-28" v:mID="6" v:groupContext="shape" transform="translate(171.993,-85.0734)">
+			<title>Tabelle.6</title>
+			<desc>N10</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="23.563" cy="498.632" width="47.13" height="17.5051" />
+			<rect x="0" y="489.879" width="47.126" height="17.5051" class="st10" />
+			<text x="11.95" y="502.83" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N10</text>		</g>
+		<g id="shape7-31" v:mID="7" v:groupContext="shape" transform="translate(232.052,-69.06)">
+			<title>Tabelle.7</title>
+			<desc>interrupt</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="68.7402" cy="491.085" width="137.49" height="32.5984" />
+			<rect x="0" y="474.786" width="137.48" height="32.5984" class="st10" />
+			<text x="24.7" y="498.28" class="st12" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />interrupt</text>		</g>
+		<g id="shape8-34" v:mID="8" v:groupContext="shape" transform="translate(49.9262,-63.3907)">
+			<title>Tabelle.8</title>
+			<desc>start</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="28.878" cy="491.085" width="57.76" height="32.5984" />
+			<rect x="0" y="474.786" width="57.7559" height="32.5984" class="st10" />
+			<text x="6.21" y="498.28" class="st12" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />start</text>		</g>
+		<g id="shape9-37" v:mID="9" v:groupContext="shape" transform="translate(501.698,-224.257)">
+			<title>Tabelle.9</title>
+			<desc>N20</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="21.7913" cy="491.085" width="43.59" height="32.5984" />
+			<rect x="0" y="474.786" width="43.5827" height="32.5984" class="st10" />
+			<text x="10.18" y="495.29" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N20</text>		</g>
+		<g id="shape10-40" v:mID="10" v:groupContext="shape" transform="translate(304.336,-105.91)">
+			<title>Tabelle.10</title>
+			<path d="M0 507.38 L198.43 507.38" class="st13" />
+		</g>
+		<g id="shape11-43" v:mID="11" v:groupContext="shape" transform="translate(74.0206,-102.367)">
+			<title>Tabelle.11</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape12-45" v:mID="12" v:groupContext="shape" transform="translate(499.217,-414.178)">
+			<title>Tabelle.12</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape13-47" v:mID="13" v:groupContext="shape" transform="translate(474.414,-63.3907)">
+			<title>Tabelle.13</title>
+			<desc>end</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="33.3071" cy="491.085" width="66.62" height="32.5984" />
+			<rect x="0" y="474.786" width="66.6142" height="32.5984" class="st10" />
+			<text x="14.73" y="498.28" class="st12" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />end</text>		</g>
+		<g id="shape15-50" v:mID="15" v:groupContext="shape" transform="translate(261.816,-115.832)">
+			<title>Tabelle.15</title>
+			<desc>v=0</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="68.7402" cy="491.085" width="137.49" height="32.5984" />
+			<rect x="0" y="474.786" width="137.48" height="32.5984" class="st10" />
+			<text x="46.89" y="500.08" class="st15" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />v=0</text>		</g>
+		<g id="shape16-53" v:mID="16" v:groupContext="shape" transform="translate(504.532,-3.36591)">
+			<title>Tabelle.16</title>
+			<desc>X</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="15.0591" cy="491.085" width="30.12" height="32.5984" />
+			<rect x="0" y="474.786" width="30.1181" height="32.5984" class="st10" />
+			<text x="8.83" y="498.28" class="st12" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />X</text>		</g>
+		<g id="shape17-56" v:mID="17" v:groupContext="shape" transform="translate(5.98914,-421.973)">
+			<title>Tabelle.17</title>
+			<desc>Y</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="13.9961" cy="491.085" width="28" height="32.5984" />
+			<rect x="0" y="474.786" width="27.9921" height="32.5984" class="st10" />
+			<text x="8.15" y="498.28" class="st12" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />Y</text>		</g>
+		<g id="shape18-59" v:mID="18" v:groupContext="shape" transform="translate(-70.433,24.7968) rotate(-57.7)">
+			<title>Tabelle.18</title>
+			<desc>short cut</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="86.3052" cy="493.813" width="172.62" height="27.1422" />
+			<rect x="0" y="480.242" width="172.61" height="27.1422" class="st10" />
+			<text x="42.66" y="501.01" class="st16" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />short cut</text>		</g>
+		<g id="shape19-62" v:mID="19" v:groupContext="shape" transform="translate(304.336,-105.91)">
+			<title>Tabelle.19</title>
+			<path d="M0 507.38 L198.43 507.38" class="st17" />
+		</g>
+		<g id="shape20-65" v:mID="20" v:groupContext="shape" transform="translate(499.217,-102.367)">
+			<title>Tabelle.20</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape21-67" v:mID="21" v:groupContext="shape" transform="translate(300.792,-102.367)">
+			<title>Tabelle.21</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape22-69" v:mID="22" v:groupContext="shape" transform="translate(346.147,-88.4053)">
+			<title>Tabelle.22</title>
+			<desc>deleted distance</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="68.7402" cy="489.419" width="137.49" height="35.9303" />
+			<rect x="0" y="471.454" width="137.48" height="35.9303" class="st10" />
+			<text x="31.45" y="482.22" class="st18" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />deleted <tspan x="27.87" dy="1.2em" class="st19">distance</tspan></text>		</g>
+		<g id="shape23-73" v:mID="23" v:groupContext="shape" transform="translate(304.336,-502.761)">
+			<title>Tabelle.23</title>
+			<path d="M0 507.38 L113.39 507.38" class="st20" />
+		</g>
+		<g id="shape24-76" v:mID="24" v:groupContext="shape" transform="translate(-203.049,61.3162) rotate(-90)">
+			<title>Tabelle.24</title>
+			<path d="M0 507.38 L56.69 507.38" class="st20" />
+		</g>
+		<g id="shape25-79" v:mID="25" v:groupContext="shape" transform="translate(219.296,-446.068)">
+			<title>Tabelle.25</title>
+			<path d="M0 507.38 L85.04 507.38" class="st20" />
+		</g>
+		<g id="shape26-82" v:mID="26" v:groupContext="shape" transform="translate(-277.042,-80.5535) rotate(-63.4349)">
+			<title>Tabelle.26</title>
+			<path d="M0 507.38 L95.08 507.38" class="st21" />
+		</g>
+		<g id="shape27-85" v:mID="27" v:groupContext="shape" transform="translate(414.178,-498.509)">
+			<title>Tabelle.27</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape28-87" v:mID="28" v:groupContext="shape" transform="translate(304.336,-470.162)">
+			<title>Tabelle.28</title>
+			<desc>N40</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="60.2362" cy="491.085" width="120.48" height="32.5984" />
+			<rect x="0" y="474.786" width="120.472" height="32.5984" class="st10" />
+			<text x="48.62" y="495.29" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N40</text>		</g>
+		<g id="shape29-90" v:mID="29" v:groupContext="shape" transform="translate(201.58,-413.469)">
+			<title>Tabelle.29</title>
+			<desc>N60</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="60.2362" cy="491.085" width="120.48" height="32.5984" />
+			<rect x="0" y="474.786" width="120.472" height="32.5984" class="st10" />
+			<text x="48.62" y="495.29" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N60</text>		</g>
+		<g id="shape30-93" v:mID="30" v:groupContext="shape" transform="translate(150.202,-403.051)">
+			<title>Tabelle.30</title>
+			<desc>N70</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="19.6654" cy="493.671" width="39.34" height="27.4264" />
+			<rect x="0" y="479.958" width="39.3307" height="27.4264" class="st10" />
+			<text x="8.05" y="497.87" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N70</text>		</g>
+		<g id="shape31-96" v:mID="31" v:groupContext="shape" transform="translate(306.107,-456.909)">
+			<title>Tabelle.31</title>
+			<desc>N50</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="18.6024" cy="491.085" width="37.21" height="32.5984" />
+			<rect x="0" y="474.786" width="37.2047" height="32.5984" class="st10" />
+			<text x="6.99" y="495.29" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N50</text>		</g>
+		<g id="shape32-99" v:mID="32" v:groupContext="shape" transform="translate(91.7372,-361.029)">
+			<title>Tabelle.32</title>
+			<path d="M0 507.38 L85.04 507.38" class="st6" />
+		</g>
+		<g id="shape33-102" v:mID="33" v:groupContext="shape" transform="translate(110.517,-335.94)">
+			<title>Tabelle.33</title>
+			<desc>N80</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="22.8543" cy="497.923" width="45.71" height="18.9224" />
+			<rect x="0" y="488.462" width="45.7087" height="18.9224" class="st10" />
+			<text x="11.24" y="502.12" class="st11" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />N80</text>		</g>
+		<g id="shape34-105" v:mID="34" v:groupContext="shape" transform="translate(201.58,-322.052)">
+			<title>Tabelle.34</title>
+			<desc>#DEL DIST2GO [END = '16#01']</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="100.453" cy="468.408" width="200.91" height="77.9528" />
+			<rect x="0" y="429.431" width="200.906" height="77.9528" class="st10" />
+			<text x="4" y="461.21" class="st12" v:langID="1031"><v:paragraph /><v:tabList />#DEL DIST2GO<v:newlineChar /><tspan x="4" dy="1.2em" class="st19">[END = '16#01']</tspan></text>		</g>
+		<g id="shape35-109" v:mID="35" v:groupContext="shape" transform="translate(300.792,-442.525)">
+			<title>Tabelle.35</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape36-111" v:mID="36" v:groupContext="shape" transform="translate(215.753,-442.525)">
+			<title>Tabelle.36</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape37-113" v:mID="37" v:groupContext="shape" transform="translate(173.233,-357.485)">
+			<title>Tabelle.37</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape38-115" v:mID="38" v:groupContext="shape" transform="translate(88.1939,-357.485)">
+			<title>Tabelle.38</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape39-117" v:mID="39" v:groupContext="shape" transform="translate(300.792,-499.217)">
+			<title>Tabelle.39</title>
+			<rect x="0" y="500.297" width="7.08661" height="7.08661" class="st14" />
+		</g>
+		<g id="shape84-119" v:mID="84" v:groupContext="shape" transform="translate(-150.757,625.815) rotate(-116.241)">
+			<title>Tabelle.84</title>
+			<path d="M0 507.38 L266.17 507.38" class="st22" />
+		</g>
+		<g id="shape85-125" v:mID="85" v:groupContext="shape" transform="translate(591.399,-60.0819) rotate(64)">
+			<title>Tabelle.85</title>
+			<desc>commanded short cut</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" />
+			<v:textRect cx="138.117" cy="486.23" width="276.24" height="42.309" />
+			<rect x="0" y="465.075" width="276.235" height="42.309" class="st10" />
+			<text x="64.6" y="491.03" class="st24" v:langID="1031"><v:paragraph v:horizAlign="1" /><v:tabList />commanded  short cut</text>		</g>
+	</g>
+</svg><figcaption>Interruption of "Delete distance to go” by measurement block</figcaption></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0944-4713-b706-837ec54c9d25"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

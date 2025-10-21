@@ -1,0 +1,85 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9821323275" /><meta name="releaseid" content="9821323275" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>T_Mdesc</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="T_Mdesc" /><meta name="Microsoft.Help.Id" content="beckhoff-d64f-4979-ac79-5d6b483d16bf" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-cd50-44c5-b2ec-19578360a0d3" /><meta name="Microsoft.Help.TOCOrder" content="19982" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="T_Mdesc" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.T_Mdesc" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="T_Mdesc" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5130 | Robotics uniVAL PLC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9821323275" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9821323275" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-1e85-4df3-9a95-ebf7a9d2b612"><span>TF5130 | TwinCAT 3 Robotics uniVAL PLC</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9821323275"><h1 class="heading" style="color:black;">T_Mdesc</h1><p>TYPE T_Mdesc : STRUCT</p><p>This data type describes a motion descriptor.A motion descriptor is a variable used to define :</p><ul class="list"><li value="1">The dynamic parameters of a commanded movement (Speed, Acceleration, Deceleration)</li><li value="2">The geometry of the trajectory at way point (Blending distances)</li></ul><div class="textmodule" id="13807960971"><h2 class="subheading">Syntax</h2><p>
+          <strong>Definition:</strong>
+        </p><div class="textmodule" id="9821668619"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('9821668619-2cc')" id="9821668619-2cc_b"></button><code id="9821668619-2cc">TYPE T_Mdesc :<br />STRUCT<br />    Accel          : INT := 0;<br />    Vel            : INT := 0;<br />    Decel          : INT := 0;<br />    Tvel           : REAL := 0;<br />    Rvel           : REAL := 0;<br />    Leave          : REAL := 0;<br />    Reach          : REAL := 0;<br />    eBlendingType  : eBlending := 0;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d64f-4979-ac79-5d6b483d16bf"></a></div></div><div class="textmodule" id="13807991307"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-scaled"><colgroup><col style="width: 2.90cm;"></col><col style="width: 2.29cm;"></col><col style="width: 1.38cm;"></col><col style="width: 9.44cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Initial</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Accel</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Maximum permitted joint acceleration as a % of the nominal
+acceleration of the robot.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Vel</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Maximum permitted joint speed as a % of the nominal speed of
+the robot.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Decel</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Maximum permitted joint deceleration as a % of the nominal
+deceleration of the robot.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Tvel</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Maximum permitted translational speed of the tool center
+point, in mm/s or inches/s depending on the unit of length
+defined in robot's controller</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Rvel</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Maximum permitted rotational speed of the tool center point,
+in degrees per second.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Leave</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Distance from the destination point at which the nominal
+trajectory is left.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Reach</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Distance from the destination point at which the nominal
+trajectory is joined again.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">eBlendingType</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-90ef-4089-91a6-33ea2e4f433f">eBlending</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">Blending type 0: NotDefined, 1: Off, 2: Joint, 3: Cartesian</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-90ef-4089-91a6-33ea2e4f433f"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

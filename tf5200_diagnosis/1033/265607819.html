@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="265607819" /><meta name="releaseid" content="265607819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 120740</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 120740" /><meta name="Microsoft.Help.Id" content="beckhoff-d2e1-41f7-b05b-94647a8e5524" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-c578-4d26-ab6a-d963964fd0a4" /><meta name="Microsoft.Help.TOCOrder" content="25239" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id120740" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id120740" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="120740" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="120740" /><meta name="Description" content="Not all axes required for workspace monitoring are available ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="265607819" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="265607819" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-265607819"><h1 class="heading" style="color:black;">ID 120740</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.82cm;"></col><col style="width: 1.06cm;"></col><col style="width: 0.43cm;"></col><col style="width: 0.48cm;"></col><col style="width: 11.45cm;"></col></colgroup><tbody><tr><td colspan="5"><p><span class="index-entry" id="ID0EF2ONB"></span>
+                    <strong>Not all axes required for workspace monitoring are available. No monitoring possible.</strong>
+                  </p>
+                </td></tr><tr><td><p>Description</p>
+                </td><td colspan="4"><p>The relevant axes of all active workspace and protective areas must be available in the NC channel when workspace monitoring is used (see FCT-C14). Otherwise, control area monitoring is not possible. This error message is generated with a path motion.</p>
+                  <p>See also [PROG// Section: Definition of a control area]</p>
+                  <p class="text-left">?</p>
+                  <p>Example:</p>
+                  <div class="cnc-codeblock">#CONTROL AREA BEGIN [ID1 PROT POLY MIN_EXCUR=0 MAX_EXCUR=360]</div>
+                  <div class="cnc-codeblock">G01 F1000 G90 </div>
+                  <div class="cnc-codeblock">X = 0 Y=0</div>
+                  <div class="cnc-codeblock">X = 0 Y=100</div>
+                  <div class="cnc-codeblock">X = 100 Y=100</div>
+                  <div class="cnc-codeblock">X = 100 Y=0</div>
+                  <div class="cnc-codeblock">X = 0?? Y=0</div>
+                  <div class="cnc-codeblock">#CONTROL AREA END</div>
+                  <div class="cnc-codeblock"></div>
+                  <div class="cnc-codeblock">#PUT AX [Y]</div>
+                  <div class="cnc-codeblock">?</div>
+                  <div class="cnc-codeblock">#CONTROL AREA ON [ID1]</div>
+                  <div class="cnc-codeblock">G0 X100 (Error 120740)</div>
+                  <p class="text-left">?</p>
+                  <p>Correct:</p>
+                  <div class="cnc-codeblock">#CONTROL AREA BEGIN [ID1 PROT POLY MIN_EXCUR=0 MAX_EXCUR=360]</div>
+                  <div class="cnc-codeblock">G01 F1000 G90 </div>
+                  <div class="cnc-codeblock">X = 0 Y=0</div>
+                  <div class="cnc-codeblock">X = 0 Y=100</div>
+                  <div class="cnc-codeblock">X = 100 Y=100</div>
+                  <div class="cnc-codeblock">X = 100 Y=0</div>
+                  <div class="cnc-codeblock">X = 0?? Y=0</div>
+                  <div class="cnc-codeblock">#CONTROL AREA END</div>
+                  <div class="cnc-codeblock"></div>
+                  <div class="cnc-codeblock">#PUT AX [Y]</div>
+                  <div class="cnc-codeblock">?</div>
+                  <div class="cnc-codeblock">#CONTROL AREA ON [ID1]</div>
+                  <div class="cnc-codeblock"><strong>Not all axes required for workspace monitoring are available. No monitoring possible.</strong>
+                  </div>
+                  <div class="cnc-codeblock">G0 X100</div>
+                </td></tr><tr><td><p>Response</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>2</p>
+                </td><td><p>Output error message and abort NC program</p>
+                </td></tr><tr><td><p>Solution</p>
+                </td><td colspan="2"><p>Class</p>
+                </td><td><p>6</p>
+                </td><td><p>Correct the NC program, request all relevant axes first</p>
+                </td></tr><tr><td rowspan="8"><p>Parameter</p>
+                </td><td rowspan="2"><p>%1:</p>
+                </td><td colspan="3"><p>Current value [-]</p>
+                </td></tr><tr><td colspan="3"><p>ID of affected workspace or protection space</p>
+                </td></tr><tr><td rowspan="2"><p>%2:</p>
+                </td><td colspan="3"><p>Incorrect value [-]</p>
+                </td></tr><tr><td colspan="3"><p>Available axes in the NC channel</p>
+                </td></tr><tr><td rowspan="2"><p>%3:</p>
+                </td><td colspan="3"><p>Expected value [-]</p>
+                </td></tr><tr><td colspan="3"><p>Required axis for workspace monitoring</p>
+                </td></tr><tr><td rowspan="2"><p>%4:</p>
+                </td><td colspan="3"><p>Current value [-]</p>
+                </td></tr><tr><td colspan="3"><p>TRUE = Cartesian transformation #(A)CS enabled</p>
+                </td></tr><tr><td rowspan="2"><p>Error type</p>
+                </td><td colspan="4"><p>1, Error message from NC program.</p>
+                </td></tr><tr><td colspan="4"><p class="text-left">?</p>
+                </td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,103 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="242750731" /><meta name="releaseid" content="18014398752232715" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Reference</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Reference" /><meta name="Microsoft.Help.Id" content="beckhoff-2004-4b39-8efd-f60a61b1bbb6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6553-4d1a-9082-39f386dce38c" /><meta name="Microsoft.Help.TOCOrder" content="50909" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Reference" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Reference" /><meta name="Microsoft.Help.Keywords" content="Level 1 interfaces" /><meta name="Microsoft.Help.Keywords" content="Level 2 interfaces" /><meta name="System.Keywords" content="Level 1 interfaces" /><meta name="System.Keywords" content="Level 2 interfaces" /><meta name="Description" content="This chapter contains a documentation of all classes and methods of the TwinCAT Automation Interface ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Automation Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="242750731" lang="en-US" data-node-id="242750731" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-cae4-4528-8730-e8c73b7d7e77">TE1000 | TwinCAT 3 Automation Interface</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-242750731"><h1 class="heading" style="color:black;">Reference</h1><p>This chapter contains a documentation of all classes and methods of the TwinCAT Automation Interface. The provided interfaces can be divided into different "levels" in which the higher level interfaces represent the primary interfaces and therefore the basic interaction with the Automation Interface. Please note that this differentiation comes only from a logical point-of-view, to get a better understanding about which interfaces are most important and which interfaces are of secondary importance.</p><div class="p"></div><div class="textmodule" id="243271819"><h2 class="subheading">Level 1 interfaces</h2><p>As mentioned in our <a href="ms-xhelp:///?Id=beckhoff-e6b7-4861-96e1-90b50ab9ec0a">introduction</a>, there are only two main interfaces which are being used for navigating and referencing tree items in TwinCAT configuration.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Main class</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2557-4c40-aba7-45cbf9c8caf8">ITcSysManager</a> </p>
+</td><td>
+<p class="text-left">Base class to create and parameterize a TwinCAT configuration</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008">ITcSmTreeItem</a> </p>
+</td><td>
+<p class="text-left">Represents a tree item within a TwinCAT configuration</p>
+</td><td>
+<p class="text-left">TwinCAT 2.11</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e6b7-4861-96e1-90b50ab9ec0a"></a><a href="ms-xhelp:///?Id=beckhoff-2557-4c40-aba7-45cbf9c8caf8"></a><a href="ms-xhelp:///?Id=beckhoff-24f9-4ba5-a7b2-dfa23958a008"></a></div></div><div class="textmodule" id="243273355"><h2 class="subheading">Level 2 interfaces</h2><p>These interfaces are considered as "helper classes" which are always used together with level 1 classes, for example to cast an ITcSmTreeItem object into a more specific type of tree item, for example a POU (ITcPlcPou) or a linked task (ITcTaskReference).</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Helper class</p></th><th>
+<p class="text-left">Description</p></th><th>
+<p class="text-left">Available since</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4aa3-4951-a6db-d85c643398de">ITcPlcLibraryManager</a> </p>
+</td><td>
+<p class="text-left">Defines methods and properties for PLC library management</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d3a7-40b6-a30c-bfb946f00775">ITcPlcPou</a> </p>
+</td><td>
+<p class="text-left">Defines methods and properties to handle PLC POUs</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a071-405b-9d25-d1c1ddeccb64">ITcPlcDeclaration</a> </p>
+</td><td>
+<p class="text-left">Defines methods to read/write the declaration area of a PLC POU</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d348-4244-abd2-530c8d017b63">ITcPlcImplementation</a> </p>
+</td><td>
+<p class="text-left">Defines methods to read/write the implementation area of a PLC POU</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-08d3-4edb-a69c-4908efbd729e">ITcPlcProject</a> </p>
+</td><td>
+<p class="text-left">Defines methods and properties regarding a PLC project, e.g. setting the project as a boot project</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-691d-4659-9aaf-8aefa2dd580a">ITcPlcIECProject</a> </p>
+</td><td>
+<p class="text-left">Defines methods needed to import/export PLC projects in PLCopen XML and also install them as a PLC library</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0ffb-45b0-9d2f-1b42739e8dab">ITcPlcTaskReference</a> </p>
+</td><td>
+<p class="text-left">Defines methods and properties to link the PLC project to a task</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-088d-4c94-95dd-251e29462ef4">ITcPlcLibrary</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a single PLC library</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-38dd-41ff-a935-5070fe4f08d4">ITcPlcLibraries</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a collection of PLC libraries</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d9bf-4b32-8aeb-314289e7f36d">ITCPlcReferences</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a collection of ITcPlcLibRef objects (and therefore references in a PLC project)</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a1be-4b82-9784-00c54abf8bab">ITcPlcLibRef</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a base class for ITcPlcLibrary and ITcPlcPlaceholderRef objects</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e1bf-4701-a7d2-3d35a2c70140">ITcPlcPlaceholderRef</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a single PLC placeholder</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9822-429b-a88c-dc16350b7dbe">ITcPlcLibRepository</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a single PLC library repository</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9dd5-456f-848c-6a16e5dfbab8">ITcPlcLibRepositories</a> </p>
+</td><td>
+<p class="text-left">Helper class which represents a collection of PLC library repositories</p>
+</td><td>
+<p class="text-left">TwinCAT 3.1</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4aa3-4951-a6db-d85c643398de"></a><a href="ms-xhelp:///?Id=beckhoff-d3a7-40b6-a30c-bfb946f00775"></a><a href="ms-xhelp:///?Id=beckhoff-a071-405b-9d25-d1c1ddeccb64"></a><a href="ms-xhelp:///?Id=beckhoff-d348-4244-abd2-530c8d017b63"></a><a href="ms-xhelp:///?Id=beckhoff-08d3-4edb-a69c-4908efbd729e"></a><a href="ms-xhelp:///?Id=beckhoff-691d-4659-9aaf-8aefa2dd580a"></a><a href="ms-xhelp:///?Id=beckhoff-0ffb-45b0-9d2f-1b42739e8dab"></a><a href="ms-xhelp:///?Id=beckhoff-088d-4c94-95dd-251e29462ef4"></a><a href="ms-xhelp:///?Id=beckhoff-38dd-41ff-a935-5070fe4f08d4"></a><a href="ms-xhelp:///?Id=beckhoff-d9bf-4b32-8aeb-314289e7f36d"></a><a href="ms-xhelp:///?Id=beckhoff-a1be-4b82-9784-00c54abf8bab"></a><a href="ms-xhelp:///?Id=beckhoff-e1bf-4701-a7d2-3d35a2c70140"></a><a href="ms-xhelp:///?Id=beckhoff-9822-429b-a88c-dc16350b7dbe"></a><a href="ms-xhelp:///?Id=beckhoff-9dd5-456f-848c-6a16e5dfbab8"></a></div></div></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

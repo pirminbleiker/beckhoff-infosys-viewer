@@ -1,0 +1,33 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="18997177227" /><meta name="releaseid" content="18997177227" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVnDataMatrixOptions</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVnDataMatrixOptions" /><meta name="Microsoft.Help.Id" content="beckhoff-bfda-4001-81ce-6ad563e9e07a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3549-469e-96d4-44e236902bb6" /><meta name="Microsoft.Help.TOCOrder" content="38886" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVnDataMatrixOptions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVnDataMatrixOptions" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="Description" content="Offers Data Matrix code detection options ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="18997177227" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="18997177227" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-18997177227"><h1 class="heading" style="color:black;">ETcVnDataMatrixOptions</h1><div class="textmodule" id="18745321227"></div><p>Offers Data Matrix code detection options.</p><div class="textmodule" id="18997178251"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('18997178251-4cc')" id="18997178251-4cc_b"></button><code id="18997178251-4cc">enum ETcVnDataMatrixOptions : ULONGLONG<br />{<br />    DMO_DEFAULT          = 0,<br />    DMO_BINARY_INPUT     = 1,<br />    DMO_GLOBAL_THRESHOLD = 2,<br />    DMO_BINARY_GRID      = 4,<br />    DMO_STATIC_GRID      = 8,<br />    DMO_REGULAR_COLOR    = 16,<br />    DMO_INVERTED_COLOR   = 32<br />};</code></pre></div><div class="textmodule" id="18997180043"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">DMO_DEFAULT</p>
+                </td><td>
+                  <p class="text-left">Expects a graylevel image as input. Applies an adaptive local threshold and creates a dynamic grid based on the clock pattern.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_BINARY_INPUT</p>
+                </td><td>
+                  <p class="text-left">Expects a binary image as input (all pixels must contain 0 or 255, disables internal preprocessing)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_GLOBAL_THRESHOLD</p>
+                </td><td>
+                  <p class="text-left">Applies a global instead of an adaptive local threshold (requires uniform illumination)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_BINARY_GRID</p>
+                </td><td>
+                  <p class="text-left">Create the dynamic grid based on the binary instead of the graylevel image</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_STATIC_GRID</p>
+                </td><td>
+                  <p class="text-left">Use an equally spaced static grid instead of a dynamic one</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_REGULAR_COLOR</p>
+                </td><td>
+                  <p class="text-left">Only search for regular color (dark code on light background)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DMO_INVERTED_COLOR</p>
+                </td><td>
+                  <p class="text-left">Only search for inverted color (light code on dark background)</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

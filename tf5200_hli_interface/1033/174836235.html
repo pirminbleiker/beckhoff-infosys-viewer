@@ -1,0 +1,77 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174836235" /><meta name="releaseid" content="174836235" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Data of a channel-specific technology control unit</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Data of a channel-specific technology control unit" /><meta name="Microsoft.Help.Id" content="beckhoff-1150-4679-a965-953e2bcb3de0" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b7a3-46f2-82ed-ccce05d335b9" /><meta name="Microsoft.Help.TOCOrder" content="28360" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Data of a channel-specific technology control unit" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Data of a channel-specific technology control unit" /><meta name="Microsoft.Help.Keywords" content="Data" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="a" /><meta name="Microsoft.Help.Keywords" content="channel-specific" /><meta name="Microsoft.Help.Keywords" content="technology" /><meta name="Microsoft.Help.Keywords" content="control" /><meta name="Microsoft.Help.Keywords" content="unit" /><meta name="System.Keywords" content="Data" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="a" /><meta name="System.Keywords" content="channel-specific" /><meta name="System.Keywords" content="technology" /><meta name="System.Keywords" content="control" /><meta name="System.Keywords" content="unit" /><meta name="Description" content="A technology control unit contains elements for commanding, acknowledging and transferring any required parameters ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174836235" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174836235" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174836235"><h1 class="heading" style="color:black;">Data of a channel-specific technology control unit</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.26cm;"></col><col style="width: 1.61cm;"></col><col style="width: 6.25cm;"></col><col style="width: 5.13cm;"></col></colgroup><tbody><tr><td colspan="4"><p><strong>Data of a technology function, channel</strong><span class="index-entry" id="ID0EBSYO"></span><span class="index-entry" id="ID0EGSYO"></span><span class="index-entry" id="ID0ELSYO"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>A technology control unit contains elements for commanding, acknowledging and transferring any required parameters.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>TECHNO_UNIT_CH</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="3"><p><strong>Default synchronisation:</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.techno_unit_std_sync[<em>tech_unit_idx</em>]</p>
+<p><strong>Cross-block synchronisation:</strong></p>
+<p>gpCh[<em>channel_idx</em>]^.techno_unit_late_sync[<em>tech_unit_idx</em>]</p>
+</td></tr><tr><td colspan="4"><p>Job</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td colspan="3"><p><strong>.please_rw</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>By setting please_rw, the CNC signals to the PLC that the technology control unit is to be executed.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td colspan="3"><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td colspan="3"><p><strong>Consumption data item</strong></p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="3"><p>The CNC refreshes the data of the technology function only if this element is FALSE. After updating, the CNC sets this element to TRUE and so element <strong>done_w </strong>is set to FALSE.</p>
+<p>The PLC reads the data of the technology function if this element has the value TRUE. After the data is transferred, the PLC sets the value to FALSE.</p>
+</td></tr><tr><td colspan="4"><p>Function type</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td colspan="3"><p><strong>.fkt_ctrl_r</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>The type of technology function is transferred in fkt_ctrl_r.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>UINT</p>
+</td></tr><tr><td rowspan="5"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Constant</strong></p>
+</td><td><p><strong>Function</strong></p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>HLI_INTF_M_FKT</p>
+</td><td><p>M function</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>HLI_INTF_H_FKT</p>
+</td><td><p>H function</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>HLI_INTF_SPINDEL</p>
+</td><td><p>S function</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>HLI_INTF_TOOL</p>
+</td><td><p>T function</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="3"><p>PLC reads</p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.26cm;"></col><col style="width: 12.99cm;"></col></colgroup><tbody><tr><td colspan="2"><p>Parameter</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.attribut_r.data</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Depending on the content of the element <strong>fkt_ctrl_r</strong> this element contains the parameters of an</p>
+<p><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78">M function/H function</a> if the technology function type is HLI_INTF_M_FKT or HLI_INTF_H_FKT</p>
+<p><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a">S function</a> (spindle) if the technology function type is HLI_INTF_SPINDEL</p>
+<p><a href="ms-xhelp:///?Id=beckhoff-b4ca-4902-ba77-38a7b49ee016">T function</a> if the technology function type is HLI_INTF_TOOL</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>ARRAY [0.. HLI_TECH_UNIT_CH_MAXIDX] OF BYTE</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td colspan="2"><p>Acknowledgement</p>
+</td></tr><tr><td><p>ST element</p>
+</td><td><p><strong>.done_w</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>By setting element done_w to TRUE, the PLC signals to the CNC that the technology information was executed.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Consumption data item</strong></p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC sets the value to TRUE when the technology function was executed.</p>
+<p>The CNC sets the value to a FALSE before a new command.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e881-4273-9531-9c570d187f78"></a><a href="ms-xhelp:///?Id=beckhoff-1b8c-49f0-ab92-1f233e7a9c0a"></a><a href="ms-xhelp:///?Id=beckhoff-b4ca-4902-ba77-38a7b49ee016"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

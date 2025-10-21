@@ -1,0 +1,46 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5657513739" /><meta name="releaseid" content="5657513739" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ST_ScsmReportEventInfo</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ST_ScsmReportEventInfo" /><meta name="Microsoft.Help.Id" content="beckhoff-2e17-4faa-abc0-fa2908c6176a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6754-4a0a-81dc-8a483b2fd44b" /><meta name="Microsoft.Help.TOCOrder" content="35390" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ST_ScsmReportEventInfo" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ST_ScsmReportEventInfo" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Components" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Components" /><meta name="Description" content="This structure provides additional information about the received report ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6510 | IEC 61850" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="5657513739" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="5657513739" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2c53-4b4b-b761-7e81effd7a9d">TF6510 | TwinCAT 3 IEC 61850</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-5657513739"><h1 class="heading" style="color:black;">ST_ScsmReportEventInfo</h1><div class="textmodule" id="5657535499"><p>This structure provides additional information about the received report.</p></div><div class="textmodule" id="5657998347"><p><strong>Namespace</strong>: <a href="ms-xhelp:///?Id=beckhoff-5aba-42f3-b4ab-1a3e3f983575">Tc3_iec61850_8_1</a><br /><strong>Library</strong>: Tc3_iec61850_8_1 (Tc3_iec61850_8_1.compiled-library)</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5aba-42f3-b4ab-1a3e3f983575"></a></div></div><div class="textmodule" id="5657526411"><div class="metalist"></div><h2 class="subheading">Syntax</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('5657526411-3cc')" id="5657526411-3cc_b"></button><code id="5657526411-3cc">TYPE ST_ScsmReportEventInfo :<br />STRUCT<br />    eService            : E_AcsiServiceType;<br />    RptID               : T_AcsiObjectReference;<br />    OptFlds             : ST_AcsiOptionalFields;<br />    SeqNum              : UINT;<br />    TimeOfEntry         : T_BinaryTime;<br />    DatSet              : T_AcsiObjectReference;<br />    BufOvfl             : BOOL;<br />    EntryID             : T_OCTET8;<br />    ConfRev             : UDINT;<br />    SubSeqNum           : UINT;<br />    MoreSegmentsFollow  : BOOL;<br />    DataReference       : T_AcsiObjectReference;<br />    ReasonCode          : ST_AcsiReasonCode;<br />    nEventSequence      : UDINT;<br />    bMoreFollows        : BOOL;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="5657542411"><h2 class="subheading">Components</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 17.9%;"></col><col style="width: 28.5%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">eService</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a76c-45c2-ad6b-b41bc09cece8">E_AcsiServiceType</a></p>
+</td><td><p class="text-left">Designation of service, the execution of which has generated the report.</p>
+</td></tr><tr><td><p class="text-left">RptID</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11">T_AcsiObjectReference</a></p>
+</td><td><p class="text-left">Unique report ID.</p>
+</td></tr><tr><td><p class="text-left">OptFlds</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2d4b-4a14-8ea7-9b9bd6a67708">ST_AcsiOptionalFields</a></p>
+</td><td><p class="text-left">Information about the optional fields.</p>
+</td></tr><tr><td><p class="text-left">SeqNum</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">Report sequence number.</p>
+</td></tr><tr><td><p class="text-left">TimeOfEntry</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740">T_BinaryTime</a></p>
+</td><td><p class="text-left">Report timestamp.</p>
+</td></tr><tr><td><p class="text-left">DatSet</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11">T_AcsiObjectReference</a></p>
+</td><td><p class="text-left">DataSet reference</p>
+</td></tr><tr><td><p class="text-left">BufOvfl</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">Buffer overflow.</p>
+</td></tr><tr><td><p class="text-left">EntryID</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2a20-48bc-8f03-7552ab0dbd97">T_OCTET8</a></p>
+</td><td><p class="text-left">Identification of the report entry.</p>
+</td></tr><tr><td><p class="text-left">ConfRev</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Configuration revision.</p>
+</td></tr><tr><td><p class="text-left">SubSeqNum</p>
+</td><td><p class="text-left">UINT</p>
+</td><td><p class="text-left">Subsequence number.</p>
+</td></tr><tr><td><p class="text-left">MoreSegmentsFollow</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">If TRUE, further segments follow.</p>
+</td></tr><tr><td><p class="text-left">DataReference</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11">T_AcsiObjectReference</a></p>
+</td><td><p class="text-left">Datareferenz.</p>
+</td></tr><tr><td><p class="text-left">ReasonCode</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-122c-4240-967d-0124a17493c5">ST_AcsiReasonCode</a></p>
+</td><td><p class="text-left">Cause of transfer.</p>
+</td></tr><tr><td><p class="text-left">nEventSequence</p>
+</td><td><p class="text-left">UDINT</p>
+</td><td><p class="text-left">Sequence number of the event handling routine. If the event handling routine is called repeatedly, the calls are numbered consecutively.</p>
+</td></tr><tr><td><p class="text-left">bMoreFollows</p>
+</td><td><p class="text-left">BOOL</p>
+</td><td><p class="text-left">FALSE =&gt; last call of the event handling routine. TRUE =&gt; further calls of the event handling routine will follow.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a76c-45c2-ad6b-b41bc09cece8"></a><a href="ms-xhelp:///?Id=beckhoff-2d4b-4a14-8ea7-9b9bd6a67708"></a><a href="ms-xhelp:///?Id=beckhoff-7e26-43d9-8179-7b440b05c740"></a><a href="ms-xhelp:///?Id=beckhoff-1401-4b80-9c8b-915c97b1ea11"></a><a href="ms-xhelp:///?Id=beckhoff-122c-4240-967d-0124a17493c5"></a><a href="ms-xhelp:///?Id=beckhoff-2a20-48bc-8f03-7552ab0dbd97"></a></div></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

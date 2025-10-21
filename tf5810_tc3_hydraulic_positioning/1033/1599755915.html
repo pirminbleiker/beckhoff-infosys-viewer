@@ -1,0 +1,782 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1599755915" /><meta name="releaseid" content="72057595637683851" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>MC_AxRtEncoder_BkPlcMc (from V3.0)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="MC_AxRtEncoder_BkPlcMc (from V3.0)" /><meta name="Microsoft.Help.Id" content="beckhoff-895a-4937-bf9b-f95559923b3d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6bae-4696-a438-c45ad766efe4" /><meta name="Microsoft.Help.TOCOrder" content="31648" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="MC_AxRtEncoder_BkPlcMc (from V3.0)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.MC_AxRtEncoder_BkPlcMc (from V3.0)" /><meta name="Microsoft.Help.Keywords" content=" Inputs/outputs" /><meta name="Microsoft.Help.Keywords" content=" Outputs" /><meta name="Microsoft.Help.Keywords" content="Behavior of the function block" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderAx2000_B110A" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderAx2000_B110R" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderAx2000_B200R, iTcMc_EncoderAx2000_B900R" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderAx2000_B750A" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderAx5000_B110A, iTcMc_EncoderAx5000_B110SR" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderCoE_DS402A" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderCoE_DS402SR" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderCoE_DS406" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderDigCam" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderDigIncrement" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL3102" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL3142" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL3162" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL3255" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL5001" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL5021" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL5032 (ab V3.0.40)" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL5101" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL5111" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL7041" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderEL7201" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderIx5009" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL2521" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL2531" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL2541" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL2542" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL3002" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL3042" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL3062" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL3162" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL5001" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL5101" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderKL5111" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderLowCostStepper" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderM2510" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderM3120" /><meta name="Microsoft.Help.Keywords" content="iTcMc_EncoderSim" /><meta name="System.Keywords" content=" Inputs/outputs" /><meta name="System.Keywords" content=" Outputs" /><meta name="System.Keywords" content="Behavior of the function block" /><meta name="System.Keywords" content="iTcMc_EncoderAx2000_B110A" /><meta name="System.Keywords" content="iTcMc_EncoderAx2000_B110R" /><meta name="System.Keywords" content="iTcMc_EncoderAx2000_B200R, iTcMc_EncoderAx2000_B900R" /><meta name="System.Keywords" content="iTcMc_EncoderAx2000_B750A" /><meta name="System.Keywords" content="iTcMc_EncoderAx5000_B110A, iTcMc_EncoderAx5000_B110SR" /><meta name="System.Keywords" content="iTcMc_EncoderCoE_DS402A" /><meta name="System.Keywords" content="iTcMc_EncoderCoE_DS402SR" /><meta name="System.Keywords" content="iTcMc_EncoderCoE_DS406" /><meta name="System.Keywords" content="iTcMc_EncoderDigCam" /><meta name="System.Keywords" content="iTcMc_EncoderDigIncrement" /><meta name="System.Keywords" content="iTcMc_EncoderEL3102" /><meta name="System.Keywords" content="iTcMc_EncoderEL3142" /><meta name="System.Keywords" content="iTcMc_EncoderEL3162" /><meta name="System.Keywords" content="iTcMc_EncoderEL3255" /><meta name="System.Keywords" content="iTcMc_EncoderEL5001" /><meta name="System.Keywords" content="iTcMc_EncoderEL5021" /><meta name="System.Keywords" content="iTcMc_EncoderEL5032 (ab V3.0.40)" /><meta name="System.Keywords" content="iTcMc_EncoderEL5101" /><meta name="System.Keywords" content="iTcMc_EncoderEL5111" /><meta name="System.Keywords" content="iTcMc_EncoderEL7041" /><meta name="System.Keywords" content="iTcMc_EncoderEL7201" /><meta name="System.Keywords" content="iTcMc_EncoderIx5009" /><meta name="System.Keywords" content="iTcMc_EncoderKL2521" /><meta name="System.Keywords" content="iTcMc_EncoderKL2531" /><meta name="System.Keywords" content="iTcMc_EncoderKL2541" /><meta name="System.Keywords" content="iTcMc_EncoderKL2542" /><meta name="System.Keywords" content="iTcMc_EncoderKL3002" /><meta name="System.Keywords" content="iTcMc_EncoderKL3042" /><meta name="System.Keywords" content="iTcMc_EncoderKL3062" /><meta name="System.Keywords" content="iTcMc_EncoderKL3162" /><meta name="System.Keywords" content="iTcMc_EncoderKL5001" /><meta name="System.Keywords" content="iTcMc_EncoderKL5101" /><meta name="System.Keywords" content="iTcMc_EncoderKL5111" /><meta name="System.Keywords" content="iTcMc_EncoderLowCostStepper" /><meta name="System.Keywords" content="iTcMc_EncoderM2510" /><meta name="System.Keywords" content="iTcMc_EncoderM3120" /><meta name="System.Keywords" content="iTcMc_EncoderSim" /><meta name="Description" content="This function block determines the actual position of the axis from the input information of a hardware module ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5810 | Hydraulic Positioning" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1599755915" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1599755915" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f6c-4288-b211-06dab948a92a"><span>TF5810 | TwinCAT 3  Hydraulic Positioning</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1599755915"><h1 class="heading" style="color:black;">MC_AxRtEncoder_BkPlcMc (from V3.0)</h1><div class="metalist"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="525" height="95" viewBox="25 0 525 95"><defs><filter id="fbshadow" height="90" width="450"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_59167590" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axis" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_error" x1="500" y1="30" x2="525" y2="30" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="500" y1="45" x2="525" y2="45" stroke="#000000" stroke-width="1" /><line id="l_abovelimit" x1="500" y1="60" x2="525" y2="60" stroke="#000000" stroke-width="1" /><line id="l_belowlimit" x1="500" y1="75" x2="525" y2="75" stroke="#000000" stroke-width="1" /><rect id="r__mc_axrtencoder_bkplcmc_" x="50" y="0" width="450" height="90" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_mc_axrtencoder_bkplcmc_" x="275" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> MC_AxRtEncoder_BkPlcMc </text><text id="t_symbol1" x="38" y="30" text-anchor="start" fill="#000000">↔</text><text id="axis" x="55" y="35" fill="#000000">Axis<tspan fill="#A9A9A9" font-style="italic">  Reference To AXIS_REF_BkPlcMc</tspan></text><text id="error" x="495" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="495" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">UDINT  </tspan>ErrorId</text><text id="abovelimit" x="495" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>AboveLimit</text><text id="belowlimit" x="495" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BelowLimit</text></g></svg></div><p>This function block determines the actual position of the axis from the input information of a hardware module. To this end a function block is called depending on the value set as <strong>nEnc_Type</strong> in <strong>Axis</strong>.<a href="ms-xhelp:///?Id=beckhoff-5372-4afc-9a4f-c0b9125bcbe0">ST_TcHydAxParam</a>, which takes into account the special features of the hardware module.</p><p><a href="ms-xhelp:///?Id=beckhoff-b1eb-4197-b16a-77a88322acfb">MC_AxRtHybridAxisActuals_BkPlcMc</a> is an adapted function block for determining the essential actual values of a servo-electric/hydraulic hybrid axis.</p><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf5810_tc3_hydraulic_positioning/1033/Images/jpg/12846795787__Web.jpg" alt="39539" /> Inputs/outputs</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('1599755915-7cc')" id="1599755915-7cc_b"></button><code id="1599755915-7cc">VAR_IN_OUT<br />    Axis:           AXIS_REF_BkPlcMc;<br />END_VAR</code></pre><table class="table tabletype-header table-fixed"><colgroup><col style="width: 9.6%;"></col><col style="width: 22.7%;"></col><col style="width: 67.6%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Axis</p></td><td><p class="text-left">AXIS_REF_BkPlcMc</p></td><td><p class="text-left">Here, the address of a variable of type <a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">AXIS_REF_BkPlcMc</a> should be transferred.</p><p class="text-left"> </p></td></tr></tbody></table><h2 class="subheading"><img style="vertical-align: baseline;" src="/tf5810_tc3_hydraulic_positioning/1033/Images/jpg/12879956235__Web.jpg" alt="355858" /> Outputs</h2><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('1599755915-10cc')" id="1599755915-10cc_b"></button><code id="1599755915-10cc">VAR_OUTPUT<br />    Error:          BOOL;<br />    ErrorID:        UDINT;<br />    AboveLimit:     BOOL;<br />    BelowLimit:     BOOL;<br />END_VAR</code></pre><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.2%;"></col><col style="width: 9.8%;"></col><col style="width: 74.9%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Error</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">The occurrence of an error is indicated here.</p></td></tr><tr><td><p class="text-left">ErrorID</p></td><td><p class="text-left">UDINT</p></td><td><p class="text-left">An encoded indication of the cause of the error is provided here.</p></td></tr><tr><td><p class="text-left">AboveLimit</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Exceeding of the upper software limit switch is indicated by the actual position.</p></td></tr><tr><td><p class="text-left">BelowLimit</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">If the value falls below the lower software limit switch, this is indicated by the actual position.</p></td></tr></tbody></table><div class="p"></div><div class="textmodule" id="1600305803"><h2 class="subheading">Behavior of the function block</h2><p>The function block investigates the axis interface that has been passed to it every time it is called. A number of problems can be detected and reported during this process:</p><ul class="list"><li value="1">If <strong>nEnc_Type</strong> in pStAxParams is set to an unacceptable value, the function block responds with <strong>Error</strong> and <strong>ErrorID</strong>:=dwTcHydErrCdEncType. The axis is set to an error state.</li><li value="2">If one of the specific sub-function-blocks detects a problem, it will (if possible) place the axis into a fault state. This error is then echoed at the outputs of the <strong>MC_AxRtEncoder_BkPlcMc</strong>.</li></ul><p>If it is possible to carry out these checks without encountering any problems, the actual value of the axis is determined by calling a type-specific function block corresponding to the <a href="ms-xhelp:///?Id=beckhoff-6dfd-4635-a817-a852af0dc00f">nEnc_Type</a> in <strong>Axis</strong>.<a href="ms-xhelp:///?Id=beckhoff-5372-4afc-9a4f-c0b9125bcbe0">ST_TcHydAxParam</a>.</p><p>Information about the necessary linking of I/O components with the input and output structures of the axis may be found in the Knowledge Base under <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">FAQ #4</a>.</p><p>If only the usual blocks (encoder, generator, finish, drive) for the axis are to be called, a block of type <a href="ms-xhelp:///?Id=beckhoff-0f40-48e5-ad4c-f6a333acde38">MC_AxStandardBody_BkPlcMc</a> should be used for simplicity.</p><p>The function blocks <a href="ms-xhelp:///?Id=beckhoff-1d16-444a-bdf1-858339481477">MC_AxUtiReadRegEncTerm_BkPlcMc</a> and <a href="ms-xhelp:///?Id=beckhoff-7a44-416a-979c-9a88d7c7f54a">MC_AxUtiWriteRegEncTerm_BkPlcMc</a> are available for asynchronous data exchange with I/O devices of the KL series.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a><a href="ms-xhelp:///?Id=beckhoff-6dfd-4635-a817-a852af0dc00f"></a><a href="ms-xhelp:///?Id=beckhoff-5372-4afc-9a4f-c0b9125bcbe0"></a><a href="ms-xhelp:///?Id=beckhoff-0f40-48e5-ad4c-f6a333acde38"></a><a href="ms-xhelp:///?Id=beckhoff-1d16-444a-bdf1-858339481477"></a><a href="ms-xhelp:///?Id=beckhoff-7a44-416a-979c-9a88d7c7f54a"></a></div></div><div class="textmodule" id="1600306827"><h2 class="subheading">iTcMc_EncoderAx2000_B110A</h2><p>The function block handles the evaluation of the actual values of an AX2000 servo actuator at the EtherCAT fieldbus. This assumes that the connected motor is equipped with an absolute encoder. If a motor is operated with a resolver, <strong>iTcMc_EncoderAx2000_B110R</strong> should be set.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="3202723" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulic system library, it is essential to decline this proposition.</p></td></tr></tbody></table><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveAX2000_B110R</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Position actual value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.ActualPos[0..1]</p>
+</td><td><p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td><p class="text-left">Status word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p>
+</td><td><p class="text-left">Device status, encoder emulation.</p>
+</td></tr><tr><td><p class="text-left">Control word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">Velocity demand value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p>
+</td><td><p class="text-left">Output of the velocity control value.</p>
+</td></tr><tr><td><p class="text-left">WcState (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring for actual value acquisition.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p>
+</td><td><p class="text-left">Connection monitoring for the drive.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p>
+</td><td><p class="text-left">Monitoring of online status</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sDrvAdsAddr</p>
+</td><td><p class="text-left">Control of real-time status, parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0 (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nEncAdsChannel</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nDrvAdsChannel</p>
+</td><td><p class="text-left">Control of real-time status, parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Output (on a DO terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.PowerOn</p>
+</td><td><p class="text-left">Optional control of the mains contactor. A digital output terminal is required for this purpose.</p>
+</td></tr><tr><td><p class="text-left">Input (on a DI terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.PowerOk</p>
+</td><td><p class="text-left">Optional evaluation of the mains contactor. A digital input terminal is required for this purpose.</p>
+</td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="28824513" /></td><td class="info-content"><p class="safety-consequence">In order to simplify the establishment of the I/O link, the linking of ST_TcPlcDeviceInput.sEncAdsAddr, ST_TcPlcDeviceInput.nEncAdsChannel and ST_TcPlcDeviceInput.wEncWcState can be avoided, if the actual value acquisition takes place via the same device, as usual. In this case, the function blocks for parameter communication and encoder evaluation use the corresponding variables of the drive link.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600307851"><h2 class="subheading">iTcMc_EncoderAx2000_B110R</h2><p>The function block handles the evaluation of the actual values of an AX2000 servo actuator at the EtherCAT fieldbus. This assumes that the connected motor is equipped with a resolver. If a motor is operated with an absolute encoder, <strong>iTcMc_EncoderAx2000_B110A</strong> must be set.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="58094028" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulic system library, it is essential to decline this proposition.</p></td></tr></tbody></table><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveAX2000_B110R</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Position actual value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.ActualPos[0..1]</p>
+</td><td><p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td><p class="text-left">Status word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p>
+</td><td><p class="text-left">Device status, encoder emulation.</p>
+</td></tr><tr><td><p class="text-left">Control word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">Velocity demand value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p>
+</td><td><p class="text-left">Output of the velocity control value.</p>
+</td></tr><tr><td><p class="text-left">WcState (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring for actual value acquisition.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p>
+</td><td><p class="text-left">Connection monitoring for the drive.</p>
+</td></tr><tr><td><p class="text-left">uiDriveBoxState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.InfoData.State</p>
+</td><td><p class="text-left">Monitoring of online status</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sDrvAdsAddr</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0 (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nEncAdsChannel</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nDrvAdsChannel</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Output (on a DO terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.PowerOn</p>
+</td><td><p class="text-left">Optional control of the mains contactor. A digital output terminal is required for this purpose.</p>
+</td></tr><tr><td><p class="text-left">Input (on a DI terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.PowerOk</p>
+</td><td><p class="text-left">Optional evaluation of the mains contactor. A digital input terminal is required for this purpose.</p>
+</td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="53084205" /></td><td class="info-content"><p class="safety-consequence">In order to simplify the establishment of the I/O link, the linking of ST_TcPlcDeviceInput.sEncAdsAddr, ST_TcPlcDeviceInput.nEncAdsChannel and ST_TcPlcDeviceInput.wEncWcState can be avoided, if the actual value acquisition takes place via the same device, as usual. In this case, the function blocks for parameter communication and encoder evaluation use the corresponding variables of the drive link.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600308875"><h2 class="subheading">iTcMc_EncoderAx2000_B200R, iTcMc_EncoderAx2000_B900R</h2><p>The function block deals with evaluation of the actual values of an AX2000 servo actuator with Lightbus (B200) or RealtimeEthernet (B900).</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="7995797" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulic system library, it is essential to decline this proposition.</p></td></tr></tbody></table><div class="p"></div><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveAX2000_B200R</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">ActualPos[0..1]</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.ActualPos[0..1]</p>
+</td><td><p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td><p class="text-left">DriveError</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.DriveError</p>
+</td><td><p class="text-left">Device status.</p>
+</td></tr><tr><td><p class="text-left">DriveState[0..3]</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.DriveState[0..3]</p>
+</td><td><p class="text-left">Device status.</p>
+</td></tr><tr><td><p class="text-left">BoxState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p>
+</td><td><p class="text-left">Connection monitoring.</p>
+</td></tr><tr><td><p class="text-left">DriveCtrl0</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.DriveCtrl[0]</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">DriveCtrl1</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.DriveCtrl[1]</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">DriveCtrl2</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.DriveCtrl[2]</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">DriveCtrl3</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.DriveCtrl[3]</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">NominalVelo</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p>
+</td><td><p class="text-left">Output of the velocity control value.</p>
+</td></tr><tr><td><p class="text-left">Output (on a DO terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.PowerOn</p>
+</td><td><p class="text-left">Optional control of the mains contactor. A digital output terminal is required for this purpose.</p>
+</td></tr><tr><td><p class="text-left">Input (on a DI terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.PowerOk</p>
+</td><td><p class="text-left">Optional evaluation of the mains contactor. A digital input terminal is required for this purpose.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600309899"><h2 class="subheading">iTcMc_EncoderAx2000_B750A</h2><p>The function block handles (from V3.0.26) the evaluation of the actual values of an AX2000 servo drive at the Sercos fieldbus. This assumes that the connected motor is equipped with an absolute encoder.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="4853309" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulics library, it is essential to decline this proposition.</p></td></tr></tbody></table><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveAX2000_B750A</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Drive status word</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p></td><td><p class="text-left">Device status.</p></td></tr><tr><td><p class="text-left">Actual position value encoder 1</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p></td><td><p class="text-left">Determines the actual position.</p></td></tr><tr><td><p class="text-left">Master control word</p></td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p></td><td><p class="text-left">Device control.</p></td></tr><tr><td><p class="text-left">Velocity command value</p></td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p></td><td><p class="text-left">Output of the velocity control value.</p></td></tr><tr><td><p class="text-left">SystemStatus (from Sercos master)</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p></td><td><p class="text-left">Monitoring of the Sercos phase. <br /><strong>This variable is provided by the Sercos master (e.g. FC7501).</strong></p></td></tr><tr><td><p class="text-left">Output (on a DO terminal)</p></td><td><p class="text-left">ST_TcPlcDeviceOutput.PowerOn</p></td><td><p class="text-left">Optional control of the mains contactor. A digital output terminal is required for this purpose.</p></td></tr><tr><td><p class="text-left">Input (on a DI terminal)</p></td><td><p class="text-left">ST_TcPlcDeviceInput.PowerOk</p></td><td><p class="text-left">Optional evaluation of the mains contactor. A digital input terminal is required for this purpose.</p></td></tr></tbody></table><p>Note a number of special characteristics. Further information can be found in the <a href="ms-xhelp:///?Id=beckhoff-77e0-4bc4-a2dd-21add9983677">Knowledge Base</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-77e0-4bc4-a2dd-21add9983677"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600310923"><h2 class="subheading">iTcMc_EncoderAx5000_B110A, iTcMc_EncoderAx5000_B110SR</h2><p>The function block handles the evaluation of the actual values of an AX5000 servo actuator at the EtherCAT fieldbus. This assumes that the connected motor is equipped with an absolute encoder. If a motor is operated with a resolver, <strong>iTcMc_EncoderAx5000_B110SR</strong> should be set.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="43679782" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulic system library, it is essential to decline this proposition.</p></td></tr></tbody></table><div class="p"></div><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveAX5000_B110A</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Position feedback 1 value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p>
+</td><td><p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td><p class="text-left">Drive status word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p>
+</td><td><p class="text-left">Device status.</p>
+</td></tr><tr><td><p class="text-left">Master control word</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p>
+</td><td><p class="text-left">Device control.</p>
+</td></tr><tr><td><p class="text-left">Velocity command value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p>
+</td><td><p class="text-left">Output of the velocity control value.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p>
+</td><td><p class="text-left">Connection monitoring for the drive.</p>
+</td></tr><tr><td><p class="text-left">WcState (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring for actual value acquisition.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput. uiDriveBoxState</p>
+</td><td><p class="text-left">Monitoring of online status</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sDrvAdsAddr</p>
+</td><td><p class="text-left">Control of real-time status, parameter communication.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr (see note)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0 (see note 2)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nDrvAdsChannel</p>
+</td><td><p class="text-left">For single devices or the first drive of a dual device: Control of real-time status, parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn0 (see notes 1,2)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nEncAdsChannel</p>
+</td><td><p class="text-left">For single devices or the first drive of a dual device: Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn1 (see note 2)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nDrvAdsChannel</p>
+</td><td><p class="text-left">Only for the second drive of a dual device: Control of real-time status, parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Chn1 (see notes 1,2)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.nEncAdsChannel</p>
+</td><td><p class="text-left">Only for the second drive of a dual device: Parameter communication.</p>
+</td></tr><tr><td><p class="text-left">Output (on a DO terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.PowerOn</p>
+</td><td><p class="text-left">Optional control of the mains contactor. A digital output terminal is required for this purpose.</p>
+</td></tr><tr><td><p class="text-left">Input (on a DI terminal)</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.PowerOk</p>
+</td><td><p class="text-left">Optional evaluation of the mains contactor. A digital input terminal is required for this purpose.</p>
+</td></tr></tbody></table><p>The following list of compatible devices is naturally incomplete. It is not a recommendation but is merely intended for information. Beckhoff cannot guarantee trouble-free operation of the listed devices. If a manufacturer or one of their devices is not listed, trouble-free operation may well be possible, but is not guaranteed.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Manufacturer</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Baumüller</p>
+</td><td><p class="text-left">b-maxx</p>
+</td><td><p class="text-left">Servo controller with single-turn absolute encoder</p>
+</td></tr><tr><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="57573721" /></td><td class="info-content"><p class="safety-consequence">In order to simplify the establishment of the I/O link, the linking of ST_TcPlcDeviceInput.sEncAdsAddr, ST_TcPlcDeviceInput.nEncAdsChannel and ST_TcPlcDeviceInput.wEncWcState can be avoided, if the actual value acquisition takes place via the same device, as usual. In this case, the function blocks for parameter communication and encoder evaluation use the corresponding variables of the drive link.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="48401448" /></td><td class="info-content"><p class="safety-consequence">The variables Chn0 and Chn2 are used for distinguishing the channels of a dual unit. Connect Chn0 for the first drive of the device and Chn1 for the second. For single devices proceed as for the first channel of a dual device.</p></td></tr></tbody></table><p>Note a number of special characteristics. Further information can be found in the Knowledge Base.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600311947"><h2 class="subheading">iTcMc_EncoderCoE_DS402A</h2><p>The function block handles the evaluation of the actual values of a servo actuator with CoE DS402 profile at the EtherCAT fieldbus. This assumes that the connected motor is equipped with a multi-turn absolute encoder. AX8000 devices with absolute encoder support this profile.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="32959850" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulics library, it is essential to decline this proposition.</p></td></tr></tbody></table><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveCoE_DS402</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">see notice</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p></td><td><p class="text-left">Determines the actual position.</p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left">WcState</p></td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p></td><td><p class="text-left">Connection monitoring.</p></td></tr><tr><td><p class="text-left">InfoData.State</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p></td><td><p class="text-left">Monitoring of online status</p></td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p></td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p></td><td><p class="text-left">Automatic identification.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="28203202" /></td><td class="info-content"><p class="safety-consequence">The names of the process data exchanged with the device are specified via the XML file of the manufacturer.</p></td></tr></tbody></table><p>A list with compatible devices can be found below.</p><p>Mapping Note AX8000:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Position actual value</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p></td><td><p class="text-left">Determines the actual position.</p></td></tr><tr><td><p class="text-left">Statusword</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left">Controlword</p></td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left">Target velocity</p></td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p></td><td><p class="text-left">Set velocity</p></td></tr><tr><td><p class="text-left">WcState</p></td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p></td><td><p class="text-left">Connection monitoring.</p></td></tr><tr><td><p class="text-left">InfoData.State</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p></td><td><p class="text-left">Monitoring of online status</p></td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p></td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p></td><td><p class="text-left">Automatic identification.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600312971"><h2 class="subheading">iTcMc_EncoderCoE_DS402SR</h2><p>The function block handles the evaluation of the actual values of a servo actuator with CoE DS402 profile at the EtherCAT fieldbus. This assumes that the connected motor is equipped with a resolver or a single-turn absolute encoder.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="52502232" /></td><td class="info-content"><p class="safety-consequence">During manual insertion or automatic detection of a drive actuator the TwinCAT System Manager will suggest to insert an NC axis in the project and connect it with this actuator. If this actuator is to be controlled with the hydraulic system library, it is essential to decline this proposition.</p></td></tr></tbody></table><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveCoE_DS402</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">see note</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p></td><td><p class="text-left">Determines the actual position.</p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiStatus</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceOutput.uiDriveCtrl</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left"> </p></td><td><p class="text-left">ST_TcPlcDeviceOutput.NominalVelo</p></td><td><p class="text-left"> </p></td></tr><tr><td><p class="text-left">WcState</p></td><td><p class="text-left">ST_TcPlcDeviceInput.wDriveWcState</p></td><td><p class="text-left">Connection monitoring.</p></td></tr><tr><td><p class="text-left">InfoData.State</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiDriveBoxState</p></td><td><p class="text-left">Monitoring of online status</p></td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p></td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p></td><td><p class="text-left">Automatic identification.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="2758045" /></td><td class="info-content"><p class="safety-consequence">The names of the process data exchanged with the device are specified via the XML file of the manufacturer.</p></td></tr></tbody></table><p>The encoder must support the following Index.SubIndex combinations.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Index</p></th><th><p class="text-left">Subindex</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">1000</p></td><td><p class="text-left">0</p></td><td><p class="text-left">Identification</p></td></tr><tr><td><p class="text-left">1008</p></td><td><p class="text-left">0</p></td><td><p class="text-left">Device name (optional)</p></td></tr><tr><td><p class="text-left">1018</p></td><td><p class="text-left">1</p></td><td><p class="text-left">Manufacturer ID</p></td></tr><tr><td><p class="text-left">1018</p></td><td><p class="text-left">2</p></td><td><p class="text-left">Device type</p></td></tr><tr><td><p class="text-left">6080</p></td><td><p class="text-left">0</p></td><td><p class="text-left">Maximum speed in RPM (optional; if this object is not supported, the reference speed must be entered manually).</p></td></tr><tr><td><p class="text-left">608F</p></td><td><p class="text-left">1</p></td><td><p class="text-left">Number of encoder increments per motor revolution.</p></td></tr><tr><td><p class="text-left">6090</p></td><td><p class="text-left">1</p></td><td><p class="text-left">Number of increments per motor revolution used for control value output.</p></td></tr></tbody></table><p>The following list of compatible devices is naturally incomplete. It is not a recommendation but is merely intended for information. Beckhoff cannot guarantee trouble-free operation of the listed devices. If a manufacturer or one of their devices is not listed, trouble-free operation may well be possible, but is not guaranteed.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Manufacturer</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">LTi DRiVES GmbH</p></td><td><p class="text-left"> </p></td><td><p class="text-left">Servo controller with single-turn absolute encoder</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600313995"><h2 class="subheading">iTcMc_EncoderCoE_DS406</h2><p>The function block handles the evaluation of encoders with direct EtherCAT connection. The encoder must support the CiA DS406 profile.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">see note</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p>
+</td><td><p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td><p class="text-left">see notes</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncDevState</p>
+</td><td><p class="text-left">Monitoring the device status.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td><p class="text-left">Monitoring of online status.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Automatic identification.</p>
+</td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="24822410" /></td><td class="info-content"><p class="safety-consequence">The names of the process data exchanged with the device are specified via the XML file of the manufacturer.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="22075105" /></td><td class="info-content"><p class="safety-consequence">Monitoring of the device status is not guaranteed for all devices from all manufacturers. For some devices an 8-bit status is provided. This kind of information should be mapped on the lower 8 bits of the wEncDevState element.</p></td></tr></tbody></table><p>The encoder must support the following Index.SubIndex combinations.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Index</p></th><th><p class="text-left">Subindex</p></th><th><p class="text-left">Meaning</p></th></tr></thead><tbody><tr><td><p class="text-left">1000</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Identification</p>
+</td></tr><tr><td><p class="text-left">1008</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Device name (optional)</p>
+</td></tr><tr><td><p class="text-left">1018</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Manufacturer ID</p>
+</td></tr><tr><td><p class="text-left">1018</p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">Device type</p>
+</td></tr><tr><td><p class="text-left">6001</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Rotational encoders: increments per revolution (obligatory)</p>
+</td></tr><tr><td><p class="text-left">6002</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Rotational encoders: Total counting range (option A, alternatively: index 6502) </p>
+<p class="text-left">Linear encoders: Total counting range (obligatory)</p>
+</td></tr><tr><td><p class="text-left">6005</p>
+</td><td><p class="text-left">1</p>
+</td><td><p class="text-left">Linear encoders: Resolution (option A, alternatively: index 6501)</p>
+</td></tr><tr><td><p class="text-left">6501</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Linear encoders: Resolution (option B, alternatively: index 6005)</p>
+</td></tr><tr><td><p class="text-left">6502</p>
+</td><td><p class="text-left">0</p>
+</td><td><p class="text-left">Rotational encoders: Number of counted revolutions (option B, alternatively: index 6002)</p>
+</td></tr><tr><td><p class="text-left">650A</p>
+</td><td><p class="text-left">2</p>
+</td><td><p class="text-left">Linear encoders: lower limit of the intended working area (option)</p>
+</td></tr><tr><td><p class="text-left">650B</p>
+</td><td><p class="text-left">3</p>
+</td><td><p class="text-left">Linear encoders: upper limit of the intended working area (option)</p>
+</td></tr></tbody></table><p>The following list of compatible devices is naturally incomplete. It is not a recommendation but is merely intended for information. Beckhoff cannot guarantee trouble-free operation of the listed devices. If a manufacturer or one of their devices is not listed, trouble-free operation may well be possible, but is not guaranteed.</p><p>Certain parameters can be determined automatically, depending on the support of the listed objects. This applies to the counting range, the overflow detection and (for linear encoders) the resolution. If the respective objects are not provided or not in a supported combination, this is not possible. In such a case, operation may be possible. However, the parameters must then be set manually during commissioning.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Manufacturer</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Fritz Kübler GmbH</p>
+</td><td><p class="text-left">58x8</p>
+</td><td><p class="text-left">Multi-turn absolute encoder.</p>
+</td></tr><tr><td><p class="text-left">IVO GmbH &amp; Co. KG</p>
+</td><td><p class="text-left">GXMMW_H</p>
+</td><td><p class="text-left">Multi-turn absolute encoder.</p>
+</td></tr><tr><td><p class="text-left">MTS</p>
+</td><td><p class="text-left">Temposonics R</p>
+</td><td><p class="text-left">Linear absolute encoder.</p>
+</td></tr><tr><td><p class="text-left">TR Electronic GmbH:</p>
+</td><td><p class="text-left">LMP</p>
+</td><td><p class="text-left">Linear absolute encoder.</p>
+</td></tr><tr><td><p class="text-left">TWK-Electronic GmbH</p>
+</td><td><p class="text-left">CRKxx12R12C1xx</p>
+</td><td><p class="text-left">Multi-turn absolute encoder.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600315531"><h2 class="subheading">iTcMc_EncoderDigCam</h2><p>The function block handles the evaluation of four digital inputs as position cams.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigCamPP</p>
+</td><td>
+<p class="text-left">Determines the actual position: Positive target cam.</p>
+</td></tr><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigCamP</p>
+</td><td>
+<p class="text-left">Determines the actual position: Positive brake cam.</p>
+</td></tr><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigCamM</p>
+</td><td>
+<p class="text-left">Determines the actual position: Negative brake cam.</p>
+</td></tr><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigCamMM</p>
+</td><td>
+<p class="text-left">Determines the actual position: Negative target cam.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600317067"><h2 class="subheading">iTcMc_EncoderDigIncrement</h2><p>The function block handles the evaluation of two digital inputs for the emulation of an incremental encoder evaluation.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigInA</p>
+</td><td>
+<p class="text-left">Determines the actual position.</p>
+</td></tr><tr><td>
+<p class="text-left">Input</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.bDigInB</p>
+</td><td>
+<p class="text-left">Determines the actual position.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600318603"><h2 class="subheading">iTcMc_EncoderEL3102</h2><p>The function block handles the evaluation of data from an EL3102 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Optional: Address information for parameter communication via CoE.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td><p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600320139"><h2 class="subheading">iTcMc_EncoderEL3142</h2><p>The function block handles the evaluation of data from an EL3142 analog input terminal. The mapping is similar to the interface-compatible EL3102.</p></div><div class="textmodule" id="1600321675"><h2 class="subheading">iTcMc_EncoderEL3162</h2><p>The function block handles the evaluation of data from an EL3162 analog input terminal. The mapping is similar to the interface-compatible EL3102.</p></div><div class="textmodule" id="1600323211"><h2 class="subheading">iTcMc_EncoderEL3255</h2><p>The function block handles the evaluation of data from an EL3255 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">AI Standard Channel x.Value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">AI Standard Channel x.Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncDevState</p>
+</td><td><p class="text-left">Evaluation of the fault signal of the encoder.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Address information for parameter communication via CoE.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td><p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="64458217" /></td><td class="info-content"><p class="safety-consequence">The terminal supports up to five encoders. The variables InfoData.AdsAddr, InfoData.State and WcState should be distributed to all axes involved through multiple mapping. </p></td></tr></tbody></table></div><div class="textmodule" id="1600324747"><h2 class="subheading">iTcMc_EncoderEL5001</h2><p>The function block handles the evaluation of data from an EL5001 SSI encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Value</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.udiCount</p>
+</td><td>
+<p class="text-left">Read the actual position.</p>
+</td></tr><tr><td>
+<p class="text-left">Status</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceOutput.usiRegStatus</p>
+</td><td>
+<p class="text-left">Evaluation of the fault signal of the encoder.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.AdsAddr</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td>
+<p class="text-left">Address information for parameter communication via CoE.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.State</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td>
+<p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td>
+<p class="text-left">WcState</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td>
+<p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="4710179211"><h2 class="subheading">iTcMc_EncoderEL5021</h2><p>The function block handles the evaluation of data from an EL5021 sin/cos encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">ENC Status.Counter value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">ENC Status.Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.usiRegStatus</p>
+</td><td><p class="text-left">Evaluation of the fault signal of the encoder.</p>
+</td></tr><tr><td><p class="text-left">ENC Status.Latch value</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.udiLatch</p>
+</td><td><p class="text-left">For homing using the synchronous pulse of the encoder.</p>
+</td></tr><tr><td><p class="text-left">ENC Control.Control</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td><p class="text-left">Control of the latch function.</p>
+</td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td><p class="text-left">Address information for parameter communication via CoE.</p>
+</td></tr><tr><td><p class="text-left">InfoData.State</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td><p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td><p class="text-left">WcState</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td><p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="4003995915"><h2 class="subheading">iTcMc_EncoderEL5032 (ab V3.0.40)</h2><p>The function block handles the evaluation of data from an EL5032 ENDAT encoder terminal.</p><p>The EL5032 terminal provides a 32-bit or 64-bit counter, depending on its setting. This means that the highest value that can be displayed is either 2<sup>32</sup> – 1 or 2<sup>64</sup> – 1. Multiplied with the encoder resolution, this results in the evaluable path. At 10 nm resolution results in a value of 42949 mm. This is sufficient for most applications, which is why it is usually OK to use the terminal in 32-bit mode. To do this, only the mapping to udiCount is required. Otherwise, the 64-bit mode of the terminal must be activated and the complete mapping to udiCount and S_DiReserve[1] must be configured.</p><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">Note the supply voltage</p><p class="safety-consequence">To prevent damage to the connected device, check the supply voltage set in the EL5032 before connecting the device</p></td></tr></tbody></table><p>When a fieldbus is started and an axis error is reset, certain parameters of the connected device are read. The device type is included in the logging. Only absolute linear scales and absolute multi-turn encoders are accepted. With linear scales, the resolution is automatically updated in the encoder weighting and interpolation.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Position (DWORD or lower part of ULINT)</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiCount</p></td><td><p class="text-left">Read the actual position.</p></td></tr><tr><td><p class="text-left">Position (upper part of ULINT)</p></td><td><p class="text-left">ST_TcPlcDeviceInput.S_DiReserve[1]</p></td><td><p class="text-left">Optional: Reading of the actual position under TwinCAT 2.</p></td></tr><tr><td><p class="text-left">Position (upper part of ULINT)</p></td><td><p class="text-left">ST_TcPlcDeviceInput.udiLatch</p></td><td><p class="text-left">Optional: Reading of the actual position under TwinCAT 3.</p></td></tr><tr><td><p class="text-left">Status</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncDevState</p></td><td><p class="text-left">Evaluation of the fault signal of the encoder.</p></td></tr><tr><td><p class="text-left">InfoData.AdsAddr</p></td><td><p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p></td><td><p class="text-left">Address information for parameter communication via CoE.</p></td></tr><tr><td><p class="text-left">InfoData.State</p></td><td><p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p></td><td><p class="text-left">Connection monitoring, condition monitoring.</p></td></tr><tr><td><p class="text-left">WcState</p></td><td><p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p></td><td><p class="text-left">Connection monitoring.</p></td></tr></tbody></table></div><div class="textmodule" id="1600326283"><h2 class="subheading">iTcMc_EncoderEL5101</h2><p>The function block handles the evaluation of data from an EL5101 incremental encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Value</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td>
+<p class="text-left">Operation: Read the actual position.</p>
+</td></tr><tr><td>
+<p class="text-left">Latch</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiLatch</p>
+</td><td>
+<p class="text-left">For homing using the synchronous pulse of the encoder.</p>
+</td></tr><tr><td>
+<p class="text-left">Ctrl</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td>
+<p class="text-left">Control of the latch function etc.</p>
+</td></tr><tr><td>
+<p class="text-left">Status</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td>
+<p class="text-left">Status of the encoder, of the latch function.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.AdsAddr</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td>
+<p class="text-left">Address information for parameter communication via CoE.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.State</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td>
+<p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td>
+<p class="text-left">WcState</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td>
+<p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600327819"><h2 class="subheading">iTcMc_EncoderEL5111</h2><p>The function block handles the evaluation of data from an EL5111 incremental encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Value</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td>
+<p class="text-left">Operation: Read the actual position.</p>
+</td></tr><tr><td>
+<p class="text-left">Latch</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiLatch</p>
+</td><td>
+<p class="text-left">For homing using the synchronous pulse of the encoder.</p>
+</td></tr><tr><td>
+<p class="text-left">Ctrl</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td>
+<p class="text-left">Control of the latch function etc.</p>
+</td></tr><tr><td>
+<p class="text-left">Status</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td>
+<p class="text-left">Status of the encoder, of the latch function.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.AdsAddr</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.sEncAdsAddr</p>
+</td><td>
+<p class="text-left">Address information for parameter communication via CoE.</p>
+</td></tr><tr><td>
+<p class="text-left">InfoData.State</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiEncBoxState</p>
+</td><td>
+<p class="text-left">Connection monitoring, condition monitoring.</p>
+</td></tr><tr><td>
+<p class="text-left">WcState</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.wEncWcState</p>
+</td><td>
+<p class="text-left">Connection monitoring.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600329355"><h2 class="subheading">iTcMc_EncoderEL7041</h2><p>The function block handles the evaluation of data from an EL7041 stepper motor output terminal.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveEL7041</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="4223911435"><h2 class="subheading">iTcMc_EncoderEL7201</h2><p>The function block handles the evaluation of data from an EL7201 servo output terminal.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also iTcMc_DriveEL7201.</p></div><div class="textmodule" id="1600330379"><h2 class="subheading">iTcMc_EncoderIx5009</h2><p>The function block handles the evaluation of data from an IP5009 SSI encoder box.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">PZDL_RegDaten</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiPZDL_RegDaten</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">PZDH</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiPZDH</p>
+              </td><td>
+                <p class="text-left">Read the actual position.</p>
+              </td></tr><tr><td>
+                <p class="text-left">RegStatus</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.usiRegStatus</p>
+              </td><td>
+                <p class="text-left">Miscellaneous status information.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600331915"><h2 class="subheading">iTcMc_EncoderKL2521</h2><p>The function block handles the evaluation of data from a KL2521 pulse output terminal. The output pulses are counted and used for an encoder emulation.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveKL2521</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Data in</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalData</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Control</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalCtrl</p>
+              </td><td>
+                <p class="text-left">Register communication</p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.bTerminalState</p>
+              </td><td>
+                <p class="text-left">Register communication</p>
+              </td></tr><tr><td>
+                <p class="text-left">Data out</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.nDacOut</p>
+              </td><td>
+                <p class="text-left">Operation: Output of the velocity signal. </p>
+                <p class="text-left">Register communication: Interface for written data.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600332939"><h2 class="subheading">iTcMc_EncoderKL2531</h2><p>The function block handles the evaluation of data from a KL2531 pulse output terminal. The output pulses are counted and used for an encoder emulation.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveKL2531</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Velocity</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.nDacOut</p>
+              </td><td>
+                <p class="text-left">Operation: Output of the velocity signal. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for written data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Position</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalData</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For register communication: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Ctrl</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalCtrl</p>
+              </td><td>
+                <p class="text-left">Control the output stage, register communication.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.bTerminalState</p>
+              </td><td>
+                <p class="text-left">Status of the output stage, register communication.</p>
+              </td></tr><tr><td>
+                <p class="text-left">ExtStatus</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalState2</p>
+              </td><td>
+                <p class="text-left">Diagnosis of output stage and motor</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600333963"><h2 class="subheading">iTcMc_EncoderKL2541</h2><p>The function block handles the evaluation of data from a KL2541 pulse output terminal. The output pulses are counted and used for an encoder emulation.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveKL2541</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Velocity</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.nDacOut</p>
+              </td><td>
+                <p class="text-left">Operation: Output of the velocity signal. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for written data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Position</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalData</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For register communication: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Ctrl</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalCtrl</p>
+              </td><td>
+                <p class="text-left">Control the output stage, register communication.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.bTerminalState</p>
+              </td><td>
+                <p class="text-left">Status of the output stage, register communication.</p>
+              </td></tr><tr><td>
+                <p class="text-left">ExtCtrl</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.uiTerminalCtrl2</p>
+              </td><td>
+                <p class="text-left">Latch control during homing with the synchronous pulse of the encoder</p>
+              </td></tr><tr><td>
+                <p class="text-left">ExtStatus</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalState2</p>
+              </td><td>
+                <p class="text-left">Diagnosis of output stage and motor, latch status during homing with the synchronous pulse of the encoder</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600334987"><h2 class="subheading">iTcMc_EncoderKL2542</h2><p>The function block handles the evaluation of data from a KL2542 motor output stage terminal.</p><p>This I/O device belongs to a group of devices, which are used for the control value output as well as actual value determination. The required mapping definitions, particularly for parameter communication, overlap with those of the drive function block. See also <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveKL2542</a>.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Data out</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.nDacOut</p>
+              </td><td>
+                <p class="text-left">Operation: Output of the velocity signal. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for written data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Data in</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiTerminalData</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For register communication: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Control</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalCtrl</p>
+              </td><td>
+                <p class="text-left">Control the output stage, register communication.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.bTerminalState</p>
+              </td><td>
+                <p class="text-left">Status of the output stage, register communication.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600336011"><h2 class="subheading">iTcMc_EncoderKL3002</h2><p>The function block handles the evaluation of data from a KL3002 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Data in</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">Ctrl</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">Register communication</a> </p>
+</td></tr><tr><td><p class="text-left">Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td><p class="text-left">Register communication.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600337547"><h2 class="subheading">iTcMc_EncoderKL3042</h2><p>The function block handles the evaluation of data from a KL3042 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Data in</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">Ctrl</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">Register communication</a> </p>
+</td></tr><tr><td><p class="text-left">Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td><p class="text-left">Register communication.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600339083"><h2 class="subheading">iTcMc_EncoderKL3062</h2><p>The function block handles the evaluation of data from a KL3062 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Data in</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">Ctrl</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">Register communication</a> </p>
+</td></tr><tr><td><p class="text-left">Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td><p class="text-left">Register communication.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600340619"><h2 class="subheading">iTcMc_EncoderKL3162</h2><p>The function block handles the evaluation of data from a KL3162 analog input terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">I/O variable</p></th><th><p class="text-left">Interface.Variable</p></th><th><p class="text-left">Use</p></th></tr></thead><tbody><tr><td><p class="text-left">Data in</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td><p class="text-left">Read the actual position.</p>
+</td></tr><tr><td><p class="text-left">Ctrl</p>
+</td><td><p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">Register communication</a> </p>
+</td></tr><tr><td><p class="text-left">Status</p>
+</td><td><p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td><p class="text-left">Register communication.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600342155"><h2 class="subheading">iTcMc_EncoderKL5001</h2><p>The function block handles the evaluation of data from a KL5001 SSI encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">PZDL_RegDaten</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiPZDL_RegDaten</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a>: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">PZDH</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiPZDH</p>
+              </td><td>
+                <p class="text-left">Read the actual position.</p>
+              </td></tr><tr><td>
+                <p class="text-left">RegStatus</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.usiRegStatus</p>
+              </td><td>
+                <p class="text-left">Miscellaneous status information.</p>
+              </td></tr><tr><td>
+                <p class="text-left">RegDaten</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalData</p>
+              </td><td>
+                <p class="text-left">Register communication.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600343691"><h2 class="subheading">iTcMc_EncoderKL5101</h2><p>The function block handles the evaluation of data from a KL5101 incremental encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Counter</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For register communication: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Latch</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiLatch</p>
+              </td><td>
+                <p class="text-left">For homing using the synchronous pulse of the encoder.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Ctrl</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+              </td><td>
+                <p class="text-left">Control of the latch function etc., <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a></p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+              </td><td>
+                <p class="text-left">Miscellaneous status information.</p>
+              </td></tr><tr><td>
+                <p class="text-left">RegDaten</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalData</p>
+              </td><td>
+                <p class="text-left">Register communication.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600345227"><h2 class="subheading">iTcMc_EncoderKL5111</h2><p>The function block handles the evaluation of data from a KL5111 incremental encoder terminal.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                <p class="text-left">I/O variable</p>
+              </th><th>
+                <p class="text-left">Interface.Variable</p>
+              </th><th>
+                <p class="text-left">Use</p>
+              </th></tr></thead><tbody><tr><td>
+                <p class="text-left">Counter</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+              </td><td>
+                <p class="text-left">Operation: Read the actual position. </p>
+                <p class="text-left">For register communication: Interface for read data.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Latch</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.uiLatch</p>
+              </td><td>
+                <p class="text-left">For homing using the synchronous pulse of the encoder.</p>
+              </td></tr><tr><td>
+                <p class="text-left">Ctrl</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+              </td><td>
+                <p class="text-left">Control of the latch function etc., <a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764">register communication</a></p>
+              </td></tr><tr><td>
+                <p class="text-left">Status</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+              </td><td>
+                <p class="text-left">Miscellaneous status information.</p>
+              </td></tr><tr><td>
+                <p class="text-left">RegDaten</p>
+              </td><td>
+                <p class="text-left">ST_TcPlcDeviceOutput.bTerminalData</p>
+              </td><td>
+                <p class="text-left">Register communication.</p>
+              </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-70e3-46f2-a495-775809bcf764"></a></div></div><div class="textmodule" id="1600346763"><h2 class="subheading">iTcMc_EncoderLowCostStepper</h2><p>If the value <a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">iTcMc_DriveLowCostStepper</a> is entered as nDrive_Type, the half steps that are output are counted in ST_TcPlcDeviceOutput.uiCount. The result is used to calculate the actual position. Mapping is not required for the encoder.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="43253044" /></td><td class="info-content"><p class="safety-consequence">This encoder type can only be used in combination with an iTcMc_DriveLowCostStepperdrive. </p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a></div></div><div class="textmodule" id="1600347787"><h2 class="subheading">iTcMc_EncoderM2510</h2><p>The function block handles the evaluation of data from an M2510 analog input box.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Data in</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td>
+<p class="text-left">Read the actual position.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600349323"><h2 class="subheading">iTcMc_EncoderM3120</h2><p>The function block handles the evaluation of data from an M3120 incremental encoder box.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+<p class="text-left">I/O variable</p></th><th>
+<p class="text-left">Interface.Variable</p></th><th>
+<p class="text-left">Use</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Value_N</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.uiCount</p>
+</td><td>
+<p class="text-left">Read the actual position.</p>
+</td></tr><tr><td>
+<p class="text-left">State_N</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceInput.usiStatus</p>
+</td><td>
+<p class="text-left">Miscellaneous status information.</p>
+</td></tr><tr><td>
+<p class="text-left">Ctrl_N</p>
+</td><td>
+<p class="text-left">ST_TcPlcDeviceOutput.usiCtrl</p>
+</td><td>
+<p class="text-left">Control of the latch function etc.</p>
+</td></tr></tbody></table></div><div class="textmodule" id="1600350859"><h2 class="subheading">iTcMc_EncoderSim</h2><p>A simulation encoder calculates the actual position through integration of the set velocity. No mapping is required.</p></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

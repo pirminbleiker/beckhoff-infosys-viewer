@@ -1,0 +1,142 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408259851" /><meta name="releaseid" content="9408259851" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsTransMode Enumeration</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsTransMode Enumeration" /><meta name="Microsoft.Help.Id" content="beckhoff-de35-412d-a076-4969779bcb46" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5218-4bcb-a3bf-735d9f16dc76" /><meta name="Microsoft.Help.TOCOrder" content="44598" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsTransMode Enumeration" /><meta name="Microsoft.Help.F1" content="Enumeration AdsTransMode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsTransMode Enumeration" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Enumeration AdsTransMode" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Members" /><meta name="Microsoft.Help.Keywords" content="Remarks" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Members" /><meta name="System.Keywords" content="Remarks" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="ADS Transmission Mode for ADS Notifications ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408259851" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408259851" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408259851"><h1 class="heading" style="color:black;">AdsTransMode Enumeration</h1><p>ADS Transmission Mode for ADS
+Notifications.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Abstractions (in
+TwinCAT.Ads.Abstractions.dll) Version: 6.0.328+39e3229
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="9414843659"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public enum AdsTransMode</pre></div><div class="textmodule" id="9414845451"><h2 class="subheading">Members</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 9.9%;"></col><col style="width: 29.9%;"></col><col style="width: 24.9%;"></col><col style="width: 34.9%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Member name</p>
+                </th><th>
+                  <p class="text-left">Value</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td></td><td>
+                  <p class="text-left">None</p>
+                </td><td>
+                  <p class="text-left">0</p>
+                </td><td>
+                  <p class="text-left">None / Uninitalized transport mode. No <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+event is fired.</p>
+                </td></tr><tr><td></td><td>
+                  <p class="text-left">Cyclic</p>
+                </td><td>
+                  <p class="text-left">3</p>
+                </td><td>
+                  <p class="text-left">The <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+event is fired cyclically.</p>
+                  <p class="text-left">The Notification will be registered on the ADS Server side for a
+cyclical trigger (dependant on time parameter) and is bound to the
+'default' task of the addressed target. In case of the PLC
+target (e.g. Port 851) the default task is the first configured
+task.</p>
+                  <p class="text-left">Each time the 'default' task has finished its cycle the
+realtime system will check for the expired cycle time and sends the
+<a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+message on expiry.</p>
+                  <p class="text-left">The used ContextMask for the 'default' task is 0.</p>
+                  <p class="text-left">
+                    <strong>Please be aware, that server side 'Change'
+notifications stress the realtime system and should be handled with
+care. Therefore, dependent of the cycle time of the task and the
+capabilities of the system only a limited set of Cyclic
+Notifications should be used!</strong>
+                  </p>
+                </td></tr><tr><td></td><td>
+                  <p class="text-left">OnChange</p>
+                </td><td>
+                  <p class="text-left">4</p>
+                </td><td>
+                  <p class="text-left">On-Change <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+event.</p>
+                  <p class="text-left">The Notification will be registered on the ADS Server side for
+an on-change and optional cyclical trigger (dependant on
+parameters) and is bound to the 'default' task of the
+addressed target. In case of the PLC target (e.g. Port 851) the
+default task is the first configured task.</p>
+                  <p class="text-left">Each time this task has finished its cycle the realtime system
+will check for the changed value and an optional expired cycle time
+and sends the <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+message on change or expiry.</p>
+                  <p class="text-left">The used ContextMask for the 'default' task is 0.</p>
+                  <p class="text-left">
+                    <strong>Please be aware, that server side 'OnChange'
+notifications stress the realtime system / the default task with
+value comparisons. Therefore, dependent of the cycle time of the
+task and the capabilities of the system a higher amount of
+notification registrations should be handled with care
+!</strong>
+                  </p>
+                </td></tr><tr><td></td><td>
+                  <p class="text-left">CyclicInContext</p>
+                </td><td>
+                  <p class="text-left">5</p>
+                </td><td>
+                  <p class="text-left">The <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+event is fired cyclically within the given task context.</p>
+                  <p class="text-left">A Value of parameter is interpreted as task context number
+<a href="ms-xhelp:///?Id=beckhoff-46f1-479a-a918-b7e5caa84263">ContextMask</a>.
+This can be important, if the notifications have to be synchronous
+with specific tasks, but should not be used in the default
+case.</p>
+                  <p class="text-left">The Notification will be registered on the ADS Server side for a
+cyclical trigger (dependant on time parameter) and is bound to the
+task specified by the ContextMask of the addressed target. In case
+of the PLC target (e.g. Port 851) the ContextMask is the Index of
+the global TASKINFOARRAY - 1.</p>
+                  <p class="text-left">Each time this task has finished its cycle the realtime system
+will check for the expired cycle time and sends the <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+message on expiry.</p>
+                </td></tr><tr><td></td><td>
+                  <p class="text-left">OnChangeInContext</p>
+                </td><td>
+                  <p class="text-left">6</p>
+                </td><td>
+                  <p class="text-left">The <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+event is fired when the data changes within the given task
+context.</p>
+                  <p class="text-left">A Value of parameter is interpreted as task context number
+<a href="ms-xhelp:///?Id=beckhoff-46f1-479a-a918-b7e5caa84263">ContextMask</a>.
+This can be important, if the notifications have to be
+synchronously with specific tasks, but should not be used in the
+default case.</p>
+                  <p class="text-left">The Notification will be registered on the ADS Server side for
+an on-change and optional cyclical trigger (dependant on
+parameters) and is bound to the task specified by the ContextMask
+of the addressed target. In case of the PLC target (e.g. Port 851)
+the ContextMask is the Index of the global TASKINFOARRAY - 1. Each
+time this task has finished its cycle the realtime system will
+check for the changed value and an optional expired cycle time and
+sends the <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a>
+message on change or expiry.</p>
+                  <p class="text-left">
+                    <strong>
+                    </strong>
+                    <strong>Please be aware, that server side 'OnChange'
+notifications stress the realtime system / the default task with
+value comparisons. Therefore, dependent of the cycle time of the
+task and the capabilities of the system only a limited set of
+OnChange Notifications should be used!</strong>
+                  </p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308"></a><a href="ms-xhelp:///?Id=beckhoff-46f1-479a-a918-b7e5caa84263"></a></div></div><div class="textmodule" id="9414846475"><h2 class="subheading">Remarks</h2><p>The AdsTransMode configures the registration of the
+<a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">AdsNotification</a> at
+the server system and how the parameters of the <a href="ms-xhelp:///?Id=beckhoff-6e70-4c2e-8a4a-0f919c8eb7b9">AddDeviceNotification(String,
+Int32, NotificationSettings, Object)</a> are interpreted. The
+following general scenarios are addressed:
+</p><ul class="list"><li value="1">Cyclic notifications.</li><li value="2">Notifications on value change.</li><li value="3">Server side and Client side notifications.</li><li value="4">Binding of notifications to specific tasks.</li></ul><p>In the default case the OnChange
+or the Cyclic (Server cycle) should
+be used. All other modes are side cases for special purposes.</p><p>
+More about the AdsNotifications: <a href="ms-xhelp:///?Id=beckhoff-9031-4bc3-a4f1-3bffdd1f8aba">ADS Notification
+concept</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308"></a><a href="ms-xhelp:///?Id=beckhoff-6e70-4c2e-8a4a-0f919c8eb7b9"></a><a href="ms-xhelp:///?Id=beckhoff-9031-4bc3-a4f1-3bffdd1f8aba"></a></div></div><div class="textmodule" id="9414847499"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads
+Namespace</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308">IAdsNotifications.AdsNotification</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-33c6-4775-baee-a0a6742452d2">IAdsNotifications.AdsNotificationEx</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-4e71-4836-b1d4-fbb9aa7a4eee">AddDeviceNotification
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-d97d-4c25-b4b3-64e0aaf36519">AddDeviceNotificationEx
+Overload</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76"></a><a href="ms-xhelp:///?Id=beckhoff-a9df-4a49-85af-89d9732cf308"></a><a href="ms-xhelp:///?Id=beckhoff-33c6-4775-baee-a0a6742452d2"></a><a href="ms-xhelp:///?Id=beckhoff-4e71-4836-b1d4-fbb9aa7a4eee"></a><a href="ms-xhelp:///?Id=beckhoff-d97d-4c25-b4b3-64e0aaf36519"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

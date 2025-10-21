@@ -1,0 +1,139 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="13653878923" /><meta name="releaseid" content="9007212908619915" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Command</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Command" /><meta name="Microsoft.Help.Id" content="beckhoff-b6a4-44d9-9d8e-33ceb1634a23" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-88e9-4685-99fc-692e2712796b" /><meta name="Microsoft.Help.TOCOrder" content="40908" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Command" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Command" /><meta name="Microsoft.Help.Keywords" content="Changing priorities" /><meta name="Microsoft.Help.Keywords" content="Variables" /><meta name="System.Keywords" content="Changing priorities" /><meta name="System.Keywords" content="Variables" /><meta name="Description" content="Several control or positioning commands of an object to be commanded have an influence on the output value PresentValue ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF8040 | Building Automation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13653878923" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13653878923" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b70f-4570-83eb-d29e4b53084d"><span>TF8040 | TwinCAT 3 Building Automation</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13653878923"><h1 class="heading" style="color:black;">Command</h1><p>Several control or positioning commands of an object to be commanded have an influence on the output value <em>PresentValue</em>. All commands are stored in an array. The command with the highest priority determines the result at the output of the object.</p><p>A priority can be given a value between 1 and 16. The highest priority has the value 1.</p><p>The following objects in TwinCAT 3 Building Automation are objects to be commanded and thus have a priority array.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">FB</p>
+          </th><th>
+            <p class="text-left">Type</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">FB_BA_BO_Raw</p>
+          </td><td>
+            <p class="text-left">BO</p>
+          </td><td>
+            <p class="text-left">Binary output with external declaration of variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_BO</p>
+          </td><td>
+            <p class="text-left">BO</p>
+          </td><td>
+            <p class="text-left">Binary.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_BO_IO</p>
+          </td><td>
+            <p class="text-left">BO</p>
+          </td><td>
+            <p class="text-left">Binary output with internal declaration of variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_AO_Raw</p>
+          </td><td>
+            <p class="text-left">AO</p>
+          </td><td>
+            <p class="text-left">Analog output with external declaration of variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_AO</p>
+          </td><td>
+            <p class="text-left">AO</p>
+          </td><td>
+            <p class="text-left">Analog.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_AO_IO</p>
+          </td><td>
+            <p class="text-left">AO</p>
+          </td><td>
+            <p class="text-left">Analog output with internal declaration of variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_MO_Raw</p>
+          </td><td>
+            <p class="text-left">MO</p>
+          </td><td>
+            <p class="text-left">Multi State output with external declaration of the variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_MO</p>
+          </td><td>
+            <p class="text-left">MO</p>
+          </td><td>
+            <p class="text-left">Multi State output.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_MO_IO</p>
+          </td><td>
+            <p class="text-left">MO</p>
+          </td><td>
+            <p class="text-left">Multi State output with internal declaration of variables for hardware mapping.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_BV</p>
+          </td><td>
+            <p class="text-left">BV</p>
+          </td><td>
+            <p class="text-left">Binary Value object.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_MV</p>
+          </td><td>
+            <p class="text-left">MV</p>
+          </td><td>
+            <p class="text-left">Multistate Value object.</p>
+          </td></tr><tr><td>
+            <p class="text-left">FB_BA_AV</p>
+          </td><td>
+            <p class="text-left">AV</p>
+          </td><td>
+            <p class="text-left">Analog Value object.</p>
+          </td></tr></tbody></table><p>For an entry to be made in the priority array of an object, the associated enable input <em>bEn</em>... must be TRUE on the function block.</p><p>The Manual Remote priority is not activated by means of an input at the function block, but by writing to a parameter variable. The object is commanded either via the BACnet protocol, e.g. from an MBE, or from TwinCAT via ADS.</p><p>The following priorities are predefined at the objects by TwinCAT Building Automation:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15%;"></col><col style="width: 34%;"></col><col style="width: 18%;"></col><col style="width: 18%;"></col><col style="width: 15%;"></col></colgroup><thead><tr><th>
+            <p class="text-left">Name</p>
+          </th><th>
+            <p class="text-left">Description</p>
+          </th><th>
+            <p class="text-left">Symbol release</p>
+          </th><th>
+            <p class="text-left">Symbol value</p>
+          </th><th>
+            <p class="text-left">Default Prio</p>
+          </th></tr></thead><tbody><tr><td>
+            <p class="text-left">Safety</p>
+          </td><td>
+            <p class="text-left">Personal safety</p>
+          </td><td>
+            <p class="text-left">bEnSafety</p>
+          </td><td>
+            <p class="text-left">*ValSfty</p>
+          </td><td>
+            <p class="text-left">1</p>
+          </td></tr><tr><td>
+            <p class="text-left">Critical</p>
+          </td><td>
+            <p class="text-left">Plant safety</p>
+          </td><td>
+            <p class="text-left">bEnCrit</p>
+          </td><td>
+            <p class="text-left">*ValCritical</p>
+          </td><td>
+            <p class="text-left">3</p>
+          </td></tr><tr><td>
+            <p class="text-left">ManLoc</p>
+          </td><td>
+            <p class="text-left">Local manual override (LVB)</p>
+          </td><td>
+            <p class="text-left">bEnManLoc</p>
+          </td><td>
+            <p class="text-left">*ValManLoc</p>
+          </td><td>
+            <p class="text-left">7</p>
+          </td></tr><tr><td>
+            <p class="text-left">ManualRm</p>
+          </td><td>
+            <p class="text-left">Manual override from a distance (MBE)</p>
+          </td><td>
+            <p class="text-left">bEnManualRm</p>
+          </td><td>
+            <p class="text-left">*ValManualRm</p>
+          </td><td>
+            <p class="text-left">8</p>
+          </td></tr><tr><td>
+            <p class="text-left">Pgm</p>
+          </td><td>
+            <p class="text-left">Program control</p>
+          </td><td>
+            <p class="text-left">bEnPgm</p>
+          </td><td>
+            <p class="text-left">*ValPgm</p>
+          </td><td>
+            <p class="text-left">15</p>
+          </td></tr></tbody></table><p>Depending on whether the object type is Analog, Binary or Multi State, the value of a command is a REAL, BOOL or UDINT.</p><h2 class="subheading">Changing priorities</h2><p>The priorities can be changed in the variable list BA_BACnet_Param.</p><figure class="img_original"><img src="/tf8040_tc3_buildingautomation/1033/Images/png/13653880075__Web.png" width="303" height="329" alt="11151551" /></figure><figure class="img_original"><img src="/tf8040_tc3_buildingautomation/1033/Images/png/13653880587__Web.png" width="945" height="1020" alt="33255099" /></figure><p>The active priority is displayed at the output of all objects to be commanded by means of the variable <em>eActivePrio</em>.</p><div class="textmodule" id="13659107467"><h2 class="subheading">Variables</h2><table class="table tabletype-header table-fixed" id="12786515723"><colgroup><col style="width: 20.0%;"></col><col style="width: 25.0%;"></col><col style="width: 54.9%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Type</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td id="13659532043"><p class="text-left">bEnSafety</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Enabling the "Safety" priority.</p></td></tr><tr><td id="13659517963"><p class="text-left">fValSafety</p></td><td><p class="text-left">REAL</p></td><td><p class="text-left">Analog value for the "Safety" priority.</p></td></tr><tr><td id="13659505035"><p class="text-left">bValSafety</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Binary value for the "Safety" priority.</p></td></tr><tr><td id="13659493259"><p class="text-left">nValSafety</p></td><td><p class="text-left">INT</p></td><td><p class="text-left">Integer value for the "Safety" priority.</p></td></tr><tr><td id="13659467531"><p class="text-left">bEnCritical</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Enabling the "Critical" priority.</p></td></tr><tr><td id="13659441163"><p class="text-left">fValCritical</p></td><td><p class="text-left">REAL</p></td><td><p class="text-left">Analog value for the "Critical" priority.</p></td></tr><tr><td id="13659416587"><p class="text-left">bValCritical</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Binary value for the "Critical" priority.</p></td></tr><tr><td id="13659367563"><p class="text-left">nManCritical</p></td><td><p class="text-left">INT</p></td><td><p class="text-left">Integer value for the "Critical" priority.</p></td></tr><tr><td id="13659342987"><p class="text-left">bEnManLocal</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Enabling the "Manual Local" priority.</p></td></tr><tr><td id="13659331083"><p class="text-left">fValManLocal</p></td><td><p class="text-left">REAL</p></td><td><p class="text-left">Analog value for the "Manual Local" priority.</p></td></tr><tr><td id="13659294859"><p class="text-left">bValManLocal</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Binary value for the "Manual Local" priority.</p></td></tr><tr><td id="13659207947"><p class="text-left">nManLocal</p></td><td><p class="text-left">INT</p></td><td><p class="text-left">Integer value for the "Manual Local" priority.</p></td></tr><tr><td id="13659562891"><p class="text-left">bEnManualRm</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Enabling the "Manual Remote" priority.</p></td></tr><tr><td id="12856875531"><p class="text-left">fValManualRm</p></td><td><p class="text-left">REAL</p></td><td><p class="text-left">Analog value for the "Manual Remote" priority.</p></td></tr><tr><td id="12893841675"><p class="text-left">bValManualRm</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Binary value for the "Manual Remote" priority.</p></td></tr><tr><td id="13659194763"><p class="text-left">nManualRm</p></td><td><p class="text-left">INT</p></td><td><p class="text-left">Integer value for the "Manual Remote" priority.</p></td></tr><tr><td id="12856761611"><p class="text-left">bEnPgm</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Enabling the "Program" priority.</p></td></tr><tr><td id="12856790411"><p class="text-left">fValPgm</p></td><td><p class="text-left">REAL</p></td><td><p class="text-left">Analog value for the "Program" priority.</p></td></tr><tr><td id="12893614091"><p class="text-left">bValPgm</p></td><td><p class="text-left">BOOL</p></td><td><p class="text-left">Binary value for the "Program" priority.</p></td></tr><tr><td id="13659184139"><p class="text-left">nPgm</p></td><td><p class="text-left">INT</p></td><td><p class="text-left">Integer value for the "Program" priority.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a><a href="ms-xhelp:///?Id=beckhoff-b6a4-44d9-9d8e-33ceb1634a23"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

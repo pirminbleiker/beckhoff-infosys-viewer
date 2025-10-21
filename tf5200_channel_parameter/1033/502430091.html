@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="502430091" /><meta name="releaseid" content="502430091" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Implicit synchronisation using independent asynchronous axes (P-CHAN-00451)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Implicit synchronisation using independent asynchronous axes (P-CHAN-00451)" /><meta name="Microsoft.Help.Id" content="beckhoff-2fde-4875-8d29-76f298c4bbf6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1495-4fdb-a8fd-1a82900534aa" /><meta name="Microsoft.Help.TOCOrder" content="26926" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-chan-00451" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-chan-00451" /><meta name="Microsoft.Help.Keywords" content="Implicit" /><meta name="Microsoft.Help.Keywords" content="synchronisation" /><meta name="Microsoft.Help.Keywords" content="using" /><meta name="Microsoft.Help.Keywords" content="independent" /><meta name="Microsoft.Help.Keywords" content="asynchronous" /><meta name="Microsoft.Help.Keywords" content="axes" /><meta name="Microsoft.Help.Keywords" content="(P-CHAN-00451)" /><meta name="System.Keywords" content="Implicit" /><meta name="System.Keywords" content="synchronisation" /><meta name="System.Keywords" content="using" /><meta name="System.Keywords" content="independent" /><meta name="System.Keywords" content="asynchronous" /><meta name="System.Keywords" content="axes" /><meta name="System.Keywords" content="(P-CHAN-00451)" /><meta name="Description" content="This parameter can be used to influence the operation for the ?catching? or the implicit synchronisation of a moving asynchronous axis upon reprogramming ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Channel parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="502430091" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="502430091" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2c50-49f5-a2af-214ef06c4506">TF5200 | Channel parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-502430091"><h1 class="heading" style="color:black;">Implicit synchronisation using independent asynchronous axes (P-CHAN-00451)</h1><div class="metalist"></div><div class="textmodule" id="500270603"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 1.81cm;"></col><col style="width: 11.50cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00451</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EWGUR"></span><strong>Operating the implicit synchronisation using independent asynchronous axes</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter can be used to influence the operation for the ?catching? or the implicit synchronisation of a moving asynchronous axis upon reprogramming.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>mode_implicite_sync_indp_asyn_axis</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td rowspan="3"><p>Data range</p>
+</td><td colspan="2"><p>0 , 1 </p>
+<p>The implicit synchronisation will be performed when the affected axis:</p>
+</td></tr><tr><td><p>Mode 0</p>
+</td><td><p>has a motion path within PCS or when the target points of the motion block with the independent axis movement and the subsequent motion block differ from each other (assuming that the tool offset, the origin offsets and so forth for this axis are 0).</p>
+</td></tr><tr><td><p>Mode 1</p>
+</td><td><p>is programmed within the succeeding motion block</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p><em>Remarks</em></p>
+</td><td colspan="2"><p>The parameter is available as of Build V3.3070.09.</p>
+<p class="text-left">?</p>
+<p>The default setting is useful if, for instance, the oscillation function is used in connection with NC programs from a post processor which takes along the positions of all axes in the program even though the programmed position does not change. In the default setting, an oscillation which was initiated is not cancelled.</p>
+<p><span class="emphasis-underline">Examples</span></p>
+<p>N10 G0 X0 Y0 Z0</p>
+<p>N20 G1 G90 Y10 F5000</p>
+<p>N30 X[INDP_ASYN G90 <strong>POS50</strong> G01 FEED 3000]</p>
+<p>N40 Y20</p>
+<p>N50 X50 (<strong>P-CHAN-00451 = 1</strong>, Synchronisation, waiting for the end of the movement in N30!)</p>
+<p>N60 Y30</p>
+<p>M30</p>
+<p class="text-left">?</p>
+<p>N10 G0 X0 Y0 Z10</p>
+<p>N20 Z[OSC ON 1ST_POS=-10 <strong>2ND_POS=10</strong> FEED=1000]</p>
+<p>N30 G1 G90 X100 F1000</p>
+<p>N40 X100 Y10 Z10 <br />(<strong>P-CHAN-00451 = 0</strong>, No synchronisation, oscillation continues!)</p>
+<p>N50 X100 Y20 Z10</p>
+<p>N60 X100 Y30 Z10</p>
+<p>N70 X100 Y40 Z10</p>
+<p>N80 X100 Y50 Z10 </p>
+<p>M30</p>
+<p class="text-left">?</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2fde-4875-8d29-76f298c4bbf6"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

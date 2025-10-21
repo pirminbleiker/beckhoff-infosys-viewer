@@ -1,0 +1,31 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4673770635" /><meta name="releaseid" content="4673770635" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>WString support</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="WString support" /><meta name="Microsoft.Help.Id" content="beckhoff-0ac0-4933-829a-b384471e48de" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f432-43ba-aef3-d801d5c3ff3f" /><meta name="Microsoft.Help.TOCOrder" content="33597" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="WString support" /><meta name="Microsoft.Help.F1" content="support WString" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.WString support" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.support WString" /><meta name="Microsoft.Help.Keywords" content="WString" /><meta name="Microsoft.Help.Keywords" content="support" /><meta name="System.Keywords" content="WString" /><meta name="System.Keywords" content="support" /><meta name="Description" content="WSTRING is available for using the Unicode character set ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6420 | Database Server" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4673770635" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4673770635" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-bf8b-48f0-b6b2-669fbc6da20f"><span>TF6420 | TwinCAT 3 Database Server</span></a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-4673770635"><h1 class="heading" style="color:black;">WString support</h1><div class="textmodule" id="4670554507"><p>WSTRING is available for using the Unicode character set. </p><p>This data type must be activated in the server settings so that it can be written to the database using the TwinCAT Database Server in PLC Expert mode. </p><p><img style="vertical-align: baseline;" src="/tf6420_tc3_database_server/1033/Images/png/4670555531__en-US__Web.png" alt="54455665" /></p><p>This data type requires two bytes per character. Please keep this in mind when creating the table structure. To be able to save it in the database in UTF16 format, the column must be created according to the character set. The SQL Query Editor can also be used for this purpose.</p><p><img style="vertical-align: baseline;" src="/tf6420_tc3_database_server/1033/Images/png/4670557195__en-US__Web.png" alt="20338939" /></p><div class="linklist"></div></div><div class="textmodule" id="4670558859"><p>The following databases are supported with the Database Server:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19.6%;"></col><col style="width: 10.7%;"></col><col style="width: 10.7%;"></col><col style="width: 30.3%;"></col><col style="width: 28.5%;"></col></colgroup><tbody><tr><td><p class="text-center"><strong>Database</strong></p>
+</td><td><p class="text-center"><strong>UTF8</strong></p>
+</td><td><p class="text-center"><strong>UTF16</strong></p>
+</td><td><p class="text-center"><strong>Character set definition</strong></p>
+</td><td><p class="text-center"><strong>Performance impairment</strong></p>
+</td></tr><tr><td><p class="text-center">MySQL</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">column-specific</p>
+</td><td><p class="text-center">x</p>
+</td></tr><tr><td><p class="text-center">MSSQL</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">column-specific</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p class="text-center">Oracle</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">column-specific</p>
+</td><td><p class="text-center"> </p>
+</td></tr><tr><td><p class="text-center">PostgreSQL</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center">cross-database</p>
+</td><td><p class="text-center">x</p>
+</td></tr><tr><td><p class="text-center">Others</p>
+</td><td><p class="text-center">x</p>
+</td><td><p class="text-center"> </p>
+</td><td><p class="text-center"> </p>
+</td><td><p class="text-center"> </p>
+</td></tr></tbody></table></div><div class="textmodule" id="4674489355"><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf6420_tc3_database_server/1033/safety/notice_bk_infosymbol.png" alt="48832731" /></td><td class="info-content"><p class="safety-cause">Performance impairment</p><p class="safety-consequence">Some databases cause performance problems, because additional SQL commands have to be sent in order to read the character set.</p></td></tr></tbody></table></div><div class="textmodule" id="4673737867"><p>WString support is available from version 3.1.31.4.</p></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,106 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174866187" /><meta name="releaseid" content="174866187" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Status information of manual mode</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Status information of manual mode" /><meta name="Microsoft.Help.Id" content="beckhoff-4d00-461a-95fe-d7170c4decf6" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ef5d-4690-b58f-ad8ccca7bd89" /><meta name="Microsoft.Help.TOCOrder" content="28379" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Status information of manual mode" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Status information of manual mode" /><meta name="Microsoft.Help.Keywords" content="Status" /><meta name="Microsoft.Help.Keywords" content="information" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="manual" /><meta name="Microsoft.Help.Keywords" content="mode" /><meta name="System.Keywords" content="Status" /><meta name="System.Keywords" content="information" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="manual" /><meta name="System.Keywords" content="mode" /><meta name="Description" content="The manual operation mode is in one of the states described below ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174866187" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174866187" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-174866187"><h1 class="heading" style="color:black;">Status information of manual mode</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.11cm;"></col><col style="width: 10.88cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>State of manual mode</strong><span class="index-entry" id="ID0EU66O"></span><span class="index-entry" id="ID0EZ66O"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The manual operation mode is in one of the states described below.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="2"><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>state</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td rowspan="4"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>Operation mode deactivated</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>Operation mode enabled in NC program via G200, G201 but not assigned to a control element.</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>Operation mode enabled in NC program via G200, G201, assigned to control element.</p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.61cm;"></col><col style="width: 10.38cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Operation mode of manual mode</strong><span class="index-entry" id="ID0EIEAQ"></span><span class="index-entry" id="ID0ENEAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Look ahead waits to receive request from an axis.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="2"><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>operation_mode</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td rowspan="5"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Operation mode</strong></p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>no operation mode selected</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>Handwheel mode</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>Continuous jog mode</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>jog mode</p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Control element number</strong><span class="index-entry" id="ID0EGJAQ"></span><span class="index-entry" id="ID0EJJAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Logical number of the control element currently linked to the axis in question. </p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>control_element</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Handwheel resolution</strong><span class="index-entry" id="ID0E5LAQ"></span><span class="index-entry" id="ID0EBMAQ"></span><span class="index-entry" id="ID0EGMAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Resolution of the handwheel which is linked as control element to the axis in question.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>hr_aufloesung</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>Increments per handwheel pulse</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Path velocity in continuous jog mode</strong><span class="index-entry" id="ID0EGPAQ"></span><span class="index-entry" id="ID0ELPAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Path velocity of the axis in question when moved in continuous jog mode.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>tipp_geschw</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>1 µm/s</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Path velocity in incremental jog mode</strong><span class="index-entry" id="ID0ELSAQ"></span><span class="index-entry" id="ID0EQSAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Path velocity of the axis in question when moved in continuous jog mode.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>jog_geschw</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>1 µm/s</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Motion path in incremental jog mode</strong><span class="index-entry" id="ID0EQVAQ"></span><span class="index-entry" id="ID0EVVAQ"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Motion path of the axis in question for each button press when moved in incremental jog mode.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpCh[<em>channel_idx</em>]^.bahn_state.coord_r[<em>axis_idx</em>].hb_display_r.<strong>jog_weg</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0,1 µm</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

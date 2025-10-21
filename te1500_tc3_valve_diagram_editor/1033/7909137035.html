@@ -1,0 +1,34 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7909137035" /><meta name="releaseid" content="18014406418619019" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Table Window</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Table Window" /><meta name="Microsoft.Help.Id" content="beckhoff-9b52-426e-abcf-34d543d472b7" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-fb9d-468d-9193-9fcbfc124072" /><meta name="Microsoft.Help.TOCOrder" content="7894" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Table Window" /><meta name="Microsoft.Help.F1" content="Window Table" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Table Window" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Window Table" /><meta name="Microsoft.Help.Keywords" content="Changing function types" /><meta name="System.Keywords" content="Changing function types" /><meta name="Description" content="The values for the motion section are displayed in the table window ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE1500 | Valve Diagram Editor" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7909137035" lang="en-US" data-node-id="7909137035" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-fb9d-468d-9193-9fcbfc124072">TE1500 | TwinCAT 3 Valve Diagram Editor</a></li></ol></header><article role="main" aria-labelledby="heading-7909137035"><h1 class="heading" style="color:black;">Table Window</h1><p>The values for the motion section are displayed in the table window.</p><figure class="img_fixed_column"><img src="/te1500_tc3_valve_diagram_editor/1033/Images/png/18014406433458059__en-US__Web.png" width="608" height="146" alt="23047551" /></figure><div class="p"></div><table class="table tabletype-header table-scaled"><colgroup><col style="width: 7.00cm;"></col><col style="width: 10.50cm;"></col></colgroup><thead><tr><th><p>Table header</p></th><th><p>Description</p></th></tr></thead><tbody><tr><td><p>Function </p>
+</td><td><p>Indicates the function type (see function types).</p>
+</td></tr><tr><td><p>Velocity </p>
+</td><td><p>Absolute velocity value </p>
+</td></tr><tr><td><p>Velocity [%]</p>
+</td><td><p>Percentage velocity value</p>
+</td></tr><tr><td><p>Voltage [%]</p>
+</td><td><p>percentage voltage</p>
+</td></tr><tr><td><p>Range </p>
+</td><td><p>Absolute value of the transition range</p>
+</td></tr><tr><td><p>Range [%]</p>
+</td><td><p>Percentage value of the transition range</p>
+</td></tr></tbody></table><div class="p"></div><p>The values can be changed via the keyboard. The percentage and absolute values are directly related, which means that when changing one value, the other is immediately adapted on pressing the Return key or exiting the box.</p><h2 class="subheading">Changing function types</h2><ul class="list"><li value="1">The standard types (Synchron/Automatic) can be changed by command in the graph.</li><li value="2">The function type can also be changed in the combo box.</li></ul><p>The first time the combo box or a box in the first column is clicked, a rectangle is temporarily opened in the position window. This contains the corner points (starting point and end point) of the section. As soon as another field in the table window is activated, either the rectangle for this one is shown, or no rectangle is displayed at all.</p><p><img style="vertical-align: baseline;" src="/te1500_tc3_valve_diagram_editor/1033/Images/png/9007207434220299__en-US__Web.png" alt="6101368" /></p><p>The types correspond to those of VDI Guideline 2143. </p><p>Added to this are the cubic splines with the following boundary conditions:</p><ul class="list"><li value="1">natural, </li><li value="2">tangential and </li><li value="3">periodic.</li></ul><table class="table tabletype-header table-scaled"><colgroup><col style="width: 3.00cm;"></col><col style="width: 8.25cm;"></col><col style="width: 6.00cm;"></col></colgroup><thead><tr><th><p>Type</p></th><th><p>Description </p></th><th><p>Boundary condition</p></th></tr></thead><tbody><tr><td><p>Synchronous</p>
+</td><td><p>Synchronous motion (constant transmission ratio between slave and master, corresponds to normalized velocity)</p>
+</td><td><p>Constant velocity v, acceleration a=0</p>
+</td></tr><tr><td><p>Automatic</p>
+</td><td><p>Automatic adaptation to the boundary values (velocity, acceleration)</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Spline</p>
+</td><td><p>Internal section of a cubic spline</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Spline Natural</p>
+</td><td><p>Initial or end section of a natural cubic spline</p>
+</td><td><p>a=0</p>
+</td></tr><tr><td><p>Spline Tangential</p>
+</td><td><p>Initial or end section of a tangential cubic spline</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Spline Periodic</p>
+</td><td><p>Initial or end section of a cyclic cubic spline</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Polyline</p>
+</td><td><p>Start or end section of a linear spline.</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table><div class="p"></div><p>Changing the type of spline at the first point implies that the spline type as a whole is changed, including that of the end point.</p></article><footer><p class="text-muted">© 2022 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

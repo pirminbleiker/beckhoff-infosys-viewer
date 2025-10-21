@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Beckhoff InfoSys Offline Viewer (POC)</title>
+  <link rel="icon" type="image/x-icon" href="assets/ico/favicon.ico" />
+    <!-- Base helps relative links inside injected pages; we keep it at project root -->
+    <base href="./" />
+    <!-- Core vendor styles (existing in repository) -->
+    <link rel="stylesheet" href="TwinCAT.css" />
+    <link rel="stylesheet" href="prettify.css" />
+    <!-- Our viewer styles -->
+    <link rel="stylesheet" href="viewer.css" />
+  </head>
+  <body>
+    <header id="app-header">
+      <div class="branding">Beckhoff InfoSys <span class="tag">POC</span></div>
+      <input id="search" type="search" placeholder="Suchen / Filter..." aria-label="Search topics" />
+      <button id="theme-toggle" class="theme-toggle-btn" type="button" aria-label="Theme umschalten">☀︎ Light</button>
+      <nav id="breadcrumb" aria-label="Breadcrumb"></nav>
+    </header>
+    <div id="layout">
+      <aside id="nav" aria-label="Navigation">
+        <ul id="nav-list"></ul>
+      </aside>
+      <main id="content" tabindex="0" aria-live="polite">
+        <div class="placeholder">Wähle einen Eintrag links aus, um Inhalt zu laden.</div>
+      </main>
+    </div>
+    <footer id="app-footer">Offline Viewer &middot; Syntax Highlight via Google Prettify &middot; <span id="status"></span></footer>
+
+    <!-- Prettify core + a subset of language modules (adjust if needed) -->
+    <script src="prettify.js"></script>
+    <script src="lang-basic.js"></script>
+    <script src="lang-css.js"></script>
+    <script src="lang-sql.js"></script>
+    <script src="lang-powershell.js"></script>
+    <!-- POC viewer logic -->
+    <script src="viewer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,148 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="3290399115" /><meta name="releaseid" content="18014401799881099" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>@-Command Overview</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="@-Command Overview" /><meta name="Microsoft.Help.Id" content="beckhoff-cd90-4ac9-aad6-a102d43570ac" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7ce4-42a0-9e4f-80a5912a58ce" /><meta name="Microsoft.Help.TOCOrder" content="19572" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="@-Command Overview" /><meta name="Microsoft.Help.F1" content="Overview @-Command" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.@-Command Overview" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Overview @-Command" /><meta name="Microsoft.Help.Keywords" content="@-Command" /><meta name="Microsoft.Help.Keywords" content="Overview" /><meta name="System.Keywords" content="@-Command" /><meta name="System.Keywords" content="Overview" /><meta name="Description" content="Several variations of these commands are often possible, since K for a constant, R for an R-parameter or P for an R-parameter used as a pointer can be used for parameters ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="0: (5003)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="3290399115" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3290399115" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-060a-43c7-88d2-2113642184d6"><span>TF5100 | TwinCAT 3 NC I</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-3290399115"><h1 class="heading" style="color:black;">@-Command Overview</h1><p>Several variations of these commands are often possible, since K for a constant, R for an R-parameter or P for an R-parameter used as a pointer can be used for parameters. For example, the notation K/R/Pn should be understood to mean "either a number or an R-parameter or a pointer".</p><p>The following @-commands are available:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Command</p></th><th><p class="text-left">Versions</p></th><th><p class="text-left">Function</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@40</a> </p>
+</td><td><p class="text-left">@40 Kn Rn Rm ....</p>
+</td><td><p class="text-left">Save register on the stack</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@41</a> </p>
+</td><td><p class="text-left">@41 Rn Rm</p>
+</td><td><p class="text-left">Save register on the stack</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@42</a> </p>
+</td><td><p class="text-left">@42 Kn .... Rm Rn</p>
+</td><td><p class="text-left">Restore register from stack</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@43</a> </p>
+</td><td><p class="text-left">@43 Rm Rn</p>
+</td><td><p class="text-left">Restore register from stack</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@100</a> </p>
+</td><td><p class="text-left">@100 K±n @100 Rm</p>
+</td><td><p class="text-left">Unconditional jump</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@111</a> </p>
+</td><td><p class="text-left">@111 Rn K/Rn Km ...</p>
+</td><td><p class="text-left">Case block</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@121</a> </p>
+</td><td><p class="text-left">@121 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if unequal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@122</a> </p>
+</td><td><p class="text-left">@122 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@123</a> </p>
+</td><td><p class="text-left">@123 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if less or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@124</a> </p>
+</td><td><p class="text-left">@124 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if less</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@125</a> </p>
+</td><td><p class="text-left">@125 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if greater or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1f81-4de2-bb5d-b852d62bfc3c">@126</a> </p>
+</td><td><p class="text-left">@126 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Jump if greater</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@131</a> </p>
+</td><td><p class="text-left">@131 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@132</a> </p>
+</td><td><p class="text-left">@132 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while unequal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@133</a> </p>
+</td><td><p class="text-left">@133 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while greater</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@134</a> </p>
+</td><td><p class="text-left">@134 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while greater or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@135</a> </p>
+</td><td><p class="text-left">@135 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while less</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@136</a> </p>
+</td><td><p class="text-left">@136 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Loop while less or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@141</a> </p>
+</td><td><p class="text-left">@141 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@142</a> </p>
+</td><td><p class="text-left">@142 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until unequal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@143</a> </p>
+</td><td><p class="text-left">@143 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until greater</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@144</a> </p>
+</td><td><p class="text-left">@144 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until greater or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@145</a> </p>
+</td><td><p class="text-left">@145 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until less</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@146</a> </p>
+</td><td><p class="text-left">@146 Rn K/Rn Kn</p>
+</td><td><p class="text-left">Repeat until less or equal</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@151</a> </p>
+</td><td><p class="text-left">@151 Rn K/Rn Kn</p>
+</td><td><p class="text-left">FOR_TO loop</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@161</a> </p>
+</td><td><p class="text-left">@161 Rn K/Rn Kn</p>
+</td><td><p class="text-left">FOR_DOWNTO loop</p>
+</td></tr><tr><td><p class="text-left">@200</p>
+</td><td><p class="text-left">@200 Rn</p>
+</td><td><p class="text-left">Delete a variable</p>
+</td></tr><tr><td><p class="text-left">@202</p>
+</td><td><p class="text-left">@202 Rn Rm</p>
+</td><td><p class="text-left">Swap two variables</p>
+</td></tr><tr><td><p class="text-left">@302</p>
+</td><td><p class="text-left">@302 K/R/Pn K/R/Pn R/Pn</p>
+</td><td><p class="text-left">Read machine data bit</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6a40-4ad7-bdb5-836562d8b777">@361</a> </p>
+</td><td><p class="text-left">@361 Rn Km</p>
+</td><td><p class="text-left">Read machine-related actual axis value</p>
+</td></tr><tr><td><p class="text-left">@372</p>
+</td><td><p class="text-left">@372 Rn</p>
+</td><td><p class="text-left">Extract the <code>NC</code>-Channel-ID and store it in a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6c4b-4467-a743-0838a4de155b">@402</a> </p>
+</td><td><p class="text-left">@402 K/R/Pn K/R/Pn K/R/Pn</p>
+</td><td><p class="text-left">Write machine data bit</p>
+</td></tr><tr><td><p class="text-left">@610</p>
+</td><td><p class="text-left">@610 Rn Rn</p>
+</td><td><p class="text-left">Find absolute value of a variable</p>
+</td></tr><tr><td><p class="text-left">@613</p>
+</td><td><p class="text-left">@613 Rn Rn</p>
+</td><td><p class="text-left">Find square root of a variable</p>
+</td></tr><tr><td><p class="text-left">@614</p>
+</td><td><p class="text-left">@614 Rn Rm Rm</p>
+</td><td><p class="text-left">Find square root of the sum of the squares of two variables x = sqrt( a^2 + b^2)</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-879f-4dca-b87d-2bf47872e957">@620</a> </p>
+</td><td><p class="text-left">@620 Rn</p>
+</td><td><p class="text-left">Increment variable</p>
+</td></tr><tr><td><p class="text-left">@621</p>
+</td><td><p class="text-left">@621 Rn</p>
+</td><td><p class="text-left">Decrement variable</p>
+</td></tr><tr><td><p class="text-left">@622</p>
+</td><td><p class="text-left">@622 Rn</p>
+</td><td><p class="text-left">Find integer part of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@630</a></p>
+</td><td><p class="text-left">@630 Rn Rm</p>
+</td><td><p class="text-left">Find sine of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@631</a></p>
+</td><td><p class="text-left">@631 Rn Rm</p>
+</td><td><p class="text-left">Find cosine of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@632</a></p>
+</td><td><p class="text-left">@632 Rn Rm</p>
+</td><td><p class="text-left">Find tangent of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@633</a></p>
+</td><td><p class="text-left">@633 Rn Rm</p>
+</td><td><p class="text-left">Find cotangent of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@634</a></p>
+</td><td><p class="text-left">@634 Rn Rm</p>
+</td><td><p class="text-left">Find arcsine of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@635</a></p>
+</td><td><p class="text-left">@635 Rn Rm</p>
+</td><td><p class="text-left">Find arccosine of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ad3f-4638-b8ba-c7807448685c">@636</a></p>
+</td><td><p class="text-left">@636 Rn Rm</p>
+</td><td><p class="text-left">Find arctangent of a variable</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7a26-4df6-9d93-16bfd5bc26b6">@714</a></p>
+</td><td><p class="text-left">@714</p>
+</td><td><p class="text-left">Decoder stop</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7a26-4df6-9d93-16bfd5bc26b6">@716</a></p>
+</td><td><p class="text-left">@716</p>
+</td><td><p class="text-left">Decoder stop with rescan of the axis positions</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7a26-4df6-9d93-16bfd5bc26b6">@717</a></p>
+</td><td><p class="text-left">@717</p>
+</td><td><p class="text-left">Decoder stop with external trigger event</p>
+</td></tr></tbody></table><div class="p"></div><p><strong>Machine data</strong></p><p>Access to the following machine data is supported:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Byte</p></th><th><p class="text-left">Bit</p></th><th><p class="text-left">Action</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6c4b-4467-a743-0838a4de155b">5003</a> </p>
+</td><td><p class="text-left">5</p>
+</td><td><p class="text-left">0: IJK words specify the distance between the center of the circle and the starting point. 1: IJK are absolute data giving the center of the circle.</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

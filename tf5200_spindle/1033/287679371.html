@@ -1,0 +1,53 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287679371" /><meta name="releaseid" content="287679371" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Tool parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Tool parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-010e-4cde-909f-f39661c2c84d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-54d0-4230-a628-a760cc7a5def" /><meta name="Microsoft.Help.TOCOrder" content="29674" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Tool parameters" /><meta name="Microsoft.Help.F1" content="parameters Tool" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Tool parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Tool" /><meta name="Microsoft.Help.Keywords" content="Dynamic data" /><meta name="System.Keywords" content="Dynamic data" /><meta name="Description" content="Depending on the application, it may be necessary to define specific dynamic data for some tools ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287679371" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287679371" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287679371"><h1 class="heading" style="color:black;">Tool parameters</h1><h2 class="subheading"><strong>Dynamic data</strong></h2><p>Depending on the application, it may be necessary to define specific dynamic data for some tools. This data is used in the spindle to limit speed and acceleration during machining. The logical axis number of the spindle must also be specified in order to transmit the dynamic data to the spindle with the assigned tool.</p><div class="p"></div><div class="textmodule" id="125209739"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-TOOL-00012</strong></p></td><td><p><span class="index-entry" id="ID0EIVGM"></span><strong>Logical spindle axis number</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The dynamic data of the tool is assigned by the logical axis number of the spindle which will carry the tool after it is changed. </p><p>If the logical axis number is assigned the value 0, no dynamic data is transferred to the spindle when the tool is changed.</p><p>Dynamic data is modal in the spindle. It can either be overwritten</p><ul class="list-in-table"><li value="1">by the dynamic data of a new tool or</li><li value="2">be reset by S[DEFAUL_DYNAMIK_DATA] to the default values configured.</li></ul></td></tr><tr><td><p>Parameter</p></td><td><p>wz[i].log_ax_nr_spdl</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ≤ log_ax_nr_spdl ≤ MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: Assigning the dynamic data of Tool 5</p><p><em>wz[5].log_ax_nr_spdl     6     #Logical axis number of the spindle</em></p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="125225099"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-TOOL-00013</strong></p>
+</td><td><p><span class="index-entry" id="ID0EKZGM"></span><strong>Minimum rotation speed</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Minimum tool rotation speed.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>wz[i].vb_min</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0 ≤ vb_min ≤ P-TOOL-00014</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>The minimum rotation speed is only limited for endless turning.</p>
+<p>Parameterisation example: Assigning the dynamic data of Tool 5</p>
+<p><em>wz[5].vb_min     60000     #Minimum rotation speed</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="125230219"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-TOOL-00014</strong></p>
+</td><td><p><span class="index-entry" id="ID0EF5GM"></span><strong>Maximum rotation speed</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Maximum tool rotation speed.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>wz[i].vb_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 ≤ vb_max ≤ 2000000000</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>0.001°/s</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>1</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: Assigning the dynamic data of Tool 5</p>
+<p><em>wz[5].vb_max     3000000     #Maximum rotation speed</em></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="125240459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-TOOL-00015</strong></p>
+</td><td><p><span class="index-entry" id="ID0EMCHM"></span><strong>Maximum acceleration</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Maximum tool acceleration.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>wz[i].a_max</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 ≤ a_max ≤ 100000000</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>°/s2</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>1</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: Assigning the dynamic data of Tool 5</p>
+<p><em>wz[5].a_max     3000     #Maximum acceleration</em></p>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-010e-4cde-909f-f39661c2c84d"></a><a href="ms-xhelp:///?Id=beckhoff-010e-4cde-909f-f39661c2c84d"></a><a href="ms-xhelp:///?Id=beckhoff-010e-4cde-909f-f39661c2c84d"></a><a href="ms-xhelp:///?Id=beckhoff-010e-4cde-909f-f39661c2c84d"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

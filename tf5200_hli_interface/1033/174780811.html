@@ -1,0 +1,116 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174780811" /><meta name="releaseid" content="174780811" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Status information of a spindle</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Status information of a spindle" /><meta name="Microsoft.Help.Id" content="beckhoff-e8b5-4567-a0cc-83a33b7e46b4" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-194e-4803-8e46-7fbf624be094" /><meta name="Microsoft.Help.TOCOrder" content="28320" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Status information of a spindle" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Status information of a spindle" /><meta name="Microsoft.Help.Keywords" content="Status" /><meta name="Microsoft.Help.Keywords" content="information" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="a" /><meta name="Microsoft.Help.Keywords" content="spindle" /><meta name="System.Keywords" content="Status" /><meta name="System.Keywords" content="information" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="a" /><meta name="System.Keywords" content="spindle" /><meta name="Description" content="Status information of a spindle" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174780811" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174780811" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174780811"><h1 class="heading" style="color:black;">Status information of a spindle</h1><div class="metalist"></div><div class="textmodule" id="175885451"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 3.36cm;"></col><col style="width: 9.63cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Operating state</strong><span class="index-entry" id="ID0EINMM"></span><span class="index-entry" id="ID0ENNMM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Current operating state of the spindle</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="2"><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p>gpAx[<em>axis_idx</em>]^.ipo_state.spindle<strong>.mode_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UDINT</p>
+</td></tr><tr><td rowspan="7"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>M05 active</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>M03 active</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>M04 active</p>
+</td></tr><tr><td><p>8</p>
+</td><td><p>M19 active</p>
+</td></tr><tr><td><p>16</p>
+</td><td><p>Superimposed motion active (PLCopen)</p>
+</td></tr><tr><td><p>32</p>
+</td><td><p>RPF active</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>PLC reads</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175886987"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Speed monitoring active</strong><span class="index-entry" id="ID0EXTMM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Speed monitoring is activated for the spindle.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>rev_control_aktiv_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Speed monitoring is active, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>If the axis is not a spindle, the value is undefined.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175888523"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Nominal speed reached</strong><span class="index-entry" id="ID0E1XMM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The spindle has reached the programmed speed setpoint.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>rev_erreicht_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Speed setpoint reached, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>If the axis is not a spindle, the value is undefined.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175890059"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Spindle stopped</strong><span class="index-entry" id="ID0E42MM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The spindle speed is lower than the value of vb_min_null (speed = 0) contained in the axis parameter list.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>rev_null_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Spindle stopped, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>If the axis is not a spindle, the value is undefined.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175891595"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Speed monitoring invalid</strong><span class="index-entry" id="ID0EAANM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>If the speed of rotation of the spindle exceeds the limit speed of the position sensor of the spindle, speed monitoring is deactivated. The limit speed for the position measuring system is defined in the axis parameter list by parameter vb_regelgrenze.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>rev_control_invalid_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Speed monitoring invalid, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>If the axis is not a spindle, the value is undefined.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175893131"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Distance to go</strong><span class="index-entry" id="ID0EDENM"></span><span class="index-entry" id="ID0EIENM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Distance to go when positioning with M19</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.ipo_state.spindle<strong>.dist_to_go_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>10<sup>-4</sup> °</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="175894667"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Spindle command error</strong><span class="index-entry" id="ID0EDINM"></span><span class="index-entry" id="ID0EIINM"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>A command sent to the spindle was not executed due to error.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.ipo_state.<strong>spindle_order_error_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Command not executed, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p>Valid only in conjunction with external spindle command by the PLC</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="1175084171"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Command acceleration of a spindle</strong><span class="index-entry" id="ID0EKMNM"></span><span class="index-entry" id="ID0EPMNM"></span></p></td></tr><tr><td><p>Description</p></td><td><p>Current command acceleration of the spindle.</p></td></tr><tr><td><p>Signal flow</p></td><td><p>CNC → PLC</p></td></tr><tr><td><p>ST path</p></td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>active_acc_r</strong></p></td></tr><tr><td><p>Data type</p></td><td><p>DINT</p></td></tr><tr><td><p>Unit</p></td><td><p><span class="variable">[°/s²]</span> </p></td></tr><tr><td><p>Access</p></td><td><p>PLC is reading</p></td></tr><tr><td><p>Special features</p></td><td><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="1175088139"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Actual acceleration of a spindle</strong><span class="index-entry" id="ID0EBQNM"></span><span class="index-entry" id="ID0EGQNM"></span></p></td></tr><tr><td><p>Description</p></td><td><p>Current actual acceleration of spindle.</p></td></tr><tr><td><p>Signal flow</p></td><td><p>CNC → PLC</p></td></tr><tr><td><p>ST path</p></td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>current_acc_r</strong></p></td></tr><tr><td><p>Data type</p></td><td><p>DINT</p></td></tr><tr><td><p>Unit</p></td><td><p><span class="variable">[°/s²]</span></p></td></tr><tr><td><p>Access</p></td><td><p>PLC is reading</p></td></tr><tr><td><p>Special features</p></td><td><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a><a href="ms-xhelp:///?Id=beckhoff-e8b5-4567-a0cc-83a33b7e46b4"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

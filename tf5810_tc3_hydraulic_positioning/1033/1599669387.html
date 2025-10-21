@@ -1,0 +1,429 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1599669387" /><meta name="releaseid" content="45035997873374347" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Functions, function blocks and types (from V3.0)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Functions, function blocks and types (from V3.0)" /><meta name="Microsoft.Help.Id" content="beckhoff-986b-450d-a083-84e770138283" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6632-4717-bdd2-69cbecd83106" /><meta name="Microsoft.Help.TOCOrder" content="31556" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Functions" /><meta name="Microsoft.Help.F1" content="function blocks and types (from V3.0)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Functions" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.function blocks and types (from V3.0)" /><meta name="Microsoft.Help.Keywords" content="PLC open Motion Control" /><meta name="Microsoft.Help.Keywords" content="Administrative Function blocks" /><meta name="Microsoft.Help.Keywords" content="Motion Function Blocks, Single Axis" /><meta name="Microsoft.Help.Keywords" content="Motion Function blocks, Multiple Axis" /><meta name="Microsoft.Help.Keywords" content="System Function Blocks" /><meta name="Microsoft.Help.Keywords" content="System function blocks, other actual values" /><meta name="Microsoft.Help.Keywords" content="System Function Blocks, Parameter" /><meta name="Microsoft.Help.Keywords" content="System Function Blocks, Controllers" /><meta name="Microsoft.Help.Keywords" content="System Function blocks, TableFunctions" /><meta name="Microsoft.Help.Keywords" content="System Function blocks, Message Logging" /><meta name="Microsoft.Help.Keywords" content="System function blocks, runtime functions" /><meta name="Microsoft.Help.Keywords" content="Data types: Enumerations" /><meta name="Microsoft.Help.Keywords" content="Data types: Structures" /><meta name="System.Keywords" content="PLC open Motion Control" /><meta name="System.Keywords" content="Administrative Function blocks" /><meta name="System.Keywords" content="Motion Function Blocks, Single Axis" /><meta name="System.Keywords" content="Motion Function blocks, Multiple Axis" /><meta name="System.Keywords" content="System Function Blocks" /><meta name="System.Keywords" content="System function blocks, other actual values" /><meta name="System.Keywords" content="System Function Blocks, Parameter" /><meta name="System.Keywords" content="System Function Blocks, Controllers" /><meta name="System.Keywords" content="System Function blocks, TableFunctions" /><meta name="System.Keywords" content="System Function blocks, Message Logging" /><meta name="System.Keywords" content="System function blocks, runtime functions" /><meta name="System.Keywords" content="Data types: Enumerations" /><meta name="System.Keywords" content="Data types: Structures" /><meta name="Description" content="All the functions, function blocks and data types present in the library are listed here ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5810 | Hydraulic Positioning" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1599669387" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1599669387" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4f6c-4288-b211-06dab948a92a"><span>TF5810 | TwinCAT 3  Hydraulic Positioning</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-1599669387"><h1 class="heading" style="color:black;">Functions, function blocks and types (from V3.0)</h1><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="29840483" /></td><td class="info-content"><p class="safety-consequence">All the functions, function blocks and data types present in the library are listed here.</p></td></tr></tbody></table><p>You will find answers to frequently asked questions and notes on the use of the library, setting up, problem analysis and example projects in the <a href="ms-xhelp:///?Id=beckhoff-77e0-4bc4-a2dd-21add9983677">Knowledge Base</a>.</p><p>Some of the components listed here are not intended to be used by an application. Their presence, interface and behavior is therefore not guaranteed. Because, however, a TwinCAT PLC library is strictly open, it is not possible to hide these internal components. It is, nevertheless, essential to avoid calling these components, identified with (internal use only) or (not recommended), directly from an application. If one of these components would, in practice, be useful for you, please make contact with our Support Department. We will then examine the possibility of making the function block available to you, independently of the library, and for you to then take the responsibility for using it.</p><p>If the library contains function blocks, types or constants that are not listed in the documentation, then these are elements that have not yet been approved, and are the subject of current software maintenance and development work. These elements must never be directly used in an application, because they are, as a general rule, not yet tested.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="128898" /></td><td class="info-content"><p class="safety-consequence">The hydraulic library only offers a restricted range of functions, even in connection with electrical drives. TwinCAT NC PTP, NC I and CNC offer a significantly broader spectrum and more comprehensive support for commissioning and diagnosis.</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="1160087" /></td><td class="info-content"><p class="safety-consequence">A number of libraries are available, which deal with a typical axis configuration or special functionalities. These libraries require the TcPlcHydraulics library and have to be ordered separately.</p></td></tr></tbody></table><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">TcPlcLibHydraulics_30_2R2Vgantry.LIB </p>
+</td><td><p class="text-left">in preparation</p>
+</td></tr><tr><td><p class="text-left">TcPlcLibHydraulics_30_4R3Vgantry.LIB</p>
+</td><td><p class="text-left">in preparation</p>
+</td></tr></tbody></table><div class="textmodule" id="1600238219"><h2 class="subheading">PLC open Motion Control</h2><p>The function blocks listed here are oriented towards:</p><p>Technical Specification</p><p>PLCopen - Technical Committee 2 - Task Force</p><p>Function blocks for motion control</p><p>Part 1 Version 1.1 and Part 2 Version 0.99F (definition not yet finalized)</p><p>The names of these function blocks begin with MC_ and end with _BkPlcMc.</p><figure class="img_80"><img src="/tf5810_tc3_hydraulic_positioning/1033/Images/jpg/1599901323__Web.jpg" width="400" height="343" alt="10440787" /></figure><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5810_tc3_hydraulic_positioning/1033/safety/notice_bk_infosymbol.png" alt="26858223" /></td><td class="info-content"><p class="safety-consequence">Parts of the PLCopen definitions have not yet been finalized. Future versions of the library may be subject to modifications.<br />Such modifications may relate to</p></td></tr></tbody></table><ul class="list"><li value="1">Names, behavior or even existence of functions, function blocks or derived data types</li><li value="2">Names, behavior, types or existence of input or output signals</li></ul><div class="linklist"></div></div><div class="textmodule" id="1600239243"><h2 class="subheading">Administrative Function blocks</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8bdb-4041-8886-1ca8e68e41c1">MC_CamTableSelect_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The function block initializes a variable of type ST_TcPlcMcCamId, thereby preparing a cam plate for the coupling of two axes.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-946d-4279-9848-8a455eef9806">MC_Power_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Function block to control an external actuator.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9700-4b13-ad7e-b2d2fb7e81f1">MC_ReadActualPosition_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The actual position of an axis is determined.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-92b2-4885-b699-30c3448d5490">MC_ReadActualTorque_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The actual force or the actual pressure of an axis is determined.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c744-4755-8b71-0590db475232">MC_ReadActualVelocity_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The actual velocity of an axis is determined.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2e0f-4b43-ae80-5916148c37aa">MC_ReadAxisError_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The current error code of an axis is found.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-bc59-44ef-a05d-f06f2168728e">MC_ReadBoolParameter_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The boolean parameters of an axis are read.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ca56-4c20-9b87-2e99e75e3541">MC_ReadDigitalOutput_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The current state of a digital output of a cam controller is determined.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-36eb-438f-8d69-08e85a4eb231">MC_ReadParameter_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The non-boolean parameters of an axis are read.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b583-4b5f-b632-323cffb63659">MC_ReadStatus_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The state of the axis is decoded.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6747-4c68-a4ea-9da7ed89379d">MC_Reset_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The axis is placed in a state ready for operation.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9bf6-4f46-ac4c-5a43e7add708">MC_ResetAndStop_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The axis is placed in a state ready for operation and is stationary.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5af7-4714-84c8-b0d8987dcdf8">MC_SetOverride_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The axis override is set.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-721c-41b7-9f4b-36c6ccbf89d1">MC_SetPosition_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The actual position of the axis is set.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dfec-4da0-b6c9-c39ae8562a30">MC_SetReferenceFlag_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The referencing flag of the axis is defined. (Function is not defined by PLCopen) </p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-72f0-45b7-83b6-e1682aff299a">MC_WriteBoolParameter_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The boolean parameters of an axis are written.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8b58-44af-b828-9c337a198b70">MC_WriteDigitalOutput_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The current state of a digital output of a cam controller is defined.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-557f-4c26-9986-39ebf6b4767b">MC_WriteParameter_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The non-boolean parameters of an axis are written.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8bdb-4041-8886-1ca8e68e41c1"></a><a href="ms-xhelp:///?Id=beckhoff-946d-4279-9848-8a455eef9806"></a><a href="ms-xhelp:///?Id=beckhoff-9700-4b13-ad7e-b2d2fb7e81f1"></a><a href="ms-xhelp:///?Id=beckhoff-92b2-4885-b699-30c3448d5490"></a><a href="ms-xhelp:///?Id=beckhoff-c744-4755-8b71-0590db475232"></a><a href="ms-xhelp:///?Id=beckhoff-2e0f-4b43-ae80-5916148c37aa"></a><a href="ms-xhelp:///?Id=beckhoff-bc59-44ef-a05d-f06f2168728e"></a><a href="ms-xhelp:///?Id=beckhoff-ca56-4c20-9b87-2e99e75e3541"></a><a href="ms-xhelp:///?Id=beckhoff-36eb-438f-8d69-08e85a4eb231"></a><a href="ms-xhelp:///?Id=beckhoff-b583-4b5f-b632-323cffb63659"></a><a href="ms-xhelp:///?Id=beckhoff-6747-4c68-a4ea-9da7ed89379d"></a><a href="ms-xhelp:///?Id=beckhoff-9bf6-4f46-ac4c-5a43e7add708"></a><a href="ms-xhelp:///?Id=beckhoff-5af7-4714-84c8-b0d8987dcdf8"></a><a href="ms-xhelp:///?Id=beckhoff-721c-41b7-9f4b-36c6ccbf89d1"></a><a href="ms-xhelp:///?Id=beckhoff-dfec-4da0-b6c9-c39ae8562a30"></a><a href="ms-xhelp:///?Id=beckhoff-72f0-45b7-83b6-e1682aff299a"></a><a href="ms-xhelp:///?Id=beckhoff-8b58-44af-b828-9c337a198b70"></a><a href="ms-xhelp:///?Id=beckhoff-557f-4c26-9986-39ebf6b4767b"></a></div></div><div class="textmodule" id="1600240267"><h2 class="subheading">Motion Function Blocks, Single Axis</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a> </p>
+</td><td><p class="text-left">Generation of software cams as a function of position, direction of movement and velocity of an axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-fbf8-4474-b1f7-2e223d77c0c3">MC_EmergencyStop_BkPlcMc</a> </p>
+</td><td><p class="text-left">Stopping a movement without reaching the target position. (Function is not defined by PLCopen)</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-197d-446e-a65a-95dadff36238">MC_Halt_BkPlcMc</a> </p>
+</td><td><p class="text-left">Stopping a movement without reaching the target position.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-250c-45e7-8bea-9c34dc1f3082">MC_Home_BkPlcMc</a> </p>
+</td><td><p class="text-left">Initiation and monitoring of homing.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d09f-43da-9bf2-e8ad06939b23">MC_ImediateStop_BkPlcMc</a> </p>
+</td><td><p class="text-left">Stopping a movement without reaching the target position. (Function is not defined by PLCopen)</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ebd8-4280-8025-d7648129a1b5">MC_MoveAbsolute_BkPlcMc</a> </p>
+</td><td><p class="text-left">Start and monitoring of a positioning process at a specifiable velocity to absolutely stated target co-ordinates.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-174b-4fb6-9e28-a42740c39b9b">MC_MoveJoySticked_BkPlcMc</a> </p>
+</td><td><p class="text-left">Starting and controlling of an axis movement with a proportional control unit. (Function is not defined by PLCopen)</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-fbf1-4a82-99df-ceef65aa72b1">MC_MoveRelative_BkPlcMc</a> </p>
+</td><td><p class="text-left">Start and monitoring of a positioning process at a specifiable velocity over an absolutely stated distance.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dfae-46ca-927b-39c924ac74d4">MC_MoveVelocity_BkPlcMc</a> </p>
+</td><td><p class="text-left">Start and monitoring of a positioning process at a specifiable velocity but with no specified target.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8a1d-400f-a126-b5f9d8cb60cc">MC_RampedStop_BkPlcMc</a></p>
+</td><td><p class="text-left">Stopping of a movement with a pure time ramp.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6173-48b8-9ff2-7a70dd890e24">MC_Stop_BkPlcMc</a> </p>
+</td><td><p class="text-left">Stopping a movement without reaching the target position.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8a1d-400f-a126-b5f9d8cb60cc"></a><a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13"></a><a href="ms-xhelp:///?Id=beckhoff-fbf8-4474-b1f7-2e223d77c0c3"></a><a href="ms-xhelp:///?Id=beckhoff-197d-446e-a65a-95dadff36238"></a><a href="ms-xhelp:///?Id=beckhoff-250c-45e7-8bea-9c34dc1f3082"></a><a href="ms-xhelp:///?Id=beckhoff-d09f-43da-9bf2-e8ad06939b23"></a><a href="ms-xhelp:///?Id=beckhoff-ebd8-4280-8025-d7648129a1b5"></a><a href="ms-xhelp:///?Id=beckhoff-174b-4fb6-9e28-a42740c39b9b"></a><a href="ms-xhelp:///?Id=beckhoff-fbf1-4a82-99df-ceef65aa72b1"></a><a href="ms-xhelp:///?Id=beckhoff-dfae-46ca-927b-39c924ac74d4"></a><a href="ms-xhelp:///?Id=beckhoff-6173-48b8-9ff2-7a70dd890e24"></a></div></div><div class="textmodule" id="1600241291"><h2 class="subheading">Motion Function blocks, Multiple Axis</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dfe5-46fc-bce4-deef8f4d4c88">MC_CamIn_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The function block starts and monitors a cam plates coupling between two axes.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c98b-478d-88ca-fd05c4af358b">MC_CamOut_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The function block releases a cam plate coupling between two axes.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6e31-496f-85df-2d392abf8ef2">MC_GearIn_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Start and monitoring of the gear coupling of two axes.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c208-40c3-926c-118cacafe59d">MC_GearInPos_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">On-the-fly gear coupling of two axes.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0df0-4eed-8956-5307fc72da53">MC_GearOut_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Cancelling the gear coupling of two axes.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-dfe5-46fc-bce4-deef8f4d4c88"></a><a href="ms-xhelp:///?Id=beckhoff-c98b-478d-88ca-fd05c4af358b"></a><a href="ms-xhelp:///?Id=beckhoff-6e31-496f-85df-2d392abf8ef2"></a><a href="ms-xhelp:///?Id=beckhoff-c208-40c3-926c-118cacafe59d"></a><a href="ms-xhelp:///?Id=beckhoff-0df0-4eed-8956-5307fc72da53"></a></div></div><div class="textmodule" id="1600242315"><h2 class="subheading">System Function Blocks</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4">MC_AxRtDrive_BkPlcMc</a> </p>
+</td><td><p class="text-left">Preparation of the control value of the axis for output on a hardware module, mapping information.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-895a-4937-bf9b-f95559923b3d">MC_AxRtEncoder_BkPlcMc</a> </p>
+</td><td><p class="text-left">Determination of the actual position of the axis from the input information of a hardware module, mapping information.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9cf6-4b60-b9c1-c129ce53bb14">MC_AxRtFinish_BkPlcMc</a> </p>
+</td><td><p class="text-left">Adaptation of the generated control value to the special features of the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-901e-447a-9698-b56b15a8611f">MC_AxRtFinishLinear_BkPlcMc</a> </p>
+</td><td><p class="text-left">Adjustment of the generated control value to the special features of the axis, taking into account a characteristic curve.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-176f-42ab-ab19-49db7a74a235">MC_AxRuntime_BkPlcMc</a> </p>
+</td><td><p class="text-left">Position value generation and position control of the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-3ee8-4693-b130-28f850667542">MC_AxRtGenerator_BkPlcMc</a></p>
+</td><td><p class="text-left">Control value generation for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b8f7-42cc-b4e3-7a2b1255ce4a">MC_AxRtController_BkPlcMc</a></p>
+</td><td><p class="text-left">Position control of the axis.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-176f-42ab-ab19-49db7a74a235"></a><a href="ms-xhelp:///?Id=beckhoff-b8f7-42cc-b4e3-7a2b1255ce4a"></a><a href="ms-xhelp:///?Id=beckhoff-d9b0-47f9-a4b3-1ee0e7b08bc4"></a><a href="ms-xhelp:///?Id=beckhoff-895a-4937-bf9b-f95559923b3d"></a><a href="ms-xhelp:///?Id=beckhoff-9cf6-4b60-b9c1-c129ce53bb14"></a><a href="ms-xhelp:///?Id=beckhoff-901e-447a-9698-b56b15a8611f"></a><a href="ms-xhelp:///?Id=beckhoff-3ee8-4693-b130-28f850667542"></a></div></div><div class="textmodule" id="1600243339"><h2 class="subheading">System function blocks, other actual values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0231-4090-919f-0a9808a030f5">MC_AxRtReadForceDiff_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Determination of the differential actual force of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4fb9-4dd6-8f88-d2dab41e9c05">MC_AxRtReadForceSingle_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Determination of the one-sided actual force of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4126-4ad9-9a17-9e4e6580b856">MC_AxRtReadPressureDiff_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Determination of the differential actual pressure of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e6b0-4f33-87ee-a0b6b8dce1d7">MC_AxRtReadPressureSingle_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Determination of the one-sided actual pressure of an axis.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0231-4090-919f-0a9808a030f5"></a><a href="ms-xhelp:///?Id=beckhoff-4fb9-4dd6-8f88-d2dab41e9c05"></a><a href="ms-xhelp:///?Id=beckhoff-4126-4ad9-9a17-9e4e6580b856"></a><a href="ms-xhelp:///?Id=beckhoff-e6b0-4f33-87ee-a0b6b8dce1d7"></a></div></div><div class="textmodule" id="1600244363"><h2 class="subheading">System Function Blocks, Parameter</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dfa4-4ad6-b507-a57145183c03">MC_AxAdsCommServer_BkPlcMc</a> </p>
+</td><td><p class="text-left">The application is given the capacity to function as an ADS server.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6506-4e0c-8658-e069e675db3f">MC_AxAdsReadDecoder_BkPlcMc</a> </p>
+</td><td><p class="text-left">The function block decodes ADS read accesses for an ADS server.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-cd71-49f3-a591-f39287341b4a">MC_AxAdsWriteDecoder_BkPlcMc</a> </p>
+</td><td><p class="text-left">The function block decodes ADS write accesses for an ADS server.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-12d4-4f25-b655-42a10fc42b92">MC_AxAdsPtrArrCommServer_BkPlcMc</a> </p>
+</td><td><p class="text-left">The application is given the capacity to function as an ADS server.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-383e-4217-89f3-ad0565db6c64">MC_AxParamAuxLabelsLoad_BkPlcMc</a> </p>
+</td><td><p class="text-left">Loading the label texts for the client-specific axis parameters from a file.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-cfde-449c-abd0-638da412937b">MC_AxParamLoad_BkPlcMc</a> </p>
+</td><td><p class="text-left">Load the parameters for an axis from a file.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9458-4b4c-987c-4d146416bb0f">MC_AxParamSave_BkPlcMc</a> </p>
+</td><td><p class="text-left">Write the parameters for an axis into a file.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-453a-4d4b-b8ba-9d6b037b6b24">MC_AxParamDelayedSave_BkPlcMc</a></p>
+</td><td><p class="text-left">Delayed writing of the axis parameters.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-fe8e-4638-98ca-385688440fb3">MC_AxUtiReadCoeDriveTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Reading the contents of a register from the EL terminal, which is used as drive interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5713-41c9-8e99-4fac95ff4b2b">MC_AxUtiReadCoeEncTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Reading the contents of a register from the EL terminal, which is used as encoder interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-702d-48cd-b464-412097fb4d36">MC_AxUtiReadRegDriveTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Reading the contents of a register from the KL terminal, which is used as drive interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1d16-444a-bdf1-858339481477">MC_AxUtiReadRegEncTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Reading the contents of a register from the KL terminal, which is used as encoder interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-02b7-4b95-b453-e9de8350d7c9">MC_AxUtiUpdateRegDriveTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing a parameter set into the register of a KL terminal, which is used as drive interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d718-40b6-bcc9-2d6bf4e4ecd3">MC_AxUtiUpdateRegEncTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing a parameter set into the register of a KL terminal, which is used as encoder interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-241a-48aa-93cb-0a5623e484c6">MC_AxUtiWriteCoeDriveTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing the contents of a register into the EL terminal, which is used as drive interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d086-4376-991a-59d61eca6218">MC_AxUtiWriteCoeEncTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing the contents of a register into the EL terminal, which is used as encoder interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-dd74-43e3-ad25-09ed88f2da5a">MC_AxUtiWriteRegDriveTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing the contents of a register into the KL terminal, which is used as drive interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7a44-416a-979c-9a88d7c7f54a">MC_AxUtiWriteRegEncTerm_BkPlcMc</a> </p>
+</td><td><p class="text-left">Writing the contents of a register into the KL terminal, which is used as encoder interface for the axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-3fc9-43d1-a54e-683c0d615e1d">MC_LinTableExportToAsciFile_BkPlcMc</a></p>
+</td><td><p class="text-left">The function block exports a linearization table to a file in ASCI format.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-45f9-4f5c-b350-bd84834f912c">MC_LinTableExportToBinFile_BkPlcMc</a></p>
+</td><td><p class="text-left">The function block exports a linearization table to a file in binary format.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-abb6-494a-9992-7713f212c0ac">MC_LinTableImportFromAsciFile_BkPlcMc</a></p>
+</td><td><p class="text-left">The function block imports a linearization table from a file in ASCI format.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4731-4209-8b5c-846b427eba2d">MC_LinTableImportFromBinFile_BkPlcMc</a></p>
+</td><td><p class="text-left">The function block imports a linearization table from a file in binary format.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-453a-4d4b-b8ba-9d6b037b6b24"></a><a href="ms-xhelp:///?Id=beckhoff-3fc9-43d1-a54e-683c0d615e1d"></a><a href="ms-xhelp:///?Id=beckhoff-45f9-4f5c-b350-bd84834f912c"></a><a href="ms-xhelp:///?Id=beckhoff-abb6-494a-9992-7713f212c0ac"></a><a href="ms-xhelp:///?Id=beckhoff-4731-4209-8b5c-846b427eba2d"></a><a href="ms-xhelp:///?Id=beckhoff-dfa4-4ad6-b507-a57145183c03"></a><a href="ms-xhelp:///?Id=beckhoff-6506-4e0c-8658-e069e675db3f"></a><a href="ms-xhelp:///?Id=beckhoff-cd71-49f3-a591-f39287341b4a"></a><a href="ms-xhelp:///?Id=beckhoff-12d4-4f25-b655-42a10fc42b92"></a><a href="ms-xhelp:///?Id=beckhoff-383e-4217-89f3-ad0565db6c64"></a><a href="ms-xhelp:///?Id=beckhoff-cfde-449c-abd0-638da412937b"></a><a href="ms-xhelp:///?Id=beckhoff-9458-4b4c-987c-4d146416bb0f"></a><a href="ms-xhelp:///?Id=beckhoff-fe8e-4638-98ca-385688440fb3"></a><a href="ms-xhelp:///?Id=beckhoff-5713-41c9-8e99-4fac95ff4b2b"></a><a href="ms-xhelp:///?Id=beckhoff-702d-48cd-b464-412097fb4d36"></a><a href="ms-xhelp:///?Id=beckhoff-1d16-444a-bdf1-858339481477"></a><a href="ms-xhelp:///?Id=beckhoff-02b7-4b95-b453-e9de8350d7c9"></a><a href="ms-xhelp:///?Id=beckhoff-d718-40b6-bcc9-2d6bf4e4ecd3"></a><a href="ms-xhelp:///?Id=beckhoff-241a-48aa-93cb-0a5623e484c6"></a><a href="ms-xhelp:///?Id=beckhoff-d086-4376-991a-59d61eca6218"></a><a href="ms-xhelp:///?Id=beckhoff-dd74-43e3-ad25-09ed88f2da5a"></a><a href="ms-xhelp:///?Id=beckhoff-7a44-416a-979c-9a88d7c7f54a"></a></div></div><div class="textmodule" id="1600245387"><h2 class="subheading">System Function Blocks, Controllers</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e18b-438a-a3f0-7fbaa874974c">MC_AxCtrlAutoZero_BkPlcMc</a> </p>
+</td><td><p class="text-left">Automatic zero balance.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2ca1-482c-9e41-f1bdf8c91143">MC_AxCtrlPressure_BkPlcMc</a> </p>
+</td><td><p class="text-left">Controller for pressure build-up control.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c391-4eb9-ad09-ca5041625993">MC_AxCtrlPressureFF_Ex_BkPlcMc</a></p>
+</td><td><p class="text-left">Extended controller for a pressure controller with a build-up action.</p>
+</td></tr><tr><td><p class="text-left">MC_AxCtrlPullbackOnPressure_BkPlcMc</p>
+</td><td><p class="text-left">Controller for pressure displacement control.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7500-4249-ab87-d5c9488e82e4">MC_AxCtrlSlowDownOnPressure_BkPlcMc</a> </p>
+</td><td><p class="text-left">Controller for pressure relief control.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8b17-47d0-8d18-875c688a99f0">MC_AxCtrlStepperDeStall_BkPlcMc</a> </p>
+</td><td><p class="text-left">Monitoring the movement of a stepper motor axis.</p>
+</td></tr><tr><td><p class="text-left">MC_AxCtrlVelocity_BkPlcMc</p>
+</td><td><p class="text-left">Controller for the axis velocity.</p>
+</td></tr><tr><td><p class="text-left">MC_AxCtrlVeloMoving_BkPlcMc</p>
+</td><td><p class="text-left">Controller for the axis velocity.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c391-4eb9-ad09-ca5041625993"></a><a href="ms-xhelp:///?Id=beckhoff-e18b-438a-a3f0-7fbaa874974c"></a><a href="ms-xhelp:///?Id=beckhoff-2ca1-482c-9e41-f1bdf8c91143"></a><a href="ms-xhelp:///?Id=beckhoff-7500-4249-ab87-d5c9488e82e4"></a><a href="ms-xhelp:///?Id=beckhoff-8b17-47d0-8d18-875c688a99f0"></a></div></div><div class="textmodule" id="1600246411"><h2 class="subheading">System Function blocks, TableFunctions</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c3e6-4089-93a1-a290f3a10c7d">MC_AxTableFromAsciFile_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Reading the content of table from a text file.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6f73-4c5a-9fde-7e57b8256608">MC_AxTableFromBinFile_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Reading the content of table from a binary file.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e88a-4f38-b739-311c12fb583e">MC_AxTableReadOutNonCyclic_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Function block for determining the slave values assigned to a master value with the aid of a table.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-65e9-4bd9-9ca0-1b0f731d65fb">MC_AxTableToAsciFile_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Writing the contents of a table to text file.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4613-4f37-a70d-c6ab2b3bb7c1">MC_AxTableToBinFile_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Writing the contents of a table to a binary file.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c3e6-4089-93a1-a290f3a10c7d"></a><a href="ms-xhelp:///?Id=beckhoff-6f73-4c5a-9fde-7e57b8256608"></a><a href="ms-xhelp:///?Id=beckhoff-e88a-4f38-b739-311c12fb583e"></a><a href="ms-xhelp:///?Id=beckhoff-65e9-4bd9-9ca0-1b0f731d65fb"></a><a href="ms-xhelp:///?Id=beckhoff-4613-4f37-a70d-c6ab2b3bb7c1"></a></div></div><div class="textmodule" id="1600247435"><h2 class="subheading">System Function blocks, Message Logging</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-9522-4a1a-ba18-c548c124f61d">MC_AxRtLogAxisEntry_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">An axis-related message is entered in the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-fc55-4d62-8754-2c3d221e9711">MC_AxRtLogClear_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Clear and initialize all entries in the LogBuffer.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-07e4-4299-ad62-00a6e16519d0">MC_AxRtLogEntry_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A message is entered in the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-01cc-4efb-ba6f-8fb0ee97dce3">MC_AxRtLoggerDespool_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Ensure the minimum number of free messages in the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-781a-4cc7-a156-20264c065b4c">MC_AxRtLoggerRead_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Reading a message from the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6474-4091-9699-bb5bb3d2fd74">MC_AxRtLoggerSpool_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">Transferring  messages from the LogBuffer of the library into the Windows event viewer.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-9522-4a1a-ba18-c548c124f61d"></a><a href="ms-xhelp:///?Id=beckhoff-fc55-4d62-8754-2c3d221e9711"></a><a href="ms-xhelp:///?Id=beckhoff-07e4-4299-ad62-00a6e16519d0"></a><a href="ms-xhelp:///?Id=beckhoff-01cc-4efb-ba6f-8fb0ee97dce3"></a><a href="ms-xhelp:///?Id=beckhoff-781a-4cc7-a156-20264c065b4c"></a><a href="ms-xhelp:///?Id=beckhoff-6474-4091-9699-bb5bb3d2fd74"></a></div></div><div class="textmodule" id="1600248459"><h2 class="subheading">System function blocks, runtime functions</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ec1c-4da9-8df2-ada0e705fb7a">MC_AxRtCheckSyncDistance_BkPlcMc</a> </p>
+</td><td><p class="text-left">Monitoring of the distance between the referencing cam and zero pulse.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a196-4dac-90d8-b92415718a5b">MC_AxRtCmdBufferExecute_BkPlcMc</a></p>
+</td><td><p class="text-left">Processing of the command buffer.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4c25-4b98-b8a0-fccb3e95d7b1">MC_AxRtCommandsLocked_BkPlcMc</a> </p>
+</td><td><p class="text-left">The function simplifies setting and deleting of a protective function in the status double word of an axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-f1cc-40ea-bcae-5b837dd48e7c">MC_AxRtGoErrorState_BkPlcMc</a> </p>
+</td><td><p class="text-left">(not recommended) The axis is placed into an error state.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c7ae-44bd-9a69-380091e1a6dd">MC_AxRtMoveChecking_BkPlcMc</a> </p>
+</td><td><p class="text-left">Monitoring the movement of an axis.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a1c6-442c-8630-25103e3caf95">MC_AxRtSetDirectOutput_BkPlcMc</a> </p>
+</td><td><p class="text-left">Direct output of a control value.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5715-4ce9-ad61-78ef5f71b5e8">MC_AxRtSetExtGenValues_BkPlcMc</a> </p>
+</td><td><p class="text-left">Supplying an axis with command variables, which do not originate from the axis' own generator.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0f40-48e5-ad4c-f6a333acde38">MC_AxStandardBody_BkPlcMc</a> </p>
+</td><td><p class="text-left">Calls the usual sub-components for an axis (encoder, generator, finish, drive).</p>
+</td></tr><tr><td><p class="text-left">MC_AxUtiAutoIdent_BkPlcMc </p>
+</td><td><p class="text-left">Automatic determination of axis parameters.</p>
+</td></tr><tr><td><p class="text-left">MC_AxUtiAutoIdentSlave_BkPlcMc</p>
+</td><td><p class="text-left">in preparation: Automatic determination of slave axis parameters.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4016-4ff8-b941-2d6d82926d35">MC_AxUtiAverageDerivative_BkPlcMc</a> </p>
+</td><td><p class="text-left">Determination of the derivative of value through numeric differentiation over than one cycle.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-caed-418c-9328-1247efba5cf8">MC_AxUtiPT1_BkPlcMc</a> </p>
+</td><td><p class="text-left">Calculation of a first-order low-pass.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8a45-4d9f-9077-0a1861059800">MC_AxUtiPT2_BkPlcMc</a> </p>
+</td><td><p class="text-left">Calculation of a second-order low-pass.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d0ab-482d-85d5-b3251b73bf8f">MC_AxUtiSlewRateLimitter_BkPlcMc</a> </p>
+</td><td><p class="text-left">Generation of a rise-limited ramp.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-cb70-4de5-9cfe-0bed3c90b85f">MC_AxUtiSlidingAverage_BkPlcMc</a> </p>
+</td><td><p class="text-left">Determination of a sliding average value.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b1df-4e76-9646-881788537286">MC_AxUtiStandardInit_BkPlcMc</a> </p>
+</td><td><p class="text-left">Initialization and monitoring of axis components.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b964-4b40-9d48-3091191357a5">MC_FunctionGeneratorFD_BkPlcMc</a> </p>
+</td><td><p class="text-left">A function generator.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-85d3-4e3b-8c0b-a7311cb65780">MC_FunctionGeneratorSetFrq_BkPlcMc</a> </p>
+</td><td><p class="text-left">Updates the operating frequency of a time base for one or several function generators.</p>
+</td></tr><tr><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-8d19-49bb-9e5f-b6b373a379fb">MC_FunctionGeneratorTB_BkPlcMc</a> </p>
+</td><td><p class="text-left">Updates a time base for one or several function generators.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a196-4dac-90d8-b92415718a5b"></a><a href="ms-xhelp:///?Id=beckhoff-ec1c-4da9-8df2-ada0e705fb7a"></a><a href="ms-xhelp:///?Id=beckhoff-4c25-4b98-b8a0-fccb3e95d7b1"></a><a href="ms-xhelp:///?Id=beckhoff-f1cc-40ea-bcae-5b837dd48e7c"></a><a href="ms-xhelp:///?Id=beckhoff-c7ae-44bd-9a69-380091e1a6dd"></a><a href="ms-xhelp:///?Id=beckhoff-a1c6-442c-8630-25103e3caf95"></a><a href="ms-xhelp:///?Id=beckhoff-5715-4ce9-ad61-78ef5f71b5e8"></a><a href="ms-xhelp:///?Id=beckhoff-0f40-48e5-ad4c-f6a333acde38"></a><a href="ms-xhelp:///?Id=beckhoff-4016-4ff8-b941-2d6d82926d35"></a><a href="ms-xhelp:///?Id=beckhoff-caed-418c-9328-1247efba5cf8"></a><a href="ms-xhelp:///?Id=beckhoff-8a45-4d9f-9077-0a1861059800"></a><a href="ms-xhelp:///?Id=beckhoff-d0ab-482d-85d5-b3251b73bf8f"></a><a href="ms-xhelp:///?Id=beckhoff-cb70-4de5-9cfe-0bed3c90b85f"></a><a href="ms-xhelp:///?Id=beckhoff-b1df-4e76-9646-881788537286"></a><a href="ms-xhelp:///?Id=beckhoff-b964-4b40-9d48-3091191357a5"></a><a href="ms-xhelp:///?Id=beckhoff-85d3-4e3b-8c0b-a7311cb65780"></a><a href="ms-xhelp:///?Id=beckhoff-8d19-49bb-9e5f-b6b373a379fb"></a></div></div><div class="textmodule" id="1600249483"><h2 class="subheading">Data types: Enumerations</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2d4f-4081-be61-cc93f7f606de">E_TcMcCurrentStep</a> </p>
+</td><td>
+<p class="text-left">This enumeration returns codes for the internal states of the control value generators.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4916-4e6c-8b04-832a38e4e43f">E_TcMcDriveType</a> </p>
+</td><td>
+<p class="text-left">The constants in this enumeration are used to identify the hardware used to output the control values for an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-6dfd-4635-a817-a852af0dc00f">E_TcMcEncoderType</a> </p>
+</td><td>
+<p class="text-left">The constants in this enumeration are used to identify the hardware used to acquire the actual values for an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7c10-4ea1-9d22-8d1388ad3fb7">E_TcMCFbState</a> </p>
+</td><td>
+<p class="text-left">This enumeration supplies codes for the current state of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ee15-438f-9361-9daca86bda8d">E_TcMcHomingType</a> </p>
+</td><td>
+<p class="text-left">This enumeration supplies codes for the referencing method used by an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-167b-4821-a1cf-b2036d99bf77">E_TcMCParameter</a> </p>
+</td><td>
+<p class="text-left">The constants listed here are used for numbering parameters.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-ccdf-4456-b405-de0a61491140">E_TcMcPressureReadingMode</a> </p>
+</td><td>
+<p class="text-left">The constants in this list determine which actual value in the ST_TcHydAxRtData structure of the axis is to be updated with the result of a pressure or force measurement.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1114-4a4f-9268-1253ba1f063e">E_TcMcProfileType</a> </p>
+</td><td>
+<p class="text-left">The constants listed here are used for identifying control value generators.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-65d8-4379-89c2-22c038019eb6">E_TcPlcBufferedCmdType_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">In preparation: The constants in this list are used to identify buffered axis commands.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-60dd-4dce-9918-cb3c2c255f25">MC_BufferMode_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The constants in this list are used for controlling blending according to PLC Open.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-3792-4f5c-8981-c247a27a67a2">MC_Direction_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">This enumeration supplies codes for the direction of movement if this information is not contained in other data or cannot be in determined on the basis of the situation.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b3f7-42dd-b47f-cfb5f61baa05">MC_HomingMode_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">This enumeration returns codes for specification of the referencing method.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-03ef-4db1-a0c3-f27577b6ffe2">MC_StartMode_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">The constants in this list are used for identifying the modes during axis startups.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2d4f-4081-be61-cc93f7f606de"></a><a href="ms-xhelp:///?Id=beckhoff-4916-4e6c-8b04-832a38e4e43f"></a><a href="ms-xhelp:///?Id=beckhoff-6dfd-4635-a817-a852af0dc00f"></a><a href="ms-xhelp:///?Id=beckhoff-7c10-4ea1-9d22-8d1388ad3fb7"></a><a href="ms-xhelp:///?Id=beckhoff-ee15-438f-9361-9daca86bda8d"></a><a href="ms-xhelp:///?Id=beckhoff-167b-4821-a1cf-b2036d99bf77"></a><a href="ms-xhelp:///?Id=beckhoff-ccdf-4456-b405-de0a61491140"></a><a href="ms-xhelp:///?Id=beckhoff-1114-4a4f-9268-1253ba1f063e"></a><a href="ms-xhelp:///?Id=beckhoff-65d8-4379-89c2-22c038019eb6"></a><a href="ms-xhelp:///?Id=beckhoff-60dd-4dce-9918-cb3c2c255f25"></a><a href="ms-xhelp:///?Id=beckhoff-3792-4f5c-8981-c247a27a67a2"></a><a href="ms-xhelp:///?Id=beckhoff-b3f7-42dd-b47f-cfb5f61baa05"></a><a href="ms-xhelp:///?Id=beckhoff-03ef-4db1-a0c3-f27577b6ffe2"></a></div></div><div class="textmodule" id="1600250507"><h2 class="subheading">Data types: Structures</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 46.4%;"></col><col style="width: 53.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Name</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df">Axis_Ref_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains all the necessary variables or pointers to variables that are associated with an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-e77f-4591-9849-b7b1d764a2b8">CAMSWITCH_REF_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type is transferred to an <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a> function block.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-cb86-4fd0-8ccd-619870d62135">MC_CAM_ID_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains the description of a cam plate prepared for coupling.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-51bf-48e1-9328-e057c928ccfe">MC_CAM_REF_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains the description of a provided cam plate.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4653-44db-9bea-0ad5993eea43">OUTPUT_REF_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains output data of an <a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13">MC_DigitalCamSwitch_BkPlcMc</a> function block.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-f157-4b5a-a364-47350a9e9d84">ST_FunctionGeneratorFD_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains parameters for defining the output signals of a function generator.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1590-4666-9027-52a3810b52bc">ST_FunctionGeneratorTB_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains parameter for defining a time base for a function generator.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-a1a5-4bdf-a38b-893c14eb4363">ST_TcMcAutoIdent</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains the parameters for an MC_AxUtiAutoIdent_BkPlcMc function block.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c743-46d7-9e2e-1bb390232424">ST_TcMcAuxDataLabels</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains label texts for the client-specific axis parameters.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5372-4afc-9a4f-c0b9125bcbe0">ST_TcHydAxParam</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains all the parameters for an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d174-4533-815d-160dc7a12ec7">ST_TcHydAxRtData</a> </p>
+</td><td>
+<p class="text-left">A variable of this type contains the runtime data for an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-96e8-434d-bc72-c97440c9d816">ST_TcPlcMcLogBuffer</a> </p>
+</td><td>
+<p class="text-left">A variable with this structure forms the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-29cd-4a51-a4d6-610029096d54">ST_TcPlcMcLogEntry</a> </p>
+</td><td>
+<p class="text-left">A variable with this structure contains a message of the LogBuffer of the library.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-4295-45f0-bada-6156e844e954">ST_TcPlcDeviceInput</a> </p>
+</td><td>
+<p class="text-left">This structure contains the input image variables of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b97b-46d3-b403-390de568ee42">ST_TcPlcDeviceOutput</a> </p>
+</td><td>
+<p class="text-left">This structure contains the output image variables of an axis.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-5ea1-406e-bc8d-48b83dfbc26e">ST_TcPlcRegDataItem</a> </p>
+</td><td>
+<p class="text-left">This structure contains a parameter set for a KL terminal.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-fbbb-47d6-9438-e6358b515676">ST_TcPlcRegDataTable</a> </p>
+</td><td>
+<p class="text-left">This structure contains a parameter for a KL terminal.</p>
+</td></tr><tr><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2b54-4357-9f08-50ac6d3d4936">TRACK_REF_BkPlcMc</a> </p>
+</td><td>
+<p class="text-left">In preparation.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2dda-422b-b7b3-62b6f38226df"></a><a href="ms-xhelp:///?Id=beckhoff-e77f-4591-9849-b7b1d764a2b8"></a><a href="ms-xhelp:///?Id=beckhoff-5267-42ed-afdd-6ecb3a6abd13"></a><a href="ms-xhelp:///?Id=beckhoff-cb86-4fd0-8ccd-619870d62135"></a><a href="ms-xhelp:///?Id=beckhoff-51bf-48e1-9328-e057c928ccfe"></a><a href="ms-xhelp:///?Id=beckhoff-4653-44db-9bea-0ad5993eea43"></a><a href="ms-xhelp:///?Id=beckhoff-f157-4b5a-a364-47350a9e9d84"></a><a href="ms-xhelp:///?Id=beckhoff-1590-4666-9027-52a3810b52bc"></a><a href="ms-xhelp:///?Id=beckhoff-a1a5-4bdf-a38b-893c14eb4363"></a><a href="ms-xhelp:///?Id=beckhoff-c743-46d7-9e2e-1bb390232424"></a><a href="ms-xhelp:///?Id=beckhoff-5372-4afc-9a4f-c0b9125bcbe0"></a><a href="ms-xhelp:///?Id=beckhoff-d174-4533-815d-160dc7a12ec7"></a><a href="ms-xhelp:///?Id=beckhoff-96e8-434d-bc72-c97440c9d816"></a><a href="ms-xhelp:///?Id=beckhoff-29cd-4a51-a4d6-610029096d54"></a><a href="ms-xhelp:///?Id=beckhoff-4295-45f0-bada-6156e844e954"></a><a href="ms-xhelp:///?Id=beckhoff-b97b-46d3-b403-390de568ee42"></a><a href="ms-xhelp:///?Id=beckhoff-5ea1-406e-bc8d-48b83dfbc26e"></a><a href="ms-xhelp:///?Id=beckhoff-fbbb-47d6-9438-e6358b515676"></a><a href="ms-xhelp:///?Id=beckhoff-2b54-4357-9f08-50ac6d3d4936"></a></div></div><div class="p"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

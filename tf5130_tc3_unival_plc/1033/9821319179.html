@@ -1,0 +1,47 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9821319179" /><meta name="releaseid" content="9821319179" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>T_CS9SftyFbk</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="T_CS9SftyFbk" /><meta name="Microsoft.Help.Id" content="beckhoff-b60a-442e-8452-7bd426de0667" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-cd50-44c5-b2ec-19578360a0d3" /><meta name="Microsoft.Help.TOCOrder" content="19978" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="T_CS9SftyFbk" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.T_CS9SftyFbk" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="T_CS9SftyFbk" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5130 | Robotics uniVAL PLC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9821319179" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9821319179" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-1e85-4df3-9a95-ebf7a9d2b612"><span>TF5130 | TwinCAT 3 Robotics uniVAL PLC</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9821319179"><h1 class="heading" style="color:black;">T_CS9SftyFbk</h1><p>TYPE T_CS9SftyFbk : STRUCT</p><p>Structure defining information related to CS9 safety featuresApplicable for CS9 controller only.For futher details about CS9 safety features, please consult 'CS9 Safety Manual'Restart control is the safety function to maintain the robot in safe state after a safety stop, or after machine start-up, until an explicit restart acknowledge (manual reset) signal is received.</p><div class="textmodule" id="13807956875"><h2 class="subheading">Syntax</h2><p>
+          <strong>Definition:</strong>
+        </p><div class="textmodule" id="9821654283"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('9821654283-2cc')" id="9821654283-2cc_b"></button><code id="9821654283-2cc">TYPE T_CS9SftyFbk :<br />STRUCT<br />    WaitForRestart         : BOOL := FALSE;<br />    BrakeTestWarning       : BOOL := FALSE;<br />    BrakeTestTimeout       : BOOL := FALSE;<br />    SafeReferencingStatus  : UINT := 7;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b60a-442e-8452-7bd426de0667"></a></div></div><div class="textmodule" id="13807985675"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-scaled"><colgroup><col style="width: 4.03cm;"></col><col style="width: 1.49cm;"></col><col style="width: 1.34cm;"></col><col style="width: 9.12cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Initial</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">WaitForRestart</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">The CS9 internal safety PLC program is waiting for a safety
+restart/acknowledgment. This feature can be disabled</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BrakeTestWarning</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">TRUE= Time interval for performing brake test is about to
+elapse. Robot brakes shall be tested as soon as possible</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BrakeTestTimeout</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td><td>
+                  <p class="text-left">TRUE= Time interval for performing brake test is up. Robot
+will move wil low speed until Brake test procedure is
+successfully executed.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SafeReferencingStatus</p>
+                </td><td>
+                  <p class="text-left">UINT</p>
+                </td><td>
+                  <p class="text-left">7</p>
+                </td><td>
+                  <p class="text-left">Self explaining...</p>
+                </td></tr></tbody></table></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,146 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="291161867" /><meta name="releaseid" content="291161867" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Polygonal control areas “POLY”</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Polygonal control areas “POLY”" /><meta name="Microsoft.Help.Id" content="beckhoff-d8df-4813-a54e-4c3d332e1af2" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-91d7-4072-92ad-3d68ac376750" /><meta name="Microsoft.Help.TOCOrder" content="29030" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Polygonal control areas “POLY”" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Polygonal control areas “POLY”" /><meta name="Microsoft.Help.Keywords" content="Defining a polygonal work space" /><meta name="Microsoft.Help.Keywords" content="Programming Example" /><meta name="System.Keywords" content="Defining a polygonal work space" /><meta name="System.Keywords" content="Programming Example" /><meta name="Description" content="A two-dimensional polygon is defined by a string of linear NC motion commands ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Dynamic access on variables Workspace/ protection space monitoring" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="291161867" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="291161867" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-27a2-44bb-8325-972e38adafad">TF5200 | Dynamic access on variables Workspace/ protection space monitoring</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-291161867"><h1 class="heading" style="color:black;">Polygonal control areas “POLY”</h1><p>A two-dimensional polygon is defined by a string of linear NC motion commands. The string of points is checked for a convex profile, i.e. connections between 2 adjacent points may not intersect. For the 3rd dimension (3rd main axis), the minimum and maximum limits are defined in the start command.</p><p>Normally, the surface area of the workspace or protection area is defined by the first two main axes of the active machining plane. </p><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_workspace_monitoring/1033/Images/bk_infosymbol.png" alt="31313012" /></td><td class="info-content"><p class="safety-consequence">As of CNC Build V2.11.2025.00  polygonal protection areas can also be defined for tracking axes. The starting point of the two tracking axes must therefore be specified.</p></td></tr></tbody></table><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_workspace_monitoring/1033/Images/bk_infosymbol.png" alt="13381659" /></td><td class="info-content"><p class="safety-cause"><strong>First and last points identical</strong></p><p class="safety-consequence">When polygonal control areas are defined, note that the first and last points must be identical. This rule ensures that a closed contour is defined as a polygon.</p></td></tr></tbody></table><div class="p"></div><h2 class="subheading"><strong>Defining a polygonal work space</strong></h2><h2 class="subheading">Programming Example</h2><p>Polygonal workspace</p><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 #CONTROL AREA BEGIN [ID3 WORK POLY MIN_EXCUR=-50 MAX_EXCUR=50]</div><div class="cnc-codeblock">N20 G01 F1000 G90 X-150 Y75 (Starting point)</div><div class="cnc-codeblock">N30 X-50  Y150</div><div class="cnc-codeblock">N40 X50 Y150</div><div class="cnc-codeblock">N50 X150 Y75</div><div class="cnc-codeblock">N60 X150 Y0</div><div class="cnc-codeblock">N70 X50 Y0</div><div class="cnc-codeblock">N80 X50 Y75 </div><div class="cnc-codeblock">N90 X-50 Y75 </div><div class="cnc-codeblock">N100 X-50 Y0</div><div class="cnc-codeblock">N120 X-150 Y0</div><div class="cnc-codeblock">N130 X-150 Y75 (End point identical with starting point)</div><div class="cnc-codeblock">N140 #CONTROL AREA END</div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="514.658" height="423.027" viewBox="0 0 514.658 423.027"><defs><style>
+      .b543f877-abd2-4108-8745-658f073c7876, .f682e1f5-2b4e-49c0-80ea-72ea9d888989 {
+        opacity: 0.5;
+      }
+
+      .f682e1f5-2b4e-49c0-80ea-72ea9d888989 {
+        fill: url(#b441c69a-94d1-4fad-a7e0-0dad48496a01);
+      }
+
+      .b543f877-abd2-4108-8745-658f073c7876, .b694f7fb-f31c-42cd-b0fd-c5f087243284, .bc50185c-2a09-4451-807d-264093008f5c {
+        fill: none;
+      }
+
+      .b543f877-abd2-4108-8745-658f073c7876, .bc50185c-2a09-4451-807d-264093008f5c {
+        stroke: #00133f;
+      }
+
+      .b543f877-abd2-4108-8745-658f073c7876 {
+        stroke-linejoin: round;
+      }
+
+      .b543f877-abd2-4108-8745-658f073c7876, .b694f7fb-f31c-42cd-b0fd-c5f087243284 {
+        stroke-width: 0.75px;
+      }
+
+      .ba239d08-7151-4aff-bab5-e23a3da7ba0d, .bc131f25-f6cc-414e-8f23-3d8ddeeaf4b7, .fa6110e6-bcce-4044-bba3-a89a18c52678 {
+        font-size: 16px;
+        font-family: ArialMT, Arial;
+      }
+
+      .bc131f25-f6cc-414e-8f23-3d8ddeeaf4b7 {
+        letter-spacing: -0.018em;
+      }
+
+      .b694f7fb-f31c-42cd-b0fd-c5f087243284 {
+        stroke: #000;
+      }
+
+      .b694f7fb-f31c-42cd-b0fd-c5f087243284, .bc50185c-2a09-4451-807d-264093008f5c {
+        stroke-miterlimit: 1;
+      }
+
+      .bc50185c-2a09-4451-807d-264093008f5c {
+        stroke-width: 0.5px;
+        stroke-dasharray: 5 5;
+      }
+
+      .fa6110e6-bcce-4044-bba3-a89a18c52678 {
+        fill: #00133f;
+      }
+    </style><linearGradient id="b441c69a-94d1-4fad-a7e0-0dad48496a01" data-name="Neues Verlaufsfeld 27" x1="104.243" y1="431.099" x2="388.391" y2="146.951" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0488b5" /><stop offset="0.517" stop-color="#c1eaf4" /><stop offset="1" stop-color="#0488b5" /><stop offset="1" /></linearGradient><image id="f8f3f1e7-149c-4d14-a80a-2347114bc582" width="28" height="19" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB0AAAAPCAYAAAAYjcSfAAAACXBIWXMAAAicAAAInAFgyRpVAAABjklEQVQ4T7WUa27CQAyEP8KGAH0geoje/z69Q1soBEII6Q97tA5KI/50pVEea8+sH+tZ3/fvwBp4dqwcFVA6CmAOzBxx9Y7O0QINcAZ+gEPAB0ACXoCNY8tQfAksMEGJFgzXjSzaAhfghIl8Ad/kgwMmqiglugFegSdyxMkxJXrFBBvg6L4z39NhwImWmMAr8MZQWKkueUy0IUdZ+V6LpfokB4musGiV6i3DaBduWzAuesNERV76ng6gjAGZSOkrMYGFG1XYoWJD/SXahu/KOeQnHQgfSts8PNMIpkTVTPMA2Q/Kksgtf7tDFyBn2cY1Zn/PNfBLWFrUXapJ7XsiVZqmGkn3s8a6t3a+i+9d5ZDIXXd2Q93NglyrWJepRro4xwETPjlvQ645yX/EEyqizv8vGdZ0bCJF0TMmuvdnjBicaO/vctphV2VN7sJHJ1K8q0dsGn06504OCZuPHXl8afxp9iZyJ07NXkUbyxXn7lEOCROSU4ulY0xQEY6JwrC2aswa41dtjaDv72/A/69fmqmzx6Cg1IwAAAAASUVORK5CYII=" /></defs><g id="f8c810e9-4ccc-4005-b8ac-5130eb56b3ba" data-name="grafik"><polygon class="f682e1f5-2b4e-49c0-80ea-72ea9d888989" points="441.986 378.207 441.986 223.203 311.514 70.074 180.417 70.074 51.351 224.14 51.351 378.207 181.042 378.207 180.782 223.341 311.514 223.359 311.67 378.05 441.986 378.207" /><polygon class="b543f877-abd2-4108-8745-658f073c7876" points="441.986 378.207 441.986 223.203 311.514 70.074 180.417 70.074 51.351 224.14 51.351 378.207 181.042 378.207 180.782 223.341 311.514 223.359 311.67 378.05 441.986 378.207" /><text id="ebfa070b-de24-4b72-b35e-3d3e4ca27f34" data-name="p9" class="bc131f25-f6cc-414e-8f23-3d8ddeeaf4b7" transform="translate(241.173 26.948)">Y</text><g><line class="b694f7fb-f31c-42cd-b0fd-c5f087243284" x1="15.169" y1="378.207" x2="469.558" y2="378.207" /><polygon points="467.807 384.19 478.169 378.207 467.807 372.223 467.807 384.19" /></g><polyline class="bc50185c-2a09-4451-807d-264093008f5c" points="51.417 69.952 442.038 70.312 441.986 378.207" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="51.39" y1="172.653" x2="442.038" y2="172.962" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="442.334" y1="275.612" x2="51.279" y2="275.6" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="115.693" y1="377.966" x2="115.693" y2="70.015" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="51.58" y1="377.966" x2="51.58" y2="70.015" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="180.417" y1="70.074" x2="181.042" y2="378.207" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="311.514" y1="70.074" x2="311.67" y2="378.05" /><line class="bc50185c-2a09-4451-807d-264093008f5c" x1="376.134" y1="378.127" x2="377.065" y2="70.312" /><text id="e3db82e0-544a-4f77-90a8-94daefc961f2" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(35.74 407.786)">-150</text><text id="bd1ccc68-78e6-4a4d-9607-412b4b86e4e9" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(99.385 407.688)">-100</text><text id="a8244300-2d15-44f2-821d-55a01786d8a9" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(169.633 407.632)">-50</text><text id="b152108e-c255-44f8-8807-6250243e7dbb" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(302.548 407.551)">50</text><text id="ad835378-59ad-41db-8d55-15b5dcc9edc4" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(362.919 407.732)">100</text><text id="b29fcbdb-68b6-4bed-89f4-44b02605a287" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(428.628 407.734)">150</text><text id="f00a3b66-3e5a-49ee-ad71-2b46a850c697" data-name="p9" class="ba239d08-7151-4aff-bab5-e23a3da7ba0d" transform="translate(490.706 384.22)">X</text><text id="e85f901d-83b9-4835-8740-c9dc4f118794" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(241.913 407.563)">0</text><g><polyline class="b694f7fb-f31c-42cd-b0fd-c5f087243284" points="246.383 49.308 246.375 222.946 246.381 378.188" /><polygon points="240.399 51.059 246.383 40.697 252.367 51.059 240.399 51.059" /></g><use transform="translate(200.304 60.485) scale(1.294 1)" xlink:href="#f8f3f1e7-149c-4d14-a80a-2347114bc582" /><use transform="translate(200.357 163.11) scale(1.294 1)" xlink:href="#f8f3f1e7-149c-4d14-a80a-2347114bc582" /><image width="28" height="19" transform="translate(208.99 265.786) scale(0.975 1)" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABwAAAAUCAYAAACeXl35AAAACXBIWXMAAAthAAALYQFbeSumAAABxklEQVRIS72VW3KjQAxFjzF+23FlC7P/PWUHqXkQMMGG+ZCuJTwUzs+kq1S81DpS91WzGIbhB7AD9sAB2LqtgRVQAoXbwi2Pwa0HbsAV+AQuwIdb7de30oMfgJPbAUsgQ5duc0DBOgzW+HzN68Gy3wFH4AV49fsjY2gGFoxHTwA7rLoGqBjDrmDAPQY4Y8AzBlelG/crmQdqKVts+XbuPxCJUGIVbDHwCYOd/V5Vai+/Amzcf4HBG4+zxoOssCoknCMB3vv7LJ6pPdSStR648HeqdMMDUNAtAZZqlV1Wax49AZTPDYM/qv3uoD1aucMaS0BJKKk5YJeeVZHmiTNapgJTla7lhM0BpdRlsty/BROT//soiQzVuLmBZRpzosn+VyLWjWBQpo/qlYub1AaxF3Nt0RFt0HiMlkjgBgFs3aEmlCVpd/x7puaRVfrpMSqsJR7BlP7QEgesKsnSzqKZ60OtUAX89mvt7+4nTQP88fsllonOQlWrb185S5V8BbwDPwnwHSgJkyao4R8P72d/C1VZA7/cKoxzBypIT/zHNsTeKaFn/0MJUJqoko2AWdo10zCtwBQQxuKR4mvGqv3+xl8Mw8B3jr9k7sk6GMsVXQAAAABJRU5ErkJggg==" /><text id="b7439f4d-7716-48ce-a2d0-13da125b58c9" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(204.749 75.665)">150</text><text id="b2ebd6a5-f0e4-4889-be7d-3547d0c0f25c" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(204.63 178.579)">100</text><text id="b31581c9-d9f6-44b0-b5f5-9aaeceac7f70" data-name="p9" class="fa6110e6-bcce-4044-bba3-a89a18c52678" transform="translate(213.582 281.064)">50</text></g></svg><figcaption>2D view of the programmed polygonal workspace</figcaption></div><div class="p"></div><div class="img_original"><svg id="e24e063b-d4fd-43e2-a9cd-61910875a4bb" data-name="grafik" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="523.735" height="417.631" viewBox="0 0 523.735 417.631"><defs><style>
+      .b37cbd3d-3486-42e9-9202-8640f6ef5a36 {
+        fill: #048fb5;
+      }
+
+      .a199f429-5c10-4ed2-a569-0dfe74e388a7, .a2017039-1adc-4de4-8231-a017434d19de, .a2855c57-1424-4a60-8b23-2c19e97abdfd, .a34c02f9-8c5c-4616-90f4-4100d43e25a6, .a3d12c3b-79aa-4894-971e-353516e11c3f, .ace4b97f-fcab-4abf-8267-77921d89dbc5, .aef97c15-40f3-40e7-aa96-e4d5b8734c13, .b37a9719-9d64-49ef-bf1b-a68284231066, .b37cbd3d-3486-42e9-9202-8640f6ef5a36, .ba0673a8-4ae5-4731-9806-0b26a0aa64bf, .ba7abae7-c037-4466-8deb-1319e5e48974, .e9e9495a-56d4-4971-acea-ad6df776b681 {
+        stroke: #00133f;
+      }
+
+      .a2017039-1adc-4de4-8231-a017434d19de, .a2855c57-1424-4a60-8b23-2c19e97abdfd, .a34c02f9-8c5c-4616-90f4-4100d43e25a6, .a3d12c3b-79aa-4894-971e-353516e11c3f, .ace4b97f-fcab-4abf-8267-77921d89dbc5, .aef97c15-40f3-40e7-aa96-e4d5b8734c13, .b37a9719-9d64-49ef-bf1b-a68284231066, .b37cbd3d-3486-42e9-9202-8640f6ef5a36, .ba0673a8-4ae5-4731-9806-0b26a0aa64bf, .ba7abae7-c037-4466-8deb-1319e5e48974, .bec2cbd5-8795-407f-9a8a-aaa391995aa0, .e9e9495a-56d4-4971-acea-ad6df776b681 {
+        stroke-linejoin: round;
+      }
+
+      .a199f429-5c10-4ed2-a569-0dfe74e388a7, .a2017039-1adc-4de4-8231-a017434d19de, .a2855c57-1424-4a60-8b23-2c19e97abdfd, .a34c02f9-8c5c-4616-90f4-4100d43e25a6, .a3d12c3b-79aa-4894-971e-353516e11c3f, .ace4b97f-fcab-4abf-8267-77921d89dbc5, .aef97c15-40f3-40e7-aa96-e4d5b8734c13, .b37a9719-9d64-49ef-bf1b-a68284231066, .b37cbd3d-3486-42e9-9202-8640f6ef5a36, .ba0673a8-4ae5-4731-9806-0b26a0aa64bf, .ba7abae7-c037-4466-8deb-1319e5e48974, .bec2cbd5-8795-407f-9a8a-aaa391995aa0, .e9e9495a-56d4-4971-acea-ad6df776b681 {
+        stroke-width: 0.5px;
+      }
+
+      .a34c02f9-8c5c-4616-90f4-4100d43e25a6, .b37a9719-9d64-49ef-bf1b-a68284231066, .b37cbd3d-3486-42e9-9202-8640f6ef5a36 {
+        opacity: 0.5;
+      }
+
+      .ace4b97f-fcab-4abf-8267-77921d89dbc5, .bec2cbd5-8795-407f-9a8a-aaa391995aa0 {
+        fill: #035d75;
+      }
+
+      .ace4b97f-fcab-4abf-8267-77921d89dbc5 {
+        opacity: 0.64;
+      }
+
+      .b37a9719-9d64-49ef-bf1b-a68284231066 {
+        fill: url(#e56c71f9-4574-4896-bd8a-e075182df832);
+      }
+
+      .a34c02f9-8c5c-4616-90f4-4100d43e25a6 {
+        fill: url(#a15c2026-b37c-4e30-b92c-fa84965523d1);
+      }
+
+      .a2017039-1adc-4de4-8231-a017434d19de, .aef97c15-40f3-40e7-aa96-e4d5b8734c13, .ba0673a8-4ae5-4731-9806-0b26a0aa64bf {
+        fill: #024360;
+      }
+
+      .ba0673a8-4ae5-4731-9806-0b26a0aa64bf {
+        opacity: 0.79;
+      }
+
+      .ba7abae7-c037-4466-8deb-1319e5e48974 {
+        fill: #015a72;
+        opacity: 0.7;
+      }
+
+      .bec2cbd5-8795-407f-9a8a-aaa391995aa0 {
+        stroke: #024360;
+        opacity: 0.43;
+      }
+
+      .aef97c15-40f3-40e7-aa96-e4d5b8734c13 {
+        opacity: 0.9;
+      }
+
+      .e9e9495a-56d4-4971-acea-ad6df776b681 {
+        opacity: 0.56;
+        fill: url(#f42483ea-ca22-47a2-8ba1-99f7647aed21);
+      }
+
+      .a199f429-5c10-4ed2-a569-0dfe74e388a7, .a2855c57-1424-4a60-8b23-2c19e97abdfd, .a3d12c3b-79aa-4894-971e-353516e11c3f {
+        fill: none;
+      }
+
+      .a2017039-1adc-4de4-8231-a017434d19de {
+        opacity: 0.8;
+      }
+
+      .be676db5-5e3f-41b8-9fe4-9f899068b492 {
+        font-size: 16px;
+      }
+
+      .b9a66bf8-001d-4f1d-8f68-bdaa4bb4b8a7, .be676db5-5e3f-41b8-9fe4-9f899068b492 {
+        fill: #00133f;
+      }
+
+      .bdbd52c3-1972-4d7f-be8d-3d78902cf6fb, .be676db5-5e3f-41b8-9fe4-9f899068b492 {
+        font-family: ArialMT, Arial;
+      }
+
+      .bdbd52c3-1972-4d7f-be8d-3d78902cf6fb {
+        font-size: 14px;
+      }
+
+      .f361cd47-086e-464e-b93e-94f16d1637b2 {
+        font-size: 12px;
+      }
+
+      .a3d12c3b-79aa-4894-971e-353516e11c3f {
+        stroke-dasharray: 5 5;
+      }
+    </style><linearGradient id="e56c71f9-4574-4896-bd8a-e075182df832" data-name="Neues Verlaufsfeld 26" x1="99.71" y1="145.655" x2="208.953" y2="145.655" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0488b5" /><stop offset="0.517" stop-color="#c1eaf4" /><stop offset="1" stop-color="#0488b5" /><stop offset="1" /></linearGradient><linearGradient id="a15c2026-b37c-4e30-b92c-fa84965523d1" data-name="Neues Verlaufsfeld 27" x1="219.891" y1="373.871" x2="433.948" y2="159.814" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00a3d9" /><stop offset="0.049" stop-color="#0fa8db" /><stop offset="0.143" stop-color="#36b7e1" /><stop offset="0.273" stop-color="#76cdeb" /><stop offset="0.432" stop-color="#ccedf7" /><stop offset="0.52" stop-color="#fff" /><stop offset="0.628" stop-color="#c5eaf6" /><stop offset="1" stop-color="#00a3d9" /></linearGradient><linearGradient id="f42483ea-ca22-47a2-8ba1-99f7647aed21" x1="287.469" y1="241.053" x2="397.031" y2="241.053" xlink:href="#e56c71f9-4574-4896-bd8a-e075182df832" /></defs><polygon class="b37cbd3d-3486-42e9-9202-8640f6ef5a36" points="206.472 35.138 406.278 21.239 408.759 180.973 208.953 194.872 206.472 35.138" /><polygon class="ace4b97f-fcab-4abf-8267-77921d89dbc5" points="406.278 21.239 500.776 69.388 503.256 229.122 408.759 180.973 406.278 21.239" /><polygon class="b37a9719-9d64-49ef-bf1b-a68284231066" points="99.71 96.438 206.472 35.138 208.953 194.872 102.191 256.172 99.71 96.438" /><polygon class="a34c02f9-8c5c-4616-90f4-4100d43e25a6" points="503.256 229.122 491.187 337.974 383.777 399.647 289.95 351.725 397.031 290.114 302.805 242.09 195.677 303.805 102.191 256.172 208.953 194.872 408.759 180.973 503.256 229.122" /><polygon class="ba0673a8-4ae5-4731-9806-0b26a0aa64bf" points="394.55 130.381 397.031 290.114 302.805 242.09 300.325 82.357 394.55 130.381" /><polygon class="ba7abae7-c037-4466-8deb-1319e5e48974" points="193.196 144.071 195.677 303.805 102.191 256.172 99.71 96.438 193.196 144.071" /><polygon class="bec2cbd5-8795-407f-9a8a-aaa391995aa0" points="300.325 82.357 302.805 242.09 195.677 303.805 193.196 144.071 300.325 82.357" /><polygon class="aef97c15-40f3-40e7-aa96-e4d5b8734c13" points="500.776 69.388 503.256 229.122 491.187 337.974 488.706 178.241 500.776 69.388" /><polygon class="e9e9495a-56d4-4971-acea-ad6df776b681" points="287.469 191.991 394.55 130.381 397.031 290.114 289.95 351.725 287.469 191.991" /><polygon class="a2855c57-1424-4a60-8b23-2c19e97abdfd" points="500.776 69.388 488.706 178.241 381.296 239.913 287.469 191.991 394.55 130.381 300.325 82.357 193.196 144.071 99.71 96.438 206.472 35.138 406.278 21.239 500.776 69.388" /><polygon class="a2017039-1adc-4de4-8231-a017434d19de" points="488.706 178.241 491.187 337.974 383.777 399.647 381.296 239.913 488.706 178.241" /><polygon class="ba7abae7-c037-4466-8deb-1319e5e48974" points="381.296 239.913 383.777 399.647 289.95 351.725 287.469 191.991 381.296 239.913" /><text id="a6cbb1ea-0ffa-4567-b580-89843968805f" data-name="p9" class="be676db5-5e3f-41b8-9fe4-9f899068b492" transform="translate(24.069 101.943)">50</text><text id="a9208a99-38a3-47dc-97b4-98ce81aa6666" data-name="p9" class="be676db5-5e3f-41b8-9fe4-9f899068b492" transform="translate(19.069 260.943)">-50</text><polygon points="24.695 356.36 28.271 356.36 24.297 349.478 20.322 356.36 23.898 356.36 23.898 376.124 24.695 376.124 24.695 356.36" /><polygon points="41.805 366.265 43.712 369.29 47.477 362.367 39.474 362.565 41.38 365.591 24.184 375.471 24.609 376.145 41.805 366.265" /><polygon points="41.471 385.106 39.88 388.309 47.807 387.876 43.417 381.189 41.826 384.392 24.227 375.407 23.872 376.121 41.471 385.106" /><text id="a3196c2b-8c85-4cf7-aa7b-4f1fdbbe57bc" data-name="p9" class="bdbd52c3-1972-4d7f-be8d-3d78902cf6fb" transform="translate(55.146 398.757)">X</text><text id="bbe2491a-de0e-4e86-a14e-633170d5ce2c" data-name="p9" class="bdbd52c3-1972-4d7f-be8d-3d78902cf6fb" transform="translate(20.07 340.377)">Z</text><text id="a2250c37-cdab-4c7e-9a7f-848818f1a54e" data-name="p9" class="bdbd52c3-1972-4d7f-be8d-3d78902cf6fb" transform="translate(51.924 361.806)">Y<tspan class="f361cd47-086e-464e-b93e-94f16d1637b2" x="9.338" y="3.188" /></text><line class="a3d12c3b-79aa-4894-971e-353516e11c3f" x1="98.525" y1="96.326" x2="52.359" y2="96.326" /><line class="a3d12c3b-79aa-4894-971e-353516e11c3f" x1="98.572" y1="256.075" x2="52.406" y2="256.075" /><g><line class="a199f429-5c10-4ed2-a569-0dfe74e388a7" x1="71.03" y1="105.663" x2="71.03" y2="246.266" /><polygon class="b9a66bf8-001d-4f1d-8f68-bdaa4bb4b8a7" points="66.044 107.122 71.03 98.487 76.016 107.122 66.044 107.122" /><polygon class="b9a66bf8-001d-4f1d-8f68-bdaa4bb4b8a7" points="66.044 244.807 71.03 253.442 76.016 244.807 66.044 244.807" /></g></svg><figcaption>3D view of the programmed polygonal workspace</figcaption></div><div class="page-break"></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

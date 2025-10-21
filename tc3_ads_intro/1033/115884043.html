@@ -1,0 +1,55 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="115884043" /><meta name="releaseid" content="9007199370625035" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ADS Read Write</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ADS Read Write" /><meta name="Microsoft.Help.Id" content="beckhoff-1e48-4f54-8bcf-44904be15e29" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-b663-4ea5-9bd2-6cf2cb4dcaa5" /><meta name="Microsoft.Help.TOCOrder" content="43591" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ADS Read Write" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ADS Read Write" /><meta name="Microsoft.Help.Keywords" content="Request" /><meta name="Microsoft.Help.Keywords" content="Response" /><meta name="System.Keywords" content="Request" /><meta name="System.Keywords" content="Response" /><meta name="Description" content="With ADS ReadWrite data will be written to an ADS device ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="115884043" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="115884043" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-8003-4e57-9205-b8bf50694203"><span>TwinCAT 3 | ADS Basics</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-115884043"><h1 class="heading" style="color:black;">ADS Read Write</h1><p>With <em>ADS ReadWrite</em> data will be written to an ADS device. Additionally, data can be read from the ADS device.</p><p>The data which can be read are addressed by the <em>Index Group</em> and the <em>Index Offset</em></p><div class="textmodule" id="115974155"><h2 class="subheading">Request</h2><figure class="img_80"><img src="/tc3_ads_intro/1033/Images/jpg/9007199370675723__Web.jpg" width="520" height="260" alt="22407167" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 17.8%;"></col><col style="width: 14.2%;"></col><col style="width: 67.9%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data array</p></th><th>
+<p class="text-left">Size</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Index Group</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Index Group, in which the data should be written.</p>
+</td></tr><tr><td>
+<p class="text-left">Index Offset</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Index Offset, in which the data should be written</p>
+</td></tr><tr><td>
+<p class="text-left">Read Length</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Length of data in bytes, which should be read.</p>
+</td></tr><tr><td>
+<p class="text-left">Write Length</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Length of data in bytes, which should be written</p>
+</td></tr><tr><td>
+<p class="text-left">Data</p>
+</td><td>
+<p class="text-left">n bytes</p>
+</td><td>
+<p class="text-left">Data which are written in the ADS device.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="115975179"><h2 class="subheading">Response</h2><figure class="img_80"><img src="/tc3_ads_intro/1033/Images/jpg/9007199370678155__Web.jpg" width="520" height="190" alt="337916" /></figure><table class="table tabletype-header table-fixed"><colgroup><col style="width: 17.8%;"></col><col style="width: 14.2%;"></col><col style="width: 67.9%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Data array</p></th><th>
+<p class="text-left">Size</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">Result</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">ADS error number</p>
+</td></tr><tr><td>
+<p class="text-left">Length</p>
+</td><td>
+<p class="text-left">4 bytes</p>
+</td><td>
+<p class="text-left">Length of data which are supplied back.</p>
+</td></tr><tr><td>
+<p class="text-left">Data</p>
+</td><td>
+<p class="text-left">n bytes</p>
+</td><td>
+<p class="text-left">Data which are supplied back.</p>
+</td></tr></tbody></table><div class="linklist"></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

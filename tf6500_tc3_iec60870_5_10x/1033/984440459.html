@@ -1,0 +1,63 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="984440459" /><meta name="releaseid" content="984440459" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Debug messages in TwinCAT-&gt;Error List</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Debug messages in TwinCAT-&gt;Error List" /><meta name="Microsoft.Help.Id" content="beckhoff-479a-4c13-9ea3-530e0828c0c4" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f5e8-455b-a89f-36450469500a" /><meta name="Microsoft.Help.TOCOrder" content="34589" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Debug messages in TwinCAT-&gt;Error List" /><meta name="Microsoft.Help.Keywords" content="Debug" /><meta name="Microsoft.Help.Keywords" content="messages" /><meta name="Microsoft.Help.Keywords" content="in" /><meta name="Microsoft.Help.Keywords" content="TwinCAT-&gt;Error" /><meta name="Microsoft.Help.Keywords" content="List" /><meta name="System.Keywords" content="Debug" /><meta name="System.Keywords" content="messages" /><meta name="System.Keywords" content="in" /><meta name="System.Keywords" content="TwinCAT-&gt;Error" /><meta name="System.Keywords" content="List" /><meta name="Description" content="Debugging messages written to the TwinCAT XAE-&gt;Error List facilitate troubleshooting of the system ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="- (FB_IEC870_DebugLogFifo)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="984440459" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="984440459" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4b10-4798-a442-871dcb262c49"><span>TF6500 | TwinCAT 3 IEC 60870-5-10x</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-984440459"><h1 class="heading" style="color:black;">Debug messages in TwinCAT-&gt;Error List</h1><p>Debugging messages written to the TwinCAT XAE-&gt;Error List
+facilitate troubleshooting of the system. In order to view the
+activated debugging messages start the TwinCATT XAE and select the
+View-&gt;Other Windows-&gt;Error List menue command. A debug output
+is shown below. The two different message types are identified with
+the respective numbers.</p><p>
+        </p><p>
+          <img style="vertical-align: baseline;" src="/tf6500_tc3_iec60870_5_10x/1033/Images/gif/985052811__en-US__Web.gif" alt="18876625" />
+        </p><p>
+        </p><p>The messages are activated in different ways (with different
+parameters). Below the list of the different parameter names.</p><p>
+        </p><p>1. Hexadecimal output of the ASDUs (without link layer control
+header). 32 ASDU data bytes per row are output as hexadecimal
+numbers. Bigger frames are split into multiple lines:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">ON</p>
+                </th><th>
+                  <p class="text-left">OFF</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f1ed-461e-b52a-5870236794ea">ST_IEC870_5_103TBuffer</a>.eDbg</p>
+                </td><td>
+                  <p class="text-left">eIEC870_FIFO_DBG_ALL</p>
+                </td><td>
+                  <p class="text-left">eIEC870_FIFO_DBG_OFF</p>
+                </td></tr></tbody></table><p>
+        </p><p>2. Hexadecimal output of the APDUs (RS232/RS485). 32 APDU data
+bytes per row are output as hexadecimal numbers. Bigger frames are
+split into multiple lines:</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">ON</p>
+                </th><th>
+                  <p class="text-left">OFF</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4d4e-4a13-a20d-e7d5cd69d025">FB_IEC870_5_103TProtocol</a>.bOutDbg</p>
+                </td><td>
+                  <p class="text-left">TRUE</p>
+                </td><td>
+                  <p class="text-left">FALSE</p>
+                </td></tr></tbody></table><p>
+        </p><p>3. Messages from PLC application logged using the
+FB_IEC870_DebugLogFifo function block.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col><col style="width: 33.2%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">ON</p>
+                </th><th>
+                  <p class="text-left">OFF</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2f2a-405e-849a-e0f823996108">FB_IEC870_DebugLogFifo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Action call: A_LogError, A_LogWarning,
+A_LogHint</p>
+                </td><td>
+                  <p class="text-left">-</p>
+                </td></tr></tbody></table><p>
+        </p><p>
+        </p><p>
+        </p><p>Further diagnostic tools:</p><ul class="list"><li value="1">Portmon for Windows (v3.02, Windows Sysinternals);</li><li value="2">Diverse protocoll test suite products;</li></ul></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

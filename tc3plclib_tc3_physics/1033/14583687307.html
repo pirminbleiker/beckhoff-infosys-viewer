@@ -1,0 +1,40 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="14583687307" /><meta name="releaseid" content="14583687307" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AddLimit</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AddLimit" /><meta name="Microsoft.Help.Id" content="beckhoff-5597-4f58-9c49-4f3fbb057309" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-fc51-4188-a09c-587bb6a892c5" /><meta name="Microsoft.Help.TOCOrder" content="32269" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AddLimit" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AddLimit" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Description" content="Adds limits for a specific coordinate ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Physics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="14583687307" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="14583687307" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b62f-41b5-947c-f8162ee62c7e">TwinCAT 3 | PLC Library: Tc3_Physics</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-14583687307"><h1 class="heading" style="color:black;">AddLimit</h1><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="395" height="110" viewBox="25 0 395 110"><defs><filter id="fbshadow" height="105" width="320"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_24049039" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_coordinate" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_v" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_a" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_d" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_j" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><rect id="r__addlimit_" x="50" y="0" width="320" height="105" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_addlimit_" x="210" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> AddLimit </text><text id="coordinate" x="55" y="35" text-anchor="start" fill="#000000">Coordinate<tspan fill="#A9A9A9" font-style="italic">  CoordinateType</tspan></text><text id="v" x="55" y="50" text-anchor="start" fill="#000000">V<tspan fill="#A9A9A9" font-style="italic">  MC_LREAL</tspan></text><text id="a" x="55" y="65" text-anchor="start" fill="#000000">A<tspan fill="#A9A9A9" font-style="italic">  MC_LREAL</tspan></text><text id="d" x="55" y="80" text-anchor="start" fill="#000000">D<tspan fill="#A9A9A9" font-style="italic">  MC_LREAL</tspan></text><text id="j" x="55" y="95" text-anchor="start" fill="#000000">J<tspan fill="#A9A9A9" font-style="italic">  MC_LREAL</tspan></text></g></svg></div><p>Adds limits for a specific coordinate. If the coordinate is already limited, limits are merged.</p><div class="textmodule" id="14583690507"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st">METHOD AddLimit<br />VAR_INPUT<br />    Coordinate : CoordinateType;<br />    V          : MC_LREAL;<br />    A          : MC_LREAL;<br />    D          : MC_LREAL;<br />    J          : MC_LREAL;<br />END_VAR</pre></div><div class="textmodule" id="14583694219"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tc3plclib_tc3_physics/1033/Images/jpg/9007203453831051__Web.jpg" alt="4161566" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 15.0%;"></col><col style="width: 25.0%;"></col><col style="width: 60.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Coordinate</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b0ef-4558-a781-7c9a131b8578">CoordinateType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Coordinate type. E.g. Coord_Mcs_X, Coord_Mcs_Y, ...</p>
+                </td></tr><tr><td>
+                  <p class="text-left">V</p>
+                </td><td>
+                  <p class="text-left">MC_LREAL</p>
+                </td><td>
+                  <p class="text-left">Maximum velocity.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">A</p>
+                </td><td>
+                  <p class="text-left">MC_LREAL</p>
+                </td><td>
+                  <p class="text-left">Maximum acceleration.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">D</p>
+                </td><td>
+                  <p class="text-left">MC_LREAL</p>
+                </td><td>
+                  <p class="text-left">Maximum deceleration.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">J</p>
+                </td><td>
+                  <p class="text-left">MC_LREAL</p>
+                </td><td>
+                  <p class="text-left">Maximum jerk.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b0ef-4558-a781-7c9a131b8578"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

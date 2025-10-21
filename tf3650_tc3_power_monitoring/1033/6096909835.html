@@ -1,0 +1,45 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6096909835" /><meta name="releaseid" content="6096909835" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Reconfigure</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Reconfigure" /><meta name="Microsoft.Help.Id" content="beckhoff-6d58-4c93-8acd-c2782534e720" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-76ba-4a00-9906-fef9da568348" /><meta name="Microsoft.Help.TOCOrder" content="18356" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Reconfigure" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Reconfigure" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Description" content="The method is called in order to reconfigure the function block during the runtime ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Indicates (Reconfigure)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6096909835" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6096909835" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-d8bc-44f4-bd44-18ceb3af0225">TF3650 | TwinCAT 3 Power Monitoring</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6096909835"><h1 class="heading" style="color:black;">Reconfigure</h1><p>The method is called in order to reconfigure the function block during the runtime.</p><div class="textmodule" id="6096923403"><div class="metalist"></div><h2 class="subheading">Syntax</h2><pre class="prettyprint lang-st">METHOD Reconfigure : BOOL<br />VAR_INPUT<br />    fOffsetVoltage  : LREAL  := 0.0;<br />    fGainVoltage    : LREAL  := 1.0;<br />    fOffsetCurrent  : LREAL  := 0.0;<br />    fGainCurrent    : LREAL  := 1.0;<br />END_VAR</pre></div><div class="textmodule" id="6096939275"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199090059__Web.bmp" alt="39622591" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">fOffsetVoltage</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined offset for the voltage scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fGainVoltage</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined gain factor for the voltage scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fOffsetCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Indicates a user-defined offset for the current scaling.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fGainCurrent</p>
+                </td><td>
+                  <p class="text-left">LREAL</p>
+                </td><td>
+                  <p class="text-left">Specifies a user-defined gain factor for the current scaling.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6096956427"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199093771__Web.bmp" alt="21059002" /> Return value</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Reconfigure</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Indicates whether the method was executed successfully. Further information is provided in the Event interface of the function block.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

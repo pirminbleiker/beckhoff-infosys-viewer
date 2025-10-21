@@ -1,0 +1,262 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174751755" /><meta name="releaseid" content="174751755" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Drive of an axis</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Drive of an axis" /><meta name="Microsoft.Help.Id" content="beckhoff-5754-4436-84e5-71e31a75a47c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-112c-4f0a-aea5-3625a3b57a98" /><meta name="Microsoft.Help.TOCOrder" content="28303" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Drive of an axis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Drive of an axis" /><meta name="Microsoft.Help.Keywords" content="Drive" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="an" /><meta name="Microsoft.Help.Keywords" content="axis" /><meta name="System.Keywords" content="Drive" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="an" /><meta name="System.Keywords" content="axis" /><meta name="Description" content="Drive of an axis" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174751755" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174751755" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174751755"><h1 class="heading" style="color:black;">Drive of an axis</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 4.11cm;"></col><col style="width: 8.88cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Drive type</strong> <span class="index-entry" id="ID0EYMCK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Type of axis drive</p>
+<p>The drive type is specified for each axis in the entry kenngr.antr_typ.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="2"><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>drive_type_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td rowspan="11"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>Conventional drive (+-10 V), not used</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>SERCOS drive</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>Profidrive</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>Drive Simulation</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>Lightbus</p>
+</td></tr><tr><td><p>6</p>
+</td><td><p>Terminal axis (+-10V) via bus</p>
+</td></tr><tr><td><p>7</p>
+</td><td><p>Real time Ethernet</p>
+</td></tr><tr><td><p>8</p>
+</td><td><p>CANopen drive</p>
+</td></tr><tr><td><p>16</p>
+</td><td><p>Virtual drive</p>
+</td></tr><tr><td><p>32</p>
+</td><td><p>CAN drive (option)</p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><div class="textmodule" id="184824331"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Drive ready for power connection / drive torque enabled</strong><span class="index-entry" id="ID0ENUCK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>The axis drives is ready for power connection / drive torque is enabled.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_power_on_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Ready for power connection, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>SERCOS drives</strong></p>
+<p>With SERCOS drives, this information is derived from bit 14 of the status word. To determine the drive state the datum <a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c">ready_for_control_loop_on_r</a> must also be considered.</p>
+<p class="text-left"> </p>
+<p><strong>CANopen drives</strong></p>
+<p>With CANopen drives this signal is set when the drive is in the ‘Operation enabled’ state; in this state the drive is torque enabled.<br />This drive state is indicated by the state word xxxx xxxx x01x 0111 transferred by the drive (binary notation, x = don’t care).</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a></div></div><div class="p"></div><div class="textmodule" id="184841355"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Drive ready for operation</strong><span class="index-entry" id="ID0ETZCK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Drive control section and power supply are ready for operation.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_control_loop_on_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Drive ready for operation, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>SERCOS drives</strong></p>
+<p>With SERCOS drives, this information is derived from bit 15 of the status word. In order to evaluate the drive state the datum <a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c">ready_for_power_on_r</a> must also be considered. The various combinations are described below.</p>
+<p>If</p>
+<div class="cnc-codeblock">     (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_power_on_r</strong> == FALSE) </div>
+<div class="cnc-codeblock">     AND</div>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_control_loop_on_r</strong> == FALSE)</div>
+<p>this means that the drive is not ready for power connection.</p>
+<p>If</p>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_power_on_r</strong> == TRUE) </div>
+<div class="cnc-codeblock">     AND</div>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_control_loop_on_r</strong> == FALSE)</div>
+<p>this means that the drive is ready for power connection and the internal drive initialisation procedures are completed.</p>
+<p>If</p>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_power_on_r</strong> == FALSE) </div>
+<div class="cnc-codeblock">     AND</div>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_control_loop_on_r</strong> == TRUE)</div>
+<p>this means that the drives control section and power supply are ready for operation but the drive has no torque.</p>
+<p>If</p>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_power_on_r</strong> == TRUE)</div>
+<div class="cnc-codeblock">     AND</div>
+<div class="cnc-codeblock">      (gpAx[<em>axis_idx</em>]^.lr_state.<strong>ready_for_control_loop_on_r</strong> == TRUE)</div>
+<p>this means that the drive is ready for operation,</p>
+<p>i.e. <a href="ms-xhelp:///?Id=beckhoff-8fea-4ec1-b092-99da153a085c">“feed rate enable, axis”</a> and <a href="ms-xhelp:///?Id=beckhoff-8fea-4ec1-b092-99da153a085c">“drive on”</a> are set to true and are active. This means that the drive is torque enabled and follows the position command values in the NC kernel.</p>
+<p class="text-left"> </p>
+<p><strong>CANopen drives</strong></p>
+<p>With CANopen drives this signal is set when the drive is in a valid state not equal to ‘Not ready to switch on’. The ‘Not ready to switch on’ state is indicated in the drive state word by the value xxxx xxxx x0xx 0000 (binary notation x=don’t care).</p>
+<p>Drive has completed self-test and initialisation successfully.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8fea-4ec1-b092-99da153a085c"></a><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a></div></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Drive error</strong> <span class="index-entry" id="ID0ENBDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>An error occurred in the drive. The drive is therefore interlocked.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>error_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Error occurred, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>SERCOS drives</strong></p>
+<p>With SERCOS drives, this information is derived from bit 13 of the status word.</p>
+<p><strong>CANopen drives</strong></p>
+<p>With CANopen drives this information is derived from bit 3 (bitmask 0x0008) of the state word.</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 5.67cm;"></col><col style="width: 7.31cm;"></col></colgroup><tbody><tr><td colspan="3"><p><strong>Drive state</strong> <span class="index-entry" id="ID0EDFDK"></span> <span class="index-entry" id="ID0EJFDK"></span> </p>
+</td></tr><tr><td rowspan="7"><p>Description</p>
+</td><td colspan="2"><p>State information delivered by the drive via the fieldbus.</p>
+<p>This element contains the following data dependent on the drive type:</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p><strong>Drive type (</strong>P-AXIS-00020<strong>)</strong></p>
+</td><td><p><strong>Datum</strong></p>
+</td></tr><tr><td><p>SERCOS</p>
+</td><td><p>Value of SERCOS parameter S-0-135 (drive state).</p>
+</td></tr><tr><td><p>CANopen</p>
+</td><td><p>Value of CANopen object 0x6041 (drive state)</p>
+</td></tr><tr><td><p>PROFIDRIVE</p>
+</td><td><p>Value of drive state word 1 (ZSW1)</p>
+</td></tr><tr><td><p>Lightbus</p>
+</td><td><p>Value of drive signal 23 from the drive (drive state 'DriveState3')</p>
+</td></tr><tr><td colspan="2"><p class="text-left"> </p>
+<p>For further information refer to the drive documentation or the specification of the drive profile used.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="2"><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="2"><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>native_drive_state_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="2"><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Read drive data</strong> <span class="index-entry" id="ID0ERKDK"></span> <span class="index-entry" id="ID0EVKDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Data transferred by the drive to the NC kernel. The content is application-specific</p>
+<p>This data is also provided in parallel in the state of the control unit, see read/write drive data cyclically</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>uns32_1</strong></p>
+<p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>uns32_2</strong></p>
+<p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>uns32_3</strong></p>
+<p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>uns32_4</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UDINT</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Currently, data transfer can only be used for SERCOS drives.</strong></p>
+<p>Therefore, enable transfer of the value in the axis parameter list to the drive, e.g.:</p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"># Cyclically read the 4 byte PLC value </div>
+<div class="cnc-codeblock"># uns32_3 auf S-0-0819 </div>
+<div class="cnc-codeblock">antr_digital.typ.sercos.at[1].ident_nr       0819 </div>
+<div class="cnc-codeblock">antr_digital.typ.sercos.at[1].ident_len      4</div>
+<div class="cnc-codeblock">antr_digital.typ.sercos.at[1].nc_ref         LR_VAR3_IN</div>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_0</strong> <span class="index-entry" id="ID0EBPDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Current drive state, i.e. Position controller DRIVE_STATE_MODE_0 0x00000001</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_0_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_1</strong> <span class="index-entry" id="ID0E6RDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_1 0x00000002</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_1_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_2</strong> <span class="index-entry" id="ID0E4UDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_2 0x00000004</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_2_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_3</strong> <span class="index-entry" id="ID0E2XDK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_3</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_3_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_4</strong> <span class="index-entry" id="ID0EF2DK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_4</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_4_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_5</strong> <span class="index-entry" id="ID0EP5DK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_5</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_5_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>DRIVE_STATE_MODE_6</strong> <span class="index-entry" id="ID0EXBEK"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>DRIVE_STATE_MODE_6</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>mode_6_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a><a href="ms-xhelp:///?Id=beckhoff-8fea-4ec1-b092-99da153a085c"></a><a href="ms-xhelp:///?Id=beckhoff-5754-4436-84e5-71e31a75a47c"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

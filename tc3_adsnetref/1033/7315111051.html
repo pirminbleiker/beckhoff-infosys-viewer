@@ -1,0 +1,238 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="7315111051" /><meta name="releaseid" content="7315111051" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ReadOnlyDataTypeCollection.T. Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ReadOnlyDataTypeCollection.T. Class" /><meta name="Microsoft.Help.Id" content="beckhoff-714b-4dcc-9f53-0a2d55f4bb8e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7744-440e-9b65-51fb5d05e6ef" /><meta name="Microsoft.Help.TOCOrder" content="50595" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ReadOnlyDataTypeCollection.T. Class" /><meta name="Microsoft.Help.F1" content="Class ReadOnlyDataTypeCollection.T." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ReadOnlyDataTypeCollection.T. Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class ReadOnlyDataTypeCollection.T." /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="VB" /><meta name="Microsoft.Help.Keywords" content="Type Parameters" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="VB" /><meta name="System.Keywords" content="Type Parameters" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="System ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V4" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><script src="lang-vb.js" type="text/javascript" language="JavaScript"></script><meta name="generator" content="Beckhoff HH2H3" /></head><body id="7315111051" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="7315111051" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a72b-4a61-83fe-210fa6cdcb14">TwinCAT 3 | ADS.NET V4</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-7315111051"><h1 class="heading" style="color:black;">ReadOnlyDataTypeCollection.T. Class</h1><p>ReadOnly DataType collection</p><div class="textmodule" id="7329919243"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">System.Object</a>
+          <br />
+  <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">System.Collections.ObjectModel.ReadOnlyCollection</a>.T.<br />
+    TwinCAT.TypeSystem.Generic.ReadOnlyDataTypeCollection.T.<br />
+      <a href="ms-xhelp:///?Id=beckhoff-75f9-4e46-a10c-c73a17599bc2">TwinCAT.TypeSystem.ReadOnlyDataTypeCollection</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef">TwinCAT.TypeSystem.Generic</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 4.3.0.0
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-75f9-4e46-a10c-c73a17599bc2"></a><a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="7329920267"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public class ReadOnlyDataTypeCollection&lt;T&gt; : ReadOnlyCollection&lt;T&gt;, <br />    IDataTypeContainer&lt;T&gt;<br />where T : IDataType</pre></div><div class="textmodule" id="7329922059"><div class="metalist"></div><h2 class="subheading">VB</h2><pre class="prettyprint lang-vb">Public Class ReadOnlyDataTypeCollection(Of T As IDataType)<br />    Inherits ReadOnlyCollection(Of T)<br />    Implements IDataTypeContainer(Of T)</pre></div><div class="textmodule" id="7329923851"><h2 class="subheading">Type Parameters</h2><table class="table tabletype-noframe table-fixed"><colgroup><col style="width: 99.8%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">T</p>
+                </td></tr></tbody></table><p>The ReadOnlyDataTypeCollection.T. type exposes the following members.</p></div><div class="textmodule" id="7329925387"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="8394665" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3bb2-4643-a1dc-319617899bf6">ReadOnlyDataTypeCollection.T.(DataTypeCollection.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the ReadOnlyDataTypeCollection.T. class.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="8443124" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-fc52-4d11-88c6-0bfaa90d37ac">ReadOnlyDataTypeCollection.T.(ReadOnlyDataTypeCollection.T.)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the ReadOnlyDataTypeCollection.T. class.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3bb2-4643-a1dc-319617899bf6"></a><a href="ms-xhelp:///?Id=beckhoff-fc52-4d11-88c6-0bfaa90d37ac"></a></div></div><div class="textmodule" id="7329926411"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="8879256" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132507">Count</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the number of elements contained in the
+<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a> instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="12804447" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132508">Item.Int32.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the element at the specified index.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315183755__Web.gif" alt="48131160" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c013-4243-9df6-58267f5a237b">Item.String.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the element with the specified type
+name.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315203723__Web.gif" alt="30527262" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132509">Items</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/5y536ey6">IList.T.</a> that the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a> wraps.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-c013-4243-9df6-58267f5a237b"></a></div></div><div class="textmodule" id="7329927435"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="6309905" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132478">Contains</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether an element is in the
+<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="56789146" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1660-45e0-9e66-4754bb4d97c7">ContainsType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified name contains
+type.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="41340266" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132479">CopyTo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Copies the entire <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a> to a compatible one-dimensional <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/czz5hkty">Array</a>, starting at the specified index of the target
+array.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="36518074" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/bsc2ak47">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="60227211" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/4k87zsw7">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Allows an object to try to free resources and
+perform other cleanup operations before it is reclaimed by garbage
+collection.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="5173990" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132480">GetEnumerator</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns an enumerator that iterates through
+the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="46565917" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/zdee4b3y">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="16440071" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/dfwy45w9">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/42892f65">Type</a> of the current instance.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="13742919" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132481">IndexOf</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Searches for the specified object and returns
+the zero-based index of the first occurrence within the entire
+<a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection.T.</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/ms132474">ReadOnlyCollection</a>.T..)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315185419__Web.gif" alt="56577413" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/57ctke0a">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="39434674" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/7bxwbwt2">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a string that represents the current
+object.
+(Inherited from <a target="_blank" href="http://msdn2.microsoft.com/en-us/library/e5kfa45b">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_adsnetref/1033/Images/gif/7315182091__Web.gif" alt="19367751" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9dfd-40e5-8753-1937d20949b9">TryGetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Tries to get the Type with the specified name
+out of the collection.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1660-45e0-9e66-4754bb4d97c7"></a><a href="ms-xhelp:///?Id=beckhoff-9dfd-40e5-8753-1937d20949b9"></a></div></div><div class="textmodule" id="7329928459"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef">TwinCAT.TypeSystem.Generic
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7744-440e-9b65-51fb5d05e6ef"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-5132-46d7-8411-ee26167c3ae1">ReadOnlyDataTypeCollection.T. Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-1ec5-47d7-a658-6e6026ad64a5">ReadOnlyDataTypeCollection.T. Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ff4f-4521-b6f4-bf6b5a3c8217">ReadOnlyDataTypeCollection.T. Methods</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

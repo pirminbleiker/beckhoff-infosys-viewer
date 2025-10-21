@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="256494731" /><meta name="releaseid" content="256494731" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>ID 21905</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ID 21905" /><meta name="Microsoft.Help.Id" content="beckhoff-2138-459c-9c95-7bfa55003740" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3af5-4beb-b54d-e0eb41c50b47" /><meta name="Microsoft.Help.TOCOrder" content="22475" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="tc3_cnc_diag_id21905" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.tc3_cnc_diag_id21905" /><meta name="Microsoft.Help.Keywords" content="ID" /><meta name="Microsoft.Help.Keywords" content="21905" /><meta name="System.Keywords" content="ID" /><meta name="System.Keywords" content="21905" /><meta name="Description" content="Contour path with given angles and end position not possible ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Diagnosis manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="256494731" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="256494731" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-c2b6-4dd2-87bf-3513f27bd8d0">TF5200 | Diagnosis manual</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-256494731"><h1 class="heading" style="color:black;">ID 21905</h1><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.83cm;"></col><col style="width: 13.41cm;"></col></colgroup><tbody><tr><td colspan="2"><p><span class="index-entry" id="ID0EQF5Z"></span><strong>Contour path with given angles and end position not possible.</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Contour path of 2 blocks is programmed. </p>
+<p>The programmed end position of contour path is unfit with the given angles.</p>
+<p class="text-left">?</p>
+<p>Example with error:</p>
+<p>N250?G18?G01?Z10 X5??(SP - Starting point)<br />N260?<strong>#ANG</strong>=30<br />N270?<strong>#ANG</strong>=120?G01?Z-10 X10??(EP<sub>1 </sub>- End position)</p>
+<p class="text-left">?</p>
+<p>Corrected example:</p>
+<p>N250?G18?G01?Z10 X5??(SP - Starting point)<br />N260?<strong>#ANG</strong>=30<br />N270?<strong>#ANG</strong>=120?G01?Z5 X20??(EP<sub>2</sub>)</p>
+<p class="text-left">?</p>
+<p>In the following figure the permitted area of the end position with the given angles is shown:</p>
+<p class="text-left">?</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_diagnosis/1033/Images/png/269458699__Web.png" alt="12594123" /></p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.83cm;"></col><col style="width: 1.06cm;"></col><col style="width: 0.42cm;"></col><col style="width: 0.41cm;"></col><col style="width: 11.52cm;"></col></colgroup><tbody><tr><td><p>Response</p>
+</td><td colspan="2"><p>Class</p>
+</td><td><p>2</p>
+</td><td><p>Abort NC program processing.</p>
+</td></tr><tr><td><p>Solution</p>
+</td><td colspan="2"><p>Class</p>
+</td><td><p>3</p>
+</td><td><p>Check and modify the contour path in NC program.</p>
+<p>Correct the end position of contour path or</p>
+<p>Correct the angle of contour path</p>
+</td></tr><tr><td rowspan="8"><p>Parameter</p>
+</td><td rowspan="2"><p>%1:</p>
+</td><td colspan="3"><p>Initial value [0.1 ?m or 0,0001?]</p>
+</td></tr><tr><td colspan="3"><p>Startpoint of contour path.</p>
+</td></tr><tr><td rowspan="2"><p>%2:</p>
+</td><td colspan="3"><p>Current value [0.1 ?m or 0,0001?]</p>
+</td></tr><tr><td colspan="3"><p>Programmed angle of first block</p>
+</td></tr><tr><td rowspan="2"><p>%3:</p>
+</td><td colspan="3"><p>Current value [0.1 ?m or 0,0001?]</p>
+</td></tr><tr><td colspan="3"><p>Programmed angle of second block.</p>
+</td></tr><tr><td rowspan="2"><p>%4:</p>
+</td><td colspan="3"><p>End value [0.1 ?m or 0,0001?]</p>
+</td></tr><tr><td colspan="3"><p>Incorrect end position of contour path</p>
+</td></tr><tr><td rowspan="2"><p>Error type</p>
+</td><td colspan="4"><p>1, Error message from NC program.</p>
+</td></tr><tr><td colspan="4"><p class="text-left">?</p>
+</td></tr></tbody></table><div class="linklist"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

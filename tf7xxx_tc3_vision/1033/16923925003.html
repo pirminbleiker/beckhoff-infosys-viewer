@@ -1,0 +1,49 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16923925003" /><meta name="releaseid" content="16923925003" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVnPixelEncoding</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVnPixelEncoding" /><meta name="Microsoft.Help.Id" content="beckhoff-7b8d-48ff-9ef5-60e816c0d42e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07a1-4c3c-b9b6-44d3652049ba" /><meta name="Microsoft.Help.TOCOrder" content="37250" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVnPixelEncoding" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVnPixelEncoding" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="Microsoft.Help.Keywords" content="Further information" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="System.Keywords" content="Further information" /><meta name="Description" content="Offers pixel encodings ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16923925003" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16923925003" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16923925003"><h1 class="heading" style="color:black;">ETcVnPixelEncoding</h1><div class="textmodule" id="8100199691"></div><p>Offers pixel encodings.</p><div class="textmodule" id="16923926027"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16923926027-4cc')" id="16923926027-4cc_b"></button><code id="16923926027-4cc">TYPE ETcVnPixelEncoding :<br />(<br />    TCVN_PE_NONE               := 0,<br />    TCVN_PE_BAYER_GR           := 1,<br />    TCVN_PE_BAYER_RG           := 2,<br />    TCVN_PE_BAYER_GB           := 3,<br />    TCVN_PE_BAYER_BG           := 4,<br />    TCVN_PE_YUV_411_UYYVYY     := 5,<br />    TCVN_PE_YUV_422_UYVY       := 6,<br />    TCVN_PE_YUV_422_YUYV       := 7,<br />    TCVN_PE_YCBCR_411_CBYYCRYY := 8,<br />    TCVN_PE_YCBCR_422_CBYCRY   := 9,<br />    TCVN_PE_YCBCR_422_YCBYCR   := 10<br />)BYTE;<br />END_TYPE</code></pre></div><div class="textmodule" id="16923927819"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">TCVN_PE_NONE</p>
+                </td><td>
+                  <p class="text-left">No encoding available, i.e. every pixel value is independent of other pixels.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_BAYER_GR</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as a BayerGR pattern.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_BAYER_RG</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as a BayerRG pattern.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_BAYER_GB</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as a BayerGB pattern.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_BAYER_BG</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as a BayerBG pattern.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YUV_411_UYYVYY</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YUV411 (UYYVYY).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YUV_422_UYVY</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YUV422 (UYVY).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YUV_422_YUYV</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YUV422 (YUYV).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YCBCR_411_CBYYCRYY</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YCbCr411 (CbYYCrYY).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YCBCR_422_CBYCRY</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YCbCr422 (CbYCrY).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_PE_YCBCR_422_YCBYCR</p>
+                </td><td>
+                  <p class="text-left">Pixels are encoded as YCbCr422 (YCbYCr).</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="8100201355"><h2 class="subheading">Further information</h2><p>The enum <code>ETcVnPixelEncoding</code> is used in the structure <a href="ms-xhelp:///?Id=beckhoff-1847-4954-b932-bee4d9e561f8">TcVnPixelFormat</a>. Information about the pixel encoding can be obtained by querying the pixel format information of an image. A frequent use case is the query for a Bayer pattern in order to find out whether a picture still needs to be converted into an RGB format, for example.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1847-4954-b932-bee4d9e561f8"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

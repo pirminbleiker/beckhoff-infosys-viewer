@@ -1,0 +1,63 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="115847307" /><meta name="releaseid" content="18014398625329291" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>AMS Header</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-24T20:46:48.4766893+02:00" /><meta name="Title" content="AMS Header" /><meta name="Microsoft.Help.Id" content="beckhoff-0d72-4e43-867e-9ded50973812" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-d1fb-4c24-a26f-1a1f7eb644fd" /><meta name="Microsoft.Help.TOCOrder" content="147" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AMS Header" /><meta name="Microsoft.Help.F1" content="Header AMS" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AMS Header" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Header AMS" /><meta name="Microsoft.Help.Keywords" content="AMS Net Id" /><meta name="Microsoft.Help.Keywords" content="Command Id" /><meta name="Microsoft.Help.Keywords" content="State Flags" /><meta name="System.Keywords" content="AMS Net Id" /><meta name="System.Keywords" content="Command Id" /><meta name="System.Keywords" content="State Flags" /><meta name="Description" content="AMS Header" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Basics" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="115847307" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="115847307" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e53b-49b5-8c0c-cf832352e39f"><span>TwinCAT 3 | Basics</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-115847307"><h1 class="heading" style="color:black;">AMS Header</h1><figure class="img_original"><img src="/tc3_grundlagen/1033/Images/png/18014398625375371__Web.png" width="523" height="287" alt="31278690" /></figure><div class="p"></div><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 14.2%;"></col><col style="width: 64.3%;"></col></colgroup><thead><tr><th><p class="text-left">Data array</p></th><th><p class="text-left">Size</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">AMSNetId Target</p></td><td><p class="text-left">6 bytes</p></td><td><p class="text-left">This is the AMSNetId of the station, for which the packet is intended. Remarks <a href="ms-xhelp:///?Id=beckhoff-0d72-4e43-867e-9ded50973812">see below</a>.</p></td></tr><tr><td><p class="text-left">AMSPort Target</p></td><td><p class="text-left">2 bytes</p></td><td><p class="text-left">This is the AMSPort of the station, for which the packet is intended.</p></td></tr><tr><td><p class="text-left">AMSNetId Source</p></td><td><p class="text-left">6 bytes</p></td><td><p class="text-left">This contains the AMSNetId of the station, from which the packet was sent.</p></td></tr><tr><td><p class="text-left">AMSPort Source</p></td><td><p class="text-left">2 bytes</p></td><td><p class="text-left">This contains the AMSPort of the station, from which the packet was sent.</p></td></tr><tr><td><p class="text-left">Command Id</p></td><td><p class="text-left">2 bytes</p></td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0d72-4e43-867e-9ded50973812">see below</a>.</p></td></tr><tr><td><p class="text-left">State Flags</p></td><td><p class="text-left">2 bytes</p></td><td><p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-0d72-4e43-867e-9ded50973812">see below</a>.</p></td></tr><tr><td><p class="text-left">Data Length</p></td><td><p class="text-left">4 bytes</p></td><td><p class="text-left">Size of the data range. The unit is byte.</p></td></tr><tr><td><p class="text-left">Error Code</p></td><td><p class="text-left">4 bytes</p></td><td><p class="text-left">AMS error number. See ADS Return Codes.</p></td></tr><tr><td><p class="text-left">Invoke Id</p></td><td><p class="text-left">4 bytes</p></td><td><p class="text-left">Free usable 32 bit array. Usually this array serves to send an Id. This Id makes is possible to assign a received response to a request, which was sent before.</p></td></tr><tr><td><p class="text-left">Data</p></td><td><p class="text-left">n bytes</p></td><td><p class="text-left">Data range. The data range contains the parameter of the considering ADS commands.</p></td></tr></tbody></table><div class="textmodule" id="115950603"><h2 class="subheading">AMS Net Id</h2><p>The AMSNetId consists of 6 bytes and addresses the transmitter or receiver. One possible AMSNetId would be e.g.. 172.16.17.10.1.1. The storage arrangement in this example is as follows:</p><div class="p"></div><figure class="img_80"><img src="/tc3_grundlagen/1033/Images/png/18014398625377803__Web.png" width="381" height="109" alt="13072760" /></figure><div class="p"></div><p>The AMSNetId is purely logical and has usually no relation to the IP address. The AMSNetId is configurated at the target system. At the PC for this the TwinCAT System Control is used. If you use other hardware, see the considering documentation for notes about settings of the AMS NetId.</p><div class="linklist"></div></div><div class="textmodule" id="115951627"><h2 class="subheading">Command Id</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 78.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Cmd</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x0000</p>
+</td><td>
+<p class="text-left">Invalid</p>
+</td></tr><tr><td>
+<p class="text-left">0x0001</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b728-4e1e-b2c4-e35e9172cbda">ADS Read Device Info</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0002</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-b9bf-4628-92ff-cb427b2fc847">ADS Read</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0003</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-d8f8-457c-beb4-fd80d1e132dd">ADS Write</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0004</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-3490-4c54-b604-39113eb0354d">ADS Read State</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0005</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-7005-4819-b5d9-423ae0b100e5">ADS Write Control</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0006</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-1938-4f7c-b24c-fe7cc98099b7">ADS Add Device Notification</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0007</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-2728-4955-9826-08edac2cc69a">ADS Delete Device Notification</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0008</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-c274-403f-8978-001e98fd56f3">ADS Device Notification</a> </p>
+</td></tr><tr><td>
+<p class="text-left">0x0009</p>
+</td><td>
+<p class="text-left"><a href="ms-xhelp:///?Id=beckhoff-f98a-4afd-9ce5-6beb6599f2fa">ADS Read Write</a> </p>
+</td></tr></tbody></table><p>Other commands are not defined or are used internally. Therefore the <em>Command Id </em> is only allowed to contain the above enumerated values!</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b728-4e1e-b2c4-e35e9172cbda"></a><a href="ms-xhelp:///?Id=beckhoff-b9bf-4628-92ff-cb427b2fc847"></a><a href="ms-xhelp:///?Id=beckhoff-d8f8-457c-beb4-fd80d1e132dd"></a><a href="ms-xhelp:///?Id=beckhoff-3490-4c54-b604-39113eb0354d"></a><a href="ms-xhelp:///?Id=beckhoff-7005-4819-b5d9-423ae0b100e5"></a><a href="ms-xhelp:///?Id=beckhoff-1938-4f7c-b24c-fe7cc98099b7"></a><a href="ms-xhelp:///?Id=beckhoff-2728-4955-9826-08edac2cc69a"></a><a href="ms-xhelp:///?Id=beckhoff-c274-403f-8978-001e98fd56f3"></a><a href="ms-xhelp:///?Id=beckhoff-f98a-4afd-9ce5-6beb6599f2fa"></a></div></div><div class="textmodule" id="115952651"><h2 class="subheading">State Flags</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 78.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Flag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x0001</p>
+</td><td>
+<p class="text-left">0: Request / 1: Response</p>
+</td></tr><tr><td>
+<p class="text-left">0x0004</p>
+</td><td>
+<p class="text-left">ADS command</p>
+</td></tr></tbody></table><p>The first bit marks, whether it´s a request or response. The third bit must be set to 1, to exchange data with ADS commands. The other bits are not defined or were used for other internal purposes.</p><p>Therefore the other bits must be set to 0!</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21.4%;"></col><col style="width: 78.5%;"></col></colgroup><thead><tr><th>
+<p class="text-left">Flag</p></th><th>
+<p class="text-left">Description</p></th></tr></thead><tbody><tr><td>
+<p class="text-left">0x000x</p>
+</td><td>
+<p class="text-left">TCP Protocol</p>
+</td></tr><tr><td>
+<p class="text-left">0x004x</p>
+</td><td>
+<p class="text-left">UDP Protocol</p>
+</td></tr></tbody></table><p>Bit number 7 marks, if it should be transferred with TCP or UDP.</p></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

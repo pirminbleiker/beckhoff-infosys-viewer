@@ -1,0 +1,65 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1021815947" /><meta name="releaseid" content="1021815947" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Control units for CNC Builds up to V2.11.20xx</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Control units for CNC Builds up to V2.11.20xx" /><meta name="Microsoft.Help.Id" content="beckhoff-2531-47b0-b704-32aa63d5abba" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-712b-4a57-bcd6-bc555354ac20" /><meta name="Microsoft.Help.TOCOrder" content="28898" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Control units for CNC Builds up to V2.11.20xx" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Control units for CNC Builds up to V2.11.20xx" /><meta name="Microsoft.Help.Keywords" content="Control" /><meta name="Microsoft.Help.Keywords" content="units" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="CNC" /><meta name="Microsoft.Help.Keywords" content="Builds" /><meta name="Microsoft.Help.Keywords" content="up" /><meta name="Microsoft.Help.Keywords" content="to" /><meta name="Microsoft.Help.Keywords" content="V2.11.20xx" /><meta name="System.Keywords" content="Control" /><meta name="System.Keywords" content="units" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="CNC" /><meta name="System.Keywords" content="Builds" /><meta name="System.Keywords" content="up" /><meta name="System.Keywords" content="to" /><meta name="System.Keywords" content="V2.11.20xx" /><meta name="Description" content="Control units for CNC Builds up to V2.11.20xx" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Forward and backward on path" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1021815947" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1021815947" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-608f-4d08-8de3-2ddc67227932">TF5200 | Forward and backward on path</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1021815947"><h1 class="heading" style="color:black;">Control units for CNC Builds up to V2.11.20xx</h1><div class="textmodule" id="454321931"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Backward motion</strong><span class="index-entry" id="ID0EVSAI"></span><span class="index-entry" id="ID0E1SAI"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Select/deselect backward motion on the path</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>MCControlBoolUnit, see description of Control Unit</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>SPS reads Request + State and writes Command + Enable</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p>pMC[<em>channel_idx</em>]^.addr^.MCControlBahn_Data.<strong>MCControlBoolUnit_BackwardMotion</strong></p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested and return values</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Command</strong></p>
+<p><strong>.X_Request</strong></p>
+<p><strong>.X_State</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td colspan="2"><p>Redirection</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Enable</strong></p>
+</td></tr></tbody></table></div><div class="textmodule" id="454305931"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Reset backward motion memory </strong><span class="index-entry" id="ID0ECYAI"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Deselects backward motion memory No further NC block is saved in the memory. The memory is deleted.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>MCControlBoolUnit, see description of Control Unit</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>SPS reads Request + State and writes Command + Enable</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p>pMC[<em>channel_idx</em>]^.addr^.MCControlBahn_Data.<strong>MCControlBoolUnit_ResetBackwardStorage</strong></p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested and return values</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Command</strong></p>
+<p><strong>.X_Request</strong></p>
+<p><strong>.X_State</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td colspan="2"><p>Redirection</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Enable</strong></p>
+</td></tr></tbody></table></div><div class="textmodule" id="454301963"><div class="metalist"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Simulated forward motion</strong><span class="index-entry" id="ID0EI4AI"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Select/deselect simulated forward motion on the path</p>
+<p>For example, M function synchronisations are treated differently.</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>MCControlBoolUnit, see description of Control Unit</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads Request + State and writes Command + Enable</p>
+</td></tr><tr><td><p>ST Path</p>
+</td><td><p>pMC[<em>channel_idx</em>]^.addr^.MCControlBahn_Data.<strong>MCControlBoolUnit_SimulateMotion</strong></p>
+</td></tr><tr><td colspan="2"><p>Commanded, requested and return values</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Command</strong></p>
+<p><strong>.X_Request</strong></p>
+<p><strong>.X_State</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td colspan="2"><p>Redirection</p>
+</td></tr><tr><td><p>ST Element</p>
+</td><td><p><strong>.X_Enable</strong></p>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2531-47b0-b704-32aa63d5abba"></a><a href="ms-xhelp:///?Id=beckhoff-2531-47b0-b704-32aa63d5abba"></a><a href="ms-xhelp:///?Id=beckhoff-2531-47b0-b704-32aa63d5abba"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

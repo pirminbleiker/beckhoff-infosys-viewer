@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="206480651" /><meta name="releaseid" content="206480651" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Selecting/deselecting TRC contour masking (G140/G141)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Selecting/deselecting TRC contour masking (G140/G141)" /><meta name="Microsoft.Help.Id" content="beckhoff-190b-4fe5-9303-cb1d4984bdfa" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6fd4-417f-98a1-fa2e3bc9eba9" /><meta name="Microsoft.Help.TOCOrder" content="20317" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="G141" /><meta name="Microsoft.Help.F1" content="G140" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.G141" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.G140" /><meta name="Microsoft.Help.Keywords" content="Selecting/deselecting" /><meta name="Microsoft.Help.Keywords" content="TRC" /><meta name="Microsoft.Help.Keywords" content="contour" /><meta name="Microsoft.Help.Keywords" content="masking" /><meta name="Microsoft.Help.Keywords" content="(G140/G141)" /><meta name="System.Keywords" content="Selecting/deselecting" /><meta name="System.Keywords" content="TRC" /><meta name="System.Keywords" content="contour" /><meta name="System.Keywords" content="masking" /><meta name="System.Keywords" content="(G140/G141)" /><meta name="Description" content="If a rough-machining operation with a large diameter tool is executed before finishing, there is a danger of contour violation if single contour elements have smaller dimensions than that of the tool geometry ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Contour (Contour masking remains selected if tool radius compensation is deactivated by G40 and is re-activated when tool radius compensation is reselected.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="206480651" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="206480651" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9afa-4829-bb5f-56e3dc6b99d1">TF5200 | Programming manual</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-206480651"><h1 class="heading" style="color:black;">Selecting/deselecting TRC contour masking (G140/G141)</h1><table class="table tabletype-noframe table-scaled"><colgroup><col style="width: 4.0cm;"></col><col style="width: 10.0cm;"></col><col style="width: 4.0cm;"></col></colgroup><tbody><tr><td colspan="3"><div class="cnc-codeblock">Syntax:</div></td></tr><tr><td><p><strong>G140 </strong></p></td><td><p>Deselecting contour masking</p></td><td><p>modal,<br />initial state</p></td></tr><tr><td><p><strong>G141</strong></p></td><td><p>Selecting contour masking</p></td><td><p>modal</p></td></tr></tbody></table><div class="p"></div><p>If a rough-machining operation with a large diameter tool is executed before finishing, there is a danger of contour violation if single contour elements have smaller dimensions than that of the tool geometry. To move along contiguous contour objects, certain contour elements can be masked if violations are detected by G140/G141 when TRC is active and then to process the next contour to avoid damaging it.</p><p>No error message is output if contour masking is still selected at program end. At program start the initial state G140 is active.</p><div class="p"></div><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-consequence">Contour masking remains selected if tool radius compensation is deactivated by G40 and is re-activated when tool radius compensation is reselected.</p></td></tr></tbody></table><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 683.9028 383.1228"><defs><style>
+      .p {
+        stroke: #b2b2b2;
+      }
+
+      .p, .q, .r, .s, .t, .u, .v {
+        fill: none;
+      }
+
+      .p, .w, .x {
+        stroke-width: .75px;
+      }
+
+      .y {
+        fill: #fcce7d;
+      }
+
+      .z, .aa, .ab {
+        font-family: ArialMT, Arial;
+        font-size: 24px;
+      }
+
+      .z, .ac {
+        fill: #af5d5d;
+      }
+
+      .q {
+        stroke-dasharray: 5.6872 5.6872;
+      }
+
+      .q, .s, .t, .u, .v {
+        stroke-linejoin: round;
+        stroke-width: 1.5px;
+      }
+
+      .q, .s, .v {
+        stroke: #45a09c;
+      }
+
+      .ad {
+        fill: url(#c);
+      }
+
+      .r {
+        stroke: #ba8d4a;
+      }
+
+      .r, .v {
+        stroke-dasharray: 6 6;
+      }
+
+      .ae {
+        fill: #fff;
+        opacity: .18;
+      }
+
+      .af {
+        fill: #ba8c3f;
+      }
+
+      .ag, .ab {
+        fill: #666;
+      }
+
+      .w {
+        fill: url(#l);
+      }
+
+      .w, .u {
+        stroke: #666;
+      }
+
+      .ah {
+        fill: #8c8c8c;
+      }
+
+      .x {
+        fill: url(#m);
+        stroke: #fff;
+      }
+
+      .ai, .aa {
+        fill: #45a09c;
+      }
+
+      .aj {
+        fill: #815b29;
+      }
+
+      .t, .ak {
+        stroke: #af5d5d;
+      }
+
+      .ak {
+        fill: rgba(175, 93, 93, .6);
+      }
+    </style><linearGradient id="c" data-name="Unbenannter Verlauf 97" x1="203.6779" y1="489.9734" x2="670.0265" y2="23.6248" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9c9c9c" /><stop offset=".1684" stop-color="#d1d1d1" /><stop offset=".5073" stop-color="#a8a8a8" /><stop offset=".7664" stop-color="#dbdbdb" /><stop offset=".8541" stop-color="silver" /><stop offset=".9406" stop-color="#acacac" /><stop offset="1" stop-color="#a6a6a6" /></linearGradient><radialGradient id="l" data-name="Unbenannter Verlauf 19" cx="128.257" cy="167.2961" fx="128.257" fy="167.2961" r="109.7379" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafafa" /><stop offset=".1747" stop-color="#f6f6f6" /><stop offset=".341" stop-color="#ecebea" /><stop offset=".504" stop-color="#dcdad7" /><stop offset=".6649" stop-color="#c5c1bc" /><stop offset=".8244" stop-color="#a7a199" /><stop offset=".9808" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></radialGradient><linearGradient id="m" data-name="Unbenannter Verlauf 99" x1="68.2375" y1="202.2261" x2="189.9822" y2="131.9371" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7f756a" /><stop offset=".0675" stop-color="#9c948c" /><stop offset=".1578" stop-color="#bdb8b3" /><stop offset=".247" stop-color="#d8d5d2" /><stop offset=".3338" stop-color="#eae9e8" /><stop offset=".417" stop-color="#f6f5f5" /><stop offset=".4927" stop-color="#fafafa" /><stop offset=".5813" stop-color="#f6f6f6" /><stop offset=".6657" stop-color="#ecebea" /><stop offset=".7484" stop-color="#dcdad7" /><stop offset=".83" stop-color="#c5c1bc" /><stop offset=".9109" stop-color="#a7a199" /><stop offset=".9902" stop-color="#837a6f" /><stop offset="1" stop-color="#7f756a" /></linearGradient></defs><g id="b" data-name="form1"><g><polygon class="ad" points="78.5208 364.8163 78.5208 278.7128 527.9529 278.7128 579.1482 242.2607 579.1482 18.851 665.2527 18.851 665.2527 364.8163 78.5208 364.8163" /><path class="ah" d="M664.7522,19.3512v344.9655H79.0207v-85.1041h449.0912l.2604-.1854,50.8558-36.2097.4201-.299V19.3512h85.104M665.7522,18.3512h-87.104v223.6517l-50.8559,36.2097H78.0207v87.1041h587.7315V18.3512h0Z" /></g><polygon class="ae" points="578.6482 18.3512 578.6482 242.003 527.7922 278.2126 78.0207 278.2126 78.0207 365.3167 578.6482 365.3167 648.4129 365.3167 665.7522 365.3167 665.7522 18.3512 578.6482 18.3512" /><path class="ak" d="M578.6482,70.3549v171.6481l-50.8559,36.2096h-140.6222c20.3185,23.31,50.2263,38.0432,83.5773,38.0432,21.496,0,41.5561-6.128,58.5447-16.7215l.0018.0027.0588-.0411c3.2346-2.0199,60.699-42.3583,60.699-42.3583,27.7668-20.1399,45.8287-52.8324,45.8287-89.7578,0-41.7674-23.1075-78.1325-57.2322-97.0249Z" /></g><g id="d" data-name="Werkzeug"><g id="e" data-name="p9"><text class="z" transform="translate(511.7118 210.4889)"><tspan x="0" y="0">N20?</tspan></text></g><g id="f" data-name="p9"><text class="ab" transform="translate(496.6039 255.9963)"><tspan x="0" y="0">N20</tspan></text></g><g id="g" data-name="p9"><text class="ab" transform="translate(522.3833 103.0972)"><tspan x="0" y="0">N30</tspan></text></g><g id="h" data-name="p9"><text class="ab" transform="translate(325.0559 264.9963)"><tspan x="0" y="0">N10</tspan></text></g><g id="i" data-name="p9"><text class="aa" transform="translate(321.0608 153.9607)"><tspan x="0" y="0">N10?</tspan></text></g><g id="j" data-name="p9"><text class="aa" transform="translate(404.2085 105.5374)"><tspan x="0" y="0">N30?</tspan></text></g></g><g id="k" data-name="Werkzeug2"><path class="w" d="M221.9315,171.1835l15.7895-4.7982s-.5331-13.269-7.8044-19.4876c-7.2713-6.218-26.4705-10.6111-33.2916-23.5737-4.2143-8.0085,9.6424-33.4083,9.6424-33.4083,0,0-9.4438-6.1717-18.3118-6.1717-9.0609,0-27.3396,9.1217-41.3454,4.5449-11.7232-3.8309-17.508-31.0039-17.508-31.0039,0,0-15.8087,2.5383-21.0638,8.1561-10.2437,10.95-9.9688,26.7202-23.079,33.481-8.1512,4.2036-34.356-9.8903-34.356-9.8903,0,0-8.3711,14.0267-7.5348,22.6096.7171,7.361,10.661,24.2191,6.2866,37.861-3.0155,9.4043-16.2177,14.8642-16.2177,14.8642l-14.3445,2.8598s4.1616,16.0427,9.6616,20.9832c7.6987,6.9154,25.063,10.1794,32.8697,24.6603,5.4512,10.1117-1.1415,18.9786-1.1415,18.9786l-9.2576,13.4093s13.3681,6.3435,21.4311,6.4121c8.8709.0756,25.5008-9.1566,38.0941-5.185,8.0716,2.5455,14.3258,14.5094,14.3258,14.5094l4.326,16.3129s13.4779-2.335,19.8005-9.8777c6.3227-7.5426,11.2672-25.345,24.0128-32.1589,8.3426-4.46,22.2308,2.3545,22.2308,2.3545l12.2076,7.0108s5.4222-4.6054,5.8396-17.1828c.4174-12.577-9.5367-29.4907-5.2551-43.5656,2.8523-9.376,13.9931-12.704,13.9931-12.704ZM129.1022,188.5493c-11.8067,0-21.3783-9.5714-21.3783-21.3783s9.5716-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><rect class="af" x="193.6465" y="86.494" width="14.9646" height="16.9632" transform="translate(275.5391 304.5853) rotate(-134.8219)" /><rect class="y" x="182.0107" y="98.0574" width="14.9648" height="16.9632" transform="translate(247.4945 316.0481) rotate(-134.8205)" /><rect class="aj" x="171.6382" y="110.5079" width="14.9645" height="12.6793" transform="translate(222.5042 326.2641) rotate(-134.8221)" /><rect class="af" x="121.6198" y="56.7142" width="14.9645" height="16.9633" transform="translate(258.2042 130.3916) rotate(180)" /><rect class="y" x="121.6199" y="73.1184" width="14.9646" height="16.9632" transform="translate(258.2028 163.2027) rotate(-179.9989)" /><rect class="aj" x="121.438" y="89.7916" width="14.9646" height="12.6791" transform="translate(257.8412 192.2615) rotate(179.9996)" /><rect class="af" x="49.2299" y="85.8211" width="14.9645" height="16.9633" transform="translate(163.412 121.2177) rotate(135.1795)" /><rect class="y" x="60.7932" y="97.457" width="14.9645" height="16.9631" transform="translate(191.3801 132.9527) rotate(135.1779)" /><rect class="aj" x="71.283" y="110.0649" width="14.9647" height="12.6792" transform="translate(216.6877 143.4489) rotate(135.1784)" /><rect class="af" x="18.4968" y="158.7099" width="14.9646" height="16.9632" transform="translate(193.1707 141.2135) rotate(90.0004)" /><rect class="y" x="35.096" y="158.7174" width="14.9646" height="16.9633" transform="translate(209.7779 124.623) rotate(90.0008)" /><rect class="aj" x="49.7198" y="160.8594" width="14.9646" height="12.6793" transform="translate(224.4011 109.9969) rotate(90)" /><rect class="af" x="49.0849" y="231.7158" width="14.9648" height="16.9631" transform="translate(183.5857 28.6295) rotate(44.2311)" /><rect class="af" x="121.7369" y="261.546" width="14.9647" height="16.9631" /><rect class="y" x="60.5281" y="219.9615" width="14.9645" height="16.9632" transform="translate(178.6311 17.3158) rotate(44.2314)" /><rect class="aj" x="70.5383" y="211.5521" width="14.9647" height="12.6791" transform="translate(174.1085 7.3421) rotate(44.2314)" /><rect class="y" x="121.7701" y="245.3019" width="14.9647" height="16.9633" /><rect class="aj" x="121.7598" y="232.8201" width="14.9647" height="12.6793" /><rect class="af" x="193.8104" y="230.9448" width="14.9644" height="16.9631" transform="translate(-110.2623 211.5474) rotate(-44.8319)" /><rect class="y" x="182.2446" y="219.3112" width="14.9645" height="16.9632" transform="translate(-105.4237 200.0085) rotate(-44.8316)" /><rect class="aj" x="171.9344" y="211.0825" width="14.9645" height="12.6792" transform="translate(-101.1105 189.7236) rotate(-44.8316)" /><rect class="af" x="223.3283" y="158.6895" width="14.9645" height="16.9631" transform="translate(63.6396 397.9816) rotate(-90)" /><rect class="y" x="206.9239" y="158.6894" width="14.9647" height="16.9633" transform="translate(47.2337 381.5761) rotate(-89.9996)" /><rect class="aj" x="192.3001" y="160.8314" width="14.9645" height="12.6792" transform="translate(32.6114 366.9534) rotate(-90)" /><circle class="r" cx="128.4991" cy="167.3798" r="110.5" /><path class="x" d="M154.2983,101.4633c-36.2401-13.9114-76.8958,4.1896-90.8069,40.4295-13.9114,36.2404,4.1897,76.896,40.4299,90.8072,36.2402,13.9113,76.8958-4.1896,90.8071-40.43,13.9112-36.2399-4.1898-76.8955-40.4301-90.8067ZM129.1022,188.5493c-11.8068,0-21.3783-9.5714-21.3783-21.3783s9.5715-21.3782,21.3783-21.3782,21.3783,9.5713,21.3783,21.3782-9.5713,21.3783-21.3783,21.3783Z" /><circle class="p" cx="129.1022" cy="167.171" r="21.3783" transform="translate(-.656 .5087) rotate(-.2252)" /></g><g id="n" data-name="Text"><g><line class="s" x1="467.9864" y1="167.1727" x2="467.9864" y2="31.2675" /><polygon class="ai" points="476.9618 33.8937 467.9864 18.3512 459.011 33.8937 476.9618 33.8937" /></g><g><line class="s" x1="128.4991" y1="167.3798" x2="448.0701" y2="167.1807" /><polygon class="ai" points="445.4495 176.1577 460.9864 167.1727 445.4383 158.207 445.4495 176.1577" /></g><circle class="ai" cx="467.9864" cy="167.1983" r="7" /><circle class="ag" cx="527.7897" cy="278.2153" r="7" /><circle class="ag" cx="578.6495" cy="242.0046" r="7" /><circle class="ai" cx="467.9864" cy="209.7622" r="7" /><circle class="ai" cx="527.7968" cy="167.1824" r="7" /><line class="v" x1="467.9864" y1="174.1983" x2="467.9864" y2="202.7622" /><g><line class="s" x1="474.9864" y1="167.1983" x2="477.9864" y2="167.1973" /><line class="q" x1="483.6736" y1="167.1953" x2="514.9532" y2="167.1844" /><line class="s" x1="517.7968" y1="167.1834" x2="520.7968" y2="167.1824" /></g></g><g id="o" data-name="Ebene 5"><g><line class="t" x1="522.0905" y1="171.2398" x2="484.2099" y2="198.2109" /><polygon class="ac" points="481.1435 189.3763 473.6882 205.7025 491.5551 203.9992 481.1435 189.3763" /></g><g><line class="u" x1="533.4911" y1="274.155" x2="562.4229" y2="253.5554" /><polygon class="ag" points="565.4894 262.3901 572.9447 246.0639 555.0778 247.7672 565.4894 262.3901" /></g><g><line class="u" x1="578.6494" y1="235.0046" x2="578.6482" y2="31.2675" /><polygon class="ag" points="587.6236 33.8936 578.6482 18.3512 569.6729 33.8937 587.6236 33.8936" /></g><g><line class="u" x1="78.0207" y1="278.2126" x2="507.8734" y2="278.2153" /><polygon class="ag" points="505.2471 287.1906 520.7897 278.2153 505.2473 269.2399 505.2471 287.1906" /></g></g></svg><figcaption>Masking of N20 to avoid contour violation.</figcaption></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

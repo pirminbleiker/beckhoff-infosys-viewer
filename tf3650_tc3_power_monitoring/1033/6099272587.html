@@ -1,0 +1,69 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="6099272587" /><meta name="releaseid" content="6099272587" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>CallEx</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="CallEx" /><meta name="Microsoft.Help.Id" content="beckhoff-e61d-4a76-9823-b70db4d6ff2c" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-bb9e-409d-9523-993a326ccf74" /><meta name="Microsoft.Help.TOCOrder" content="18477" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="CallEx" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CallEx" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Inputs" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Description" content="The method is called in each cycle to execute the calculations from the input buffer when new data is present ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Indicates (CallEx)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="6099272587" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="6099272587" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-d8bc-44f4-bd44-18ceb3af0225">TF3650 | TwinCAT 3 Power Monitoring</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-6099272587"><h1 class="heading" style="color:black;">CallEx</h1><p>The method is called in each cycle to execute the calculations from the input buffer when new data is present.</p><p>The function block waits for input data if the method outputs neither new results nor an error. This is a regular behavior in the process of the analysis chain.</p><p>In contrast to the <a href="ms-xhelp:///?Id=beckhoff-6784-4414-9daa-2f25bcd9bb53">Call</a> method, the CallEx method collects a variable number of results from the spectrum calculation and calculates the quantiles only afterwards. This may be required to minimize CPU load.</p><div class="textmodule" id="6099284619"><div class="metalist"></div><h2 class="subheading">Syntax</h2><pre class="prettyprint lang-st">METHOD CallEx : BOOL<br />VAR_INPUT<br />    nAppendData            : UDINT;<br />    bResetData             : BOOL;<br />    pMagnitudeSpectrum_UL1 : POINTER TO LREAL; <br />    pMagnitudeSpectrum_UL2 : POINTER TO LREAL; <br />    pMagnitudeSpectrum_UL3 : POINTER TO LREAL;<br />    pMagnitudeSpectrum_IL1 : POINTER TO LREAL; <br />    pMagnitudeSpectrum_IL2 : POINTER TO LREAL; <br />    pMagnitudeSpectrum_IL3 : POINTER TO LREAL;<br />    nMagnitudeSpectrumSize : UDINT<br />    pSpectrumQuantiles_UL1 : POINTER TO LREAL; <br />    pSpectrumQuantiles_UL2 : POINTER TO LREAL; <br />    pSpectrumQuantiles_UL3 : POINTER TO LREAL;<br />    pSpectrumQuantiles_IL1 : POINTER TO LREAL; <br />    pSpectrumQuantiles_IL2 : POINTER TO LREAL; <br />    pSpectrumQuantiles_IL3 : POINTER TO LREAL;<br />    nSpectrumQuantilesSize : UDINT;<br />END_VAR</pre></div><div class="textmodule" id="6099295883"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199090059__Web.bmp" alt="18566173" /> Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nAppendData</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Number of spectra to be calculated until the quantile is calculated. A value of 1 means that the quantiles are calculated after each result of the spectrum calculation.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">bResetData</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Automatic resetting of records after each quantile calculation</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pMagnitudeSpectrum_UL1 .. UL3</p>
+                </td><td>
+                  <p class="text-left">POINTER TO LREAL</p>
+                </td><td>
+                  <p class="text-left">Pointer to an array of the type LREAL with the dimension FFT length/2+1. If the spectrum is not to be output, the input can be set to 0.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pMagnitudeSpectrum_IL1 .. IL3</p>
+                </td><td>
+                  <p class="text-left">POINTER TO LREAL</p>
+                </td><td>
+                  <p class="text-left">Pointer to an array of the type LREAL with the dimension FFT length/2+1. If the spectrum is not to be output, the input can be set to 0.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nMagnitudeSpectrumSize</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Indicates the size of the output array of a spectrum.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pSpectrumQuantiles_UL1 .. UL3</p>
+                </td><td>
+                  <p class="text-left">POINTER TO LREAL</p>
+                </td><td>
+                  <p class="text-left">Pointer to an array of the type LREAL with the dimension FFT length/2+1 x quantile. If these values are not to be output, the input can be set to 0.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pSpectrumQuantiles_IL1 .. IL3</p>
+                </td><td>
+                  <p class="text-left">POINTER TO LREAL</p>
+                </td><td>
+                  <p class="text-left">Pointer to an array of the type LREAL with the dimension FFT length/2+1 x quantile. If these values are not to be output, the input can be set to 0.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nSpectrumQuantilesSize</p>
+                </td><td>
+                  <p class="text-left">UDINT</p>
+                </td><td>
+                  <p class="text-left">Indicates the size of the output array for a quantile calculation.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div><div class="textmodule" id="6099307659"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf3650_tc3_power_monitoring/1033/Images/bmp/4199093771__Web.bmp" alt="32877837" /> Return value</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23.0%;"></col><col style="width: 30.0%;"></col><col style="width: 46.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">CallEx</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Indicates whether the method was executed successfully. Further information is provided in the Event interface of the function block.</p>
+                </td></tr></tbody></table><div class="linklist"></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

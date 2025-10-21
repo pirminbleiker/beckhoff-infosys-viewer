@@ -1,0 +1,162 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16960360331" /><meta name="releaseid" content="16960360331" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>GevCameraControl</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="GevCameraControl" /><meta name="Microsoft.Help.Id" content="beckhoff-2264-4d5d-b054-cae7708233c5" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4463-4679-b469-15cc6c5f508e" /><meta name="Microsoft.Help.TOCOrder" content="40204" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="GevCameraControl" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.GevCameraControl" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Methods" /><meta name="Microsoft.Help.Keywords" content="Required License" /><meta name="Microsoft.Help.Keywords" content="System Requirements" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="&#xD;&#xA;           Methods" /><meta name="System.Keywords" content="Required License" /><meta name="System.Keywords" content="System Requirements" /><meta name="Description" content="This FB provides the basic functionality to control a GigE Vision camera and access its calibration data ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc3_Vision (TwinCAT V3.1.4024.59 or later)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16960360331" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16960360331" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16960360331"><h1 class="heading" style="color:black;">GevCameraControl</h1><div class="textmodule" id="5747268491"></div><p>This FB provides the basic functionality to control a GigE Vision camera and access its calibration data.</p><div class="textmodule" id="16960361355"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Constructor:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16960361355-4cc')" id="16960361355-4cc_b"></button><code id="16960361355-4cc">GevCameraControl(<br />    OTCID oidITcVnGevImageProvider<br />)</code></pre></div><div class="textmodule" id="16960363147"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/gif/4199082635__Web.gif" alt="12769968" /> Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 30.0%;"></col><col style="width: 70.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6bd1-4564-81bd-e4cd5cd47d02">ClearImageQueue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Delete all images contained in the TcVnGevImageProvider TcCOM module receive queue and reset the corresponding omitted images counter.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-55ab-4c01-8ac0-a136ae52f45a">CloseCamera</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Close the control channel to the camera.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3308-488a-a771-27ed3de3858e">GetCalibPatternRef</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the reference calibration pattern points from the TcVnGevImageProvider TcCOM module (Can be set from the calibration assistant)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-465b-4716-9774-ac49fb69fd2c">GetCameraMatrix</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the camera matrix from the TcVnGevImageProvider TcCOM module (requires intrinsic calibration parameters, e.g. set by the calibration assistant)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2a04-449c-8b4b-da5c75de8256">GetCurrentImage</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (first in receive queue).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-9dda-4e09-84bf-a80b1187b8a7">GetCurrentImageUndistorted</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (first in receive queue) with undistortion applied. Incompatible with pixel formats that contain an encoding, e.g. a Bayer pattern. Requires intrinsic calibration parameters in the TcVnGevImageProvider TcCOM module, e.g. set by the calibration assistant.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c0d1-48c7-8f85-bca69487c769">GetCurrentImageWithGvspInfo</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (first in receive queue) and its corresponding GVSP info.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-accd-49e4-95af-fb3214876ab8">GetCurrentImageWithGvspInfoUndistorted</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (first in receive queue) with its corresponding GVSP info and undistortion applied. Incompatible with pixel formats that contain an encoding, e.g. a Bayer pattern. Requires intrinsic calibration parameters in the TcVnGevImageProvider TcCOM module, e.g. set by the calibration assistant.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-eed6-4330-9295-d2d03e23750e">GetCurrentImageWithTimestamps</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current available image (first in receive queue) and corresponding timestamps.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a123-42df-807c-26e0d1f60845">GetDistortionCoefficients</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the distortion coefficients from the TcVnGevImageProvider TcCOM module (requires intrinsic calibration parameters, e.g. set by the calibration assistant)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dba0-49c2-8cf9-0dd695ba15e0">GetLastImageFromQueue</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the last received image from the queue.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8bfc-4b58-9376-8d6671ddc99b">GetOmittedImagesNum</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the number of omitted images since the last call of ClearImageQueue(). If the image receive queue in the TcVnGevImageProvider TcCOM module is full and a new image arrives, the first one in the queue will be deleted and the omitted counter is increased.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d927-40e8-b828-0aceed69904f">GetRotationMatrix</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the rotation matrix from the TcVnGevImageProvider TcCOM module (requires extrinsic calibration parameters, e.g. set by the calibration assistant)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5e2d-4cc4-b04f-d1e02f76395c">GetState</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current state of the internal camera control state machine.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2b0f-4e9b-b1ca-c21f691ee61e">GetTranslationVector</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the translation vector from the TcVnGevImageProvider TcCOM module (requires extrinsic calibration parameters, e.g. set by the calibration assistant)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b661-4929-8a0d-2ea512470a46">InitializeCamera</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initialize the camera to the intended state (includes sending the 'InitCameraCommands' defined in the GevImageAcquisition TcCOM module to the camera).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1364-45c5-999c-29de9644ede5">OpenCamera</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Open a control channel to the camera.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d49e-4645-bf00-b85f0937b8ae">Reset</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reset the camera controller to initial state (might require multiple calls depending on current state, until S_OK is returned)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0ee9-44fd-b7c1-4d0d7af42141">ResetCameraFeatures</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Reset the camera features to initial state (sends the 'InitCameraCommands' defined in the GevImageAcquisition TcCOM module to the camera).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ffd1-4bd5-acf3-7e949e40f124">SetCameraMatrix</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the camera matrix to the TcVnGevImageProvider TcCOM module</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-476e-4f72-9570-08d1597bb4df">SetDistortionCoefficients</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the distortion coefficients to the TcVnGevImageProvider TcCOM module</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3cd9-4c7e-8323-79e680728109">SetRotationMatrix</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the rotation matrix to the TcVnGevImageProvider TcCOM module</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a44e-43f7-a529-92594e3aab17">SetTranslationVector</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Sets the translation vector to the TcVnGevImageProvider TcCOM module</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4953-4c4b-81a3-b20c7ccc13a3">StartAcquisition</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Send the 'StartAcquisitionCommands' defined in the TcVnGevImageProvider TcCOM module to the camera.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1d2d-41d5-a720-b22c2720d5c7">StopAcquisition</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Send the 'StopAcquisitionCommands' defined in the TcVnGevImageProvider TcCOM module to the camera.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-182d-4261-834e-e0748b4fb0e3">TriggerImage</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Send the 'SoftwareTriggerCommands' defined in the TcVnGevImageProvider TcCOM module to the camera.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-6bd1-4564-81bd-e4cd5cd47d02"></a><a href="ms-xhelp:///?Id=beckhoff-55ab-4c01-8ac0-a136ae52f45a"></a><a href="ms-xhelp:///?Id=beckhoff-3308-488a-a771-27ed3de3858e"></a><a href="ms-xhelp:///?Id=beckhoff-465b-4716-9774-ac49fb69fd2c"></a><a href="ms-xhelp:///?Id=beckhoff-2a04-449c-8b4b-da5c75de8256"></a><a href="ms-xhelp:///?Id=beckhoff-9dda-4e09-84bf-a80b1187b8a7"></a><a href="ms-xhelp:///?Id=beckhoff-c0d1-48c7-8f85-bca69487c769"></a><a href="ms-xhelp:///?Id=beckhoff-accd-49e4-95af-fb3214876ab8"></a><a href="ms-xhelp:///?Id=beckhoff-eed6-4330-9295-d2d03e23750e"></a><a href="ms-xhelp:///?Id=beckhoff-a123-42df-807c-26e0d1f60845"></a><a href="ms-xhelp:///?Id=beckhoff-dba0-49c2-8cf9-0dd695ba15e0"></a><a href="ms-xhelp:///?Id=beckhoff-8bfc-4b58-9376-8d6671ddc99b"></a><a href="ms-xhelp:///?Id=beckhoff-d927-40e8-b828-0aceed69904f"></a><a href="ms-xhelp:///?Id=beckhoff-5e2d-4cc4-b04f-d1e02f76395c"></a><a href="ms-xhelp:///?Id=beckhoff-2b0f-4e9b-b1ca-c21f691ee61e"></a><a href="ms-xhelp:///?Id=beckhoff-b661-4929-8a0d-2ea512470a46"></a><a href="ms-xhelp:///?Id=beckhoff-1364-45c5-999c-29de9644ede5"></a><a href="ms-xhelp:///?Id=beckhoff-d49e-4645-bf00-b85f0937b8ae"></a><a href="ms-xhelp:///?Id=beckhoff-0ee9-44fd-b7c1-4d0d7af42141"></a><a href="ms-xhelp:///?Id=beckhoff-ffd1-4bd5-acf3-7e949e40f124"></a><a href="ms-xhelp:///?Id=beckhoff-476e-4f72-9570-08d1597bb4df"></a><a href="ms-xhelp:///?Id=beckhoff-3cd9-4c7e-8323-79e680728109"></a><a href="ms-xhelp:///?Id=beckhoff-a44e-43f7-a529-92594e3aab17"></a><a href="ms-xhelp:///?Id=beckhoff-4953-4c4b-81a3-b20c7ccc13a3"></a><a href="ms-xhelp:///?Id=beckhoff-1d2d-41d5-a720-b22c2720d5c7"></a><a href="ms-xhelp:///?Id=beckhoff-182d-4261-834e-e0748b4fb0e3"></a></div></div><div class="textmodule" id="16960480907"><h2 class="subheading">Required License</h2><p>TC3 Vision Base</p></div><div class="textmodule" id="16953285003"><h2 class="subheading">System Requirements</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th><p class="text-left">Development environment</p></th><th><p class="text-left">Target platform</p></th><th><p class="text-left">PLC libraries to include</p></th></tr></thead><tbody><tr><td><p class="text-left">TwinCAT V3.1.4024.59 or later</p></td><td><p class="text-left">PC or CX (x64) with min. PL50, e.g. Intel 4-core Atom CPU</p></td><td><p class="text-left">Tc3_Vision</p></td></tr></tbody></table></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-6bd1-4564-81bd-e4cd5cd47d02">ClearImageQueue</a></li><li><a href="ms-xhelp:///?Id=beckhoff-55ab-4c01-8ac0-a136ae52f45a">CloseCamera</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3308-488a-a771-27ed3de3858e">GetCalibPatternRef</a></li><li><a href="ms-xhelp:///?Id=beckhoff-465b-4716-9774-ac49fb69fd2c">GetCameraMatrix</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2a04-449c-8b4b-da5c75de8256">GetCurrentImage</a></li><li><a href="ms-xhelp:///?Id=beckhoff-9dda-4e09-84bf-a80b1187b8a7">GetCurrentImageUndistorted</a></li><li><a href="ms-xhelp:///?Id=beckhoff-c0d1-48c7-8f85-bca69487c769">GetCurrentImageWithGvspInfo</a></li><li><a href="ms-xhelp:///?Id=beckhoff-accd-49e4-95af-fb3214876ab8">GetCurrentImageWithGvspInfoUndistorted</a></li><li><a href="ms-xhelp:///?Id=beckhoff-eed6-4330-9295-d2d03e23750e">GetCurrentImageWithTimestamps</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a123-42df-807c-26e0d1f60845">GetDistortionCoefficients</a></li><li><a href="ms-xhelp:///?Id=beckhoff-dba0-49c2-8cf9-0dd695ba15e0">GetLastImageFromQueue</a></li><li><a href="ms-xhelp:///?Id=beckhoff-8bfc-4b58-9376-8d6671ddc99b">GetOmittedImagesNum</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d927-40e8-b828-0aceed69904f">GetRotationMatrix</a></li><li><a href="ms-xhelp:///?Id=beckhoff-5e2d-4cc4-b04f-d1e02f76395c">GetState</a></li><li><a href="ms-xhelp:///?Id=beckhoff-2b0f-4e9b-b1ca-c21f691ee61e">GetTranslationVector</a></li><li><a href="ms-xhelp:///?Id=beckhoff-b661-4929-8a0d-2ea512470a46">InitializeCamera</a></li><li><a href="ms-xhelp:///?Id=beckhoff-1364-45c5-999c-29de9644ede5">OpenCamera</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d49e-4645-bf00-b85f0937b8ae">Reset</a></li><li><a href="ms-xhelp:///?Id=beckhoff-0ee9-44fd-b7c1-4d0d7af42141">ResetCameraFeatures</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ffd1-4bd5-acf3-7e949e40f124">SetCameraMatrix</a></li><li><a href="ms-xhelp:///?Id=beckhoff-476e-4f72-9570-08d1597bb4df">SetDistortionCoefficients</a></li><li><a href="ms-xhelp:///?Id=beckhoff-3cd9-4c7e-8323-79e680728109">SetRotationMatrix</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a44e-43f7-a529-92594e3aab17">SetTranslationVector</a></li><li><a href="ms-xhelp:///?Id=beckhoff-4953-4c4b-81a3-b20c7ccc13a3">StartAcquisition</a></li><li><a href="ms-xhelp:///?Id=beckhoff-1d2d-41d5-a720-b22c2720d5c7">StopAcquisition</a></li><li><a href="ms-xhelp:///?Id=beckhoff-182d-4261-834e-e0748b4fb0e3">TriggerImage</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

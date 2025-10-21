@@ -1,0 +1,215 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287666827" /><meta name="releaseid" content="287666827" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Channel parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Channel parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-3cd6-4952-963d-943958bb93bf" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-54d0-4230-a628-a760cc7a5def" /><meta name="Microsoft.Help.TOCOrder" content="29672" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Channel parameters" /><meta name="Microsoft.Help.F1" content="parameters Channel" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Channel parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.parameters Channel" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;          Overview&#xD;&#xA;        " /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;          Synchronisation definitions&#xD;&#xA;        " /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;          Gear change&#xD;&#xA;        " /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;          Synchronous operation&#xD;&#xA;        " /><meta name="System.Keywords" content="&#xD;&#xA;          Overview&#xD;&#xA;        " /><meta name="System.Keywords" content="&#xD;&#xA;          Synchronisation definitions&#xD;&#xA;        " /><meta name="System.Keywords" content="&#xD;&#xA;          Gear change&#xD;&#xA;        " /><meta name="System.Keywords" content="&#xD;&#xA;          Synchronous operation&#xD;&#xA;        " /><meta name="Description" content="This chapter describes the channel-specific parameter for configuring spindles ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287666827" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287666827" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287666827"><h1 class="heading" style="color:black;">Channel parameters</h1><h2 class="subheading">
+          <strong>Overview</strong>
+        </h2><p>This chapter describes the channel-specific parameter for configuring spindles. Note that only the spindles entered in the channel parameter list can also be addressed in the part program. This applies to both NC and PLC spindles.</p><p>The spindle configuration defined in the channel parameter list is the default assignment which is provided after the controller is started up.</p><div class="p"></div><div class="textmodule" id="156562699"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00082</strong></p></td><td><p><span class="index-entry" id="ID0E1MDK"></span><strong>Number of configured spindles in NC channel</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This element specifies the total number of existing position-controlled and speed-controlled spindles. The number of spindles must be identical with the entered spindles (spindel[i].*).</p></td></tr><tr><td><p>Parameter</p></td><td><p>spdl_anzahl</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ≤ spdl_anzahl ≤ 6 (application-specific)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: A position-controlled and a speed-controlled spindle are to be configured.</p><p><em>spdl_anzahl     2</em></p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156567691"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00010</strong></p></td><td><p><span class="index-entry" id="ID0E5PDK"></span><strong>Spindle name within a path compound</strong></p></td></tr><tr><td><p>Description</p></td><td><p>If a spindle axis is changed with specific machining modes (e.g. C axis mode) in the path compound, it can be addressed by this default name (e.g. C1).</p></td></tr><tr><td><p>Parameter</p></td><td><p>default_ax_name_of_spindle</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>Maximum 16 characters (length of spindle designation, application-specific)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p><span class="variable"> *</span> </p></td></tr><tr><td><p>Remarks</p></td><td><p>The designation of spindles in the path compound must start with the letters A, B, C, U, V, W, X, Y, Z or Q. After that, all letters and digits are possible. The axis designation must be unique. It may not be identical with the configured name of a channel axis (P-CHAN-00006).</p><p>Parameterisation example: The C axis receives the designation C1.</p><p><em>default_ax_name_of_spindle     C1</em></p><p><span class="variable">* Note: The default value of variables is a blank string.</span> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156590475"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00051</strong></p></td><td><p><span class="index-entry" id="ID0ELUDK"></span><strong>Logical axis number of the main spindle in the NC channel</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter assigns the definition of the main spindle. The logical axis number of one of the spindles which is configured in the channel parameters list is entered here. After the controller starts up, this spindle becomes the main spindle. However, any other spindle in the system can be declared to be the main spindle using a command in the part program (#MAIN SPINDLE [PROG]).</p></td></tr><tr><td><p>Parameter</p></td><td><p>main_spindle_ax_nr</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>1 ... MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: The spindle with logical axis number 6 is the main spindle.</p><p><em>main_spindle_ax_nr     6</em></p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156595467"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 13.31cm;"></col><col style="width: 1.69cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00053</strong></p></td><td><p><span class="index-entry" id="ID0EBYDK"></span><strong>Designation of the main spindle in the NC channel</strong></p></td><td></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>Besides the logical axis number, a name must be assigned to the main spindle by which it can be addressed in the subroutine. This parameter therefore assigns an axis name to the main spindle. The axis name is freely selectable, but the first character must be an 'S'.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>main_spindle_name</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>Maximum 16 characters (length of spindle designation, application-specific)</p></td></tr><tr><td><p>Dimension</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p><span class="variable"> *</span> </p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>The designation of the main spindle cannot be changed in the subroutine. However, if the main spindle is changed using #MAIN SPINDLE (see [PROG]), the new main spindle is assigned.</p><p>Parameterisation example: The main spindle (logical axis number 6) is programmed in the subroutine with the name 'S'.</p><div class="cnc-codeblock"><em>main_spindle_ax_nr     6</em></div><div class="cnc-codeblock"><strong>main_spindle_name      S</strong></div><div class="cnc-codeblock"><span class="variable">* Note: The default value of variables is a blank string.</span> </div></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156585483"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00008</strong></p></td><td><p><span class="index-entry" id="ID0EW3DK"></span><strong>Machine ID with C axis face machining</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the type of machine used for face machining.</p></td></tr><tr><td><p>Parameter</p></td><td><p>cax_face_id</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>1: Lathe (automatic orientation of the rotary axis in the centre of rotation)</p><p>2: Milling machines (no orientation)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: Face machining takes place on a milling machine.</p><p><em>cax_face_id     2</em></p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156610443"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00036</strong></p></td><td><p><span class="index-entry" id="ID0E36DK"></span><strong>Logical axis number of a spindle in NC channel</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The logical axis number is entered in this parameter. The logical axis name is unique throughout the entire system. The logical axis number assigns the spindle name in the NC program to the axis data (see axis parameters lists in [AXIS]). Therefore only logical numbers make sense if they are known to the NC program.</p><p>The logical axis number "0" is not permitted.</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].log_achs_nr</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>1... MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>-</p></td></tr><tr><td><p>Remarks</p></td><td><p>A logical axis number may not be assigned several times. A logical axis number may not be simultaneously configured as path axis and spindle. If this is the case, the plausibility check of the channel parameters generates an error message at start-up.</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156605451"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00007</strong></p></td><td><p><span class="index-entry" id="ID0ERDEK"></span><strong>Name of a spindle in the NC channel</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines the default name to address the spindle in the NC program. Please note that as long as a spindle is the main spindle, it can only be programmed using the main spindle name. The spindle name is a string.</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].bezeichnung</p></td></tr><tr><td><p>Data type</p></td><td><p>STRING</p></td></tr><tr><td><p>Data range</p></td><td><p>Maximum 16 characters (length of spindle designation, application-specific)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p><span class="variable"> *</span> </p></td></tr><tr><td><p>Remarks</p></td><td><p>The spindle names must start with the letter ‘S’. After that, all letters and digits are possible. Spindle names must be unique.</p><p>Parameterisation example: Configuration of a 1-channel system with 3 spindles. After start-up, spindle 'S1' with logical axis number 6 is the main spindle. It is addressed by the spindle name 'S'. The spindles with logical axis numbers 11 and 30 are programmed by their default names 'S2' and 'S3'.</p><div class="cnc-codeblock">spdl_anzahl                          3</div><div class="cnc-codeblock">:</div><div class="cnc-codeblock">main_spindle_ax_nr                   6-&gt; -&gt; -&gt;-</div><div class="cnc-codeblock"><strong>main_spindle_name</strong>                    <strong>S </strong>-&gt;-       /</div><div class="cnc-codeblock">#                                        /       /</div><div class="cnc-codeblock"><strong>spindel[0].bezeichnung</strong>               <strong>S1-</strong>&lt;-       /</div><div class="cnc-codeblock">spindel[0].log_achs_nr               6-&lt; -&lt; -&lt;-</div><div class="cnc-codeblock"><strong>:</strong></div><div class="cnc-codeblock"><strong>spindel[1].bezeichnung</strong>               <strong>S2</strong></div><div class="cnc-codeblock">spindel[1].log_achs_nr               11</div><div class="cnc-codeblock"><strong>:</strong></div><div class="cnc-codeblock"><strong>spindel[2].bezeichnung</strong>               <strong>S3</strong></div><div class="cnc-codeblock">spindel[2].log_achs_nr               30</div><div class="cnc-codeblock"><span class="variable">* Note: The default value of variables is a blank string.</span> </div></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156628235"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.44cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00069</strong></p>
+</td><td><p><span class="index-entry" id="ID0EJIEK"></span><strong>Spindle control by PLC via channel specific interface</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter is set to TRUE if a spindle is controlled directly by the PLC and not by a spindle interpolator in the NC channel. Note here that all synchronisations are no longer (spindle) axis-specific but are output and processed by the channel-specific HLI range. The axis-specific syntax for programming spindle commands is still allowed, but is limited to specifying the speed and the M functions M3/M4/M5/M19.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].plc_control</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0/1</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><h2 class="subheading">
+          <strong>Synchronisation definitions</strong>
+        </h2><div class="textmodule" id="158505611"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00081</strong></p>
+</td><td><p><span class="index-entry" id="ID0ETMEK"></span><strong>Synchronisation type of the spindle S function</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the synchronisation type of the spindle S function. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].s_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1' the spindle function is executed without synchronisation. The PLC is not informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].s_synch</strong>      <strong>MOS</strong>                   <strong>0x00000001</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m3_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindle[0].s_synch                                    0x00000001</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158477323"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00045</strong></p>
+</td><td><p><span class="index-entry" id="ID0EJTEK"></span><strong>Synchronisation type for M03</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M03 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m3_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1', the spindle-specific M function M03 is assigned the synchronisation type MVS_SVS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m3_synch   0x00020002</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158496139"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00047</strong></p>
+</td><td><p><span class="index-entry" id="ID0E2ZEK"></span><strong>Synchronisation type for M04</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M04 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m4_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1' the spindle-specific M function M04 is assigned the synchronisation type MVS_SNS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock">spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</div>
+<div class="cnc-codeblock"><strong>spindel[0].m4_synch     PLC_INFO | MVS_SNS    0x00020004</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m4_synch   0x00020004</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158500875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00049</strong></p>
+</td><td><p><span class="index-entry" id="ID0EIAFK"></span><strong>Synchronisation type for M05</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M05 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m5_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1', the spindle-specific M function M05 is assigned the synchronisation type MVS_SVS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                   <em>0x00000001</em></div>
+<div class="cnc-codeblock">spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m5_synch     PLC_INFO | MVS_SVS    0x00020002</strong></div>
+<div class="cnc-codeblock"><em>spindle[0].m19_synch</em>    <em>MNS_SNS </em>              <em>0x00000008</em></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">Example: spindel[0].m5_synch   0x00020002</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="158472587"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00043</strong></p>
+</td><td><p><span class="index-entry" id="ID0EYGFK"></span><strong>Synchronisation type for M19</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>When the M19 function is used, the synchronisation type must be defined for the spindles used. The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>spindel[i].m19_synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See Spindle-specific synchronisation types</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: For a (position-controlled) spindle 'S1' the spindle-specific M function M19 is assigned the synchronisation type MNS_SNS. The PLC is also informed.</p>
+<div class="cnc-codeblock"><em>spindel[0].bezeichnung</em>       <em>S1</em></div>
+<div class="cnc-codeblock"><em>spindle[0].log_achs_no</em>        <em>6</em></div>
+<div class="cnc-codeblock"><em>spindel[0].s_synch</em>      <em>MOS</em>                          <em>0x00000001</em></div>
+<div class="cnc-codeblock"><em>spindel[0].m3_synch     PLC_INFO | MVS_SVS    0x00020002</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m4_synch</em>     <em>PLC_INFO | MVS_SNS </em>   <em>0x00020004</em></div>
+<div class="cnc-codeblock"><em>spindle[0].m5_synch</em>     <em>PLC_INFO | MVS_SVS </em>   <em>0x00020002</em></div>
+<div class="cnc-codeblock"><strong>spindel[0].m19_synch    MNS_SNS               0x00000008</strong></div>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock"><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span></div>
+<div class="cnc-codeblock">Example: spindel[0].m19_synch   0x00000008</div>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><h2 class="subheading">
+          <strong>Gear change</strong>
+        </h2><p>Gear changing is only possible for the main spindle</p><div class="textmodule" id="156600459"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00052</strong></p></td><td><p><span class="index-entry" id="ID0ELNFK"></span><strong>Enable mechanical gear change of main spindle</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter enables or disables gear changes for the main spindle.</p></td></tr><tr><td><p>Parameter</p></td><td><p>main_spindle_gear_change</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0: Spindle gear changes disabled for the main spindle</p><p>1: Spindle gear changes enabled for the main spindle</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>The M functions to select the gear speeds of the main spindle M40–45 are activated by the parameter P-CHAN-00052 in the channel parameter list. The M functions M40–45 can be freely used if gear changes are disabled.</p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156657931"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00074</strong></p></td><td><p><span class="index-entry" id="ID0EOQFK"></span><strong>Direction of range selection for spindle gear change</strong></p></td></tr><tr><td><p>Description</p></td><td><p>This parameter defines whether the lower or the higher gear range is selected when speed ranges overlap. If 'range_way' = 0 the search starts from the lowest speed range, if 'range_way' &gt; 0 from the highest. The correct speed (gear) range is the one where the programmed spindle speed is first found.</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].range_way</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ≤ range_way &lt; MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: The search starts from the lowest speed range.</p><p><em>spindel[0].range_way   0   (from bottom to top)</em></p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156675723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00004</strong></p></td><td><p><span class="index-entry" id="ID0ESTFK"></span><strong>Automatic range selection for spindle gear change</strong></p></td></tr><tr><td><p>Description</p></td><td><p>If the spindle gear range is to be be automatically determined by the NC kernel, this parameter must be set to 1. In this case the M functions M40 to M45 need not be programmed. This means that the correct gear range is determined implicitly by the programmed speed (S word).</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].autom_range</p></td></tr><tr><td><p>Data type</p></td><td><p>BOOLEAN</p></td></tr><tr><td><p>Data range</p></td><td><p>0/1</p></td></tr><tr><td><p>Dimension</p></td><td><p>----</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: The automatic range selection is enabled.</p><p><em>spindel[0].autom_range</em> <em>1</em></p></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156680715"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00058</strong></p></td><td><p><span class="index-entry" id="ID0EYWFK"></span><strong>Minimum spindle speed of a speed range (spindle gear change)</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The speed ranges of a spindle may be defined with or without overlap. If one range is not used, the corresponding values must be set to zero in the table.</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].range_table[j].min_speed</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ≤ min_speed ≤ MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>rpm</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: Definition of a speed range table for 6 ranges. Only the first four ranges are used.</p><div class="cnc-codeblock"><em>spindel[0].range_table[0].min_speed</em> <em>50</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[0].max_speed</em> <em>560</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[1].min_speed</em> <em>400</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[1].max_speed</em> <em>800</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[2].min_speed</em> <em>700</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[2].max_speed</em> <em>3360</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[3].min_speed</em> <em>3361</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[3].max_speed</em> <em>4000</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[4].min_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[4].max_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[5].min_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[5].max_speed</em> <em>0</em></div></td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="156685707"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.0cm;"></col><col style="width: 15.0cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00055</strong></p></td><td><p><span class="index-entry" id="ID0EJ2FK"></span><strong>Maximum spindle speed of a speed range (spindle gear change)</strong></p></td></tr><tr><td><p>Description</p></td><td><p>The speed ranges of a spindle may be defined with or without overlap. If one range is not used, the corresponding values must be set to zero in the table.</p></td></tr><tr><td><p>Parameter</p></td><td><p>spindel[i].range_table[j].max_speed</p></td></tr><tr><td><p>Data type</p></td><td><p>UNS16</p></td></tr><tr><td><p>Data range</p></td><td><p>0 ≤ max_speed ≤ MAX(UNS16)</p></td></tr><tr><td><p>Dimension</p></td><td><p>rpm</p></td></tr><tr><td><p>Default value</p></td><td><p>0</p></td></tr><tr><td><p>Remarks</p></td><td><p>Parameterisation example: Definition of a speed range table for 6 ranges. Only the first four ranges are used.</p><div class="cnc-codeblock"><em>spindel[0].range_table[0].min_speed</em> <em>50</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[0].max_speed</em> <em>560</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[1].min_speed</em> <em>400</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[1].max_speed</em> <em>800</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[2].min_speed</em> <em>700</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[2].max_speed</em> <em>3360</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[3].min_speed</em> <em>3361</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[3].max_speed</em> <em>4000</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[4].min_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[4].max_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[5].min_speed</em> <em>0</em></div><div class="cnc-codeblock"><em>spindel[0].range_table[5].max_speed</em> <em>0</em></div></td></tr></tbody></table></div><h2 class="subheading">
+          <strong>Synchronous operation</strong>
+        </h2><div class="textmodule" id="156690443"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00038</strong></p>
+</td><td><p><span class="index-entry" id="ID0EBAGK"></span><strong>Logical axis number of the slave axis (synchronous operation)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines an axis as the slave axis. The logical axis number P-CHAN-00035 must then be specified.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>synchro_data.koppel_gruppe[i].paar[j].log_achs_nr_slave</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 ... MAX(UNS16)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: The axis with the logical number 3 is defined in the coupled axis pair[1] within the coupled axis group[0] as slave axis.</p>
+<p><em>synchro_data.koppel_gruppe[0].paar[1].log_achs_nr_slave 3</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156695435"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00037</strong></p>
+</td><td><p><span class="index-entry" id="ID0E2EGK"></span><strong>Logical axis number of the master axis (synchronous operation)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines an axis as the master axis. The logical axis number P-CHAN-00035 must then be specified.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>synchro_data.koppel_gruppe[i].paar[j].log_achs_nr_master</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>1 ... MAX(UNS16)</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example: The axis with the logical number 1 is defined in the coupled axis pair[1] within the coupled axis group[0] as the master axis.</p>
+<p><em>synchro_data.koppel_gruppe[0].paar[1].log_achs_nr_master 1</em></p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="156713227"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00061</strong></p>
+</td><td><p><span class="index-entry" id="ID0EVJGK"></span><strong>Mode of the coupled axis pair (synchronous operation)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Since spindle axes can be coupled in addition to the synchronous operation of path axes, the type of coupling must be specified for each pair. The coupling type must therefore be entered in this parameter.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>synchro_data.koppel_gruppe[i].paar[j].mode</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>0: Coupled axis pair consists of path axes</p>
+<p>1: Coupled axis pair consists of spindle axes</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>0</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p>Parameterisation example:</p>
+<p>The coupled axis pair [0] within the coupled axis group [0] consists of path axes (mode 0)</p>
+<p>The coupled axis pair [1] within the coupled axis group [0] consists of spindle axes (mode 1).</p>
+<div class="cnc-codeblock"><em>#synchro_data.koppel_gruppe[0].paar[0].log_achs_nr_slave 4</em></div>
+<div class="cnc-codeblock"><em>#synchro_data.koppel_gruppe[0].paar[0].log_achs_nr_master 1</em></div>
+<div class="cnc-codeblock"><strong>#synchro_data.koppel_gruppe[0].paar[0].mode 0</strong></div>
+<div class="cnc-codeblock"><em>#synchro_data.koppel_gruppe[0].paar[1].log_achs_nr_slave 11</em></div>
+<div class="cnc-codeblock"><em>#synchro_data.koppel_gruppe[0].paar[1].log_achs_nr_master 6</em></div>
+<div class="cnc-codeblock"><strong>#synchro_data.koppel_gruppe[0].paar[1].mode 1</strong></div>
+</td></tr></tbody></table></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a><a href="ms-xhelp:///?Id=beckhoff-3cd6-4952-963d-943958bb93bf"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

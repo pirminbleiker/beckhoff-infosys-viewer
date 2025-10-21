@@ -1,0 +1,47 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="118227723" /><meta name="releaseid" content="118227723" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Example of a table</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Example of a table" /><meta name="Microsoft.Help.Id" content="beckhoff-0b75-4118-b44c-4868b5258466" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7df3-4092-bb85-3b6bbefa5de8" /><meta name="Microsoft.Help.TOCOrder" content="27901" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Example of a table" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Example of a table" /><meta name="Microsoft.Help.Keywords" content="Mapping of the weighting table on the structure of the axis parameters:" /><meta name="System.Keywords" content="Mapping of the weighting table on the structure of the axis parameters:" /><meta name="Description" content="Example of a table" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="118227723" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="118227723" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-118227723"><h1 class="heading" style="color:black;">Example of a table</h1><p><strong>Basis is the following table of dynamic weighting values with 6 rows:</strong></p><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 1.50cm;"></col><col style="width: 4.25cm;"></col><col style="width: 4.00cm;"></col><col style="width: 4.00cm;"></col><col style="width: 4.25cm;"></col></colgroup><tbody><tr><td><p><strong>Index</strong></p>
+</td><td><p><strong>Path limit value</strong></p>
+<p><strong>path_limit [0.1µm]</strong></p>
+<p><strong>(range limits)</strong></p>
+</td><td><p><strong>Weighting factor</strong></p>
+<p><strong>velocity_fact [0.1%]</strong></p>
+</td><td><p><strong>Weighting factor</strong></p>
+<p><strong>acceleration_fact [0.1%]</strong></p>
+</td><td><p><strong>Weighting factor</strong></p>
+<p><strong>ramp_time_fact [0.1%]</strong></p>
+</td></tr><tr><td><p>0</p>
+</td><td><p>10000</p>
+<p>(0-10000)</p>
+</td><td><p>100</p>
+</td><td><p>1000</p>
+</td><td><p>1000</p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>20000</p>
+<p>(10000-20000)</p>
+</td><td><p>200</p>
+</td><td><p>900</p>
+</td><td><p>1500</p>
+</td></tr><tr><td><p>2</p>
+</td><td><p>40000</p>
+<p>(20000-40000)</p>
+</td><td><p>300</p>
+</td><td><p>800</p>
+</td><td><p>2000</p>
+</td></tr><tr><td><p>3</p>
+</td><td><p>80000</p>
+<p>(40000-80000)</p>
+</td><td><p>400</p>
+</td><td><p>700</p>
+</td><td><p>3000</p>
+</td></tr><tr><td><p>4</p>
+</td><td><p>160000</p>
+<p>(80000-160000)</p>
+</td><td><p>500</p>
+</td><td><p>600</p>
+</td><td><p>4000</p>
+</td></tr><tr><td><p>5</p>
+</td><td><p>200000000</p>
+<p>(160000-200000000)</p>
+</td><td><p>1000</p>
+</td><td><p>500</p>
+</td><td><p>5000</p>
+</td></tr></tbody></table><h2 class="subheading"><strong>Mapping of the weighting table on the structure of the axis parameters:</strong></h2><div class="cnc-codeblock"># Axis dependent dynamic weighting</div><div class="cnc-codeblock"># ================================</div><div class="cnc-codeblock">dynamic_weighting.enable 1 0:not active 1:active</div><div class="cnc-codeblock">#</div><div class="cnc-codeblock">dynamic_weighting.param[0].path_limit 10000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[0].velocity_fact 100 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[0].acceleration_fact 1000 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[0].ramp_time_fact 1000 [0.1%] </div><div class="cnc-codeblock"></div><div class="cnc-codeblock">dynamic_weighting.param[1].path_limit 20000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[1].velocity_fact 200 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[1].acceleration_fact 900 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[1].ramp_time_fact 1500 [0.1%]</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">dynamic_weighting.param[2].path_limit 40000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[2].velocity_fact 300 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[2].acceleration_fact 800 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[2].ramp_time_fact 2000 [0.1%]</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">dynamic_weighting.param[3].path_limit 80000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[3].velocity_fact 400 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[3].acceleration_fact 700 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[3].ramp_time_fact 3000 [0.1%]</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">dynamic_weighting.param[4].path_limit 160000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[4].velocity_fact 500 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[4].acceleration_fact 600 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[4].ramp_time_fact 4000 [0.1%]</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">dynamic_weighting.param[5].path_limit 200000000 [0.1µm]</div><div class="cnc-codeblock">dynamic_weighting.param[5].velocity_fact 1000 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[5].acceleration_fact 500 [0.1%]</div><div class="cnc-codeblock">dynamic_weighting.param[5].ramp_time_fact 5000 [0.1%]</div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

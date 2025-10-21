@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="148964235" /><meta name="releaseid" content="148964235" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Synchronisation type of tool request (P-CHAN-00086)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Synchronisation type of tool request (P-CHAN-00086)" /><meta name="Microsoft.Help.Id" content="beckhoff-f880-491c-860a-668dfbef0655" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-6284-4e02-912b-a1c0d8ebcb23" /><meta name="Microsoft.Help.TOCOrder" content="26505" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-chan-00086" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-chan-00086" /><meta name="Microsoft.Help.Keywords" content="Synchronisation" /><meta name="Microsoft.Help.Keywords" content="type" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="tool" /><meta name="Microsoft.Help.Keywords" content="request" /><meta name="Microsoft.Help.Keywords" content="(P-CHAN-00086)" /><meta name="System.Keywords" content="Synchronisation" /><meta name="System.Keywords" content="type" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="tool" /><meta name="System.Keywords" content="request" /><meta name="System.Keywords" content="(P-CHAN-00086)" /><meta name="Description" content="This parameter defines the synchronisation type of a tool request (T function) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Channel parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="148964235" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="148964235" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2c50-49f5-a2af-214ef06c4506">TF5200 | Channel parameters</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-148964235"><h1 class="heading" style="color:black;">Synchronisation type of tool request (P-CHAN-00086)</h1><div class="metalist"></div><div class="textmodule" id="155737739"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 13.31cm;"></col></colgroup><tbody><tr><td><p><strong>P-CHAN-00086</strong></p>
+</td><td><p><span class="index-entry" id="ID0EPFFO"></span><strong>Synchronisation type of tool request (T function)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>This parameter defines the synchronisation type of a tool request (T function). The synchronisation type is defined as a string constant or a hexadecimal value.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td><p>tool.synch</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td><p>See figure below</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td><p>NO_SYNCH</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td><p><em>werkzeug.synch (Old syntax)</em></p>
+<p><em>Example</em></p>
+<p><em>tool.synch????</em>MNS_SNS?????0x00000008<em></em></p>
+<p><em></em></p>
+<p><span class="variable">Note: Programming a UNS32 variable is permissible for downward compatibility reasons.</span> </p>
+<p>Example:<em> tool.synch????</em> 0x00000008</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="437235211"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.00cm;"></col><col style="width: 2.37cm;"></col><col style="width: 10.88cm;"></col></colgroup><tbody><tr><td><p><strong>Constant</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>NO_SYNCH</p>
+</td><td><p>0x00000000</p>
+</td><td><p>No output of T function to PLC</p>
+</td></tr><tr><td><p>MOS</p>
+</td><td><p>0x00000001</p>
+</td><td><p>Output of T function to PLC without synchronisation</p>
+</td></tr><tr><td><p>MVS_SVS</p>
+</td><td><p>0x00000002</p>
+</td><td><p>Output of T function to PLC before motion block,<br />synchronisation before motion block</p>
+</td></tr><tr><td><p>MVS_SNS</p>
+</td><td><p>0x00000004</p>
+</td><td><p>Output of T function to PLC before motion block,<br />synchronisation after motion block</p>
+</td></tr><tr><td><p>MNS_SNS</p>
+</td><td><p>0x00000008</p>
+</td><td><p>Output of T function to PLC after motion block,<br />synchronisation after motion block</p>
+</td></tr><tr><td><p>MNE_SNS</p>
+</td><td><p>0x00000020</p>
+</td><td><p>Output of T function to PLC after (measurement) event,<br />synchronisation after motion block<br />(for edge banding option only)</p>
+</td></tr><tr><td><p>BWD_SYNCH</p>
+</td><td><p>0x00400000</p>
+</td><td><p>Synchronisation of T function during backward motion with MVS_SVS</p>
+</td></tr><tr><td><p>FWD_SYNCH</p>
+</td><td><p>0x00800000</p>
+</td><td><p>Synchronisation of T function during 'Simulated forward motion' with the associated synchronisation type</p>
+</td></tr><tr><td><p>FAW_SYNCH</p>
+</td><td><p>0x10000000</p>
+</td><td><p>Stop of decoding (Flush and Wait): Output of T function to PLC and stop of program decoding at block end until all NC blocks in NC channel are completed. FAW_SYNCH can be set in addition to other synchronisation types. T functions with FAW_SYNCH may not be used during active tool radius compensation (TRC), polynomial contouring and HSC mode.</p>
+</td></tr></tbody></table></div><p><strong>For examples, see section </strong><a href="ms-xhelp:///?Id=beckhoff-6de1-46c5-b068-f3fd801f8c7a">Synchronisation types of M functions</a><strong>.</strong></p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-f880-491c-860a-668dfbef0655"></a><a href="ms-xhelp:///?Id=beckhoff-f880-491c-860a-668dfbef0655"></a><a href="ms-xhelp:///?Id=beckhoff-6de1-46c5-b068-f3fd801f8c7a"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

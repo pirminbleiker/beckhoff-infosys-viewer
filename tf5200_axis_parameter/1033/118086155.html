@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="118086155" /><meta name="releaseid" content="118086155" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Name of drive functions in NC program (P-AXIS-00396)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Name of drive functions in NC program (P-AXIS-00396)" /><meta name="Microsoft.Help.Id" content="beckhoff-1cf9-4260-8315-3d1e18a9781e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ce42-455b-8cbd-188ff597c894" /><meta name="Microsoft.Help.TOCOrder" content="27764" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00396" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00396" /><meta name="Microsoft.Help.Keywords" content="Name" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="drive" /><meta name="Microsoft.Help.Keywords" content="functions" /><meta name="Microsoft.Help.Keywords" content="in" /><meta name="Microsoft.Help.Keywords" content="NC" /><meta name="Microsoft.Help.Keywords" content="program" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00396)" /><meta name="System.Keywords" content="Name" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="drive" /><meta name="System.Keywords" content="functions" /><meta name="System.Keywords" content="in" /><meta name="System.Keywords" content="NC" /><meta name="System.Keywords" content="program" /><meta name="System.Keywords" content="(P-AXIS-00396)" /><meta name="Description" content="This parameter defines the name by which the drive function is activated by the keyword KEY in the #DRIVE command in the NC program ([PROG]) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="118086155" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="118086155" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-118086155"><h1 class="heading" style="color:black;">Name of drive functions in NC program (P-AXIS-00396)</h1><div class="metalist"></div><div class="textmodule" id="151379979"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00396</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EJ4BT"></span><strong>Name of drive functions in NC program</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines the name by which the drive function is activated by the keyword KEY in the #DRIVE command in the NC program ([PROG]).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.function[i].id</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>Maximum of 29 characters</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p><span class="variable"> *</span> </p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p><strong>Example:</strong></p>
+<p>The ID 'TORQLIMIT' is defined for a drive function.</p>
+<div class="cnc-codeblock"></div>
+<div class="cnc-codeblock">antr.function[0].id????????<strong>TORQLIMIT</strong></div>
+<div class="cnc-codeblock"></div>
+<p>In the NC program this drive function can then be addressed by the command?</p>
+<p>?????????#DRIVE WR SYN [AX=... KEY=<strong>TORQLIMIT</strong> VAL=? ]</p>
+<p>...</p>
+<p><span class="variable">* Note: The default value of variables is a blank string.</span> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1cf9-4260-8315-3d1e18a9781e"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

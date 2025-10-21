@@ -1,0 +1,46 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="1358000651" /><meta name="releaseid" content="1358000651" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Mailbox</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Mailbox" /><meta name="Microsoft.Help.Id" content="beckhoff-879d-401e-8840-e3ca088f3566" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-eafa-40b8-ab87-5a793c5f2a3f" /><meta name="Microsoft.Help.TOCOrder" content="7000" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Mailbox" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Mailbox" /><meta name="Microsoft.Help.Keywords" content="Mailbox Configuration" /><meta name="Microsoft.Help.Keywords" content="Mailbox Polling" /><meta name="Microsoft.Help.Keywords" content="ADS Info" /><meta name="System.Keywords" content="Mailbox Configuration" /><meta name="System.Keywords" content="Mailbox Polling" /><meta name="System.Keywords" content="ADS Info" /><meta name="Description" content="If the EtherCAT slave supports one or more mailbox protocols, the additional &quot;Mailbox&quot; entry is displayed in the &quot;Advanced Settings&quot; dialog tree ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="I/O" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="1358000651" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="1358000651" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-556a-4fbc-9da2-fd45ed62ac3e"><span>TwinCAT 3 | I/O</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-1358000651"><h1 class="heading" style="color:black;">Mailbox</h1><p>If the EtherCAT slave supports one or more mailbox protocols, the additional "Mailbox" entry is displayed in the "Advanced Settings" dialog tree. Under "Mailbox", "CoE" and "FoE" you can make changes to the configuration of the mailbox.</p><p>The "Mailbox" dialog displays the default settings from the EtherCAT slave information file.</p><figure class="img_original"><img src="/tc3_io_intro/1033/Images/png/1358268427__en-US__Web.png" width="1053" height="696" alt="17106298" /></figure><h2 class="subheading">Mailbox Configuration</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.7%;"></col><col style="width: 74.2%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Special Bootstrap Configuration</p>
+</td><td>
+<p class="text-left">Normal: For process data traffic or mailbox protocols.</p>
+<p class="text-left">Bootstrap: For firmware download.</p>
+</td></tr><tr><td>
+<p class="text-left">Out Addr (hex)</p>
+</td><td>
+<p class="text-left">Physical start address of the output mailbox in the slave controller.</p>
+</td></tr><tr><td>
+<p class="text-left">In Addr (hex)</p>
+</td><td>
+<p class="text-left">Physical start address of the input mailbox in the slave controller.</p>
+</td></tr><tr><td>
+<p class="text-left">Out Size == In Size</p>
+</td><td>
+<p class="text-left">If you check this checkbox, Out Size and In Size are the same.</p>
+</td></tr><tr><td>
+<p class="text-left">Out Size (hex)</p>
+</td><td>
+<p class="text-left">Size of the output mailbox in bytes.</p>
+</td></tr><tr><td>
+<p class="text-left">In Size (hex)</p>
+</td><td>
+<p class="text-left">Size of the input mailbox in bytes.</p>
+</td></tr><tr><td>
+<p class="text-left">Mailbox Data Link Layer</p>
+</td><td>
+<p class="text-left">If this checkbox is checked, errors in the communication are handled. This function must be supported by the slave.</p>
+</td></tr><tr><td>
+<p class="text-left">Show Messages</p>
+</td><td>
+<p class="text-left">If this checkbox is checked, corresponding error messages are displayed.</p>
+</td></tr></tbody></table><h2 class="subheading">Mailbox Polling</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.7%;"></col><col style="width: 74.2%;"></col></colgroup><tbody><tr><td>
+<p class="text-left">Cyclic</p>
+</td><td>
+<p class="text-left">If this checkbox is selected, the master cyclically reads the mailbox of the EtherCAT slave.</p>
+</td></tr><tr><td>
+<p class="text-left">Cycle Time (ms)</p>
+</td><td>
+<p class="text-left">If the "Cyclic" checkbox is checked, this value indicates how often the master reads the mailbox of the EtherCAT slave.</p>
+</td></tr><tr><td>
+<p class="text-left">State Change</p>
+</td><td>
+<p class="text-left">If this checkbox is selected, the master checks a status bit of the slave in order to determine whether unread data are available in the mailbox. In this case the master reads the mailbox. This mode is more efficient than cyclic mode, because the master can check the state of the mailboxes of several EtherCAT slaves with a single EtherCAT command (LRD).</p>
+</td></tr></tbody></table><h2 class="subheading">ADS Info</h2><p>ADS identification of the EtherCAT slave.</p><ul class="list"><li value="1">The ADS-Net-ID is the same as the Net-ID of the EtherCAT device.</li><li value="2">The ADS port is the same as the fixed address of the EtherCAT device. See "EtherCAT Addr".</li></ul><p>With the help of ADS you can communicate with the mailbox of the EtherCAT slave (for example SDO Upload Request).</p></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

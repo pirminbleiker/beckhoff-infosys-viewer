@@ -1,0 +1,470 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408215819" /><meta name="releaseid" content="9408215819" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsSessionBase Class</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsSessionBase Class" /><meta name="Microsoft.Help.Id" content="beckhoff-162b-4fe5-a74e-e65b98d5d5fb" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-5218-4bcb-a3bf-735d9f16dc76" /><meta name="Microsoft.Help.TOCOrder" content="44553" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsSessionBase Class" /><meta name="Microsoft.Help.F1" content="Class AdsSessionBase" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsSessionBase Class" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Class AdsSessionBase" /><meta name="Microsoft.Help.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Constructors" /><meta name="Microsoft.Help.Keywords" content="Properties" /><meta name="Microsoft.Help.Keywords" content="Methods" /><meta name="Microsoft.Help.Keywords" content="Events" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Inheritance&#xD;&#xA;Hierarchy" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Constructors" /><meta name="System.Keywords" content="Properties" /><meta name="System.Keywords" content="Methods" /><meta name="System.Keywords" content="Events" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Abstract base class for ADS Sessions ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408215819" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408215819" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408215819"><h1 class="heading" style="color:black;">AdsSessionBase Class</h1><p>Abstract base class for ADS Sessions.</p><div class="textmodule" id="9414670859"><h2 class="subheading">Inheritance
+Hierarchy</h2><p>
+          <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">System.Object</a>
+          <br />
+  <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">TwinCAT.Session</a><br />
+    TwinCAT.Ads.AdsSessionBase<br />
+      <a href="ms-xhelp:///?Id=beckhoff-8efa-4270-8542-5a7bd20da8be">TwinCAT.Ads.AdsSession</a><br /><strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads (in TwinCAT.Ads.dll)
+Version: 6.0.328+39e3229
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c"></a><a href="ms-xhelp:///?Id=beckhoff-8efa-4270-8542-5a7bd20da8be"></a><a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76"></a></div></div><h2 class="subheading">Syntax</h2><div class="textmodule" id="9414671883"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public abstract class AdsSessionBase : Session, <br />    IAdsSession, ISession, IConnectionStateProvider, ISymbolServerProvider</pre><p>The AdsSessionBase type exposes
+the following members.</p></div><div class="textmodule" id="9414673675"><h2 class="subheading">Constructors</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="25862739" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5f94-48e9-b350-96f448fe3e69">AdsSessionBase</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Initializes a new instance of the AdsSessionBase class.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5f94-48e9-b350-96f448fe3e69"></a></div></div><div class="textmodule" id="9414674699"><h2 class="subheading">Properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="31438060" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1a9e-48cc-a3cd-a505366374e4">Address</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the target address of the AdsSessionBase</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="14507090" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b92a-4ee1-9718-05531eea02b9">AddressSpecifier</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the communication endpoint address string
+representation.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="63454949" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5d47-4744-b6fb-dd645fa3032e">Connection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the connection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="34223630" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="39577214" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ab0c-4353-8c98-0ba25295e370">ConnectionState</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the current Connection state of the
+<a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="20650606" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ac53-4513-9f35-88f739bc1fc1">Disposed</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a> is
+disposed.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="51637727" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-ee19-446d-a5e0-f36bfadbec68">EstablishedAt</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the UTC time when the session was
+established.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="62086362" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bbbf-407b-b05a-da9f235ca68a">Id</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Session Identifier
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="21906353" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-afae-4dd7-a9c1-9e90ff880a2f">IsConnected</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets a value indicating whether this instance
+is connected.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="62939451" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-cbb2-4ad1-958a-060a58928a83">Logger</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the logger interface or null.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="29584155" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-62be-41e9-b527-6fd60850b16f">Name</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name of the session
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="64930809" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-5b1c-46db-9404-5dbb279f906b">NetId</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the NetId of the Session</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="47506374" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-91a7-44cd-855a-8dea5420ac4a">Owner</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Session owner.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="24904187" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-20c5-4d04-a5e7-2acab1457d3c">Port</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Ams Port of the Session</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="22811098" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1b52-445f-8c98-f735d4ab94e1">Settings</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the settings of the
+Session/Connection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="3973290" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-d465-43bf-94a4-21872dc4b856">Statistics</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the Communication / Session
+statistics.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665729419__Web.gif" alt="35759613" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-bc16-4a0b-80b2-73edb2980b0c">SymbolServer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the symbol server.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1a9e-48cc-a3cd-a505366374e4"></a><a href="ms-xhelp:///?Id=beckhoff-b92a-4ee1-9718-05531eea02b9"></a><a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c"></a><a href="ms-xhelp:///?Id=beckhoff-5d47-4744-b6fb-dd645fa3032e"></a><a href="ms-xhelp:///?Id=beckhoff-ab0c-4353-8c98-0ba25295e370"></a><a href="ms-xhelp:///?Id=beckhoff-ac53-4513-9f35-88f739bc1fc1"></a><a href="ms-xhelp:///?Id=beckhoff-ee19-446d-a5e0-f36bfadbec68"></a><a href="ms-xhelp:///?Id=beckhoff-bbbf-407b-b05a-da9f235ca68a"></a><a href="ms-xhelp:///?Id=beckhoff-afae-4dd7-a9c1-9e90ff880a2f"></a><a href="ms-xhelp:///?Id=beckhoff-62be-41e9-b527-6fd60850b16f"></a><a href="ms-xhelp:///?Id=beckhoff-5b1c-46db-9404-5dbb279f906b"></a><a href="ms-xhelp:///?Id=beckhoff-91a7-44cd-855a-8dea5420ac4a"></a><a href="ms-xhelp:///?Id=beckhoff-20c5-4d04-a5e7-2acab1457d3c"></a><a href="ms-xhelp:///?Id=beckhoff-1b52-445f-8c98-f735d4ab94e1"></a><a href="ms-xhelp:///?Id=beckhoff-d465-43bf-94a4-21872dc4b856"></a><a href="ms-xhelp:///?Id=beckhoff-bc16-4a0b-80b2-73edb2980b0c"></a><a href="ms-xhelp:///?Id=beckhoff-cbb2-4ad1-958a-060a58928a83"></a></div></div><div class="textmodule" id="9414675723"><h2 class="subheading">Methods</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="53401069" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b189-43bb-8347-85e627d2042f">Close</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Closes this <a href="ms-xhelp:///?Id=beckhoff-2216-499e-9afc-a9b5179bfcf3">ISession</a>
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="10847578" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6fda-449b-a836-454b728d53ca">Connect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects the session.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="30519341" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-746f-43c9-a903-889d9fafca7e">ConnectAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Connects the session.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="6238615" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2545-4018-8c44-0798bb0c6f6a">Disconnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Disconnects the session from the target.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="56147537" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-51b5-4667-946c-beaa05f243fe">Dispose.</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Performs application-defined tasks associated
+with freeing, releasing, or resetting unmanaged resources.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="35565788" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2175-47a2-bfad-7e3ce42f5e36">Dispose(Boolean)</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Releases unmanaged and - optionally - managed
+resources.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-a055-4629-ac10-1d49b28f5ce6">Session.Dispose(Boolean)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="51656642" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-6ca8-408f-b8c5-4676c371ec23">EnsureConnection</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Ensures, that the <a href="ms-xhelp:///?Id=beckhoff-2216-499e-9afc-a9b5179bfcf3">ISession</a> is
+connected and returns the <a href="ms-xhelp:///?Id=beckhoff-a1eb-4bc7-beb6-26ed142b9375">IConnection</a>
+object.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="62256594" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.equals#system-object-equals(system-object)">Equals</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Determines whether the specified object is
+equal to the current object.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="23438439" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1602-4f1b-83a6-0a2a067a49fa">Finalize</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Finalizes an instance of the AdsSessionBase class.
+(Overrides <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.finalize#system-object-finalize">Object.Finalize.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="9619360" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gethashcode#system-object-gethashcode">GetHashCode</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Serves as the default hash function.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="19465384" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-a99e-4c62-a9a5-e6d72bbbe165">GetSessionName</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the name/string identifier of the
+session.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-38e1-4533-95b5-02a7deaed333">Session.GetSessionName.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="40970735" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.gettype#system-object-gettype">GetType</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Gets the <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.type">Type</a> of the current
+instance.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="33192303" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object.memberwiseclone#system-object-memberwiseclone">MemberwiseClone</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Creates a shallow copy of the current <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.
+(Inherited from <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.object">Object</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="30295271" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0e93-459c-bca7-419ab7eb20cd">OnConnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function connecting the Session.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-21f2-4c08-a024-f416bd2d3a39">Session.OnConnect(Boolean)</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="4221985" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b741-4758-b935-6a38cddbf645">OnConnectAsync</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function connecting the Session.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="37997871" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8e56-4bee-b1cb-a415fb62f407">OnConnectionStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handles the [E:ConnectionStateChanged] event.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="6436520" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-417d-4fbb-b570-8cadfbfdad5e">OnCreateSymbolServer</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function creating the symbol server
+object.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-ce77-406a-8583-adc610223a27">Session.OnCreateSymbolServer.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="57928687" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-48a7-4a49-92d5-4881870756d7">OnDisconnect</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function disconnecting the
+session.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-80dc-4749-a5fd-393fa1dc3e31">Session.OnDisconnect.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665727755__Web.gif" alt="51596140" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-8b41-4616-8ab7-6837df42b7a6">OnGetAddress</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Handler function getting the address of the
+session.
+(Overrides <a href="ms-xhelp:///?Id=beckhoff-7216-4a5b-a6d1-e2b44e99a13d">Session.OnGetAddress.</a>.)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665726091__Web.gif" alt="61712080" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-dd6e-465f-b860-e67f9c4c155e">ToString</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Returns a <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.string">String</a> that represents this
+instance.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b189-43bb-8347-85e627d2042f"></a><a href="ms-xhelp:///?Id=beckhoff-2216-499e-9afc-a9b5179bfcf3"></a><a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c"></a><a href="ms-xhelp:///?Id=beckhoff-6fda-449b-a836-454b728d53ca"></a><a href="ms-xhelp:///?Id=beckhoff-2545-4018-8c44-0798bb0c6f6a"></a><a href="ms-xhelp:///?Id=beckhoff-51b5-4667-946c-beaa05f243fe"></a><a href="ms-xhelp:///?Id=beckhoff-2175-47a2-bfad-7e3ce42f5e36"></a><a href="ms-xhelp:///?Id=beckhoff-a055-4629-ac10-1d49b28f5ce6"></a><a href="ms-xhelp:///?Id=beckhoff-1602-4f1b-83a6-0a2a067a49fa"></a><a href="ms-xhelp:///?Id=beckhoff-a99e-4c62-a9a5-e6d72bbbe165"></a><a href="ms-xhelp:///?Id=beckhoff-38e1-4533-95b5-02a7deaed333"></a><a href="ms-xhelp:///?Id=beckhoff-0e93-459c-bca7-419ab7eb20cd"></a><a href="ms-xhelp:///?Id=beckhoff-21f2-4c08-a024-f416bd2d3a39"></a><a href="ms-xhelp:///?Id=beckhoff-417d-4fbb-b570-8cadfbfdad5e"></a><a href="ms-xhelp:///?Id=beckhoff-ce77-406a-8583-adc610223a27"></a><a href="ms-xhelp:///?Id=beckhoff-48a7-4a49-92d5-4881870756d7"></a><a href="ms-xhelp:///?Id=beckhoff-80dc-4749-a5fd-393fa1dc3e31"></a><a href="ms-xhelp:///?Id=beckhoff-8b41-4616-8ab7-6837df42b7a6"></a><a href="ms-xhelp:///?Id=beckhoff-7216-4a5b-a6d1-e2b44e99a13d"></a><a href="ms-xhelp:///?Id=beckhoff-6ca8-408f-b8c5-4676c371ec23"></a><a href="ms-xhelp:///?Id=beckhoff-a1eb-4bc7-beb6-26ed142b9375"></a><a href="ms-xhelp:///?Id=beckhoff-8e56-4bee-b1cb-a415fb62f407"></a><a href="ms-xhelp:///?Id=beckhoff-dd6e-465f-b860-e67f9c4c155e"></a><a href="ms-xhelp:///?Id=beckhoff-746f-43c9-a903-889d9fafca7e"></a><a href="ms-xhelp:///?Id=beckhoff-b741-4758-b935-6a38cddbf645"></a></div></div><div class="textmodule" id="9414676747"><h2 class="subheading">Events</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 10.9%;"></col><col style="width: 19.3%;"></col><col style="width: 69.6%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left"> </p>
+                </th><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/gif/9007208665734411__Web.gif" alt="18537812" />
+                  </p>
+                  <p class="text-left">
+                    <img style="vertical-align: baseline;" src="/tc3_ads.net/1033/Images/png/9007208665732747__Web.png" alt="32622585" />
+                  </p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1c05-4575-b43f-3a95c76d28d1">ConnectionStateChanged</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Occurs when connection status of the <a href="ms-xhelp:///?Id=beckhoff-3ff8-4340-8048-7ac5114888de">IConnectionStateProvider</a>
+has been changed.
+(Inherited from <a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c">Session</a>.)</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1c05-4575-b43f-3a95c76d28d1"></a><a href="ms-xhelp:///?Id=beckhoff-3ff8-4340-8048-7ac5114888de"></a><a href="ms-xhelp:///?Id=beckhoff-7a69-43ca-87ee-3e8aef34f25c"></a></div></div><div class="textmodule" id="9414677771"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76"></a></div></div><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-5f94-48e9-b350-96f448fe3e69">AdsSessionBase Constructor</a></li><li><a href="ms-xhelp:///?Id=beckhoff-444b-4637-840d-0ea4b30fba28">AdsSessionBase Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-1da7-4502-a929-343b06a735a5">AdsSessionBase Methods</a></li><li><a href="ms-xhelp:///?Id=beckhoff-ab2c-41a2-851e-a1a282687c66">AdsSessionBase Events</a></li></ul></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

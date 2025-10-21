@@ -1,0 +1,269 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5845163915" /><meta name="releaseid" content="13081548171" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Activating and reading Automatic External signals from the robot controller</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Activating and reading Automatic External signals from the robot controller" /><meta name="Microsoft.Help.Id" content="beckhoff-f110-40bf-83cf-7a528bfd9201" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-c36d-4421-b4b8-88c1b9be8e72" /><meta name="Microsoft.Help.TOCOrder" content="19879" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_AutomaticExternal" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_AutomaticExternal" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_AutomaticExternal activates the Automatic External interface and reads the interface signals ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081548171" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081548171" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081548171"><h1 class="heading" style="color:black;">Activating and reading Automatic External signals from the robot controller</h1><h2 class="subheading">Description</h2><p>The function block KRC_AutomaticExternal activates the Automatic External interface and reads the interface signals.</p><p>The function block KRC_AutoStart can be used to simplify use of KRC_AutomaticExternal.</p><p> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-d75d-4ab3-9810-96f5f3d78d3a">Setting KRC_AutomaticExternal inputs automatically</a>)</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="35023851" /></td><td class="info-content"><p class="safety-consequence">The function block requires the Automatic External mode of the robot system. Further information about this functionality is contained in the operating and programming instructions for the KUKA System Software (KSS).
+</p></td></tr></tbody></table><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="46779211" /></td><td class="info-content"><p class="safety-consequence">The function block may only be instanced once per axis group. In the case of multiple instancing, the signals of the most recently called function block are output.
+</p></td></tr></tbody></table><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="435" height="320" viewBox="25 0 435 320"><defs><filter id="fbshadow" height="315" width="360"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_32494840" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_move_enable" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_conf_mess" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_drives_on" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_drives_off" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_ext_start" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_reset" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_enable_t1" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_enable_t2" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_enable_aut" x1="25" y1="165" x2="50" y2="165" stroke="#000000" stroke-width="1" /><line id="l_enable_ext" x1="25" y1="180" x2="50" y2="180" stroke="#000000" stroke-width="1" /><line id="l_valid" x1="410" y1="30" x2="435" y2="30" stroke="#000000" stroke-width="1" /><line id="l_rc_rdy1" x1="410" y1="45" x2="435" y2="45" stroke="#000000" stroke-width="1" /><line id="l_alarm_stop" x1="410" y1="60" x2="435" y2="60" stroke="#000000" stroke-width="1" /><line id="l_user_safe" x1="410" y1="75" x2="435" y2="75" stroke="#000000" stroke-width="1" /><line id="l_peri_rdy" x1="410" y1="90" x2="435" y2="90" stroke="#000000" stroke-width="1" /><line id="l_rob_cal" x1="410" y1="105" x2="435" y2="105" stroke="#000000" stroke-width="1" /><line id="l_io_actconf" x1="410" y1="120" x2="435" y2="120" stroke="#000000" stroke-width="1" /><line id="l_stopmess" x1="410" y1="135" x2="435" y2="135" stroke="#000000" stroke-width="1" /><line id="l_int_e_stop" x1="410" y1="150" x2="435" y2="150" stroke="#000000" stroke-width="1" /><line id="l_pro_act" x1="410" y1="165" x2="435" y2="165" stroke="#000000" stroke-width="1" /><line id="l_appl_run" x1="410" y1="180" x2="435" y2="180" stroke="#000000" stroke-width="1" /><line id="l_pro_move" x1="410" y1="195" x2="435" y2="195" stroke="#000000" stroke-width="1" /><line id="l_on_path" x1="410" y1="210" x2="435" y2="210" stroke="#000000" stroke-width="1" /><line id="l_near_posret" x1="410" y1="225" x2="435" y2="225" stroke="#000000" stroke-width="1" /><line id="l_rob_stopped" x1="410" y1="240" x2="435" y2="240" stroke="#000000" stroke-width="1" /><line id="l_t1" x1="410" y1="255" x2="435" y2="255" stroke="#000000" stroke-width="1" /><line id="l_t2" x1="410" y1="270" x2="435" y2="270" stroke="#000000" stroke-width="1" /><line id="l_aut" x1="410" y1="285" x2="435" y2="285" stroke="#000000" stroke-width="1" /><line id="l_ext" x1="410" y1="300" x2="435" y2="300" stroke="#000000" stroke-width="1" /><rect id="r__krc_automaticexternal_" x="50" y="0" width="360" height="315" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_automaticexternal_" x="230" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_AutomaticExternal </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="move_enable" x="55" y="50" text-anchor="start" fill="#000000">MOVE_ENABLE<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="conf_mess" x="55" y="65" text-anchor="start" fill="#000000">CONF_MESS<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="drives_on" x="55" y="80" text-anchor="start" fill="#000000">DRIVES_ON<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="drives_off" x="55" y="95" text-anchor="start" fill="#000000">DRIVES_OFF<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="ext_start" x="55" y="110" text-anchor="start" fill="#000000">EXT_START<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="reset" x="55" y="125" text-anchor="start" fill="#000000">RESET<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="enable_t1" x="55" y="140" text-anchor="start" fill="#000000">ENABLE_T1<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="enable_t2" x="55" y="155" text-anchor="start" fill="#000000">ENABLE_T2<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="enable_aut" x="55" y="170" text-anchor="start" fill="#000000">ENABLE_AUT<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="enable_ext" x="55" y="185" text-anchor="start" fill="#000000">ENABLE_EXT<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="valid" x="405" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Valid</text><text id="rc_rdy1" x="405" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>RC_RDY1</text><text id="alarm_stop" x="405" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>ALARM_STOP</text><text id="user_safe" x="405" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>USER_SAFE</text><text id="peri_rdy" x="405" y="95" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>PERI_RDY</text><text id="rob_cal" x="405" y="110" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>ROB_CAL</text><text id="io_actconf" x="405" y="125" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>IO_ACTCONF</text><text id="stopmess" x="405" y="140" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>STOPMESS</text><text id="int_e_stop" x="405" y="155" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>INT_E_STOP</text><text id="pro_act" x="405" y="170" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>PRO_ACT</text><text id="appl_run" x="405" y="185" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>APPL_RUN</text><text id="pro_move" x="405" y="200" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>PRO_MOVE</text><text id="on_path" x="405" y="215" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>ON_PATH</text><text id="near_posret" x="405" y="230" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>NEAR_POSRET</text><text id="rob_stopped" x="405" y="245" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>ROB_STOPPED</text><text id="t1" x="405" y="260" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>T1</text><text id="t2" x="405" y="275" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>T2</text><text id="aut" x="405" y="290" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>AUT</text><text id="ext" x="405" y="305" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>EXT</text></g></svg><figcaption>Function block KRC_AutomaticExternal</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 22%;"></col><col style="width: 11%;"></col><col style="width: 22%;"></col><col style="width: 45%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Signal name (robot controller)</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">MOVE_ENABLE</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$MOVE_ENABLE</p>
+                </td><td>
+                  <p class="text-left">TRUE = motion enable for the robot</p>
+                  <p class="text-left">
+                    <strong>Note</strong>: This system variable is monitored by the robot controller in all operating modes.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">CONF_MESS</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$CONF_MESS</p>
+                </td><td>
+                  <p class="text-left">TRUE = acknowledgement of error messages</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DRIVES_ON</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$DRIVES_ON</p>
+                </td><td>
+                  <p class="text-left">TRUE = activation of the robot drives</p>
+                </td></tr><tr><td>
+                  <p class="text-left">DRIVES_OFF</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$DRIVES_OFF</p>
+                </td><td>
+                  <p class="text-left">TRUE = deactivation of the robot drives</p>
+                </td></tr><tr><td>
+                  <p class="text-left">EXT_START</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$EXT_START</p>
+                </td><td>
+                  <p class="text-left">TRUE = start or continuation of robot program execution</p>
+                </td></tr><tr><td>
+                  <p class="text-left">RESET</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">Selects the mxAutomation robot program in the case of a rising edge of the signal and starts it. First, all buffered statements are aborted.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ENABLE_T1</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">TRUE = enabling of T1 mode</p>
+                  <p class="text-left">The signal $MOVE_ENABLE is suppressed in the absence of enabling. The robot cannot be moved.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ENABLE_T2</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">TRUE = enabling of T2 mode</p>
+                  <p class="text-left">The signal $MOVE_ENABLE is suppressed in the absence of enabling. The robot cannot be moved.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ENABLE_AUT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">TRUE = enabling of Automatic mode</p>
+                  <p class="text-left">The signal $MOVE_ENABLE is suppressed in the absence of enabling. The robot cannot be moved.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ENABLE_EXT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">TRUE = enabling of Automatic External mode</p>
+                  <p class="text-left">The signal $MOVE_ENABLE is suppressed in the absence of enabling. The robot cannot be moved.</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 22%;"></col><col style="width: 11%;"></col><col style="width: 22%;"></col><col style="width: 45%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Signal name (robot controller)</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Valid</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">—</p>
+                </td><td>
+                  <p class="text-left">TRUE = data are valid</p>
+                </td></tr><tr><td>
+                  <p class="text-left">RC_RDY1</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$RC_RDY1</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot controller ready for program start</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ALARM_STOP</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$ALARM_STOP</p>
+                </td><td>
+                  <p class="text-left">FALSE = robot stop by EMERGENCY STOP</p>
+                </td></tr><tr><td>
+                  <p class="text-left">USER_SAFE</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$USER_SAF</p>
+                </td><td>
+                  <p class="text-left">FALSE = operator safety violated</p>
+                </td></tr><tr><td>
+                  <p class="text-left">PERI_RDY</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$PERI_RDY</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot drives activated</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ROB_CAL</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$ROB_CAL</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot axes mastered</p>
+                </td></tr><tr><td>
+                  <p class="text-left">IO_ACTCONF</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$IO_ACTCONF</p>
+                </td><td>
+                  <p class="text-left">TRUE = Automatic External interface active</p>
+                </td></tr><tr><td>
+                  <p class="text-left">STOPMESS</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$STOPMESS</p>
+                </td><td>
+                  <p class="text-left">TRUE = safety circuit interrupted (robot fault)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">INT_E_STOP</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Int. E-Stop</p>
+                </td><td>
+                  <p class="text-left">TRUE = external EMERGENCY STOP</p>
+                  <p class="text-left">FALSE = EMERGENCY STOP device pressed on the smartPAD</p>
+                </td></tr><tr><td>
+                  <p class="text-left">PRO_ACT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$PRO_ACT</p>
+                </td><td>
+                  <p class="text-left">TRUE = process active at robot level</p>
+                </td></tr><tr><td>
+                  <p class="text-left">APPL_RUN</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">APPL_RUN</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot program running</p>
+                </td></tr><tr><td>
+                  <p class="text-left">PRO_MOVE</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$PRO_MOVE</p>
+                </td><td>
+                  <p class="text-left">TRUE = synchronous robot motion active</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ON_PATH</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$ON_PATH</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot on programmed path</p>
+                </td></tr><tr><td>
+                  <p class="text-left">NEAR_POSRET</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$NEAR_POSRET</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot near most recently saved position on the programmed path (after leaving path)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ROB_STOPPED</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$ROB_STOPPED</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot is at standstill</p>
+                </td></tr><tr><td>
+                  <p class="text-left">T1</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$T1</p>
+                </td><td>
+                  <p class="text-left">TRUE = operating mode T1 selected</p>
+                </td></tr><tr><td>
+                  <p class="text-left">T2</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$T2</p>
+                </td><td>
+                  <p class="text-left">TRUE = operating mode T2 selected</p>
+                </td></tr><tr><td>
+                  <p class="text-left">AUT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$AUT</p>
+                </td><td>
+                  <p class="text-left">TRUE = operating mode Automatic selected</p>
+                </td></tr><tr><td>
+                  <p class="text-left">EXT</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">$EXT</p>
+                </td><td>
+                  <p class="text-left">TRUE = operating mode Automatic External selected</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

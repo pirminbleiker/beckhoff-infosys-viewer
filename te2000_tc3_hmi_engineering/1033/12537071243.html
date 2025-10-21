@@ -1,0 +1,177 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="12537071243" /><meta name="releaseid" content="9007211791812235" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>TcHmiLdap</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="TcHmiLdap" /><meta name="Microsoft.Help.Id" content="beckhoff-8c1a-4a30-91ed-4281ff20e810" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a9f0-4b8e-8141-d1e070dda960" /><meta name="Microsoft.Help.TOCOrder" content="9994" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="TcHmiLdap" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TcHmiLdap" /><meta name="Microsoft.Help.Keywords" content="General properties" /><meta name="Microsoft.Help.Keywords" content="HMI authentication" /><meta name="Microsoft.Help.Keywords" content="LDAP authentication" /><meta name="Microsoft.Help.Keywords" content="Group mappings" /><meta name="System.Keywords" content="General properties" /><meta name="System.Keywords" content="HMI authentication" /><meta name="System.Keywords" content="LDAP authentication" /><meta name="System.Keywords" content="Group mappings" /><meta name="Description" content="TcHmiLdap" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TE2000 | HMI Engineering" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="12537071243" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="12537071243" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4a71-4629-a7e8-6db2231ecb8c"><span>TE2000 | TwinCAT 3 HMI Engineering</span></a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-12537071243"><h1 class="heading" style="color:black;">TcHmiLdap</h1><h2 class="subheading">General properties</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Symbol name</p>
+                </th><th>
+                  <p class="text-left">Text</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-71f9-4075-a3db-1d67642b6e1f">HOST</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Host</p>
+                </td><td>
+                  <p class="text-left">A host name, a domain name or an IP address. IPv6 is currently not supported.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e8a1-47f2-bb08-63c1d66037c3">PORT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Port</p>
+                </td><td>
+                  <p class="text-left">The most common ports are 636 for TLS and 389 for unencrypted connections.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-3e94-45cd-9b95-bcd958aed603">USE_TLS</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Use TLS</p>
+                </td><td>
+                  <p class="text-left">Strongly recommended, especially when using the 'Simple' authentication mechanism.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-b3ff-47b3-a669-aad68c0f7adf">TRUST_ALL_CERTIFICATES</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Trust all certificates</p>
+                </td><td>
+                  <p class="text-left">If 'false', the system checks whether the server certificate was issued by a certification authority that the operating system trusts.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2b91-41c2-b443-816e9ba3f552">TIMEOUT</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Timeout</p>
+                </td><td>
+                  <p class="text-left">This timeout is used for all LDAP requests, including search requests.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-c3a2-45eb-98e2-1fe6588ab31f">BASE_DN</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Base DN</p>
+                </td><td>
+                  <p class="text-left">Entry point for LDAP search queries. If empty, the domain components of the host are used.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-2ad4-4cdf-8c33-0b6bd1ef31b9">LDAP_OPT_REFERRALS</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Follow referrals</p>
+                </td><td>
+                  <p class="text-left">Specifies whether the referrals returned by the LDAP server should be followed automatically.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-4b20-4f9f-9ec1-140c5913e5c1">CASE_SENSITIVE_ATTRIBUTE_VALUE_COMPARISON</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Attribute values compared taking upper/lower case into account</p>
+                </td><td>
+                  <p class="text-left">DNs and attributes are not case-sensitive by default. It is possible to change this setting in the LDAP schema of the attribute, but this is rare.</p>
+                </td></tr></tbody></table><h2 class="subheading">HMI authentication</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Symbol name</p>
+                </th><th>
+                  <p class="text-left">Text</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-0a3b-4fd8-9c4e-5d47409c6896">AUTHENTICATION_MECHANISM</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Authentication mechanism</p>
+                </td><td>
+                  <p class="text-left">The most common mechanism is 'Simple'. 'Digest-MD5' is recommended if TLS is not available.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-7cb4-4ee8-8139-2f6754bc6efd">USER_FILTER</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">User filter</p>
+                </td><td>
+                  <p class="text-left">Is used to search for user entries. {input} which is replaced by what the user enters in the registration form. {username_attribute} is a placeholder that is replaced by the configured username attribute.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-953c-4d88-9c88-f44da7a08633">USERNAME_ATTRIBUTE</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">User name attribute</p>
+                </td><td>
+                  <p class="text-left">Attribute used to identify the user.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-eb46-421c-ae2e-aa237bd40847">IGNORE_DOMAIN_SUFFIX_DURING_LOGIN</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Ignore the domain during login</p>
+                </td><td>
+                  <p class="text-left">Ignore anything after the first @ in the name you enter during login. For example, if the 'userPrincipalName' is used on ActiveDirectory, this setting must be disabled as the 'userPrincipalName' contains an @.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-22ed-4613-ac98-3ed2f821ebcf">APPEND_DOMAIN_DURING_LOGIN</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Append the domain during login</p>
+                </td><td>
+                  <p class="text-left">If, for example, the 'email' or 'userPrincipalName' is used for login, the domain suffix can be added automatically with this setting so that it does not have to be entered during login. A case-insensitive check is carried out to find out whether the domain already exists.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f3fe-4063-bf5b-fa3a71db9699">USE_LDAP_SEARCH_FOR_LISTUSERS</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Use LDAP search request for ListUsers</p>
+                </td><td>
+                  <p class="text-left">Depending on the size of the directory, the search may take too long or return too many results. If disabled, the user names from the TcHmiSrv configuration are collected.</p>
+                </td></tr></tbody></table><h2 class="subheading">LDAP authentication</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Symbol name</p>
+                </th><th>
+                  <p class="text-left">Text</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f152-47d7-899f-d5b9100ca2df">BIND_USER_AUTHENTICATION_MECHANISM</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Authentication mechanism for the bind user. 'None' indicates that there is no bind user.</p>
+                </td><td>
+                  <p class="text-left">'None' means that there is no bind user. In this case, the bind request is made with what the user enters in the registration form.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-59c6-481e-914e-4e92109b5bca">BIND_USER_DN</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Bind user DN</p>
+                </td><td>
+                  <p class="text-left">The full DN of the bind user, which is used to search for the DN of the user attempting to log in. This setting is ignored if the authentication mechanism is 'Anonymous', 'Kerberos Credential Cache' or 'None'.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-f215-4ac8-ab46-d831ae08026a">BIND_USER_PASSWORD</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Bind user password</p>
+                </td><td>
+                  <p class="text-left">Is saved as plain text in the configuration database.</p>
+                </td></tr></tbody></table><h2 class="subheading">Group mappings</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 25.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Symbol name</p>
+                </th><th>
+                  <p class="text-left">Text</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-01c6-4271-b54c-2b7adfb20d6f">GROUP_MAPPINGS</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Group mappings</p>
+                </td><td>
+                  <p class="text-left">Set HMI user groups based on the attributes of an LDAP user.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-1f9e-454d-944c-e645bf54137e">BLOCK_USERS</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Block specific users</p>
+                </td><td>
+                  <p class="text-left">Blocked users cannot log in, even if they have logged in successfully in the past.</p>
+                </td></tr></tbody></table><div class="linklist-container"><div class="linklist-title">Further Information</div><ul class="schema-linklist hierarchy"><li><a href="ms-xhelp:///?Id=beckhoff-ef87-4709-a9a2-fc5aa42c3a4f">Type Definitions</a></li><li><a href="ms-xhelp:///?Id=beckhoff-d6be-4be0-a4b2-ab40cec437bd">General Properties</a></li><li><a href="ms-xhelp:///?Id=beckhoff-a1b4-47f7-b65a-02c85150a56c">HMI Authentication</a></li><li><a href="ms-xhelp:///?Id=beckhoff-8cbf-47a3-aea8-e1db85ac34a0">LDAP Authentication</a></li><li><a href="ms-xhelp:///?Id=beckhoff-fe95-4011-832a-219c72e81071">Group mappings</a></li></ul></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117933579" /><meta name="releaseid" content="117933579" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Bit number for control of a DC brake (P-AXIS-00410)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Bit number for control of a DC brake (P-AXIS-00410)" /><meta name="Microsoft.Help.Id" content="beckhoff-3d2c-4f9c-a74a-ff44a84a530e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b11-4224-9f69-664d0b656b68" /><meta name="Microsoft.Help.TOCOrder" content="27676" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00410" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00410" /><meta name="Microsoft.Help.Keywords" content="Bit" /><meta name="Microsoft.Help.Keywords" content="number" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="control" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="a" /><meta name="Microsoft.Help.Keywords" content="DC" /><meta name="Microsoft.Help.Keywords" content="brake" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00410)" /><meta name="System.Keywords" content="Bit" /><meta name="System.Keywords" content="number" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="control" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="a" /><meta name="System.Keywords" content="DC" /><meta name="System.Keywords" content="brake" /><meta name="System.Keywords" content="(P-AXIS-00410)" /><meta name="Description" content="This parameter assists the control of a DC brake for spindles ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117933579" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117933579" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117933579"><h1 class="heading" style="color:black;">Bit number for control of a DC brake (P-AXIS-00410)</h1><div class="metalist"></div><div class="textmodule" id="132622731"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 6.65cm;"></col><col style="width: 0.50cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00410</strong></p>
+</td><td colspan="3"><p><span class="index-entry" id="ID0EBAMS"></span><strong>Bit number for control of a DC brake</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>This parameter assists the control of a DC brake for spindles. A control bit that enables DC braking is transferred to the motor controller.</p>
+<p>The value of the parameter describes the <strong>bit number</strong> of the drive control word that is used for transmission. A value of 0 for P-AXIS-00410 means for example that bit zero (bit mask 0x0001) of the drive control word is used for transmission. A value of -1 for this parameter disables this function, i.e. no control bit for DC braking is transferred to the drive controller.</p>
+<p>The control bit is 0 when:</p>
+<ul class="list-in-table"><li value="1">The axis accelerates to its target velocity (in either positive or negative direction).</li><li value="2">The axis reverses its movement direction (M3 -&gt; M4, or M4 -&gt; M3).</li></ul>
+
+<p>In all other cases the control bit is set.</p>
+<p>The real control of the DC brake (e.g. monitoring of minimum velocities and magnetisation times) has to be implemented in the drive controller.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="3"><p>antr.dc_brake_control_bit</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>SGN16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="3"><p>-1 = dc_brake_control_bit = 15</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="3"><p>S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p class="text-left">?</p>
+</td><td><p>S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="3"><p>-1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="3"><p>Simulation, Profidrive</p>
+</td></tr><tr><td rowspan="4"><p>Remarks</p>
+</td><td colspan="3"><p>DC brake control is only implemented for drive types Simulation and PROFIDRIVE.</p>
+</td></tr><tr><td><p>Drive type<br /><a href="ms-xhelp:///?Id=beckhoff-1f20-41cf-a46d-50f7c9a7ec6a">P-AXIS-00020</a></p>
+</td><td colspan="2"><p>Valid values for P-AXIS-00410 (bit number)</p>
+</td></tr><tr><td><p>4 (Simulation)</p>
+</td><td colspan="2"><p>-1 , 0 .. 15</p>
+</td></tr><tr><td><p>3 (Profidrive)</p>
+</td><td colspan="2"><p>-1, 8, 9, 13, 15</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-1f20-41cf-a46d-50f7c9a7ec6a"></a></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3d2c-4f9c-a74a-ff44a84a530e"></a><a href="ms-xhelp:///?Id=beckhoff-1f20-41cf-a46d-50f7c9a7ec6a"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

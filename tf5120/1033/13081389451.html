@@ -1,0 +1,129 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="13081389451" /><meta name="releaseid" content="13081389451" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Approaching an absolute Cartesian position as quickly as possible</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Approaching an absolute Cartesian position as quickly as possible" /><meta name="Microsoft.Help.Id" content="beckhoff-9613-47cf-9a45-42a645f02efc" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3d09-4bf1-ae12-9a853b6cbac1" /><meta name="Microsoft.Help.TOCOrder" content="19796" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_MoveDirectAbsolute" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_MoveDirectAbsolute" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_MoveDirectAbsolute executes a point-to-point motion to a Cartesian end position ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081389451" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081389451" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081389451"><h1 class="heading" style="color:black;">Approaching an absolute Cartesian position as quickly as possible</h1><h2 class="subheading">Description</h2><p>The function block KRC_MoveDirectAbsolute executes a point-to-point motion to a Cartesian end position. The coordinates of the end position are absolute.</p><p>The robot moves as quickly as possible to the end position. The fastest path is generally not the shortest path and is thus not a straight line. This corresponds to a PTP motion on the robot system.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="9605006" /></td><td class="info-content"><p class="safety-consequence">If the motion is executed as a spline motion, the following must be taken into consideration:
+If the motion is approximated and there is no further motion instruction in the buffer, the output “Done” is not set for the spline motion. In this case, the motion is not ended at the end point, but at the approximate positioning point.
+</p></td></tr></tbody></table><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="465" height="170" viewBox="25 0 465 170"><defs><filter id="fbshadow" height="165" width="390"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_8807292" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_executecmd" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_position" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_velocity" x1="25" y1="75" x2="50" y2="75" stroke="#000000" stroke-width="1" /><line id="l_acceleration" x1="25" y1="90" x2="50" y2="90" stroke="#000000" stroke-width="1" /><line id="l_coordinatesystem" x1="25" y1="105" x2="50" y2="105" stroke="#000000" stroke-width="1" /><line id="l_approximate" x1="25" y1="120" x2="50" y2="120" stroke="#000000" stroke-width="1" /><line id="l_buffermode" x1="25" y1="135" x2="50" y2="135" stroke="#000000" stroke-width="1" /><line id="l_splinemode" x1="25" y1="150" x2="50" y2="150" stroke="#000000" stroke-width="1" /><line id="l_busy" x1="440" y1="30" x2="465" y2="30" stroke="#000000" stroke-width="1" /><line id="l_active" x1="440" y1="45" x2="465" y2="45" stroke="#000000" stroke-width="1" /><line id="l_done" x1="440" y1="60" x2="465" y2="60" stroke="#000000" stroke-width="1" /><line id="l_aborted" x1="440" y1="75" x2="465" y2="75" stroke="#000000" stroke-width="1" /><line id="l_error" x1="440" y1="90" x2="465" y2="90" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="440" y1="105" x2="465" y2="105" stroke="#000000" stroke-width="1" /><rect id="r__krc_movedirectabsolute_" x="50" y="0" width="390" height="165" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_movedirectabsolute_" x="245" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_MoveDirectAbsolute </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="executecmd" x="55" y="50" text-anchor="start" fill="#000000">ExecuteCmd<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="position" x="55" y="65" text-anchor="start" fill="#000000">Position<tspan fill="#A9A9A9" font-style="italic">  E6POS</tspan></text><text id="velocity" x="55" y="80" text-anchor="start" fill="#000000">Velocity<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="acceleration" x="55" y="95" text-anchor="start" fill="#000000">Acceleration<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="coordinatesystem" x="55" y="110" text-anchor="start" fill="#000000">CoordinateSystem<tspan fill="#A9A9A9" font-style="italic">  COORDSYS</tspan></text><text id="approximate" x="55" y="125" text-anchor="start" fill="#000000">Approximate<tspan fill="#A9A9A9" font-style="italic">  APO</tspan></text><text id="buffermode" x="55" y="140" text-anchor="start" fill="#000000">BufferMode<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="splinemode" x="55" y="155" text-anchor="start" fill="#000000">SplineMode<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="busy" x="435" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Busy</text><text id="active" x="435" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Active</text><text id="done" x="435" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Done</text><text id="aborted" x="435" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Aborted</text><text id="error" x="435" y="95" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="435" y="110" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID</text></g></svg><figcaption>Function block KRC_MoveDirectAbsolute</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 20%;"></col><col style="width: 60%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">ExecuteCmd</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">Starts/buffers the motion in the case of a rising edge of the signal.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Position</p>
+                </td><td>
+                  <p class="text-left">E6POS</p>
+                </td><td>
+                  <p class="text-left">Coordinates of the Cartesian end position</p>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-783c-4b92-bd8f-2daaebdcc40e">E6POS</a>)</p>
+                  <p class="text-left">The data structure E6POS contains all components of the end position (= position of the TCP relative to the origin of the BASE coordinate system).</p>
+                  <p class="text-left">
+                    <strong>Note</strong>: If the value -1 is transferred for Status and Turn, the shortest path to the end position is taken.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Velocity</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Velocity</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0 … 100%</strong>
+                      </li></ul>
+                  <p class="text-left">Refers to the maximum value specified in the machine data. The maximum value is dependent on the robot type and refers to the value of DEF_VEL_CP of the robot system.</p>
+                  <p class="text-left">Default: <strong>0%</strong> (= velocity is not changed)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Acceleration</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Acceleration</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0 … 100%</strong>
+                      </li></ul>
+                  <p class="text-left">Refers to the maximum value specified in the machine data. The maximum value is dependent on the robot type and refers to the value of DEF_ACC_CP of the robot system.</p>
+                  <p class="text-left">Default: <strong>0%</strong> (= acceleration is not changed)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">CoordinateSystem</p>
+                </td><td>
+                  <p class="text-left">COORDSYS</p>
+                </td><td>
+                  <p class="text-left">Coordinate system to which the Cartesian coordinates of the end position refer</p>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-783c-4b92-bd8f-2daaebdcc40e">COORDSYS</a>)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Approximate</p>
+                </td><td>
+                  <p class="text-left">APO</p>
+                </td><td>
+                  <p class="text-left">Approximation parameter</p>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-783c-4b92-bd8f-2daaebdcc40e">APO</a>)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BufferMode</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Mode in which the statement is executed</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1</strong>: ABORTING</li><li value="2">
+                        <strong>2</strong>: BUFFERED</li></ul>
+                  <p class="text-left"> (&gt;&gt;&gt; <a href="ms-xhelp:///?Id=beckhoff-6bd7-4a7e-aceb-531be6ab36e0">BufferMode</a>)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SplineMode</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = motion is executed as a spline motion.</p>
+                  <p class="text-left">FALSE = motion is executed as a conventional point-to-point motion.</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21%;"></col><col style="width: 14%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Busy</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement is currently being transferred or has already been transferred</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Active</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = motion is currently being executed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Done</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = motion has stopped</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Aborted</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement/motion has been aborted</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

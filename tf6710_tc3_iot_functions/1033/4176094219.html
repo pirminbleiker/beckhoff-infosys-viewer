@@ -1,0 +1,56 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4176094219" /><meta name="releaseid" content="4176094219" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Symbols</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Symbols" /><meta name="Microsoft.Help.Id" content="beckhoff-d9f9-4a6c-a0b6-5f3d758817af" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8836-4e9e-8507-55aa5d923b19" /><meta name="Microsoft.Help.TOCOrder" content="36228" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Symbols" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Symbols" /><meta name="Microsoft.Help.Keywords" content="Manual symbol configuration" /><meta name="Microsoft.Help.Keywords" content="Type conversion" /><meta name="System.Keywords" content="Manual symbol configuration" /><meta name="System.Keywords" content="Type conversion" /><meta name="Description" content="Symbols represent variables from a gate, e ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF6710 | IoT Functions" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4176094219" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4176094219" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-db83-4909-be1e-6a4630484614">TF6710 | TwinCAT 3 IoT Functions</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-4176094219"><h1 class="heading" style="color:black;">Symbols</h1><p>Symbols represent variables from a gate, e.g. a TwinCAT PLC variable. The symbol configuration includes the address information that the Data Agent requires in order to read a symbol’s value or write to it. This address information is therefore depending on the gate type.</p><p>On gates that support a <a href="ms-xhelp:///?Id=beckhoff-b1d1-4132-9b4f-2dc228d7a295">target browser</a>, the browser will automatically detect the correct address information for a symbol. For all other gates, this information needs to be entered manually.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 22.3%;"></col><col style="width: 20.6%;"></col><col style="width: 57.0%;"></col></colgroup><thead><tr><th><p class="text-left">Gate type</p></th><th><p class="text-left">Setting</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">ADS</p>
+</td><td><p class="text-left">URN</p>
+</td><td><p class="text-left">Symbol name address information of the ADS variable. Might not work with all ADS devices, e.g. BC devices do not support symbol names.</p>
+</td></tr><tr><td><p class="text-left">ADS</p>
+</td><td><p class="text-left">IndexGroup</p>
+<p class="text-left">IndexOffset</p>
+</td><td><p class="text-left">IndexGroup/IndexOffset combination can be used to access data of an ADS device that does not support symbolic address information. In case of the TwinCAT PLC, the IndexGroup/IndexOffset combination directly represents a memory address, e.g. from a PLC variable, which may change after a re-compilation of the TwinCAT project. It is therefore common practice to use the TwinCAT PLC symbol server instead, which provides symbolic information for its PLC variables, which means that a variable can be accessed via its symbol name instead, which stays valid even after a re-compilation or online change (if the symbol still exists). </p>
+<p class="text-left">However, some ADS services do not include such a symbol server, e.g. small Beckhoff BC devices. In those cases the IndexGroup/IndexOffset combination needs to be used.</p>
+</td></tr><tr><td><p class="text-left">ADS</p>
+</td><td><p class="text-left">DataType</p>
+</td><td><p class="text-left">Data type of the symbol</p>
+</td></tr><tr><td><p class="text-left">ADS</p>
+</td><td><p class="text-left">Conversion</p>
+</td><td><p class="text-left">Specifies conversion mode for this symbol.</p>
+</td></tr><tr><td><p class="text-left">OPC UA</p>
+</td><td><p class="text-left">Name</p>
+</td><td><p class="text-left">Descriptive name of the OPC UA node. Only used in Configurator, does not represent any online address information.</p>
+</td></tr><tr><td><p class="text-left">OPC UA</p>
+</td><td><p class="text-left">Identifier</p>
+</td><td><p class="text-left">Identifier of OPC UA symbol on the server, e.g.:</p>
+<ul class="list-in-table"><li value="1">s = MAIN.nCounter (if the IdentifierType is “String”)</li><li value="2">n = 42 (if the IdentifierType is “Numeric”)</li></ul>
+
+</td></tr><tr><td><p class="text-left">OPC UA</p>
+</td><td><p class="text-left">NsName</p>
+</td><td><p class="text-left">Namespace name in which the symbol is located. This corresponds to the namespace index, which is part of an OPC UA NodeId. The translation can be done via the NamespaceArray.</p>
+</td></tr><tr><td><p class="text-left">OPC UA</p>
+</td><td><p class="text-left">AttributeId</p>
+</td><td><p class="text-left">The AttributeId defines the OPC UA attribute that should be used by the Data Agent when reading a symbol. In most scenarios, this is the “Value” of a symbol.</p>
+</td></tr><tr><td><p class="text-left">OPC UA</p>
+</td><td><p class="text-left">Conversion</p>
+</td><td><p class="text-left">Specifies conversion mode for this symbol.</p>
+</td></tr><tr><td><p class="text-left">MQTT</p>
+</td><td><p class="text-left">URN</p>
+</td><td><p class="text-left">Name of the MQTT symbol. This represents the name that is being used in the JSON format as a key, also when receiving data from the MQTT Gate.</p>
+</td></tr><tr><td><p class="text-left">MQTT</p>
+</td><td><p class="text-left">DataType</p>
+</td><td><p class="text-left">Data type of the symbol</p>
+</td></tr><tr><td><p class="text-left">MQTT</p>
+</td><td><p class="text-left">Conversion</p>
+</td><td><p class="text-left">Specifies conversion mode for this symbol.</p>
+</td></tr><tr><td><p class="text-left">IoT Hub</p>
+</td><td><p class="text-left">URN</p>
+</td><td><p class="text-left">Name of the IoT Hub symbol. This represents the name that is being used in the JSON format as a key, also when receiving data from IoT Hub.</p>
+</td></tr><tr><td><p class="text-left">IoT Hub</p>
+</td><td><p class="text-left">DataType</p>
+</td><td><p class="text-left">Data type of the symbol</p>
+</td></tr><tr><td><p class="text-left">IoT Hub</p>
+</td><td><p class="text-left">Conversion</p>
+</td><td><p class="text-left">Specifies conversion mode for this symbol.</p>
+</td></tr></tbody></table><p>When configuring a Channel, symbols can be added via a target browser or manually by providing the correct address information. Note that not all gate types include target browser functionalities. In this case symbols need to be configured manually.</p><div class="textmodule" id="5115350411"><h2 class="subheading">Manual symbol configuration</h2><p>If the target device is not online or does not provide any symbolic address information (e.g. the BC9191), symbols may also be added manually by entering the symbol address. The tables at the beginning of this document show which information is required in this case.</p></div><div class="textmodule" id="5115351947"><h2 class="subheading">Type conversion</h2><p>The TC3 IoT Data Agent supports data type conversion before the data is published to a Gate. Type conversion occurs on symbol level, which means that different Symbols can use different conversion modes. The following table shows the different conversion modes available.</p><table class="table tabletype-header table-fixed"><colgroup><col style="width: 30.2%;"></col><col style="width: 69.7%;"></col></colgroup><thead><tr><th><p class="text-left">Conversion mode</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">Losless</p>
+</td><td><p class="text-left">Default setting. “Smaller” types can be converted into “larger” types. For example, a subscriber symbol of data type INT can be published to a symbol of data type Int32 (2 byte to 4 byte).</p>
+</td></tr><tr><td><p class="text-left">Lossy</p>
+</td><td><p class="text-left">If required, “larger” symbols can also be converted into “smaller” symbols. For example, a subscriber symbol of data type DINT can be published to a symbol of data type Int16 (4 byte to 2 byte). Depending on the value of the subscriber symbol, this can of course result in cut-off values.</p>
+</td></tr><tr><td><p class="text-left">Strict</p>
+</td><td><p class="text-left">If required, symbols can also be configured to use “strict mode”. In this conversion mode, the data type size of a subscriber symbol needs to match exactly the data type of the mapped publisher symbol. For example, a subscriber symbol of data type INT can only be published to a symbol of data type Int16 (2 byte to 2 byte).</p>
+</td></tr></tbody></table></div></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

@@ -1,0 +1,133 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174786315" /><meta name="releaseid" content="174786315" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>User data for external spindle commands</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="User data for external spindle commands" /><meta name="Microsoft.Help.Id" content="beckhoff-aae5-4496-ad63-4d99d23aae37" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-8604-4e3d-ab5a-0b0e458a7732" /><meta name="Microsoft.Help.TOCOrder" content="28324" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="User data for external spindle commands" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.User data for external spindle commands" /><meta name="Microsoft.Help.Keywords" content="User" /><meta name="Microsoft.Help.Keywords" content="data" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="external" /><meta name="Microsoft.Help.Keywords" content="spindle" /><meta name="Microsoft.Help.Keywords" content="commands" /><meta name="System.Keywords" content="User" /><meta name="System.Keywords" content="data" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="external" /><meta name="System.Keywords" content="spindle" /><meta name="System.Keywords" content="commands" /><meta name="Description" content="The parameters for external spindle commands must be saved in the structure elements described below ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174786315" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174786315" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174786315"><h1 class="heading" style="color:black;">User data for external spindle commands</h1><div class="metalist"></div><p>The parameters for external spindle commands must be saved in the structure elements described below. Not all structure elements need to be completed dependent on the type of command for the spindle.</p><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Programmed block feed</strong> <span class="index-entry" id="ID0EK2OM"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Programmed block feed</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>PLC → CNC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.ipo_mc_control.ext_to_ipo.command_w.<strong>vb_prog</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>10<sup>-3</sup> °/s</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC writes</p>
+</td></tr></tbody></table><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 3.86cm;"></col><col style="width: 2.50cm;"></col><col style="width: 6.63cm;"></col></colgroup><tbody><tr><td colspan="4"><p><strong>G and M functions</strong> <span class="index-entry" id="ID0EL5OM"></span> <span class="index-entry" id="ID0EP5OM"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>Bit-encoded spindle parameters</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="3"><p>PLC → CNC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="3"><p>gpAx[<em>axis_idx</em>]^.ipo_mc_control.ext_to_ipo.command_w.<strong>geo_gm_fkt</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>UDINT</p>
+</td></tr><tr><td rowspan="4"><p>Value range</p>
+</td><td colspan="3"><p>Only the following 2 bits are currently used:</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p><strong>Constant</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Description</strong></p>
+</td></tr><tr><td><p>HLI_OPTIM_RICHTEN</p>
+</td><td><p>0x00000010L</p>
+</td><td><p>Dress optimised rotary axis. When positioning the spindle, the target position is approached by the shortest possible path.</p>
+</td></tr><tr><td><p>HLI_ABSOLUT</p>
+</td><td><p>0x00000100L</p>
+</td><td><p>Position information absolute</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="3"><p>PLC writes</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Motion path</strong> <span class="index-entry" id="ID0ENDPM"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Motion path (relative or absolute) when positioning the spindle with M19.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>PLC → CNC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.ipo_mc_control.ext_to_ipo.command_w.<strong>fahrweg</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>DINT</p>
+</td></tr><tr><td><p>Unit</p>
+</td><td><p>10<sup>-4</sup> °</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC writes</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.11cm;"></col><col style="width: 5.25cm;"></col><col style="width: 5.63cm;"></col></colgroup><tbody><tr><td colspan="4"><p><strong>Type of spindle commands</strong> <span class="index-entry" id="ID0EOGPM"></span> <span class="index-entry" id="ID0EUGPM"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>The type of spindle commands is defined with this element.</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="3"><p>PLC → CNC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="3"><p>gpAx[<em>axis_idx</em>]^.ipo_mc_control.ext_to_ipo.command_w.<strong>satz_typ</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>UINT</p>
+</td></tr><tr><td rowspan="15"><p>Value range</p>
+</td><td><p><strong>Value</strong></p>
+</td><td><p><strong>Constant</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>1</p>
+</td><td><p>HLI_NC_MOVE_LIN</p>
+</td><td><p>Linear interpolation</p>
+</td></tr><tr><td><p>7</p>
+</td><td><p>HLI_NC_MOVREF</p>
+</td><td><p>Homing</p>
+</td></tr><tr><td><p>16</p>
+</td><td><p>HLI_NC_MOVE_ENDLOS</p>
+</td><td><p>Endless rotation</p>
+</td></tr><tr><td><p>20</p>
+</td><td><p>HLI_NC_GETRIEBE</p>
+</td><td><p>Spindle gear changes</p>
+</td></tr><tr><td><p>29</p>
+</td><td><p>HLI_NC_SPINDEL_STOP</p>
+</td><td><p>Stopping the spindle from endless rotation</p>
+</td></tr><tr><td><p>30</p>
+</td><td><p>HLI_NC_SUPER_IMPOSED</p>
+</td><td><p>accordingly PLCopen MC_SuperImposed</p>
+</td></tr><tr><td><p>31</p>
+</td><td><p>HLI_NC_TABLE_SELECT</p>
+</td><td><p>Selection of a table according to PLCopen MC_CamTableSelect</p>
+</td></tr><tr><td><p>32</p>
+</td><td><p>HLI_NC_CAM_IN</p>
+</td><td><p>accordingly PLCopen MC_CamIn</p>
+</td></tr><tr><td><p>33</p>
+</td><td><p>HLI_NC_CAM_OUT</p>
+</td><td><p>accordingly PLCopen MC_CamOut</p>
+</td></tr><tr><td><p>34</p>
+</td><td><p>HLI_NC_GEAR_IN</p>
+</td><td><p>accordingly PLCopen MC_GearIn</p>
+</td></tr><tr><td><p>35</p>
+</td><td><p>HLI_NC_GEAR_OUT</p>
+</td><td><p>accordingly PLCopen MC_GearOut</p>
+</td></tr><tr><td><p>36</p>
+</td><td><p>HLI_NC_PHASING</p>
+</td><td><p>accordingly PLCopen MC_Phasing</p>
+</td></tr><tr><td><p>38</p>
+</td><td><p>HLI_NC_TOUCH_PROBE</p>
+</td><td><p>accordingly PLCopen MC_TouchProbe</p>
+</td></tr><tr><td><p>39</p>
+</td><td><p>HLI_NC_ABORT_TRIGGER</p>
+</td><td><p>accordingly PLCopen MC_AbortTrigger</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="3"><p>PLC writes</p>
+</td></tr></tbody></table><div class="p"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 2.11cm;"></col><col style="width: 5.00cm;"></col><col style="width: 5.88cm;"></col></colgroup><tbody><tr><td colspan="4"><p><strong>Direction of spindle rotation</strong> <span class="index-entry" id="ID0EKRPM"></span> <span class="index-entry" id="ID0EQRPM"></span> <span class="index-entry" id="ID0EWRPM"></span> </p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="3"><p>Defining the direction of spindle rotation</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td colspan="3"><p>PLC → CNC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td colspan="3"><p>gpAx[<em>axis_idx</em>]^.ipo_mc_control.ext_to_ipo.command_w.<strong>dreh_info</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="3"><p>UINT</p>
+</td></tr><tr><td rowspan="4"><p>Value range</p>
+</td><td colspan="3"><p>The following values apply when the spindle moves:</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p><strong>Value</strong></p>
+</td><td><p><strong>Constant</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p>0x0000</p>
+</td><td><p>---</p>
+</td><td><p>Negative direction of rotation</p>
+</td></tr><tr><td><p>0x0001</p>
+</td><td><p>HLI_SPDL_POS_DREHR</p>
+</td><td><p>Positive direction of rotation</p>
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Access</p>
+</td><td colspan="3"><p>PLC writes</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

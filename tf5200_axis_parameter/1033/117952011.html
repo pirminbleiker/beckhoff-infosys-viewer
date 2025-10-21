@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="Windows-1252"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="117952011" /><meta name="releaseid" content="117952011" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Disabling drive controller for position lag error (P-AXIS-00537)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Disabling drive controller for position lag error (P-AXIS-00537)" /><meta name="Microsoft.Help.Id" content="beckhoff-d763-4bcd-95a2-04adeee22ad9" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2b11-4224-9f69-664d0b656b68" /><meta name="Microsoft.Help.TOCOrder" content="27688" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="p-axis-00537" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.p-axis-00537" /><meta name="Microsoft.Help.Keywords" content="Disabling" /><meta name="Microsoft.Help.Keywords" content="drive" /><meta name="Microsoft.Help.Keywords" content="controller" /><meta name="Microsoft.Help.Keywords" content="for" /><meta name="Microsoft.Help.Keywords" content="position" /><meta name="Microsoft.Help.Keywords" content="lag" /><meta name="Microsoft.Help.Keywords" content="error" /><meta name="Microsoft.Help.Keywords" content="(P-AXIS-00537)" /><meta name="System.Keywords" content="Disabling" /><meta name="System.Keywords" content="drive" /><meta name="System.Keywords" content="controller" /><meta name="System.Keywords" content="for" /><meta name="System.Keywords" content="position" /><meta name="System.Keywords" content="lag" /><meta name="System.Keywords" content="error" /><meta name="System.Keywords" content="(P-AXIS-00537)" /><meta name="Description" content="By default, the CNC-internal error reaction is executed when a position lag error occurs (see also P-ERR-70020 and P-ERR-70081) in order to bring the axis to a standstill ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Axis parameters" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="117952011" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="117952011" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9346-4284-a677-8ec9b4f85cf8">TF5200 | Axis parameters</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-117952011"><h1 class="heading" style="color:black;">Disabling drive controller for position lag error (P-AXIS-00537)</h1><div class="metalist"></div><div class="textmodule" id="132688651"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00537</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EH4OS"></span><strong>Disable drive controller on position lag error</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>By default, the CNC-internal error reaction is executed when a position lag error occurs (see also P-ERR-70020 and P-ERR-70081) in order to bring the axis to a standstill. The control bits to the drive controller are not changed.</p>
+<p>By setting this parameter to the value "ON", enable bits are reset in the control word for the supported drive types for a position lag error. In this case, drive-internal functionalities are activated and this leads to the fastest possible stop of the axis with subsequent torque cut-off. For the different drive types, they are: </p>
+<p class="text-left">?</p>
+<p>Drive type:?????Modifications in control word:</p>
+<p>SERCOS?????????Resetting bit 15 (0x8000) control word</p>
+<p>CANopen????????Resetting bits 0, 3 and 4 (0x0019) in control word (Drive Shutdown)</p>
+<p>Profidrive?????????Resetting bit 2 (0x0004) in STW1</p>
+<p>Simulation???????Parameter is ignored</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.position_lag_drive_disable</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>STRING</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>DEFAULT:???Activation of function depends on drive type:</p>
+<p>?????????????????Drive type:???? Modifications in control word:</p>
+<p>?????????????????SERCOS????????ON</p>
+<p>?????????????????CANopen*??????OFF</p>
+<p>?????????????????Profidrive**?????OFF</p>
+<p>?????????????????Simulation??????OFF</p>
+<p>*The default value of OFF for CANopen drives is based on the fact, that it is possible here to switch the drive immediately torque-free by setting object 0x605B (Shutdown option code) to 0 in response to the shutdown command. Otherwise the drive would then not braked when a tracking error occurs, which is not desired.</p>
+<p>**For Profidrive drives, the control word 1 must correspond to the Profidrive profile.</p>
+<p>ON: When a position lag error occurs, the control word is changed according to the above table.</p>
+<p>OFF: If a position lag error occurs, the control word is not changed.</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>DEFAULT</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, CANopen, Profidrive, Simulation</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>Before using this parameter, it is essential to check with the manufacturer documentation, especially for CANopen and Profidrive drives, whether the above modification of the control word leads to ramp-down of the drive and a subsequent shutdown of the torque.</p>
+<p>It makes sense for this parameter to select the same setting as for <a href="ms-xhelp:///?Id=beckhoff-0280-4ea2-9aad-7e5e80f33906">P-AXIS-00542</a> which defines the reaction to a bus error.</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-0280-4ea2-9aad-7e5e80f33906"></a></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-d763-4bcd-95a2-04adeee22ad9"></a><a href="ms-xhelp:///?Id=beckhoff-0280-4ea2-9aad-7e5e80f33906"></a></div></article><footer><p class="text-muted">? Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

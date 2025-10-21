@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5845116299" /><meta name="releaseid" content="13081478283" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Reading settings for the advance run</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Reading settings for the advance run" /><meta name="Microsoft.Help.Id" content="beckhoff-beee-418d-993a-11b2468edb6b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7872-4690-81f4-ad48ad5da8f6" /><meta name="Microsoft.Help.TOCOrder" content="19843" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_GetAdvance" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_GetAdvance" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="Function block KRC_GetAdvance reads the values that have been set in the function block KRC_SetAdvance ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081478283" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081478283" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081478283"><h1 class="heading" style="color:black;">Reading settings for the advance run</h1><h2 class="subheading">Description</h2><p>Function block KRC_GetAdvance reads the values that have been set in the function block KRC_SetAdvance.</p><figure class="img_original"><img src="/tf5120/1033/Images/gif/13081717003__Web.gif" width="269" height="106" alt="57024125" /><figcaption>Function block KRC_GetAdvance</figcaption></figure><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 21%;"></col><col style="width: 14%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">ExecuteCmd</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">The statement is executed in the case of a rising edge of the signal.</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 19%;"></col><col style="width: 12%;"></col><col style="width: 69%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Done</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = statement has been executed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Count</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Number of functions to be transferred by the PLC before the first robot motion</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 50</strong>
+                      </li></ul>
+                  <p class="text-left">Default value: 2</p>
+                </td></tr><tr><td>
+                  <p class="text-left">MaxWaitTime</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Maximum wait time before the beginning of program execution if the set number of functions is not reached in the parameter count.</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 32 767 ms</strong>
+                      </li></ul>
+                  <p class="text-left">Default value: 300 ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Mode</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Wait mode</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>0</strong>: The currently set mode is not changed.</li><li value="2">
+                        <strong>1</strong>: If the first instruction is an approximated motion instruction, the system waits for further instructions.</li><li value="3">
+                        <strong>2</strong>: The system always waits for the number of set functions or for the maximum wait time to elapse.</li></ul>
+                  <p class="text-left">Default value: 1</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

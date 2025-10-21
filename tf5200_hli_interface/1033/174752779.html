@@ -1,0 +1,76 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="174752779" /><meta name="releaseid" content="174752779" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Compensation of an axis</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Compensation of an axis" /><meta name="Microsoft.Help.Id" content="beckhoff-627a-4447-b73d-a586a7eec48e" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-112c-4f0a-aea5-3625a3b57a98" /><meta name="Microsoft.Help.TOCOrder" content="28304" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Compensation of an axis" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Compensation of an axis" /><meta name="Microsoft.Help.Keywords" content="Compensation" /><meta name="Microsoft.Help.Keywords" content="of" /><meta name="Microsoft.Help.Keywords" content="an" /><meta name="Microsoft.Help.Keywords" content="axis" /><meta name="System.Keywords" content="Compensation" /><meta name="System.Keywords" content="of" /><meta name="System.Keywords" content="an" /><meta name="System.Keywords" content="axis" /><meta name="Description" content="Compensation of an axis" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | HLI-Interface" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="174752779" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="174752779" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-4081-48f4-8629-91eaeaf6cfcb">TF5200 | HLI-Interface</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-174752779"><h1 class="heading" style="color:black;">Compensation of an axis</h1><div class="metalist"></div><div class="textmodule" id="204486795"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Compensation of drive drift</strong><span class="index-entry" id="ID0EQIEK"></span><span class="index-entry" id="ID0EVIEK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>State of activation of drive drift compensation</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>drift_error_comp_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="204488331"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Compensation of spindle leadscrew error</strong><span class="index-entry" id="ID0EYMEK"></span><span class="index-entry" id="ID0E4MEK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>State of activation of spindle leadscrew error compensation</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>pitch_error_comp_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Spindle leadscrew error compensation active, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="204489867"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Compensation of temperature influence</strong><span class="index-entry" id="ID0EAREK"></span><span class="index-entry" id="ID0EFREK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>Activation of drive temperature compensation</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>temperature_error_comp_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="204491403"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Compensation of backlash error</strong><span class="index-entry" id="ID0EIVEK"></span><span class="index-entry" id="ID0ENVEK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>State of activation of compensation of drive backlash error</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>backlash_error_comp_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Compensation of backlash error active, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="204492939"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 3.27cm;"></col><col style="width: 12.98cm;"></col></colgroup><tbody><tr><td colspan="2"><p><strong>Feed forward</strong><span class="index-entry" id="ID0EQZEK"></span></p>
+</td></tr><tr><td><p>Description</p>
+</td><td><p>State of activation of feedforward control</p>
+</td></tr><tr><td><p>Signal flow</p>
+</td><td><p>CNC → PLC</p>
+</td></tr><tr><td><p>ST path</p>
+</td><td><p>gpAx[<em>axis_idx</em>]^.lr_state.<strong>feed_forward_r</strong></p>
+</td></tr><tr><td><p>Data type</p>
+</td><td><p>BOOL</p>
+</td></tr><tr><td><p>Value range</p>
+</td><td><p>[TRUE = Feedforward control active, FALSE]</p>
+</td></tr><tr><td><p>Access</p>
+</td><td><p>PLC reads</p>
+</td></tr><tr><td><p>Special features</p>
+</td><td><p><strong>Is currently not programmed</strong></p>
+</td></tr></tbody></table></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-627a-4447-b73d-a586a7eec48e"></a><a href="ms-xhelp:///?Id=beckhoff-627a-4447-b73d-a586a7eec48e"></a><a href="ms-xhelp:///?Id=beckhoff-627a-4447-b73d-a586a7eec48e"></a><a href="ms-xhelp:///?Id=beckhoff-627a-4447-b73d-a586a7eec48e"></a><a href="ms-xhelp:///?Id=beckhoff-627a-4447-b73d-a586a7eec48e"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

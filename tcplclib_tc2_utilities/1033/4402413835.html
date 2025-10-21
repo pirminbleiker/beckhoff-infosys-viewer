@@ -1,0 +1,34 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4402413835" /><meta name="releaseid" content="9007203657154827" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ST_TcOnlineLicenseInfoDataEx</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ST_TcOnlineLicenseInfoDataEx" /><meta name="Microsoft.Help.Id" content="beckhoff-427b-4dd0-bb6e-c844157a71d0" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a937-4d34-a301-77b62b6c7216" /><meta name="Microsoft.Help.TOCOrder" content="4900" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ST_TcOnlineLicenseInfoDataEx" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ST_TcOnlineLicenseInfoDataEx" /><meta name="Microsoft.Help.Keywords" content="ST_TcOnlineLicenseInfoDataEx" /><meta name="System.Keywords" content="ST_TcOnlineLicenseInfoDataEx" /><meta name="Description" content="Maximum number of instances that can be used for this license (0=unlimited) ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="Tc2_Utilities" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4402413835" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4402413835" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-93de-4a3d-aa16-6da1feb3b7f2"><span>TwinCAT 3 | PLC Library: Tc2_Utilities</span></a></li><li></li></ol></header><article role="main" aria-labelledby="heading-4402413835"><h1 class="heading" style="color:black;">ST_TcOnlineLicenseInfoDataEx</h1><div class="metalist"></div><div class="textmodule" id="4402427019"><div class="metalist"></div><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('4402427019-2cc')" id="4402427019-2cc_b"></button><code id="4402427019-2cc">TYPE ST_TcOnlineLicenseInfoDataEx :<br />STRUCT<br />    stLicenseId       : GUID<br />    stLicenseName     : STRING(80);<br />    tExpirationTime   : TIMESTRUCT;<br />    sExpirtaionTime   : STRING(80);<br />    nMaxCount         : UDINT;<br />    nUsedCount        : UDINT;<br />    eResult           : E_LicenseHResult;<br />    nVolumeNo         : UDINT;<br />    nOptInfo          : WORD;<br />    nRestriction      : WORD;<br />    bOemLicense       : BOOL;<br />    bBeckhoffLicense  : BOOL;<br />    bBeckhoffPC       : BOOL;<br />    bEtherCATDongle   : BOOL;<br />    bUSBDongle        : BOOL;<br />    bGenDevTypeLic    : BOOL;<br />END_STRUCT<br />END_TYPE</code></pre></div><div class="textmodule" id="4402432779"><table class="table tabletype-header table-fixed"><colgroup><col style="width: 24.3%;"></col><col style="width: 75.6%;"></col></colgroup><thead><tr><th><p class="text-left">Name</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">stLicenseId</p>
+</td><td><p class="text-left">License ID</p>
+</td></tr><tr><td><p class="text-left">stLicenseName</p>
+</td><td><p class="text-left">License name</p>
+</td></tr><tr><td><p class="text-left">tExpirationTime</p>
+</td><td><p class="text-left">Expiry date</p>
+</td></tr><tr><td><p class="text-left">sExpirationTime</p>
+</td><td><p class="text-left">Expiry date</p>
+</td></tr><tr><td><p class="text-left">nMaxCount</p>
+</td><td><p class="text-left">Maximum number of instances that can be used for this license (0=unlimited)</p>
+</td></tr><tr><td><p class="text-left">nUsedCount</p>
+</td><td><p class="text-left">Number of license instances used</p>
+</td></tr><tr><td><p class="text-left">eResult</p>
+</td><td><p class="text-left">License status (see <a href="ms-xhelp:///?Id=beckhoff-8add-4c31-9478-e1b7503ee231">E_LicenseHResult</a>)</p>
+</td></tr><tr><td><p class="text-left">nVolumeNo</p>
+</td><td><p class="text-left">(only for volume licenses): Volume bundle number</p>
+<p class="text-left">0: no bundle number</p>
+</td></tr><tr><td><p class="text-left">nOptInfo</p>
+</td><td><p class="text-left">(internal)</p>
+</td></tr><tr><td><p class="text-left">nRestriction</p>
+</td><td><p class="text-left">License has restrictions on usage</p>
+</td></tr><tr><td><p class="text-left">bOemLicense</p>
+</td><td><p class="text-left">OEM license</p>
+</td></tr><tr><td><p class="text-left">bBeckhoffLicense</p>
+</td><td><p class="text-left">Beckhoff license</p>
+</td></tr><tr><td><p class="text-left">bBeckhoffPC</p>
+</td><td><p class="text-left">License for Beckhoff hardware (IPC, CX etc.)</p>
+</td></tr><tr><td><p class="text-left">bEtherCATDongle</p>
+</td><td><p class="text-left">License is for EtherCAT License Key Terminal, e.g. EL6070</p>
+</td></tr><tr><td><p class="text-left">bUSBDongle</p>
+</td><td><p class="text-left">License is for USB license dongle, e.g. C9900-L100</p>
+</td></tr><tr><td><p class="text-left">bGenDevTypeLic</p>
+</td><td><p class="text-left">License is for the device type</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8add-4c31-9478-e1b7503ee231"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

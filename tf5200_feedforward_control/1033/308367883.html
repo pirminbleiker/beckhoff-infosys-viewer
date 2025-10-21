@@ -1,0 +1,499 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="308367883" /><meta name="releaseid" content="308367883" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-98fa-4d32-9b3b-9af499dcde1b" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-f38c-49f4-b36f-9b5c7631a4cc" /><meta name="Microsoft.Help.TOCOrder" content="29394" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="System.Keywords" content="Description" /><meta name="Description" content="Description" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Feedforward control" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="308367883" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="308367883" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a00f-4f3a-bd94-bf5b7978e77e">TF5200 | Feedforward control</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-308367883"><h1 class="heading" style="color:black;">Description</h1><div class="textmodule" id="132379275"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00092</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EOBAI"></span><strong>Position controller increments per revolution</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter contains the number of position controller increments per revolution of the motor axis. </p>
+<p>The internal value used in the CNC kernel (value after assessing the value transmitted in the bus telegram) is output with the parameters P-AXIS-00405 (SERCOS and CANopen drives), or P-AXIS-00065 (PROFIDRIVE drives). When this parameter is used, the parameters P-AXIS-00362/P-AXIS-00363 and <br />P-AXIS-00511/P-AXIS-00512 ) must be used.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].incr_per_rev</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ incr_per_rev ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Increments/ rev.</p>
+</td><td><p>R,S: Increments/ rev.</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1024</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>For possible applications, see. Settings of position scaling </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132374155"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00165</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ELKAI"></span><strong>Time offset of feed forward control setpoints</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines a time offset in NC cycles between the output of the setpoints and the output of the calculated feedforward control values. With a value &gt; 0, the feedforward control values are output before the associated setpoint. This parameter optimises the behaviour of the feedforward control axis.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.shift_time</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ shift_time ≤ 4</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Number of interpolation cycles</p>
+</td><td><p>R,S: Number of interpolation cycles</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>3</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>Profidrive</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="132446859"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00205</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EOPAI"></span><strong>Normalisation of the velocity (denominator)</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>The conversion factor of the set velocity to drive format is obtained by specifying the value output to the drive and the related path distance covered in the time specified in P-AXIS-00207.</p><p>This parameter specifies the conversion factor numerator. (P-AXIS-00206 is the numerator) </p><p>This parameter indicates the path covered in the time specified in P-AXIS-00207, provided the value in P-AXIS-00206 is output to the drive. The path is specified in 1 µm or 0.001°.</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>antr.v_reso_denom</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>1 ≤ v_reso_denom ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: 1µm</p></td><td><p>R,S: 0,001°</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>36</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>All drive types</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p class="text-left"> </p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132451467"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00206</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3UAI"></span><strong>Normalisation of command velocity (numerator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The conversion factor of the command velocity to drive format is defined by specifying the value output to the drive and the related distance covered in the time specified in P-AXIS-00207 .</p>
+<p>This parameter specifies the conversion factor numerator. (P-AXIS-00205 is the denominator)<br />The factor indicates the number of velocity increments output.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.v_reso_num</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ v_reso_num ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: increments</p>
+</td><td><p>R,S: increments</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>All drive types</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132433419"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00207</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EK2AI"></span><strong>Time base for normalisation of velocity</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The time base for adapting the velocity interface to the unit used in the drive can be specified as value per minute, second or sampling interval. If normalisation per sampling interval is selected, the output value changes proportionally depending on the CNC cycle time at constant velocity. This may be essential depending on the drive.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.v_time_base</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0: per minute</p>
+<p>1: per second</p>
+<p>2: per sampling interval</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="132242443"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 2.06cm;"></col><col style="width: 5.09cm;"></col><col style="width: 3.66cm;"></col><col style="width: 2.49cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00223</strong></p>
+</td><td colspan="4"><p><span class="index-entry" id="ID0EWABI"></span><strong>Feedforward control mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="4"><p>This parameter specifies bit-coded which reference variables (velocity, acceleration and jerk) are to be active during feedforward control.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="4"><p>vorsteuer.vorsteuerung (feedforward)</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="4"><p>STRING</p>
+</td></tr><tr><td rowspan="8"><p>Data range</p>
+</td><td><p><strong>Flag</strong></p>
+</td><td colspan="2"><p><strong>Meaning</strong></p>
+</td><td><p><strong>Value</strong></p>
+</td></tr><tr><td><p>NONE</p>
+</td><td colspan="2"><p>No feedforward control</p>
+</td><td><p>0x0000</p>
+</td></tr><tr><td><p>VEL</p>
+</td><td colspan="2"><p>Velocity feedforward control</p>
+</td><td><p>0x0001</p>
+</td></tr><tr><td><p>ACC</p>
+</td><td colspan="2"><p>Acceleration feedforward control</p>
+</td><td><p>0x0002</p>
+</td></tr><tr><td><p>JERK</p>
+</td><td colspan="2"><p>Jerk feedforward control</p>
+</td><td><p>0x0004</p>
+</td></tr><tr><td><p>ADD_VEL</p>
+</td><td colspan="2"><p>Velocity feedforward control by output of an additive velocity command value ()<br /><br />PROFIdrive: In PROFIdrive telegram 5, the calculated feedforward control value is calculated as the velocity in the velocity command value (NSOLL_B - Signal No.7); as opposed to VEL, the feedforward value is calculated here as a position lag in the control deviation ((XERR - Signal No.25).</p>
+</td><td><p>0x0101</p>
+</td></tr><tr><td><p>ADD_ACC</p>
+</td><td colspan="2"><p>Acceleration feedforward control by output of an additive torque/current command value</p>
+</td><td><p>0x0202</p>
+</td></tr><tr><td><p>ADD_JERK</p>
+</td><td colspan="2"><p>Jerk feedforward control by output of an additive torque/current command value</p>
+</td><td><p>0x0804</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="4"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td colspan="2"><p>T: ----</p>
+</td><td colspan="2"><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="4"><p>NONE</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="4"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="4"><p>This function is available for all types of axes and types of drives.</p>
+<p>Jerk feedforward is only available when a jerk-limited velocity profile is used.</p>
+<p>For details on defining the acceleration profile, see P-CHAN-00071 and [PROG//Command #SLOPE [TYPE…] ].</p>
+<p class="text-left"> </p>
+<p><strong>The specification of values by codes is possible as of CNC Builds</strong> </p>
+<ul class="list-in-table"><li value="1">V2.11.2034.6</li><li value="2">V2.11.2808.03</li><li value="3">V3.1.3065.04 and</li><li value="4">V3.1.3102.00</li></ul>
+
+<p>.</p>
+<p class="text-left"> </p>
+<p><strong>Examples</strong>:</p>
+<p>Velocity and acceleration feedforward control:</p>
+<p>vorsteuer.vorsteuerung           VEL | ACC</p>
+<p class="text-left"> </p>
+<p>Velocity and acceleration feedforward control by additive command values:</p>
+<p>vorsteuer.vorsteuerung (feedforward)            ADD_VEL | ADD_ACC</p>
+<p class="text-left"> </p>
+<p>In <strong>previous CNC Builds</strong> values had to be specified bit-coded for the UNS16 variable. Default value: 0</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132257931"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00225</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ENNBI"></span><strong>Numerator equivalent time constant for feedforward control of acceleration</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The acceleration command variable is weighted by the mechanical time constant of the drive.</p>
+<p>The drive is modelled here as a first-order time delay element (see figure of the conventional feedforward control).</p>
+<p>The following transfer function in the Laplace range is obtained:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/520998155__en__Web.gif" alt="43799178" />with <img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/520999819__Web.gif" alt="58648283" /></p>
+<p>P-AXIS-00226: time constant denominator.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.vs_a_faktor</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ vs_a_faktor ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R,S: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132261131"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00226</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EAWBI"></span><strong>Denominator equivalent time constant for feedforward control of acceleration</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>The acceleration command variable is weighted by the mechanical time constant of the drive.</p>
+<p>The drive is modelled here as a first-order time delay element (see figure of the conventional feedforward control]).</p>
+<p>In the Laplace range the following transfer function is obtained</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/520998155__en__Web.gif" alt="58072504" />with <img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/520999819__Web.gif" alt="52890488" /></p>
+<p>P-AXIS-00225: time constant numerator.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.vs_a_nenner</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ vs_a_nenner ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132287115"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00228</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ET5BI"></span><strong>Numerator weighting factor for feedforward control</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter describes the weighting factor for velocity and acceleration feedforward control.</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/117881867__en__Web.gif" alt="6252350" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.vs_v_faktor</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ vs_v_faktor ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>We know from experience that the weighting factor should be in the range of 0.7 - 1. At values &gt;1 the axis leads and impairs contour accuracy.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132292107"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00229</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E3ECI"></span><strong>Denominator weighting factor for feedforward control</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter describes the weighting factor for velocity and acceleration feedforward control.</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/gif/117881867__en__Web.gif" alt="56271154" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.vs_v_nenner</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>SGN32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ vs_v_nenner ≤ MAX(SGN32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>We know from experience that the weighting factor should be in the range of 0.7 - 1. At values &gt;1 the axis leads and impairs contour accuracy.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132331403"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00255</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EFLCI"></span><strong>Permanent activation of feedforward control</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter activates feedforward control permanently for one axis. Feedforward control is active all the time, even if G137 is active in the channel (or NC program).</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.default_active</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>This function is available for all types of axes and types of drives.</p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="130885259"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00325</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ELQCI"></span><strong>Numerator scaling factor for torque</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Numerator of the scaling factor for the commanded torque to the drive. The factor is specified as a quotient. This quotient is the value which must be output to the motor to reach the nominal torque.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.torque_scale_num</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; torque_scale_num &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, Lightbus,CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="130889995"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00326</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ERVCI"></span><strong>Denominator scaling factor for torque</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Denominator of the scaling factor for the commanded torque to the drive. The factor is specified as a quotient. This quotient is the value which must be output to the motor to reach the nominal torque.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.torque_scale_denom</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 &lt; torque_scale_denom &lt; MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, Lightbus,CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If the value 0 is set for P-AXIS-00326, an error message with the ID number P-ERR-110465 is output and the internal scaling factor is set to 0 In this case no output of the additive torque command value to the drive is sent.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132340875"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00337</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EG2CI"></span><strong>Numerator of scaling factor for jerk feedforward</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter specifies the numerator of the scaling factor for jerk feedforward control. The scaling factor for jerk feedforward control is defined as:</p><p>jerk_fact = P-AXIS-00337/<a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b">P-AXIS-00338</a></p><p>The output of the jerk feedforward control command value to the drive must be activated by setting bit 0x04 in axis parameter P-AXIS-00223 .</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>vorsteuer.jerk_fact_num</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 ≤ jerk_fact_num ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>1</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Jerk feedforward control is only possible if a jerk-limited acceleration profile is used. For non jerk-limited acceleration profiles a jerk command value of 0 is output.</p><p>For details on defining the acceleration profile, see P-CHAN-00071 and [PROG//Command #SLOPE [TYPE…] ].</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a></div></div><div class="p"></div><div class="textmodule" id="132345867"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00338</strong></p></td><td colspan="2"><p><span class="index-entry" id="ID0EIBDI"></span><strong>Denominator of scaling factor for jerk feedforward</strong></p></td></tr><tr><td><p>Description</p></td><td colspan="2"><p>This parameter specifies the denominator of the scaling factor for jerk feedforward control. The scaling factor for jerk feedforward control is defined as:</p><p>jerk_fact = P-AXIS-00337/ P-AXIS-00338</p><p>The output of the jerk feedforward control command value to the drive must be activated by setting bit 0x04 in axis parameter P-AXIS-00223 .</p></td></tr><tr><td><p>Parameter</p></td><td colspan="2"><p>vorsteuer.jerk_fact_denom</p></td></tr><tr><td><p>Data type</p></td><td colspan="2"><p>UNS32</p></td></tr><tr><td><p>Data range</p></td><td colspan="2"><p>0 &lt; jerk_fact_denom ≤ MAX(UNS32)</p></td></tr><tr><td><p>Axis types</p></td><td colspan="2"><p>T, R, S</p></td></tr><tr><td><p>Dimension</p></td><td><p>T: ----</p></td><td><p>R,S: ----</p></td></tr><tr><td><p>Default value</p></td><td colspan="2"><p>100</p></td></tr><tr><td><p>Drive types</p></td><td colspan="2"><p>----</p></td></tr><tr><td><p>Remarks</p></td><td colspan="2"><p>Jerk feedforward control is only possible if a jerk-limited acceleration profile is used. For non jerk limited acceleration profiles a jerk command value of 0 is output.</p><p>For details on defining the acceleration profile, see P-CHAN-00071 and [PROG//Command #SLOPE [TYPE…] ].</p><p>A value of 0 is inadmissible for this parameter. If this value is specified nevertheless, an error message with error code 110473 is output and the value is corrected to the default (100).</p></td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132558859"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00362</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EBIDI"></span><strong>Encoder resolution via feed constant (numerator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Parameter P-AXIS-00362 and parameter P-AXIS-00363 enable anm alternative method to parameterise encoder resolution. If either parameter P-AXIS-00362 or P-AXIS-00363 are assigned values unequal to 1 (default initialisation), encoder resolution is calculated based on the equation below:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418883723__Web.png" alt="36678341" /></p>
+<p>where:</p>
+<p>R: Resulting resolution (Increments / 0.1µm)</p>
+<p>r<sub>Motor</sub>: Encoder increments per motor revolution (P-AXIS-00092)</p>
+<p>i<sub>Getriebe</sub>; Gear transmission ratio (Revolutions gear input / Revolutions gear output (P-AXIS-00511/P-AXIS-00512)).</p>
+<p>f: Feed constant (0.1µm / Revolution) (P-AXIS-00362/P-AXIS-00363).</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418915339__Web.png" alt="61669616" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.feed_const_num</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ feed_const_num ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: 0.1 µm</p>
+</td><td><p>R,S: 0.1 µm</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>---</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If P-AXIS-00362/ P-AXIS-000363 are used, the parameters P-AXIS-00233 and P-AXIS-00234 must be set to 1.</p>
+<p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132575243"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00363</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EGUDI"></span><strong>Encoder resolution via feed constant (denominator)</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Parameter P-AXIS-00362 and parameter P-AXIS-00363 enable an alternative method to parametrise encoder resolution. If either parameter P-AXIS-00362 or P-AXIS-00363 are assigned values unequal to 1 (default initialisation), encoder resolution is calculated based on the equation below:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418883723__Web.png" alt="18155636" /></p>
+<p>where:</p>
+<p>R: Resulting resolution (Increments / 0.1µm)</p>
+<p>r<sub>Motor</sub>: Encoder increments per motor revolution (P-AXIS-00092)</p>
+<p>i<sub>Getriebe</sub>: Gear transmission ratio (Revolutions gear input / Revolutions gear output (P-AXIS-00511/P-AXIS-00512)).</p>
+<p>f: Feed constant (0.1µm / Revolution) (P-AXIS-00362/ P-AXIS-00363).</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418915339__Web.png" alt="29183003" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.feed_const_denom</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ feed_const_denom ≤ MAX(UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: U</p>
+</td><td><p>R,S: U</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>---</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If P-AXIS-00362 / P-AXIS-000363 are used, the parameters P-AXIS-00233 and P-AXIS-00234 must be set to 1.</p>
+<p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132350859"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00389</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EMAAK"></span><strong>Delay time for velocity feedforward</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If velocity feedforward control via an additive velocity command value is activated, this parameter can delay the output of the velocity feedforward control value with respect to the command position.</p>
+<p>The delay time unit is in µs. Maximum delay is six interpolator cycles.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.velocity_delay_time</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ velocity_delay_time &lt; 6*interpolator cycle time</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R,S: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS,  Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If the permitted value of P-AXIS-00389 is exceeded, the error message P-ERR-70349 is output and P-AXIS-00389 is corrected to 0.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="132355595"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00390</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EHGAK"></span><strong>Delay time for acceleration feedforward</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>If acceleration feedforward control via an additive torque command value is activated, this parameter delays the output of the acceleration feedforward control value with respect to the command position.</p>
+<p>The delay time unit is in µs. Maximum delay is six interpolator cycles.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vorsteuer.acceleration_delay_time</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS16</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 &lt; acceleration_delay_time &lt; 6*Interpolator cycle time</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: µs</p>
+</td><td><p>R,S: µs</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, Lightbus, Profidrive, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>If the permitted value of P-AXIS-00390 is exceeded, the error message P-ERR-70348 is output and P-AXIS-00390 is corrected to 0.</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131082379"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00391</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ECMAK"></span><strong>Load inertia</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>To set up acceleration feedforward with additive torque command value, the total load inertia of the motor must be configured here. The total load inertia is the inertia of the motor itself and the inertia of the load related to the motor shaft. In case of a translatory moved axis, the moved masses must be converted to an equivalent inertia related to the motor shaft.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].load</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ load <span class="emphasis-underline">&lt;</span> MAX(REAL64)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: kg</p>
+</td><td><p>R,S: kg*m²</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1.000000e-006</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="132547723"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00392</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EMRAK"></span><strong>Reference value for converting torque values to the motor format.</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter is used for the scaling of the additive torque command if acceleration feedforward control is used with additive command values. The motor stall torque must be enetered.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>antr.acc_reference_value</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ acc_reference_value <span class="emphasis-underline">&lt;</span> MAX(REAL64)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: N</p>
+</td><td><p>R,S: Nm</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>SERCOS, CANopen</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p class="text-left"> </p>
+</td></tr></tbody></table></div><div class="p"></div><div class="textmodule" id="131286923"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00511</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EWWAK"></span><strong>Gearbox ratio numerator</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>By default, the path resolution of an axis is set with axis parameters P-AXIS-00233 and P-AXIS-00234 , where an eventually present gearbox must be considered (load-side scaling).</p>
+<p>If the parameters P-AXIS-00511/ P-AXIS-00512 and P-AXIS-00092, P-AXIS-00362/ P-AXIS-00363 are used, the resolution of the axis can be specified related to the motor side.</p>
+<p>The resulting resolution (R) related to the load side is calculated automatically according to the equation below:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418915339__Web.png" alt="61320436" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].gear_fact_num</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ... MAX (UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="131292043"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00512</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EXABK"></span><strong>Gearbox ratio denominator</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>By default, the path resolution of an axis is specified with axis parameters P-AXIS-00233 and P-AXIS-00234 , where an eventually present gearbox must be considered (load-side scaling).</p>
+<p>If the parameters P-AXIS-00511/ P-AXIS-00512 and P-AXIS-00092, P-AXIS-00362/ P-AXIS-00363 are used, the resolution of the axis can be specified related to the motor side.</p>
+<p>The resulting resolution (R) related to the load side is calculated automatically according to the equation below:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_feedforward_control/1033/Images/png/418915339__Web.png" alt="15013018" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>getriebe[i].gear_fact_denom</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ... MAX (UNS32)</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>A value of zero is not permitted for P-AXIS-00512. If this value is set, the error message P-ERR-110579 is output.</p>
+<p>For possible applications, see Settings of position scaling</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a><a href="ms-xhelp:///?Id=beckhoff-98fa-4d32-9b3b-9af499dcde1b"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

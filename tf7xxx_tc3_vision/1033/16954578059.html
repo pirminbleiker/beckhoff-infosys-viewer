@@ -1,0 +1,40 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16954578059" /><meta name="releaseid" content="16954578059" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>GetCustomHistogramArray</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="GetCustomHistogramArray" /><meta name="Microsoft.Help.Id" content="beckhoff-b926-4345-9d2d-7d06d58dc4d1" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-4c4a-4051-bea7-8b25840127e0" /><meta name="Microsoft.Help.TOCOrder" content="39239" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="GetCustomHistogramArray" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.GetCustomHistogramArray" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="&#xD;&#xA;           Return value" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="&#xD;&#xA;           Return value" /><meta name="Description" content="Gets a custom histogram array ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16954578059" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16954578059" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16954578059"><h1 class="heading" style="color:black;">GetCustomHistogramArray</h1><p>Gets a custom histogram array.</p><div class="textmodule" id="16954579083"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16954579083-4cc')" id="16954579083-4cc_b"></button><code id="16954579083-4cc">HRESULT GetCustomHistogramArray(<br />    ULONGLONG&amp; nHistogramSize,<br />    PVOID      pDestBuffer,<br />    ULONG&amp;     nBins,<br />    double&amp;    fLowerBound,<br />    double&amp;    fUpperBound<br />)</code></pre></div><div class="textmodule" id="16954580875"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">nHistogramSize</p>
+                </td><td>
+                  <p class="text-left">ULONGLONG&amp;</p>
+                </td><td>
+                  <p class="text-left">Maximum buffer size (in) and actual buffer size (out).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">pDestBuffer</p>
+                </td><td>
+                  <p class="text-left">PVOID</p>
+                </td><td>
+                  <p class="text-left">Pointer to the destination buffer.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">nBins</p>
+                </td><td>
+                  <p class="text-left">ULONG&amp;</p>
+                </td><td>
+                  <p class="text-left">Desired number of bins or 0 to keep the default for the corresponding image format (in) and default number of bins (out).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fLowerBound</p>
+                </td><td>
+                  <p class="text-left">double&amp;</p>
+                </td><td>
+                  <p class="text-left">Lower (inclusive) boundary of the 0-th histogram bin (in), or receive the default if fLowerBound AND fUpperBound are set to 0 (out).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">fUpperBound</p>
+                </td><td>
+                  <p class="text-left">double&amp;</p>
+                </td><td>
+                  <p class="text-left">Upper (exclusive) boundary of the last histogram bin nBins-1 (in), or receive the default if fLowerBound AND fUpperBound are set to 0 (out).</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="16954582411"><h2 class="subheading">
+          <img style="vertical-align: baseline;" src="/tf7xxx_tc3_vision/1033/Images/jpg/18014402708575755__Web.jpg" alt="6230592" /> Return value</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80">HRESULT</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-aebd-4cfd-8671-cd74049efb80"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

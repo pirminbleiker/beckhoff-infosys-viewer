@@ -1,0 +1,122 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="4685329547" /><meta name="releaseid" content="4685329547" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>Table of sequence controller operating modes</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Table of sequence controller operating modes" /><meta name="Microsoft.Help.Id" content="beckhoff-0963-49cb-9c89-fcd0442af0ee" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-7687-4de1-9b76-20a434ef2acb" /><meta name="Microsoft.Help.TOCOrder" content="40606" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Table of sequence controller operating modes" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Table of sequence controller operating modes" /><meta name="Microsoft.Help.Keywords" content="Operating modes" /><meta name="System.Keywords" content="Operating modes" /><meta name="Description" content="A further special feature of the sequence controller is its control by the Enum E_HVACSequenceCtrlMode Not only is the controller enabled by the Enum E_HVACSequenceCtrlMode, it also transmits the operating mode of the air conditioning system to the controller blocks in the sequence ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF8000 | HVAC" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="4685329547" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="4685329547" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-b936-4d05-a1eb-c6e0ca5b6c9c">TF8000 | TwinCAT 3 HVAC</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-4685329547"><h1 class="heading" style="color:black;">Table of sequence controller operating modes</h1><h2 class="subheading">Operating modes</h2><p>A
+further special feature of the sequence controller is its control
+by the Enum  <strong></strong><a href="ms-xhelp:///?Id=beckhoff-8c56-470e-a153-8a9c763fe7c7">E_HVACSequenceCtrlMode</a><strong></strong><em></em><strong><br /></strong> Not only is the controller enabled by
+the Enum <strong></strong><a href="ms-xhelp:///?Id=beckhoff-8c56-470e-a153-8a9c763fe7c7">E_HVACSequenceCtrlMode</a><strong></strong>,
+it also transmits the operating mode of the air conditioning system
+to the controller blocks in the sequence. Depending on the
+operating modes, each sequence controller hence reacts specially to
+the Enum <strong></strong><a href="ms-xhelp:///?Id=beckhoff-8c56-470e-a153-8a9c763fe7c7">E_HVACSequenceCtrlMode</a><strong></strong>
+as illustrated in the table.</p><table class="table tabletype-header table-scaled"><colgroup><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col><col style="width: 2.53cm;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Value of:
+E_HVACSequenceCtrlMode</p>
+                </th><th>
+                  <p class="text-left">0 (Stop)</p>
+                </th><th>
+                  <p class="text-left">1 (On)</p>
+                </th><th>
+                  <p class="text-left">2 (night cooling)</p>
+                </th><th>
+                  <p class="text-left">3 (support operation)</p>
+                </th><th>
+                  <p class="text-left">4 (overheating protection)</p>
+                </th><th>
+                  <p class="text-left">5 (night cooling and overheating protection)</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACMasterSequenceCtrl<br /></strong> Master
+controller</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable<br />
+rY=ZuluftMax.Temp</p>
+                </td><td>
+                  <p class="text-left">Enable<br />
+rY=ZuluftMin.Temp </p>
+                </td><td>
+                  <p class="text-left">Enable<br />
+rY=ZuluftMin.Temp</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACPIDPreHeating</strong>
+                  </p>
+                  <p class="text-left">Pre-heater</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable 0 % - 100 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACPIDReHeating<br /></strong>Re-heater</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACPIDCooling<br /></strong>Cooler</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable 0 % - 100 %</p>
+                </td><td>
+                  <p class="text-left">Enable 0 % - 100 %</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACPIDEnergyRecovery<br /></strong>Heat
+recovery</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <strong>FB_HVACPIDMixedAir<br /></strong> Mixed air
+flaps</p>
+                </td><td>
+                  <p class="text-left">disabled 0 %</p>
+                </td><td>
+                  <p class="text-left">Enable</p>
+                </td><td>
+                  <p class="text-left">max. outside air rate 100 %</p>
+                </td><td>
+                  <p class="text-left">0 % air circulation only</p>
+                </td><td>
+                  <p class="text-left">0 % air circulation only</p>
+                </td><td>
+                  <p class="text-left">max. outside air rate 100 %</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2024 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

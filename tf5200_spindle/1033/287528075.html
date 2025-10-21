@@ -1,0 +1,145 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="287528075" /><meta name="releaseid" content="287528075" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Spindle speed - path motion</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Spindle speed - path motion" /><meta name="Microsoft.Help.Id" content="beckhoff-28b5-44cb-9430-0ee81d8bcd59" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-14a7-4eae-a6d5-f7c1910d198f" /><meta name="Microsoft.Help.TOCOrder" content="29653" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Spindle speed - path motion" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Spindle speed - path motion" /><meta name="Microsoft.Help.Keywords" content="Example" /><meta name="System.Keywords" content="Example" /><meta name="Description" content="The spindle must reach the programmed speed before a machining motion begins ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Spindle" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="287528075" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="287528075" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f1fd-43a0-9405-24ad13fd88e8">TF5200 | Spindle</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-287528075"><h1 class="heading" style="color:black;">Spindle speed - path motion</h1><p>The spindle must reach the programmed speed before a machining motion begins. The parameter P-CHAN-00081 (s_synch) defines a synchronisation type for speed.</p><div class="p"></div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_spindle/1033/Images/bk_infosymbol.png" alt="66108279" /></td><td class="info-content"><p class="safety-consequence">The synchronisation method of the S function has no effect if a spindle M function is programmed in the same NC block. Synchronisation only takes place based on the settings for the spindle M function. The following priority sequence applies:</p><p class="safety-consequence"><strong>M19 &gt; M3/M4/M5 &gt; S</strong></p></td></tr></tbody></table><div class="p"></div><h2 class="subheading">Example</h2><p><strong>1: Spindle asynchronous to path motion</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">spindel[i].s_synch  0x00000002 Output before, sync. before block</div><div class="cnc-codeblock">spindel[i].m3_synch 0x00000001 No synchronisation</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 X0 Y0 G0</div><div class="cnc-codeblock">N20 X40 Y40 G1 F1500 M3 S500 ;Due to M3 <span class="emphasis-underline">no </span>synchronisation</div><div class="cnc-codeblock">                             ;Motion starts immediately</div><div class="cnc-codeblock">N30 M3 S100 X0 Y0      ;Path executes motion without waiting</div><div class="cnc-codeblock"><code>                       ;until spindle speed is reached</code></div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="710" height="360" viewBox="0 0 710 360"><defs><style>
+      .e6b12a86-59b2-4f46-8039-198a42e44315 {
+        fill: url(#ba7a8785-f041-40e6-adfe-5acac7fb9f66);
+        filter: url(#ba5a91c7-cb38-4f90-b9b6-f7c139762f72);
+      }
+
+      .b42bef6d-f959-499e-9381-38e540227047, .e51664c4-f835-4218-8797-2b1aa8966cef {
+        font-size: 14px;
+        font-family: ArialMT, Arial;
+      }
+
+      .e51664c4-f835-4218-8797-2b1aa8966cef {
+        fill: #032b6b;
+      }
+
+      .b42bef6d-f959-499e-9381-38e540227047, .b4c9a98e-a187-4906-96d9-0c0cb5debe87 {
+        fill: #00a3d9;
+      }
+
+      .a8fd0486-eb87-4ebc-b3ce-78bf39138a09, .afa7e883-356d-4696-89de-fd9c1dd060f4, .b1e85c91-5aaa-4ab2-a8b6-8f104198af10, .b950a28c-0e58-4b92-a887-05a96fb5f4ea, .bee6d060-6c1d-4e4f-9261-c78b2d8f024f, .eccb2c80-3f7a-4465-83ee-8c9424eac789, .f11915b4-abe7-4959-9c39-c5d0123363d1, .fb09639f-8821-4aff-a2f4-aac17ff713eb {
+        fill: none;
+      }
+
+      .bee6d060-6c1d-4e4f-9261-c78b2d8f024f, .eccb2c80-3f7a-4465-83ee-8c9424eac789 {
+        stroke: #00a3d9;
+      }
+
+      .b4c9a98e-a187-4906-96d9-0c0cb5debe87 {
+        opacity: 0.13;
+      }
+
+      .a8fd0486-eb87-4ebc-b3ce-78bf39138a09, .afa7e883-356d-4696-89de-fd9c1dd060f4, .b950a28c-0e58-4b92-a887-05a96fb5f4ea, .bee6d060-6c1d-4e4f-9261-c78b2d8f024f {
+        stroke-linejoin: round;
+      }
+
+      .eb5b470f-027f-4259-84bd-6de16cfcb1e8 {
+        fill: #023a93;
+        opacity: 0.1;
+      }
+
+      .afa7e883-356d-4696-89de-fd9c1dd060f4, .f11915b4-abe7-4959-9c39-c5d0123363d1, .fb09639f-8821-4aff-a2f4-aac17ff713eb {
+        stroke: #032b6b;
+      }
+
+      .b1e85c91-5aaa-4ab2-a8b6-8f104198af10, .fb09639f-8821-4aff-a2f4-aac17ff713eb {
+        stroke-miterlimit: 1;
+      }
+
+      .fb09639f-8821-4aff-a2f4-aac17ff713eb {
+        stroke-width: 0.75px;
+        stroke-dasharray: 4.943 4.943;
+      }
+
+      .a8fd0486-eb87-4ebc-b3ce-78bf39138a09, .b1e85c91-5aaa-4ab2-a8b6-8f104198af10, .b950a28c-0e58-4b92-a887-05a96fb5f4ea {
+        stroke: #000;
+      }
+
+      .b950a28c-0e58-4b92-a887-05a96fb5f4ea {
+        opacity: 0.4;
+      }
+
+      .a0f70a94-6cdb-4b3e-ac6b-8d5fb6b539ad {
+        mask: url(#b9dbc5ee-d420-42f3-a2ee-196de05abd84);
+      }
+
+      .a2c23a77-adf7-446e-a2fc-c98dff07c7e1 {
+        fill: #fff;
+      }
+
+      .a8fd0486-eb87-4ebc-b3ce-78bf39138a09 {
+        stroke-linecap: round;
+      }
+    </style><linearGradient id="ba7a8785-f041-40e6-adfe-5acac7fb9f66" data-name="Unbenannter Verlauf 8" x1="58.994" y1="335.06" x2="109.867" y2="335.06" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.151" stop-color="#030303" /><stop offset="0.28" stop-color="#0e0e0e" /><stop offset="0.401" stop-color="#202020" /><stop offset="0.517" stop-color="#383838" /><stop offset="0.63" stop-color="#585858" /><stop offset="0.739" stop-color="gray" /><stop offset="0.847" stop-color="#aeaeae" /><stop offset="0.95" stop-color="#e3e3e3" /><stop offset="1" stop-color="#fff" /></linearGradient><filter id="ba5a91c7-cb38-4f90-b9b6-f7c139762f72" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0" /></filter><mask id="b9dbc5ee-d420-42f3-a2ee-196de05abd84" x="58.994" y="328.597" width="50.873" height="12.925" maskUnits="userSpaceOnUse"><rect class="e6b12a86-59b2-4f46-8039-198a42e44315" x="58.994" y="328.597" width="50.873" height="12.925" /></mask></defs><g id="bbfbcaf9-81d5-44d0-8fa6-e684c0b907c0" data-name="grafik"><text class="e51664c4-f835-4218-8797-2b1aa8966cef" transform="translate(590.391 334.171)">Path feed</text><text class="b42bef6d-f959-499e-9381-38e540227047" transform="translate(590.633 286.816)">Spindle speed</text><text class="b42bef6d-f959-499e-9381-38e540227047" transform="translate(13.055 93.207)">500</text><text class="b42bef6d-f959-499e-9381-38e540227047" transform="translate(13.109 287.843)">100</text><text class="b42bef6d-f959-499e-9381-38e540227047" transform="translate(28.569 335.19)">0</text><line class="eccb2c80-3f7a-4465-83ee-8c9424eac789" x1="42.488" y1="88.288" x2="58.115" y2="88.288" /><polygon class="b4c9a98e-a187-4906-96d9-0c0cb5debe87" points="58.983 330.239 185.709 330.251 270.505 88.288 311.241 88.288 382.784 282.802 578.961 282.852 578.957 341.537 59.021 341.568 58.983 330.239" /><polyline class="bee6d060-6c1d-4e4f-9261-c78b2d8f024f" points="109.994 330.326 185.828 330.316 270.712 88.288 311.241 88.288 383.107 282.855 578.961 282.852" /><polygon class="eb5b470f-027f-4259-84bd-6de16cfcb1e8" points="58.524 330.326 185.713 330.311 185.713 185.569 416.002 185.569 416.002 330.311 578.97 330.261 578.957 341.537 58.507 342.042 58.524 330.326" /><polyline class="afa7e883-356d-4696-89de-fd9c1dd060f4" points="109.994 330.273 185.698 330.263 185.698 185.569 311.219 185.569 311.219 330.263 311.219 330.263 311.219 185.569 415.958 185.569 415.958 330.263 578.97 330.261" /><line class="fb09639f-8821-4aff-a2f4-aac17ff713eb" x1="311.207" y1="183.596" x2="311.215" y2="17.94" /><rect class="b950a28c-0e58-4b92-a887-05a96fb5f4ea" x="58.518" y="17.971" width="520.943" height="324.071" /><line class="eccb2c80-3f7a-4465-83ee-8c9424eac789" x1="42.488" y1="282.826" x2="58.115" y2="282.826" /><g class="a0f70a94-6cdb-4b3e-ac6b-8d5fb6b539ad"><rect class="a2c23a77-adf7-446e-a2fc-c98dff07c7e1" x="58.994" y="329.678" width="50.873" height="11.845" /></g><line class="eccb2c80-3f7a-4465-83ee-8c9424eac789" x1="42.488" y1="330.316" x2="58.115" y2="330.316" /><text class="e51664c4-f835-4218-8797-2b1aa8966cef" transform="translate(80.775 335.19)">0</text><g><line class="b1e85c91-5aaa-4ab2-a8b6-8f104198af10" x1="58.507" y1="342.042" x2="58.507" y2="25.147" /><polygon points="63.493 26.606 58.507 17.971 53.521 26.606 63.493 26.606" /></g><g><line class="a8fd0486-eb87-4ebc-b3ce-78bf39138a09" x1="58.507" y1="342.042" x2="572.402" y2="342.042" /><polygon points="570.943 347.028 579.577 342.042 570.943 337.055 570.943 347.028" /></g><line class="f11915b4-abe7-4959-9c39-c5d0123363d1" x1="59.003" y1="330.316" x2="74.63" y2="330.316" /><text class="e51664c4-f835-4218-8797-2b1aa8966cef" transform="translate(80.788 190.428)">1500</text><line class="f11915b4-abe7-4959-9c39-c5d0123363d1" x1="59.015" y1="185.554" x2="74.643" y2="185.554" /></g></svg><figcaption>Spindle not synchronised with path motion</figcaption></div><div class="page-break"></div><h2 class="subheading">Example</h2><p><strong>2: Spindle synchronous with path motion</strong></p><div class="cnc-codeblock"></div><div class="cnc-codeblock">spindel[i].s_synch  0x00000002 Output before, sync. before block</div><div class="cnc-codeblock">spindel[i].m3_synch 0x00000001 No sync.</div><div class="cnc-codeblock"></div><div class="cnc-codeblock">N10 M3 X0 Y0 G0</div><div class="cnc-codeblock">N20 X40 Y40 G1 F1500 S500 ;Path motion only starts when</div><div class="cnc-codeblock">                          ;spindle speed is reached</div><div class="cnc-codeblock">N30 S100 X0 Y0      ;Path waits before executing motion</div><div class="cnc-codeblock"><code>                    ;until spindle speed is reached</code></div><div class="p"></div><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="710" height="360" viewBox="0 0 710 360"><defs><style>
+      .b18eab65-5050-44ce-9932-0ddb7cdf4d10 {
+        fill: url(#a45dfee3-01bb-479c-b353-8464c1919040);
+        filter: url(#a903c382-126d-413a-9c15-789d918d9e1b);
+      }
+
+      .a6fa64e1-4e8e-4de9-ad01-447c640f8693, .ba00cb50-992b-4551-808a-c90cb12c559a {
+        font-size: 14px;
+        font-family: ArialMT, Arial;
+      }
+
+      .ba00cb50-992b-4551-808a-c90cb12c559a {
+        fill: #032b6b;
+      }
+
+      .a6fa64e1-4e8e-4de9-ad01-447c640f8693, .b3572111-6190-4a08-bb88-4a7f4bd125d5 {
+        fill: #00a3d9;
+      }
+
+      .aad3c338-4c7b-4c4e-b40a-c3ea97a11391 {
+        fill: #023a93;
+        opacity: 0.1;
+      }
+
+      .b3572111-6190-4a08-bb88-4a7f4bd125d5 {
+        opacity: 0.13;
+      }
+
+      .a1bd3418-be67-42be-b162-ec124b4fcf53, .ba7010ca-90d0-4660-8d4b-f7324ad80686, .e72e81da-0021-45b0-a4cf-c51293994500, .eda24e0f-6722-422d-b966-0a4053cac114, .f257f98b-2e63-4816-8a5b-767eaade1279, .f2b8e98c-4bb6-4d38-ac85-b8a8dc716408, .f3d7829e-6483-471c-9d43-952d257445f6, .f75f04f7-9cad-4b2b-b397-dbd095186f84 {
+        fill: none;
+      }
+
+      .e72e81da-0021-45b0-a4cf-c51293994500, .f3d7829e-6483-471c-9d43-952d257445f6 {
+        stroke: #00a3d9;
+      }
+
+      .f80bebb3-c27f-4bc2-93db-e8152cd09ea5 {
+        mask: url(#bbce5c8a-9d91-40b7-af43-406394e629df);
+      }
+
+      .b3717c0d-06e8-4a2f-b043-25a8ed842047 {
+        fill: #fff;
+      }
+
+      .a1bd3418-be67-42be-b162-ec124b4fcf53, .ba7010ca-90d0-4660-8d4b-f7324ad80686, .f2b8e98c-4bb6-4d38-ac85-b8a8dc716408 {
+        stroke: #000;
+      }
+
+      .a1bd3418-be67-42be-b162-ec124b4fcf53, .ba7010ca-90d0-4660-8d4b-f7324ad80686, .e72e81da-0021-45b0-a4cf-c51293994500 {
+        stroke-linejoin: round;
+      }
+
+      .a1bd3418-be67-42be-b162-ec124b4fcf53 {
+        opacity: 0.4;
+      }
+
+      .eda24e0f-6722-422d-b966-0a4053cac114, .f2b8e98c-4bb6-4d38-ac85-b8a8dc716408, .f75f04f7-9cad-4b2b-b397-dbd095186f84 {
+        stroke-miterlimit: 1;
+      }
+
+      .ba7010ca-90d0-4660-8d4b-f7324ad80686 {
+        stroke-linecap: round;
+      }
+
+      .eda24e0f-6722-422d-b966-0a4053cac114, .f257f98b-2e63-4816-8a5b-767eaade1279, .f75f04f7-9cad-4b2b-b397-dbd095186f84 {
+        stroke: #032b6b;
+      }
+
+      .eda24e0f-6722-422d-b966-0a4053cac114 {
+        stroke-width: 0.75px;
+        stroke-dasharray: 4.943 4.943;
+      }
+    </style><linearGradient id="a45dfee3-01bb-479c-b353-8464c1919040" data-name="Unbenannter Verlauf 8" x1="58.994" y1="335.045" x2="109.867" y2="335.045" gradientUnits="userSpaceOnUse"><stop offset="0" /><stop offset="0.151" stop-color="#030303" /><stop offset="0.28" stop-color="#0e0e0e" /><stop offset="0.401" stop-color="#202020" /><stop offset="0.517" stop-color="#383838" /><stop offset="0.63" stop-color="#585858" /><stop offset="0.739" stop-color="gray" /><stop offset="0.847" stop-color="#aeaeae" /><stop offset="0.95" stop-color="#e3e3e3" /><stop offset="1" stop-color="#fff" /></linearGradient><filter id="a903c382-126d-413a-9c15-789d918d9e1b" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB"><feColorMatrix values="-1 0 0 0 1 0 -1 0 0 1 0 0 -1 0 1 0 0 0 1 0" /></filter><mask id="bbce5c8a-9d91-40b7-af43-406394e629df" x="58.994" y="328.582" width="50.873" height="12.925" maskUnits="userSpaceOnUse"><rect class="b18eab65-5050-44ce-9932-0ddb7cdf4d10" x="58.994" y="328.582" width="50.873" height="12.925" /></mask></defs><g id="a7b5d1cb-90fb-4c75-9b53-7d9d25618b12" data-name="grafik"><text class="ba00cb50-992b-4551-808a-c90cb12c559a" transform="translate(590.391 334.156)">Path feed</text><text class="a6fa64e1-4e8e-4de9-ad01-447c640f8693" transform="translate(590.633 286.801)">Spindle speed</text><text class="a6fa64e1-4e8e-4de9-ad01-447c640f8693" transform="translate(13.055 93.192)">500</text><polygon class="aad3c338-4c7b-4c4e-b40a-c3ea97a11391" points="58.994 330.297 237.552 330.312 237.545 185.562 347.724 185.562 347.724 330.297 388.376 330.297 388.376 185.562 495.656 185.562 495.656 330.297 578.95 330.297 578.95 341.523 59.006 341.527 58.994 330.297" /><text class="a6fa64e1-4e8e-4de9-ad01-447c640f8693" transform="translate(13.109 287.828)">100</text><text class="a6fa64e1-4e8e-4de9-ad01-447c640f8693" transform="translate(28.569 335.175)">0</text><polygon class="b3572111-6190-4a08-bb88-4a7f4bd125d5" points="58.007 330.215 142.212 330.205 237.542 88.251 347.727 88.251 388.376 282.737 578.911 282.692 578.943 341.931 57.997 341.931 58.007 330.215" /><line class="f3d7829e-6483-471c-9d43-952d257445f6" x1="42.488" y1="88.273" x2="58.115" y2="88.273" /><line class="f3d7829e-6483-471c-9d43-952d257445f6" x1="42.488" y1="282.811" x2="58.115" y2="282.811" /><g class="f80bebb3-c27f-4bc2-93db-e8152cd09ea5"><rect class="b3717c0d-06e8-4a2f-b043-25a8ed842047" x="58.994" y="329.662" width="50.873" height="11.845" /></g><line class="f3d7829e-6483-471c-9d43-952d257445f6" x1="42.488" y1="330.301" x2="58.115" y2="330.301" /><text class="ba00cb50-992b-4551-808a-c90cb12c559a" transform="translate(80.775 335.175)">0</text><rect class="a1bd3418-be67-42be-b162-ec124b4fcf53" x="58.507" y="17.956" width="520.943" height="324.071" /><g><line class="f2b8e98c-4bb6-4d38-ac85-b8a8dc716408" x1="58.507" y1="342.026" x2="58.507" y2="25.132" /><polygon points="63.493 26.59 58.507 17.956 53.521 26.59 63.493 26.59" /></g><g><line class="ba7010ca-90d0-4660-8d4b-f7324ad80686" x1="58.507" y1="342.026" x2="572.402" y2="342.026" /><polygon points="570.943 347.013 579.577 342.026 570.943 337.04 570.943 347.013" /></g><polyline class="e72e81da-0021-45b0-a4cf-c51293994500" points="110.994 330.297 142.298 330.297 237.542 88.251 347.727 88.251 388.376 282.737 578.911 282.692" /><line class="f257f98b-2e63-4816-8a5b-767eaade1279" x1="59.003" y1="330.301" x2="74.63" y2="330.301" /><text class="ba00cb50-992b-4551-808a-c90cb12c559a" transform="translate(80.788 190.412)">1500</text><line class="f257f98b-2e63-4816-8a5b-767eaade1279" x1="59.015" y1="185.538" x2="74.643" y2="185.538" /><polyline class="f75f04f7-9cad-4b2b-b397-dbd095186f84" points="109.994 330.297 237.552 330.312 237.545 185.562 347.724 185.562 347.724 330.297 388.376 330.297 388.376 185.562 495.656 185.562 495.656 330.297 578.95 330.297" /><line class="eda24e0f-6722-422d-b966-0a4053cac114" x1="237.548" y1="183.603" x2="237.548" y2="18.353" /><line class="eda24e0f-6722-422d-b966-0a4053cac114" x1="347.732" y1="183.577" x2="347.732" y2="18.327" /><line class="eda24e0f-6722-422d-b966-0a4053cac114" x1="388.393" y1="183.549" x2="388.393" y2="18.299" /></g></svg><figcaption>Spindle synchronised with path motion</figcaption></div><div class="linklist"></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,58 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="12209135371" /><meta name="releaseid" content="12209135371" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsClientExtensions.RepeatedReadAsync Method (IAdsConnection, UInt32, UInt32, Memory.Byte., Int32, TimeSpan, CancellationToken)</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsClientExtensions.RepeatedReadAsync Method (IAdsConnection, UInt32, UInt32, Memory.Byte., Int32, TimeSpan, CancellationToken)" /><meta name="Microsoft.Help.Id" content="beckhoff-cad8-4328-99ab-56290685b7e1" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-87b5-4474-98f8-c30dbbcda094" /><meta name="Microsoft.Help.TOCOrder" content="45183" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsClientExtensions.RepeatedReadAsync Method (IAdsConnection" /><meta name="Microsoft.Help.F1" content="UInt32" /><meta name="Microsoft.Help.F1" content="UInt32" /><meta name="Microsoft.Help.F1" content="Memory.Byte." /><meta name="Microsoft.Help.F1" content="Int32" /><meta name="Microsoft.Help.F1" content="TimeSpan" /><meta name="Microsoft.Help.F1" content="CancellationToken)" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsClientExtensions.RepeatedReadAsync Method (IAdsConnection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.UInt32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.UInt32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Memory.Byte." /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Int32" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.TimeSpan" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.CancellationToken)" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Usage Note" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Usage Note" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="Namespace: TwinCAT ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="12209135371" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="12209135371" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-12209135371"><h1 class="heading" style="color:black;">AdsClientExtensions.RepeatedReadAsync Method (IAdsConnection, UInt32, UInt32, Memory.Byte., Int32, TimeSpan, CancellationToken)</h1><p>Repeated AdsRead as an asynchronous
+operation.</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Abstractions (in
+TwinCAT.Ads.Abstractions.dll) Version: 6.0.328+39e3229
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="12209997835"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">public static Task&lt;ResultRead&gt; RepeatedReadAsync(<br />    this IAdsConnection connection,<br />    uint indexGroup,<br />    uint indexOffset,<br />    Memory&lt;byte&gt; buffer,<br />    int repeat,<br />    TimeSpan waitTime,<br />    CancellationToken cancel<br />)</pre></div><div class="textmodule" id="12209999627"><h2 class="subheading">Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">connection</p>
+                </td><td>
+                  <p class="text-left">Type: <a href="ms-xhelp:///?Id=beckhoff-ffbd-4dbe-816f-ba6f6e890a57">TwinCAT.Ads.IAdsConnection</a><br />
+The connection.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">indexGroup</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.uint32">System.UInt32</a><br />
+The index group.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">indexOffset</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.uint32">System.UInt32</a><br />
+The index offset.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">buffer</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.memory-1">System.Memory</a>.<a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.byte">Byte</a>.<br />
+The buffer.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">repeat</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.int32">System.Int32</a><br />
+The repeat.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">waitTime</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.timespan">System.TimeSpan</a><br />
+The wait time.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">cancel</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">System.Threading.CancellationToken</a><br />
+The cancel.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ffbd-4dbe-816f-ba6f6e890a57"></a></div></div><div class="textmodule" id="12210000651"><h2 class="subheading">Return Value</h2><p>
+Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>.<a href="ms-xhelp:///?Id=beckhoff-a2cf-44ee-8135-d586b2042960">ResultRead</a>.<br />
+Task&lt;ResultRead&gt;.
+</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-a2cf-44ee-8135-d586b2042960"></a></div></div><div class="textmodule" id="12210001675"><h2 class="subheading">Usage Note</h2><p>
+In Visual Basic and C#, you can call this method as an instance
+method on any object of type <a href="ms-xhelp:///?Id=beckhoff-ffbd-4dbe-816f-ba6f6e890a57">IAdsConnection</a>. When
+you use instance method syntax to call this method, omit the first
+parameter. For more information, see <a target="_blank" href="https://docs.microsoft.com/dotnet/visual-basic/programming-guide/language-features/procedures/extension-methods">Extension Methods (Visual
+Basic)</a> or <a target="_blank" href="https://docs.microsoft.com/dotnet/csharp/programming-guide/classes-and-structs/extension-methods">Extension Methods (C#
+Programming Guide)</a>.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ffbd-4dbe-816f-ba6f6e890a57"></a></div></div><div class="textmodule" id="12210002699"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-3f08-45c2-821b-bf48f9862fad">AdsClientExtensions
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-87b5-4474-98f8-c30dbbcda094">RepeatedReadAsync
+Overload</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76">TwinCAT.Ads
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-3f08-45c2-821b-bf48f9862fad"></a><a href="ms-xhelp:///?Id=beckhoff-87b5-4474-98f8-c30dbbcda094"></a><a href="ms-xhelp:///?Id=beckhoff-5218-4bcb-a3bf-735d9f16dc76"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

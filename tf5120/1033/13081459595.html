@@ -1,0 +1,188 @@
+﻿<?xml version="1.0" encoding="utf-8"?><html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="5845097611" /><meta name="releaseid" content="13081459595" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Reading diagnostic signals</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Reading diagnostic signals" /><meta name="Microsoft.Help.Id" content="beckhoff-eb61-4ffd-bc45-b9238dffcf8d" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3e12-4238-a299-a5c8f997af39" /><meta name="Microsoft.Help.TOCOrder" content="19833" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="KRC_Diag" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.KRC_Diag" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="Microsoft.Help.Keywords" content="Inputs" /><meta name="Microsoft.Help.Keywords" content="Outputs" /><meta name="System.Keywords" content="Description" /><meta name="System.Keywords" content="Inputs" /><meta name="System.Keywords" content="Outputs" /><meta name="Description" content="The function block KRC_Diag reads the diagnostic signals of the robot controller ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5120 | Robotics mxAutomation" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="13081459595" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="13081459595" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-a2ab-430a-b136-ffaba7e9a09e">TF5120 | TwinCAT 3 Robotics mxAutomation</a></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-13081459595"><h1 class="heading" style="color:black;">Reading diagnostic signals</h1><h2 class="subheading">Description</h2><p>The function block KRC_Diag reads the diagnostic signals of the robot controller.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5120/1033/safety/notice_bk_infosymbol.png" alt="26483195" /></td><td class="info-content"><p class="safety-consequence">The function block may only be instanced once per axis group. In the case of multiple instancing, the signals of the most recently called function block are output.
+</p></td></tr></tbody></table><div class="img_original"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="405" height="380" viewBox="25 0 405 380"><defs><filter id="fbshadow" height="375" width="330"><feGaussianBlur in="SourceAlpha" stdDeviation="3" /><feOffset dx="2" dy="2" result="offsetblur" /><feMerge><feMergeNode in="offsetblur" /><feMergeNode in="SourceGraphic" /></feMerge></filter></defs><g id="g_53606711" font-size="12" font-family="verdana,arial,sans-serif"><line id="l_axisgroupidx" x1="25" y1="30" x2="50" y2="30" stroke="#000000" stroke-width="1" /><line id="l_showtrace" x1="25" y1="45" x2="50" y2="45" stroke="#000000" stroke-width="1" /><line id="l_maxsubmitcycle" x1="25" y1="60" x2="50" y2="60" stroke="#000000" stroke-width="1" /><line id="l_valid" x1="380" y1="30" x2="405" y2="30" stroke="#000000" stroke-width="1" /><line id="l_queuecount" x1="380" y1="45" x2="405" y2="45" stroke="#000000" stroke-width="1" /><line id="l_posactvalid" x1="380" y1="60" x2="405" y2="60" stroke="#000000" stroke-width="1" /><line id="l_brakeactive" x1="380" y1="75" x2="405" y2="75" stroke="#000000" stroke-width="1" /><line id="l_submitheartbeat" x1="380" y1="90" x2="405" y2="90" stroke="#000000" stroke-width="1" /><line id="l_submitcyc_act" x1="380" y1="105" x2="405" y2="105" stroke="#000000" stroke-width="1" /><line id="l_submitcyc_min" x1="380" y1="120" x2="405" y2="120" stroke="#000000" stroke-width="1" /><line id="l_submitcyc_max" x1="380" y1="135" x2="405" y2="135" stroke="#000000" stroke-width="1" /><line id="l_submitcyc_avg" x1="380" y1="150" x2="405" y2="150" stroke="#000000" stroke-width="1" /><line id="l_activeposorderid" x1="380" y1="165" x2="405" y2="165" stroke="#000000" stroke-width="1" /><line id="l_activeorderidb" x1="380" y1="180" x2="405" y2="180" stroke="#000000" stroke-width="1" /><line id="l_avg_duration" x1="380" y1="195" x2="405" y2="195" stroke="#000000" stroke-width="1" /><line id="l_proconosheartbeat" x1="380" y1="210" x2="405" y2="210" stroke="#000000" stroke-width="1" /><line id="l_proconoscyc_act" x1="380" y1="225" x2="405" y2="225" stroke="#000000" stroke-width="1" /><line id="l_proconoscyc_min" x1="380" y1="240" x2="405" y2="240" stroke="#000000" stroke-width="1" /><line id="l_proconoscyc_max" x1="380" y1="255" x2="405" y2="255" stroke="#000000" stroke-width="1" /><line id="l_proconoscyc_avg" x1="380" y1="270" x2="405" y2="270" stroke="#000000" stroke-width="1" /><line id="l_errorid_ri" x1="380" y1="285" x2="405" y2="285" stroke="#000000" stroke-width="1" /><line id="l_errorid_si" x1="380" y1="300" x2="405" y2="300" stroke="#000000" stroke-width="1" /><line id="l_errorid_plc" x1="380" y1="315" x2="405" y2="315" stroke="#000000" stroke-width="1" /><line id="l_errorid_pcos" x1="380" y1="330" x2="405" y2="330" stroke="#000000" stroke-width="1" /><line id="l_error" x1="380" y1="345" x2="405" y2="345" stroke="#000000" stroke-width="1" /><line id="l_errorid" x1="380" y1="360" x2="405" y2="360" stroke="#000000" stroke-width="1" /><rect id="r__krc_diag_" x="50" y="0" width="330" height="375" fill="#E2EAF7" stroke="#33669D" stroke-width="1" filter="url(#fbshadow)" /><text id="_krc_diag_" x="215" y="15" text-anchor="middle" fill="#000000" font-weight="bold"> KRC_Diag </text><text id="axisgroupidx" x="55" y="35" text-anchor="start" fill="#000000">AxisGroupIdx<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="showtrace" x="55" y="50" text-anchor="start" fill="#000000">ShowTrace<tspan fill="#A9A9A9" font-style="italic">  BOOL</tspan></text><text id="maxsubmitcycle" x="55" y="65" text-anchor="start" fill="#000000">MaxSubmitCycle<tspan fill="#A9A9A9" font-style="italic">  INT</tspan></text><text id="valid" x="375" y="35" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Valid</text><text id="queuecount" x="375" y="50" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>QueueCount</text><text id="posactvalid" x="375" y="65" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>PosActValid</text><text id="brakeactive" x="375" y="80" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>BrakeActive</text><text id="submitheartbeat" x="375" y="95" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>SubmitHeartbeat</text><text id="submitcyc_act" x="375" y="110" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>SubmitCyc_Act</text><text id="submitcyc_min" x="375" y="125" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>SubmitCyc_Min</text><text id="submitcyc_max" x="375" y="140" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>SubmitCyc_Max</text><text id="submitcyc_avg" x="375" y="155" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>SubmitCyc_Avg</text><text id="activeposorderid" x="375" y="170" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ActivePosOrderID</text><text id="activeorderidb" x="375" y="185" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ActiveOrderIDB</text><text id="avg_duration" x="375" y="200" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>Avg_Duration</text><text id="proconosheartbeat" x="375" y="215" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>ProconosHeartbeat</text><text id="proconoscyc_act" x="375" y="230" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>ProconosCyc_Act</text><text id="proconoscyc_min" x="375" y="245" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>ProconosCyc_Min</text><text id="proconoscyc_max" x="375" y="260" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>ProconosCyc_Max</text><text id="proconoscyc_avg" x="375" y="275" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">INT  </tspan>ProconosCyc_Avg</text><text id="errorid_ri" x="375" y="290" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID_RI</text><text id="errorid_si" x="375" y="305" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID_SI</text><text id="errorid_plc" x="375" y="320" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID_PLC</text><text id="errorid_pcos" x="375" y="335" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID_PCOS</text><text id="error" x="375" y="350" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">BOOL  </tspan>Error</text><text id="errorid" x="375" y="365" text-anchor="end" fill="#000000"><tspan fill="#A9A9A9" font-style="italic">DINT  </tspan>ErrorID</text></g></svg><figcaption>Function block KRC_Diag</figcaption></div><h2 class="subheading">Inputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 20%;"></col><col style="width: 12%;"></col><col style="width: 68%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">AxisGroupIdx</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Index of axis group</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 5</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">ShowTrace</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = activate display of the active function blocks in the message window of the KUKA smartHMI.</p>
+                  <p class="text-left">FALSE = deactivate display of the active function blocks in the message window of the KUKA smartHMI.</p>
+                  <p class="text-left">
+                    <strong>Note:</strong> Only activate the display for test and diagnostic purposes. If the display is active, approximate positioning is no longer possible and the cycle time of the submit interpreter is adversely affected.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">MaxSubmitCycle</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Maximum cycle time of the submit interpreter</p>
+                  <p class="text-left">Default: <strong>1 000 ms</strong></p>
+                  <p class="text-left">
+                    <strong>Note:</strong> If the maximum cycle time is exceeded, the $MOVE_ENABLE signal for motion enable is reset.</p>
+                </td></tr></tbody></table><h2 class="subheading">Outputs</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 23%;"></col><col style="width: 12%;"></col><col style="width: 65%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Parameter</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">Valid</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = data are valid</p>
+                </td></tr><tr><td>
+                  <p class="text-left">QueueCount</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Number of buffered statements</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 90</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">PosActValid</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = position data are valid (BCO)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BrakeActive</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = robot is stopped by means of a BRAKE statement</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SubmitHeartbeat</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Heartbeat signal of the submit interpreter (counter is incremented by 1 every Submit cycle)</p>
+                  <ul class="list-in-table"><li value="1">
+                        <strong>1 … 245</strong>
+                      </li></ul>
+                </td></tr><tr><td>
+                  <p class="text-left">SubmitCyc_Act</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Current cycle time of the submit interpreter; unit: ms</p>
+                  <p class="text-left">Mean value over 1,000 ms = 1/number of cycles per second</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SubmitCyc_Min</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Shortest cycle time of the submit interpreter since the last broken connection; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SubmitCyc_Max</p>
+                </td><td>
+                  <p class="text-left">REAL</p>
+                </td><td>
+                  <p class="text-left">Longest cycle time of the submit interpreter since the last broken connection; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">SubmitCyc_Avg</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Mean value of the cycle time of the submit interpreter during the calculation period <strong>Avg_Duration</strong>; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ActivePosOrderID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Order ID of the KRC_Move motion command that is currently being executed</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ActiveOrderIDB</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Order ID of the current KRC_Move motion command in the advance run</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Avg_Duration</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Duration of the current calculation period for the mean value of the cycle time; unit: ms</p>
+                  <p class="text-left">The calculation period is restarted after a break in the connection to the submit interpreter or, at the latest, after 60 minutes.</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ProconosHeartbeat</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Life sign from ProConOS (counter is incremented by 1 every ProConOS cycle)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ProconosCyc_Act</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Current cycle time of ProConOS; unit: ms</p>
+                  <p class="text-left">Mean value over 1,000 ms = 1/number of cycles per second</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ProconosCyc_Min</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Shortest cycle time of ProConOS since the last broken connection; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ProconosCyc_Max</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Longest cycle time of ProConOS since the last broken connection; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ProconosCyc_Avg</p>
+                </td><td>
+                  <p class="text-left">INT</p>
+                </td><td>
+                  <p class="text-left">Mean value of the cycle time of ProConOS during the calculation period <strong>Avg_Duration</strong>; unit: ms</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID_RI</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Robot interpreter error number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID_SI</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Submit interpreter error number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID_PLC</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">PLC error number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID_PCOS</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">ProConOS error number</p>
+                </td></tr><tr><td>
+                  <p class="text-left">Error</p>
+                </td><td>
+                  <p class="text-left">BOOL</p>
+                </td><td>
+                  <p class="text-left">TRUE = error in function block</p>
+                </td></tr><tr><td>
+                  <p class="text-left">ErrorID</p>
+                </td><td>
+                  <p class="text-left">DINT</p>
+                </td><td>
+                  <p class="text-left">Error number</p>
+                </td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

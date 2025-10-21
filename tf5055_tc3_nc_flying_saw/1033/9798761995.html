@@ -1,0 +1,131 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9798761995" /><meta name="releaseid" content="18014408308243979" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Error Codes</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Error Codes" /><meta name="Microsoft.Help.Id" content="beckhoff-4736-492c-8512-a955530b2b0a" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-18b6-4cd0-ac16-d6fadbf584f4" /><meta name="Microsoft.Help.TOCOrder" content="19281" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Error Codes" /><meta name="Microsoft.Help.F1" content="Codes Error" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Error Codes" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Codes Error" /><meta name="Microsoft.Help.Keywords" content="Checks for position limits" /><meta name="Microsoft.Help.Keywords" content="Checks for position overshoots/undershoots" /><meta name="Microsoft.Help.Keywords" content="Checks for maximum velocity" /><meta name="Microsoft.Help.Keywords" content="Checks for velocity overshoots" /><meta name="Microsoft.Help.Keywords" content="Checks for velocity undershoots" /><meta name="Microsoft.Help.Keywords" content="Checks for reversal of the direction of travel" /><meta name="Microsoft.Help.Keywords" content="Checks for maximum acceleration" /><meta name="Microsoft.Help.Keywords" content="Checks for the maximum jerk" /><meta name="System.Keywords" content="Checks for position limits" /><meta name="System.Keywords" content="Checks for position overshoots/undershoots" /><meta name="System.Keywords" content="Checks for maximum velocity" /><meta name="System.Keywords" content="Checks for velocity overshoots" /><meta name="System.Keywords" content="Checks for velocity undershoots" /><meta name="System.Keywords" content="Checks for reversal of the direction of travel" /><meta name="System.Keywords" content="Checks for maximum acceleration" /><meta name="System.Keywords" content="Checks for the maximum jerk" /><meta name="Description" content="If you have set GearInPos ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5055 | NC Flying Saw" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9798761995" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9798761995" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5e2e-4944-a1cb-d0036cde3982">TF5055 | TwinCAT 3 NC Flying Saw</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-9798761995"><h1 class="heading" style="color:black;">Error Codes</h1><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img src="/tf5055_tc3_nc_flying_saw/1033/safety/notice_bk_infosymbol.png" alt="57605721" /></td><td class="info-content"><p class="safety-consequence">If you have set GearInPos.SyncMode.GearInSync_OpMask_DetailedErrorCodes := TRUE, the flying saw checks return the detailed messages described below. Otherwise the error number 42DF is output in all checking cases.</p></td></tr></tbody></table><h2 class="subheading">Checks for position limits</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">4372</p>
+</td><td><p class="text-left">17266</p>
+</td><td><p class="text-left">The synchronization profile would violate the lower end position of the slave.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408308247563__Web.png" alt="48689445" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_MinPos is active.</p>
+</td></tr><tr><td><p class="text-left">4373</p>
+</td><td><p class="text-left">17267</p>
+</td><td><p class="text-left">The synchronization profile would violate the upper end position of the slave.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312734859__Web.png" alt="35551828" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxPos is active.</p>
+</td></tr><tr><td><p class="text-left">4374</p>
+</td><td><p class="text-left">17268</p>
+</td><td><p class="text-left">The synchronization profile would violate the user limit position Options.PositionLimitMin.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312736779__Web.png" alt="51530997" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OptionalMinPos is active.</p>
+</td></tr><tr><td><p class="text-left">4375</p>
+</td><td><p class="text-left">17269</p>
+</td><td><p class="text-left">The synchronization profile would violate the user limit position Options.PositionLimitMax.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312738699__Web.png" alt="61125795" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OptionalMaxPos is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for position overshoots/undershoots</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">4376</p>
+</td><td><p class="text-left">17270</p>
+</td><td><p class="text-left">The synchronization point lies under the starting point. As a result, the profile swings under both the start position and the synchronous position.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312740619__Web.png" alt="13261246" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootPos is active.</p>
+</td></tr><tr><td><p class="text-left">4377</p>
+</td><td><p class="text-left">17271</p>
+</td><td><p class="text-left">The synchronization profile would swing back under the slave start position of the flying saw.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312742539__Web.png" alt="52242351" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootPos is active.</p>
+</td></tr><tr><td><p class="text-left">4378</p>
+</td><td><p class="text-left">17272</p>
+</td><td><p class="text-left">The synchronization point lies under the starting point. The synchronization profile would swing beyond the slave start position of the flying saw.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312744459__Web.png" alt="419111" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootPos is active.</p>
+</td></tr><tr><td><p class="text-left">4379</p>
+</td><td><p class="text-left">17273</p>
+</td><td><p class="text-left">The synchronization profile would swing beyond the slave synchronous position of the flying saw.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312746379__Web.png" alt="3771999" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootPos is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for maximum velocity</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">437A</p>
+</td><td><p class="text-left">17274</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile is higher than the maximum velocity of the slave axis.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312940299__Web.png" alt="33947992" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxVelo is active.</p>
+</td></tr><tr><td><p class="text-left">437B</p>
+</td><td><p class="text-left">17275</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile is higher than the maximum velocity of the slave axis.</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312942219__Web.png" alt="37096475" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxVelo is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for velocity overshoots</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">437C</p>
+</td><td><p class="text-left">17276</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile would be higher than the synchronous velocity. </p>
+<p class="text-left">(Positive direction of travel and starting velocity lower than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312944139__Web.png" alt="65432826" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootVelo is active.</p>
+</td></tr><tr><td><p class="text-left">437D</p>
+</td><td><p class="text-left">17277</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile would be higher than the starting velocity and synchronous velocity. </p>
+<p class="text-left">(Positive direction of travel and starting velocity higher than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312946059__Web.png" alt="52024524" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootVelo is active.</p>
+</td></tr><tr><td><p class="text-left">437E</p>
+</td><td><p class="text-left">17278</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile would be higher than the synchronous velocity. </p>
+<p class="text-left">(Negative direction of travel and starting velocity lower than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312947979__Web.png" alt="65567540" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootVelo is active</p>
+</td></tr><tr><td><p class="text-left">437F</p>
+</td><td><p class="text-left">17279</p>
+</td><td><p class="text-left">The maximum velocity of the synchronization profile would be higher than the starting velocity and synchronous velocity. </p>
+<p class="text-left">(Negative direction of travel and starting velocity higher than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312949899__Web.png" alt="53236954" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_OvershootVelo is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for velocity undershoots</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">4380</p>
+</td><td><p class="text-left">17280</p>
+</td><td><p class="text-left">The minimum velocity of the synchronization profile lies below the synchronous velocity. </p>
+<p class="text-left">(Positive direction of travel and starting velocity higher than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312951819__Web.png" alt="9370543" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVelo is active.</p>
+</td></tr><tr><td><p class="text-left">4381</p>
+</td><td><p class="text-left">17281</p>
+</td><td><p class="text-left">The minimum velocity of the synchronization profile lies below the starting velocity. </p>
+<p class="text-left">(Positive direction of travel and starting velocity lower than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312953739__Web.png" alt="17226028" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVelo is active.</p>
+</td></tr><tr><td><p class="text-left">4382</p>
+</td><td><p class="text-left">17282</p>
+</td><td><p class="text-left">The minimum velocity of the synchronization profile lies below the synchronous velocity. </p>
+<p class="text-left">(Negative direction of travel and starting velocity higher than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312955659__Web.png" alt="20816531" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVelo is active.</p>
+</td></tr><tr><td><p class="text-left">4383</p>
+</td><td><p class="text-left">17283</p>
+</td><td><p class="text-left">The minimum velocity of the synchronization profile lies below the starting velocity. </p>
+<p class="text-left">(Negative direction of travel and starting velocity lower than synchronous velocity)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312957579__Web.png" alt="53131051" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVelo is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for reversal of the direction of travel</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">4386</p>
+</td><td><p class="text-left">17286</p>
+</td><td><p class="text-left">The velocity of the flying saw swings below zero; the motion is reversed.</p>
+<p class="text-left">If the slave is already moving in the opposite direction at the beginning, it is not regarded as UndershootVeloZero. </p>
+<p class="text-left">(Master moves in the positive direction)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312963339__Web.png" alt="8417414" /></p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312965259__Web.png" alt="8647870" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVeloZero is active.</p>
+</td></tr><tr><td><p class="text-left">4387</p>
+</td><td><p class="text-left">17287</p>
+</td><td><p class="text-left">The velocity of the flying saw swings below zero; the motion is reversed.</p>
+<p class="text-left">If the slave is already moving in the opposite direction at the beginning, it is not regarded as UndershootVeloZero. </p>
+<p class="text-left">(Master moves in the negative direction)</p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312967179__Web.png" alt="10721971" /></p>
+<p class="text-left"><img style="vertical-align: baseline;" src="/tf5055_tc3_nc_flying_saw/1033/Images/png/18014408312969099__Web.png" alt="29388878" /></p>
+<p class="text-left">Check when GearInSync_CheckMask_UndershootVeloZero is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for maximum acceleration</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">4388</p>
+</td><td><p class="text-left">17288</p>
+</td><td><p class="text-left">The maximum acceleration of the synchronization profile would be higher than the maximum acceleration of the slave axis. </p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxAcc is active.</p>
+</td></tr><tr><td><p class="text-left">4389</p>
+</td><td><p class="text-left">17289</p>
+</td><td><p class="text-left">The maximum deceleration of the synchronization profile would be higher than the maximum deceleration of the slave axis. </p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxDec is active.</p>
+</td></tr></tbody></table><div class="p"></div><h2 class="subheading">Checks for the maximum jerk</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 13.4%;"></col><col style="width: 13.4%;"></col><col style="width: 73.0%;"></col></colgroup><thead><tr><th><p class="text-left">Error (hex)</p></th><th><p class="text-left">Error (Dec)</p></th><th><p class="text-left">Description</p></th></tr></thead><tbody><tr><td><p class="text-left">438A</p>
+</td><td><p class="text-left">17290</p>
+</td><td><p class="text-left">The maximum jerk of the synchronization profile would be higher than the maximum jerk of the slave axis. </p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxJerk is active (check the SlaveJerkMax).</p>
+</td></tr><tr><td><p class="text-left">438B</p>
+</td><td><p class="text-left">17291</p>
+</td><td><p class="text-left">The maximum jerk of the synchronization profile would be higher than the maximum jerk of the slave axis. </p>
+<p class="text-left">Check when GearInSync_CheckMask_MaxJerk is active (check the SlaveJerkMin).</p>
+</td></tr></tbody></table></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,57 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16953610891" /><meta name="releaseid" content="16953610891" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>GVSP_IMAGE_INFO</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="GVSP_IMAGE_INFO" /><meta name="Microsoft.Help.Id" content="beckhoff-07e3-49cc-a1c1-2cf23f3fc1ce" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-a116-4e7b-9277-93f00078523e" /><meta name="Microsoft.Help.TOCOrder" content="38889" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="GVSP_IMAGE_INFO" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.GVSP_IMAGE_INFO" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Parameters" /><meta name="Description" content="Shows GVSP (GigE Vision Streaming Protocol) meta information ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16953610891" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16953610891" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16953610891"><h1 class="heading" style="color:black;">GVSP_IMAGE_INFO</h1><p>Shows GVSP (GigE Vision Streaming Protocol) meta information.</p><div class="textmodule" id="16953611915"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-cpp"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16953611915-4cc')" id="16953611915-4cc_b"></button><code id="16953611915-4cc">struct GVSP_IMAGE_INFO<br />{<br />    ULONG                     CameraIpAddress;<br />    ULONG                     LocalIpAddress;<br />    USHORT                    CameraUdpPort;<br />    USHORT                    LocalUdpPort;<br />    USHORT                    GvspChannelId;<br />    USHORT                    GevStatus;<br />    ULONGLONG                 BlockId;<br />    GVSP_LEADER_PAYLOAD_IMAGE LeaderInfo;<br />};</code></pre></div><div class="textmodule" id="16953613707"><h2 class="subheading">Parameters</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col><col style="width: 33.3%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Type</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">CameraIpAddress</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">Camera IP address</p>
+                </td></tr><tr><td>
+                  <p class="text-left">LocalIpAddress</p>
+                </td><td>
+                  <p class="text-left">ULONG</p>
+                </td><td>
+                  <p class="text-left">Local IP address</p>
+                </td></tr><tr><td>
+                  <p class="text-left">CameraUdpPort</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">Camera UDP port</p>
+                </td></tr><tr><td>
+                  <p class="text-left">LocalUdpPort</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">Local UDP port</p>
+                </td></tr><tr><td>
+                  <p class="text-left">GvspChannelId</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">ID of GVSP channel</p>
+                </td></tr><tr><td>
+                  <p class="text-left">GevStatus</p>
+                </td><td>
+                  <p class="text-left">USHORT</p>
+                </td><td>
+                  <p class="text-left">GigE Vision status code</p>
+                </td></tr><tr><td>
+                  <p class="text-left">BlockId</p>
+                </td><td>
+                  <p class="text-left">ULONGLONG</p>
+                </td><td>
+                  <p class="text-left">Block Id (incremented for each acquired image, but reset to 0 on overflow)</p>
+                </td></tr><tr><td>
+                  <p class="text-left">LeaderInfo</p>
+                </td><td>
+                  <p class="text-left">
+                    <a href="ms-xhelp:///?Id=beckhoff-e449-4ac5-b334-18a376c4907a">GVSP_LEADER_PAYLOAD_IMAGE</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">Contains information about timestamp, pixel format and size.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-e449-4ac5-b334-18a376c4907a"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

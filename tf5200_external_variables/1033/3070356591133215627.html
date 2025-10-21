@@ -1,0 +1,51 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="307035659" /><meta name="releaseid" content="307035659" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Configuration syntax up to V2.10.1025</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Configuration syntax up to V2.10.1025" /><meta name="Microsoft.Help.Id" content="beckhoff-d6f4-4385-acf3-c705160d14fb" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1257-4c76-b253-2eb0cd0b9610" /><meta name="Microsoft.Help.TOCOrder" content="28236" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Configuration syntax up to V2.10.1025" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Configuration syntax up to V2.10.1025" /><meta name="Microsoft.Help.Keywords" content="Configuration" /><meta name="Microsoft.Help.Keywords" content="syntax" /><meta name="Microsoft.Help.Keywords" content="up" /><meta name="Microsoft.Help.Keywords" content="to" /><meta name="Microsoft.Help.Keywords" content="V2.10.1025" /><meta name="System.Keywords" content="Configuration" /><meta name="System.Keywords" content="syntax" /><meta name="System.Keywords" content="up" /><meta name="System.Keywords" content="to" /><meta name="System.Keywords" content="V2.10.1025" /><meta name="Description" content="(Old syntax up to V2 ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | External variables" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="307035659" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="3070356591133215627" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-01c0-4ba3-8a17-6546e7012c4b">TF5200 | External variables</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-3070356591133215627"><h1 class="heading" style="color:black;">Configuration syntax up to V2.10.1025</h1><p><strong>Example of an ASCII list:</strong></p><div class="cnc-codeblock"># ***************************************</div><div class="cnc-codeblock"># External variables V254</div><div class="cnc-codeblock"># ****************************************</div><div class="cnc-codeblock">#</div><div class="cnc-codeblock">number_used_variables            2</div><div class="cnc-codeblock">#</div><div class="cnc-codeblock">var[0].name                      GLOBAL_SWR    (Global VE)</div><div class="cnc-codeblock">var[0].index                     0</div><div class="cnc-codeblock">var[0].type                      SGN16</div><div class="cnc-codeblock">var[0].scope                     GLOBAL</div><div class="cnc-codeblock">var[0].synchronisation           FALSE</div><div class="cnc-codeblock">var[0].access_rights             READ_ONLY</div><div class="cnc-codeblock">var[0].array_size                0</div><div class="cnc-codeblock">var[0].size                      2    # 2 bytes per element</div><div class="cnc-codeblock">var[0].create_hmi_interface      FALSE</div><div class="cnc-codeblock">#</div><div class="cnc-codeblock">var[1].name                      CHANNEL_WR    (channel VE)</div><div class="cnc-codeblock">var[1].index                     0</div><div class="cnc-codeblock">var[1].type                      SGN32</div><div class="cnc-codeblock">var[1].scope                     CHANNEL</div><div class="cnc-codeblock">var[1].synchronisation           FALSE</div><div class="cnc-codeblock">var[1].access_rights             READ_ONLY</div><div class="cnc-codeblock">var[1].array_size                10</div><div class="cnc-codeblock">var[1].size                      4    # 4 bytes per element</div><div class="cnc-codeblock">var[1].create_hmi_interface      FALSE</div><div class="cnc-codeblock">#</div><div class="cnc-codeblock">End</div><div class="cnc-codeblock"></div><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 4.75cm;"></col><col style="width: 3.50cm;"></col><col style="width: 3.00cm;"></col><col style="width: 4.85cm;"></col></colgroup><tbody><tr><td><p><strong>Identifier</strong></p>
+</td><td><p><strong>Value range</strong></p>
+</td><td><p><strong>Default</strong></p>
+</td><td><p><strong>Meaning</strong></p>
+</td></tr><tr><td><p><em>number_used_variables</em></p>
+<p><em>(Old syntax up to V2.11.2034.0: <br />anzahl_belegt)</em></p>
+</td><td><p>[0; MAX_UNS16]</p>
+</td><td><p>0</p>
+</td><td><p>Assuming <span class="emphasis-underline">gapless</span> assignment in <em>var[i].*</em> enter the index of the last variable defined +1 here (i<sub>last</sub>+1).</p>
+<p>Assuming assignment <span class="emphasis-underline">with gaps</span> in<em> var[i].*</em> enter the highest index of the defined variable + 1 here (i<sub>max</sub>+1).</p>
+</td></tr><tr><td><p><em>var[i].*</em></p>
+</td><td colspan="2"><p>i:= [0; 214]</p>
+</td><td><p>Data records to define variables.</p>
+</td></tr><tr><td><p><em>name</em></p>
+</td><td><p>ASCII string</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>See P-EXTV-00001</p>
+</td></tr><tr><td><p><em>index</em></p>
+</td><td><p>[0; MAX_SGN32]</p>
+</td><td><p>-1</p>
+</td><td><p>The index defines the location in the memory where the variable is saved. The entire memory is structured as an array of units of 24 bytes each.</p>
+<p>An index of –1 indicates that the entry is not used.</p>
+</td></tr><tr><td><p><em>type</em></p>
+</td><td><p>[BOOLEAN,<br />SGN08, UNS08, SGN16, UNS16, SGN32; UNS32, REAL64, STRING]</p>
+</td><td><p>UNS32</p>
+</td><td><p>See P-EXTV-00003</p>
+</td></tr><tr><td><p><em>scope</em></p>
+</td><td><p>[GLOBAL;<br />CHANNEL]</p>
+</td><td><p>CHANNEL</p>
+</td><td><p>See P-EXTV-00004</p>
+</td></tr><tr><td><p><em>synchronisation</em></p>
+</td><td><p>[TRUE, FALSE]</p>
+</td><td><p>TRUE</p>
+</td><td><p>See P-EXTV-00005</p>
+</td></tr><tr><td><p><em>access_rights</em></p>
+</td><td><p>[READ_WRITE, READ_ONLY, WRITE_ONLY]</p>
+</td><td><p>READ_WRITE</p>
+</td><td><p>See P-EXTV-00006</p>
+</td></tr><tr><td><p><em>array_size</em></p>
+</td><td><p>[0; MAX_UNS16]</p>
+</td><td><p>0</p>
+</td><td><p>If an external variable is required not only once but as an array of this variable, the number of elements must be defined. If the variable is not an array, then specify 0.</p>
+</td></tr><tr><td><p><em>size</em></p>
+</td><td><p>[0; MAX_UNS32]</p>
+</td><td><p>4</p>
+</td><td><p>See P-EXTV-00008</p>
+</td></tr><tr><td><p><em>create_hmi_interface</em></p>
+</td><td><p>[TRUE, FALSE]</p>
+</td><td><p>FALSE</p>
+</td><td><p>See P-EXTV-00009</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ff69-43e1-ae8c-5fc2175bd4c5"></a><a href="ms-xhelp:///?Id=beckhoff-2371-4a58-9a3b-cd54fde85757"></a><a href="ms-xhelp:///?Id=beckhoff-96bf-422d-b0b0-37104e0eb960"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

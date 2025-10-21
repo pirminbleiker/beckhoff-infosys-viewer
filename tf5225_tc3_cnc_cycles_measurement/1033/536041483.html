@@ -1,0 +1,36 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="536041483" /><meta name="releaseid" content="536041483" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Parameters</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Parameters" /><meta name="Microsoft.Help.Id" content="beckhoff-c838-4da3-a094-47f24c2c1246" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-1ec3-454b-81bf-e7d711c3a95d" /><meta name="Microsoft.Help.TOCOrder" content="29776" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Parameters" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Parameters" /><meta name="Microsoft.Help.Keywords" content="Required input parameters" /><meta name="Microsoft.Help.Keywords" content="Optional input parameters" /><meta name="System.Keywords" content="Required input parameters" /><meta name="System.Keywords" content="Optional input parameters" /><meta name="Description" content="Parameters" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="If (If circular approach of the pre-position was selected in @P64, collision detection is disabled. This option may only be enabled if safe approach to the pre-position is ensured.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="536041483" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="536041483" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-5aed-4721-ac9c-63c7f8d1c4d6">TF5225 | Measurement</a></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-536041483"><h1 class="heading" style="color:black;">Parameters</h1><h2 class="subheading">Required input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 23.1%;"></col><col style="width: 76.9%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Cycle parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P6</p>
+</td><td><p>Measurement path in the direction of the negative Z axis, only positive values permitted</p>
+</td></tr><tr><td><p>@P87</p>
+</td><td><p>Diameter of sphere</p>
+</td></tr></tbody></table><h2 class="subheading">Optional input parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 16.7%;"></col><col style="width: 83.3%;"></col><col style="width: %;"></col></colgroup><tbody><tr><td><p><strong>Cycle parameters</strong>
+</p>
+</td><td><p><strong>Description</strong>
+</p>
+</td></tr><tr><td><p>@P13</p>
+</td><td><p>Safety clearance for pre-positioning</p>
+<p>Default value = diameter of touch probe</p>
+</td></tr><tr><td><p>@P14</p>
+</td><td><p>Probe angle of the first lateral measurement in relation to the positive X axis [degrees]</p>
+<p>Default value = 0</p>
+</td></tr><tr><td><p>@P15</p>
+</td><td><p>Difference of the probe angle between the lateral measurements [degrees]</p>
+<p>Default value = 90</p>
+</td></tr><tr><td><p>@P33</p>
+</td><td><p>Crossover range during measurement process</p>
+<p>Additional motion path that exceeds the expected workpiece edge/workpiece surface</p>
+<p>Default value = @P87/4 (calibration at sphere)</p>
+</td></tr><tr><td><p>@P64</p>
+</td><td><p>Definition of the path to approach to pre-position</p>
+<p>0: linear (default value)</p>
+<p>1: circular</p>
+</td></tr><tr><td><p>@P86</p>
+</td><td><p>Z reference of top sphere edge. If parameters are specified, the length of the touch probe is modified.</p>
+</td></tr><tr><td><p>@P88</p>
+</td><td><p>Measurement repetition with calculated parameters at height of equator for enhanced accuracy</p>
+<p>1: yes</p>
+<p>2: no (default value)</p>
+</td></tr></tbody></table><table class="safetytable"><tbody><tr><td class="safety-severity-attention" colspan="2"><p><span class="safety-header-symbol"></span>Notice</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-cause">If circular approach of the pre-position was selected in @P64, collision detection is disabled. This option may only be enabled if safe approach to the pre-position is ensured.</p></td></tr></tbody></table><p>It is recommended to use the Syntax check to verify whether the input parameters are correctly assigned.</p><div class="linklist"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

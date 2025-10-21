@@ -1,0 +1,42 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="12209069835" /><meta name="releaseid" content="12209069835" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Version 5.X</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Version 5.X" /><meta name="Microsoft.Help.Id" content="beckhoff-42b6-438d-a412-a0fffc2cd731" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-ffe2-4f28-b2da-39d879184a54" /><meta name="Microsoft.Help.TOCOrder" content="43747" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Version 5.X" /><meta name="Microsoft.Help.F1" content="5.X Version" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Version 5.X" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.5.X Version" /><meta name="Microsoft.Help.Keywords" content="Key&#xD;&#xA;characteristics" /><meta name="Microsoft.Help.Keywords" content="Hints for&#xD;&#xA;upgrading packages to version 6.0" /><meta name="Microsoft.Help.Keywords" content="Other Resources" /><meta name="System.Keywords" content="Key&#xD;&#xA;characteristics" /><meta name="System.Keywords" content="Hints for&#xD;&#xA;upgrading packages to version 6.0" /><meta name="System.Keywords" content="Other Resources" /><meta name="Description" content="Beckhoff ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="12209069835" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="12209069835" class="" data-culture="en-US"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-12209069835"><h1 class="heading" style="color:black;">Version 5.X</h1><p>
+          <a target="_blank" href="https://www.nuget.org/packages/Beckhoff.TwinCAT.Ads/">Beckhoff.TwinCAT.Ads</a>
+Package Version 5.0</p><p>
+          <strong>Microsoft support for .NET5 ends with May 8, 2022.
+Therefore it is recommended to update
+Beckhoff.TwinCAT packages from Version 5 to
+Version 6</strong> because this version is outdated.</p><p>Therefore, although .net50 is still operational and can still
+downloaded from Microsoft, it is <em>not</em> recommended to use the
+Series 5.X package for new application releases anymore.
+<strong>This package is not under active development anymore and
+should be replaced by the </strong><a href="ms-xhelp:///?Id=beckhoff-5412-483d-8b2f-d2556a2c7192">Version 6.X series</a><strong>
+as soon as possible.</strong></p><p>It supports <strong>TwinCAT version&gt;= 3.1.4024.10</strong>
+running on the same Device. <strong>TwinCAT</strong> versions
+<strong>&lt;3.1.4024.10</strong> are <em>not</em> supported! There
+are no limitations with remote TwinCAT Systems. For accessing
+TwinCAT2 locally, please use Version 4.X.</p><p>Different Operating Systems like Linux or MacOS are supported
+beneath windows.</p><p>This package contains multi-platform binaries for <strong>net50,
+netstandard2.0, net461, netcoreapp3.1</strong> so that many flavors
+of applications and Operation systems can be covered. For more
+information please see the Microsoft documentation.</p><div class="textmodule" id="12209646347"><h2 class="subheading">Key
+characteristics</h2><ul class="list"><li value="1">Basing on .NET Core.</li><li class="list-indent-1">.NET 5 supports a wide range of operating systems (<a target="_blank" href="https://github.com/dotnet/core/blob/main/release-notes/5.0/5.0-supported-os.md">Supported
+OperatingSystems</a>
+).</li><li value="2">Target support for <strong>net50</strong>,
+<strong>netstandard2.0</strong>, <strong>net461</strong>,
+<strong>netcoreapp3.1</strong></li><li value="3">Asynchronous programming model (support of the async/await
+statements, see also <a href="ms-xhelp:///?Id=beckhoff-08ed-40db-b2df-1279e77db5a7">Concept of async
+operation</a>)</li><li value="4">Integrated support for implementing customized AdsServers
+(<a href="ms-xhelp:///?Id=beckhoff-be6e-49a9-8410-74a5ea9701e8">AdsServer</a>)</li><li value="5">Optimized interfaces enhancing scalability and performance by
+using Span.T. and Memory.T..</li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-08ed-40db-b2df-1279e77db5a7"></a><a href="ms-xhelp:///?Id=beckhoff-be6e-49a9-8410-74a5ea9701e8"></a></div></div><div class="textmodule" id="12209647371"><h2 class="subheading">Hints for
+upgrading packages to version 6.0</h2><p>
+          <a target="_blank" href="https://docs.microsoft.com/en-us/aspnet/core/migration/50-to-60?view=aspnetcore-6.0%26tabs=visual-studio">Migrate from ASP.NET Core
+5.0 to 6.0.</a>
+        </p><p>
+          <a target="_blank" href="https://docs.microsoft.com/en-us/dotnet/architecture/modernize-desktop/example-migration">Migrating to the latest
+.NET.</a>
+        </p><p>
+          <a target="_blank" href="https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core">Microsoft .NET support
+lifecycle.</a>
+        </p></div><div class="textmodule" id="12209648907"><h2 class="subheading">Other Resources</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-ffe2-4f28-b2da-39d879184a54">Version
+History</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-ffe2-4f28-b2da-39d879184a54"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

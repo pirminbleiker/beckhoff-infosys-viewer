@@ -1,0 +1,53 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="16923829259" /><meta name="releaseid" content="16923829259" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="" rel="stylesheet" href="assets/css/formats.css" /><title>ETcVnExtremePointDirection</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="ETcVnExtremePointDirection" /><meta name="Microsoft.Help.Id" content="beckhoff-09e8-4af6-b5d5-bb733fc16e64" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-07a1-4c3c-b9b6-44d3652049ba" /><meta name="Microsoft.Help.TOCOrder" content="37228" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="ETcVnExtremePointDirection" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.ETcVnExtremePointDirection" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="Values" /><meta name="Microsoft.Help.Keywords" content="Related functions" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="Values" /><meta name="System.Keywords" content="Related functions" /><meta name="Description" content="Offers search directions for the extreme point ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF7000-TF7810 | Vision" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><script src="lang-st.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="16923829259" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="16923829259" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-756c-437a-a1be-4badd6b38ee5"><span>TF7000-TF7810 | TwinCAT 3 Vision</span></a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-16923829259"><h1 class="heading" style="color:black;">ETcVnExtremePointDirection</h1><div class="textmodule" id="8100000779"></div><p>Offers search directions for the extreme point.</p><div class="textmodule" id="16923830283"><div class="metalist"></div><h2 class="subheading">Syntax</h2><p>Definition:</p><pre class="prettyprint lang-st"><button class="cc-button" title="copy to clipboard" onclick="copyCodeCmd('16923830283-4cc')" id="16923830283-4cc_b"></button><code id="16923830283-4cc">TYPE ETcVnExtremePointDirection :<br />(<br />    TCVN_EPD_TOP_LEFT      := 0,<br />    TCVN_EPD_TOP_MEDIAN    := 1,<br />    TCVN_EPD_TOP_RIGHT     := 2,<br />    TCVN_EPD_BOTTOM_LEFT   := 3,<br />    TCVN_EPD_BOTTOM_MEDIAN := 4,<br />    TCVN_EPD_BOTTOM_RIGHT  := 5,<br />    TCVN_EPD_LEFT_TOP      := 6,<br />    TCVN_EPD_LEFT_MEDIAN   := 7,<br />    TCVN_EPD_LEFT_BOTTOM   := 8,<br />    TCVN_EPD_RIGHT_TOP     := 9,<br />    TCVN_EPD_RIGHT_MEDIAN  := 10,<br />    TCVN_EPD_RIGHT_BOTTOM  := 11<br />)DINT;<br />END_TYPE</code></pre></div><div class="textmodule" id="16923832075"><h2 class="subheading">Values</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 50.0%;"></col><col style="width: 50.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Name</p>
+                </th><th>
+                  <p class="text-left">Description</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">TCVN_EPD_TOP_LEFT</p>
+                </td><td>
+                  <p class="text-left">Find the topmost point (min y, take left one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_TOP_MEDIAN</p>
+                </td><td>
+                  <p class="text-left">Find the topmost point (min y, take median one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_TOP_RIGHT</p>
+                </td><td>
+                  <p class="text-left">Find the topmost point (min y, take right one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_BOTTOM_LEFT</p>
+                </td><td>
+                  <p class="text-left">Find the bottommost point (max y, take left one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_BOTTOM_MEDIAN</p>
+                </td><td>
+                  <p class="text-left">Find the bottommost point (max y, take median one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_BOTTOM_RIGHT</p>
+                </td><td>
+                  <p class="text-left">Find the bottommost point (max y, take right one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_LEFT_TOP</p>
+                </td><td>
+                  <p class="text-left">Find the leftmost point (min x, take top one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_LEFT_MEDIAN</p>
+                </td><td>
+                  <p class="text-left">Find the leftmost point (min x, take median one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_LEFT_BOTTOM</p>
+                </td><td>
+                  <p class="text-left">Find the leftmost point (min x, take bottom one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_RIGHT_TOP</p>
+                </td><td>
+                  <p class="text-left">Find the rightmost point (max x, take top one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_RIGHT_MEDIAN</p>
+                </td><td>
+                  <p class="text-left">Find the rightmost point (max x, take median one if more than 1).</p>
+                </td></tr><tr><td>
+                  <p class="text-left">TCVN_EPD_RIGHT_BOTTOM</p>
+                </td><td>
+                  <p class="text-left">Find the rightmost point (max x, take bottom one if more than 1).</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="8100002443"><h2 class="subheading">Related functions</h2><ul class="list"><li value="1"><a href="ms-xhelp:///?Id=beckhoff-5414-46b1-83bd-b15a949032f5">F_VN_ContourExtremePoint</a></li></ul><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-5414-46b1-83bd-b15a949032f5"></a></div></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script><script src="assets/js/copycode.js"></script></body></html>

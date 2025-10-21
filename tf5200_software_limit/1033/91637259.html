@@ -1,0 +1,59 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="91637259" /><meta name="releaseid" content="91637259" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-f181-4d5f-87d9-2048ac21c47f" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-2991-4494-899d-c3afc6a63822" /><meta name="Microsoft.Help.TOCOrder" content="28582" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="Task" /><meta name="Microsoft.Help.Keywords" content="Condition" /><meta name="Microsoft.Help.Keywords" content="Effectiveness" /><meta name="Microsoft.Help.Keywords" content="Activation" /><meta name="Microsoft.Help.Keywords" content="Warnings, errors and reactions" /><meta name="System.Keywords" content="Task" /><meta name="System.Keywords" content="Condition" /><meta name="System.Keywords" content="Effectiveness" /><meta name="System.Keywords" content="Activation" /><meta name="System.Keywords" content="Warnings, errors and reactions" /><meta name="Description" content="Software limit switch monitoring (SLS monitoring) is used to monitor the command and actual positions of an axis ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="If (If offset limit monitoring is inactive, no range monitoring takes place. This may cause machine damage.)" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="91637259" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="91637259" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-2991-4494-899d-c3afc6a63822">TF5200 | Software limit switches</a></li></ol></header><article role="main" aria-labelledby="heading-91637259"><h1 class="heading" style="color:black;">Description</h1><h2 class="subheading">Task</h2><p>Software limit switch monitoring (SLS monitoring) is used to monitor the command and actual positions of an axis. A positive SLS (P-AXIS-00178) and a negative SLS (P-AXIS-00177) can be configured for each axis.</p><p>The positions of the SLS are always referred to the axis coordinate system.</p><h2 class="subheading">Condition</h2><p>The monitored axis must be referenced (G74) or P-AXIS-00014 must be configured.</p><h2 class="subheading">Effectiveness</h2><p>This is why a distinction is made between SLS monitoring based on the command value or actual value.</p><ul class="list"><li value="1">Command positions are checked for exact compliance with the SLS.</li><li value="2">A tolerance of the actual position is configured for monitoring overshoots of SLS using P-AXIS-00179. This prevents the output of an error message in the event of negligible overshoots.</li></ul><p>Command position related software limit switch monitoring is executed during path preparation.</p><p>In certain applications, the command position of axes is influenced by circumstances (e.g. gear coupling) that are unknown when planning contours. In these cases, the parameters P-AXIS-00520 and P-AXIS-00521 can be used in the position controller to activate the monitoring of command position values.</p><p>The actual positions are always monitored in the position controller.</p><div class="p"></div><figure class="img_fixed_column"><img src="/tf5200_software_limit/1033/Images/png/309800331__en__Web.png" width="529" height="262" alt="66184812" /><figcaption>Position and effectiveness of the software limit switch</figcaption></figure><div class="p"></div><h2 class="subheading">Activation</h2><p>SLS monitoring of the command and actual positions of an axis is activated in all the operating modes available as soon as the axis is referenced. </p><p>As of Build V3.1.3037.11 the parameter P-AXIS-00705 can be used to switch on/off the SLS monitoring feature irrespective of axis type or axis mode.</p><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_software_limit/1033/Images/bk_infosymbol.png" alt="58792401" /></td><td class="info-content"><p class="safety-consequence">SLS monitoring of the command and actual positions is not active for rotary axes that were configured as modulo axes.</p></td></tr></tbody></table><table class="safetytable"><tbody><tr><td class="safety-severity-caution" colspan="2"><p><span class="safety-header-symbol"><img style="height:0.42cm;" src="/tf5200_software_limit/1033/Images/SmallWarningYellow.gif" alt="59369564" /></span>CAUTION</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-consequence">Incorrectly configured SLS positions may cause personal injury and machine damage </p></td></tr></tbody></table><table class="safetytable"><tbody><tr><td class="safety-severity-danger" colspan="2"><p><span class="safety-header-symbol"><img style="height:0.42cm;" src="/tf5200_software_limit/1033/Images/SmallWarningYellow.gif" alt="64564030" /></span>DANGER</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-consequence">If axes are operated without software limit switches, the risk of personal injury and machine damage increases to a considerable extent.</p></td></tr></tbody></table><h2 class="subheading">Warnings, errors and reactions</h2><p>
+          <strong>Automatic mode and manual block, axis referenced</strong>
+        </p><ul class="list"><li value="1">Error message P-ERR-120002 or P-ERR-120003: A command position that overshoots an SLS is calculated by an NC block.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>Interpolation is stopped.</dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">2. </span>The NC program is aborted at this NC block and the axes participating in the motion are stopped. </dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">3. </span>The NC block is not executed; the nominal contour is not violated.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Reset the controller.</dd>
+</dl>
+
+</div><div class="p"></div><ul class="list"><li value="1">Error message P-ERR-70021 or P-ERR-70022: The actual value of the axis position overshoots an SLS.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>Interpolation is stopped.</dd>
+<dd class="schema-instruction"><span class="schema-instruction-number">2. </span>The affected axis is decelerated by a linear velocity profile. The nominal contour may be violated if several axes were involved in the motion.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Reset the controller.</dd>
+
+</dl>
+
+</div><div class="p"></div><p>
+          <strong>Manual mode (HB) with referenced axis (G200/G201)</strong>
+        </p><ul class="list"><li value="1">Warning P-ERR-50720: A software limit switch is reached in continuous jog mode. The warning is output only if P-MANU-00014 is configured accordingly.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>The motion is stopped.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Move back within the valid range.</dd>
+</dl>
+
+</div><div class="p"></div><ul class="list"><li value="1">Warning P-ERR-150008: In incremental jog mode, the step is no longer executed if it causes an overshoot of an SLS.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>The motion is stopped.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Move back within the valid range.</dd>
+</dl>
+
+</div><table class="infobox"><tbody><tr><td class="col-safety-pictogram info-symbol"><img style="max-height:1.2cm;max-width:1.2cm;" src="/tf5200_software_limit/1033/Images/bk_infosymbol.png" alt="44205360" /></td><td class="info-content"><p class="safety-consequence">The possible motion range in manual mode can be limited by P-AXIS-00137 and P-AXIS-00138.</p></td></tr></tbody></table><p>
+          <strong>Manual mode (HB) with referenced axis (G200/G201)</strong>
+        </p><p>Instead of the SLS, the HB offset limits (P-AXIS-00137 and P-AXIS-00138) are used.</p><ul class="list"><li value="1">Warning P-ERR-50720: A HB offset limit is reached in continuous jog mode. The warning is output only if P-MANU-00014 is configured accordingly.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>The motion is stopped.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Move back within the valid range.</dd>
+</dl>
+
+</div><div class="p"></div><ul class="list"><li value="1">Warning P-ERR-150008: In incremental jog mode, the step is no longer executed if it causes an overshoot of an HB offset limit.</li></ul><div class="procedural-instructions">
+          <dl class="instructions">
+            <dd class="schema-instruction"><span class="schema-instruction-number">1. </span>The motion is stopped.</dd>
+</dl>
+
+<dl class="results"><dd class="schema-result">Move back within the valid range.</dd>
+</dl>
+
+</div><table class="safetytable"><tbody><tr><td class="safety-severity-caution" colspan="2"><p><span class="safety-header-symbol"><img style="height:0.42cm;" src="/tf5200_software_limit/1033/Images/SmallWarningYellow.gif" alt="62303923" /></span>CAUTION</p></td></tr><tr><td class="safety-content" colspan="2"><p class="safety-consequence">If offset limit monitoring is inactive, no range monitoring takes place. This may cause machine damage.</p></td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2ef8-419c-8187-e17013e7514f"></a></div><div class="page-break"></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

@@ -1,0 +1,97 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="555695755" /><meta name="releaseid" content="555695755" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Description</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Description" /><meta name="Microsoft.Help.Id" content="beckhoff-2d61-4a9c-a3ee-8b9076a4e3b1" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-26c5-48cd-b83c-aa62a02374ef" /><meta name="Microsoft.Help.TOCOrder" content="29249" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Description" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Description" /><meta name="Microsoft.Help.Keywords" content="Description" /><meta name="System.Keywords" content="Description" /><meta name="Description" content="Description" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Vibration Guard" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="555695755" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="555695755" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-e436-429d-9ab9-8df1d718c7d2">TF5200 | Vibration Guard</a></li><li></li></ol></header><article role="main" aria-labelledby="heading-555695755"><h1 class="heading" style="color:black;">Description</h1><div class="p"></div><div class="textmodule" id="541895435"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00568</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0ERVBG"></span><strong>Damping factor of natural frequency</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>Besides the natural frequency itself, this parameter can also specify the damping factor of the natural frequency which is defined as follows:</p>
+<p><img style="vertical-align: baseline;" src="/tf5200_vibration_guard/1033/Images/png/541953547__en__Web.png" alt="55661433" /></p>
+<p><img style="vertical-align: baseline;" src="/tf5200_vibration_guard/1033/Images/png/541937547__Web.png" alt="31190856" /></p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vib_guard.damping</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0 ≤ damping ≤ 1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0.1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The parameter is available as of V3.1.3075.00</p>
+</td></tr></tbody></table><div class="linklist"></div></div><div class="p"></div><div class="textmodule" id="541839883"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00571</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E43BG"></span><strong>Vibration Guard mode</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter defines Modes 1 - 4 of the <a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2">Vibration Guard</a> function.</p>
+<p class="text-left"> </p>
+<p>Modes 1– 3:</p>
+<ul class="list-in-table"><li value="1">Asymmetrical modes (contours may have different forward and backward motions).</li><li value="2">The higher the mode (1-3), the less sensitive to deviations from the actual natural frequency</li><li value="3">The higher the mode (1-3), the larger the axis error (or contour deviation)<br /></li></ul>
+
+<p>Mode 4:</p>
+<ul class="list-in-table"><li value="1">Symmetrical mode (contours are identical in forward and backward motion).</li></ul>
+
+<p class="text-left"> </p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vib_guard.mode</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>UNS32</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ mode ≤ 4</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>1</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>See <a href="ms-xhelp:///?Id=beckhoff-4fcb-4148-ae23-87058e6bab22">Table of sensitivity to natural frequency:</a></p>
+<p>The parameter is available as of V3.1.3075.00</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-4fcb-4148-ae23-87058e6bab22"></a><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a></div></div><div class="p"></div><div class="textmodule" id="541812107"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00588</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0EOEAI"></span><strong>Activating the Vibration Guard</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter can permanently activate or deactivate the <a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2">Vibration Guard</a> function at program start.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vib_guard.active</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>BOOLEAN</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>0/1</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: ----</p>
+</td><td><p>R,S: ----</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>0</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>Alternatively, the Vibration Guard can also be activated or deactivated by the NC command <a href="ms-xhelp:///?Id=beckhoff-8a5a-4af8-9f01-2b2c18f208b2">#VIB GUARD / OFF</a> .</p>
+<p>The parameter is available as of V3.1.3075.00</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-8a5a-4af8-9f01-2b2c18f208b2"></a><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a></div></div><div class="p"></div><div class="textmodule" id="541867659"><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 2.94cm;"></col><col style="width: 7.15cm;"></col><col style="width: 6.15cm;"></col></colgroup><tbody><tr><td><p><strong>P-AXIS-00589</strong></p>
+</td><td colspan="2"><p><span class="index-entry" id="ID0E2KAI"></span><strong>Machine natural frequency</strong></p>
+</td></tr><tr><td><p>Description</p>
+</td><td colspan="2"><p>This parameter specifies the machine’s natural frequency which the <a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2">Vibration Guard</a> function is to suppress.</p>
+</td></tr><tr><td><p>Parameter</p>
+</td><td colspan="2"><p>vib_guard.freq</p>
+</td></tr><tr><td><p>Data type</p>
+</td><td colspan="2"><p>REAL64</p>
+</td></tr><tr><td><p>Data range</p>
+</td><td colspan="2"><p>1 ≤ freq</p>
+</td></tr><tr><td><p>Axis types</p>
+</td><td colspan="2"><p>T, R, S</p>
+</td></tr><tr><td><p>Dimension</p>
+</td><td><p>T: Hz</p>
+</td><td><p>R,S: Hz</p>
+</td></tr><tr><td><p>Default value</p>
+</td><td colspan="2"><p>30</p>
+</td></tr><tr><td><p>Drive types</p>
+</td><td colspan="2"><p>----</p>
+</td></tr><tr><td><p>Remarks</p>
+</td><td colspan="2"><p>The parameter is available as of V3.1.3075.00</p>
+</td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a></div></div><div class="p"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2d61-4a9c-a3ee-8b9076a4e3b1"></a><a href="ms-xhelp:///?Id=beckhoff-2d61-4a9c-a3ee-8b9076a4e3b1"></a><a href="ms-xhelp:///?Id=beckhoff-2d61-4a9c-a3ee-8b9076a4e3b1"></a><a href="ms-xhelp:///?Id=beckhoff-2d61-4a9c-a3ee-8b9076a4e3b1"></a><a href="ms-xhelp:///?Id=beckhoff-4fcb-4148-ae23-87058e6bab22"></a><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a><a href="ms-xhelp:///?Id=beckhoff-8a5a-4af8-9f01-2b2c18f208b2"></a><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a><a href="ms-xhelp:///?Id=beckhoff-b127-4f39-afd5-795b87ac8cd2"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

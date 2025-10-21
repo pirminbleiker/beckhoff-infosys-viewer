@@ -1,0 +1,55 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="207995403" /><meta name="releaseid" content="207995403" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>Spindle programming</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="Spindle programming" /><meta name="Microsoft.Help.Id" content="beckhoff-fb54-4179-acd5-0daf70cadf32" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-9afa-4829-bb5f-56e3dc6b99d1" /><meta name="Microsoft.Help.TOCOrder" content="20342" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="Spindle programming" /><meta name="Microsoft.Help.F1" content="programming Spindle" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Spindle programming" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.programming Spindle" /><meta name="Microsoft.Help.Keywords" content="Overview of spindle commands" /><meta name="System.Keywords" content="Overview of spindle commands" /><meta name="Description" content="Spindle programming is performed in accordance with the standard syntax defined in ISO and ISO + extensions ..." /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="TF5200 | Programming manual" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="207995403" lang="en-GB" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="207995403" class="" data-culture="en-GB"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-9afa-4829-bb5f-56e3dc6b99d1">TF5200 | Programming manual</a></li></ol></header><article role="main" aria-labelledby="heading-207995403"><h1 class="heading" style="color:black;">Spindle programming</h1><p>Spindle programming is performed in accordance with the standard syntax defined in ISO and ISO + extensions. This is required in particular for compatibility reasons and owing to certain standard functionalities such as turning, tapping and gear changing etc.</p><p>In order to comply with the requirements of new machine concepts and production technologies in flexible spindle programming, each spindle present on the channel also features the additional option of axis-specific programming. </p><p>This syntax allows several spindles to be addressed independently in multi-spindle systems in one NC block simultaneously (P-CHAN-00082, <a href="ms-xhelp:///?Id=beckhoff-3963-4c78-8768-512414f63ae4">[6]</a>-8.8). In this case, it must be noted that only one spindle can be programmed at a time, the so-called "main spindle”, both in the standard syntax and in the spindle-specific syntax. </p><p>All other spindles can be addressed only using the spindle-specific syntax (Section <a href="ms-xhelp:///?Id=beckhoff-f7fa-45b8-bf24-ba4ca916fb15">Spindle override (G167)</a>).</p><div class="p"></div><figure class="img_fixed_column"><img src="/tf5200_programming_manual/1033/Images/png/210237579__en__Web.png" width="867" height="466" alt="36711548" /><figcaption>Correct use of DIN syntax and spindle-specific syntax</figcaption></figure><div class="p"></div><p>The spindles and the main spindle are defined in the channel parameter list <a href="ms-xhelp:///?Id=beckhoff-3963-4c78-8768-512414f63ae4">[1]</a>-3. This configuration is available after controller start-up. The main spindle can be changed in the NC program by means of an NC command (#MAIN SPINDLE, see Section <a href="ms-xhelp:///?Id=beckhoff-ea36-4e5b-8f9d-ed6a7b062052">Programmable spindle override</a>).</p><div class="page-break"></div><p>The table below shows what NC commands must be used only in the DIN syntax in conjunction with spindle programming and what NC commands are also permitted within the extended spindle-specific syntax.</p><h2 class="subheading">Overview of spindle commands</h2><table class="table tabletype-framed table-scaled"><colgroup><col style="width: 7.00cm;"></col><col style="width: 4.75cm;"></col><col style="width: 4.75cm;"></col></colgroup><tbody><tr><td><p><strong>Description</strong></p>
+</td><td><p><strong>DIN syntax</strong></p>
+</td><td><p><strong>Spindle-specific syntax</strong></p>
+</td></tr><tr><td><p>Spindle M functions</p>
+</td><td><p>M3, M4, M5, M19</p>
+</td><td><p>M3, M4, M5, M19</p>
+</td></tr><tr><td><p>Speed</p>
+</td><td><p>W</p>
+</td><td><p>REV</p>
+</td></tr><tr><td><p>Position</p>
+</td><td><p>S.POS</p>
+</td><td><p>POS</p>
+</td></tr><tr><td><p>User-specific<br />M/H functions</p>
+</td><td><p>Mxx/Hxx</p>
+</td><td><p>Mxx/Hxx</p>
+</td></tr><tr><td><p>Gear change (mechanical)</p>
+</td><td><p>M40-M45</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Thread cutting</p>
+</td><td><p>G33</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Tapping</p>
+</td><td><p>G63</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Turning</p>
+</td><td><p>G95, G96, G97, G196</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>C axis</p>
+</td><td><p>#CAX</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Gear change (new data)</p>
+</td><td><p>G112</p>
+</td><td><p class="text-left"> </p>
+</td></tr><tr><td><p>Homing</p>
+</td><td><p>G74</p>
+</td><td><p>G74</p>
+</td></tr><tr><td><p>Override 100%</p>
+</td><td><p>G167</p>
+</td><td><p>G167</p>
+</td></tr><tr><td><p>Explicit request for a spindle axis</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>CALLAX</p>
+</td></tr><tr><td><p>Explicit release of a spindle axis</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>PUTAX</p>
+</td></tr><tr><td><p>Adopt tool dynamic data</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>GET_DYNAMIK_DATA</p>
+</td></tr><tr><td><p>Feedforward control</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>G135, G136, G137</p>
+</td></tr><tr><td><p>Feed linking</p>
+</td><td><p class="text-left"> </p>
+</td><td><p>FEED_LINK</p>
+</td></tr></tbody></table><div class="page-break"></div><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-2a4c-49af-968b-3edbb2102894"></a><a href="ms-xhelp:///?Id=beckhoff-af46-48da-b7cb-888885ce7ef5"></a><a href="ms-xhelp:///?Id=beckhoff-deab-4e78-a7d4-eae9b6cb9a66"></a><a href="ms-xhelp:///?Id=beckhoff-45d5-43f0-bc44-6a636339b771"></a><a href="ms-xhelp:///?Id=beckhoff-f797-4c16-8e97-42e3388c77d7"></a><a href="ms-xhelp:///?Id=beckhoff-1bf3-4946-bbe9-ca335133a9bd"></a><a href="ms-xhelp:///?Id=beckhoff-ff00-4067-8ab8-6e32a220fd02"></a><a href="ms-xhelp:///?Id=beckhoff-8160-436a-b830-b586aadc890b"></a><a href="ms-xhelp:///?Id=beckhoff-3963-4c78-8768-512414f63ae4"></a><a href="ms-xhelp:///?Id=beckhoff-f7fa-45b8-bf24-ba4ca916fb15"></a><a href="ms-xhelp:///?Id=beckhoff-ea36-4e5b-8f9d-ed6a7b062052"></a></div></article><footer><p class="text-muted">© Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>

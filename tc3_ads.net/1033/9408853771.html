@@ -1,0 +1,55 @@
+<html xmlns="http://www.w3.org/1999/xhtml"><head xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms"><meta http-equiv="Content-Script-Type" content="text/javascript" /><meta http-equiv="Content-Style-Type" content="text/css" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="baseid" content="9408853771" /><meta name="releaseid" content="9408853771" /><meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" /><link layout-comment="Pfad-Trafo: concat('../', $source)" rel="stylesheet" href="assets/css/base/01-bootstrap.min.css" /><link layout-comment="Pfad-TRAfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trafo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><link layout-comment="Pfad-Trfo: ctrl:If(@class='MultiLangRoot', $source, concat('../', $source))" rel="stylesheet" href="assets/css/formats.css" /><title>AdsServer.DeviceNotificationRequestAsync Method</title><meta http-equiv="content-type" content="text/html; charset=utf-8" /><meta http-equiv="X-UA-Compatible" content="IE=10" /><meta name="date" content="2025-07-19T13:04:22.0865501+02:00" /><meta name="Title" content="AdsServer.DeviceNotificationRequestAsync Method" /><meta name="Microsoft.Help.Id" content="beckhoff-a49c-4565-9d14-4c8325566e93" /><meta name="Microsoft.Help.TOCParent" content="beckhoff-3829-406a-a387-02711eda3759" /><meta name="Microsoft.Help.TOCOrder" content="45353" /><meta name="Microsoft.Help.Locale" content="en-us" /><meta name="Microsoft.Help.TopicLocale" content="en-us" /><meta name="Microsoft.Help.SelfBranded" content="true" /><meta name="Microsoft.Help.F1" content="AdsServer.DeviceNotificationRequestAsync Method" /><meta name="Microsoft.Help.F1" content="Method AdsServer.DeviceNotificationRequestAsync" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.AdsServer.DeviceNotificationRequestAsync Method" /><meta name="Microsoft.Help.F1" content="BeckhoffSearchNamespace.Method AdsServer.DeviceNotificationRequestAsync" /><meta name="Microsoft.Help.Keywords" content="Syntax" /><meta name="Microsoft.Help.Keywords" content="C#" /><meta name="Microsoft.Help.Keywords" content="Parameters" /><meta name="Microsoft.Help.Keywords" content="Return Value" /><meta name="Microsoft.Help.Keywords" content="Exceptions" /><meta name="Microsoft.Help.Keywords" content="Reference" /><meta name="System.Keywords" content="Syntax" /><meta name="System.Keywords" content="C#" /><meta name="System.Keywords" content="Parameters" /><meta name="System.Keywords" content="Return Value" /><meta name="System.Keywords" content="Exceptions" /><meta name="System.Keywords" content="Reference" /><meta name="Description" content="AdsServer.DeviceNotificationRequestAsync Method" /><meta name="Microsoft.Help.Package" content="BkInfoSys3" /><meta name="Microsoft.Help.DisplayVersion" content="ADS .NET V6" /><meta name="Microsoft.Help.Category" content="TwinCAT,Version=v3.0.0" /><script src="prettify.js" type="text/javascript" language="JavaScript"></script><link rel="stylesheet" type="text/css" href="prettify.css" /><meta name="generator" content="Beckhoff HH2H3" /></head><body id="9408853771" lang="en-US" xmlns:forms="http://www.schema.de/2010/ST4/Layout/MarkupLanguage/Forms" data-node-id="9408853771" class="" data-culture="en-US" onload="prettyPrint()"><header class="d-print-none"><ol class="breadcrumb "><li><a href="ms-xhelp:///?Id=beckhoff-f11f-4d4b-9c30-c35b78622afd">TC1000 | TwinCAT ADS.NET V6</a></li><li></li><li></li><li></li><li></li></ol></header><article role="main" aria-labelledby="heading-9408853771"><h1 class="heading" style="color:black;">AdsServer.DeviceNotificationRequestAsync Method</h1><p>Sends an ADS Device Notification request
+asynchronously</p><p>
+          <strong>Namespace:</strong>  <a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e">TwinCAT.Ads.Server</a><br /><strong>Assembly:</strong>  TwinCAT.Ads.Server (in
+TwinCAT.Ads.Server.dll) Version: 6.0.328+39e3229
+</p><h2 class="subheading">Syntax</h2><div class="textmodule" id="9417619467"><div class="metalist"></div><h2 class="subheading">C#</h2><pre class="prettyprint lang-cs">protected Task&lt;AdsErrorCode&gt; DeviceNotificationRequestAsync(<br />    AmsAddress target,<br />    uint invokeId,<br />    uint numStampHeaders,<br />    NotificationSamplesStamp[] notificationHeaders,<br />    CancellationToken cancel<br />)</pre></div><div class="textmodule" id="9417621259"><h2 class="subheading">Parameters</h2><table class="table tabletype-framed table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><tbody><tr><td>
+                  <p class="text-left">target</p>
+                </td><td>
+                  <p class="text-left">Type: <a href="ms-xhelp:///?Id=beckhoff-22ff-4afd-a1cc-b7a3b80c8ab0">TwinCAT.Ads.AmsAddress</a><br />
+The receiver's AMS address</p>
+                </td></tr><tr><td>
+                  <p class="text-left">invokeId</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.uint32">System.UInt32</a><br />
+The invokeId for this call. Used to find the matching ADS
+Confirmation</p>
+                </td></tr><tr><td>
+                  <p class="text-left">numStampHeaders</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.uint32">System.UInt32</a><br />
+The number of ADS Stamp Headers to be sent</p>
+                </td></tr><tr><td>
+                  <p class="text-left">notificationHeaders</p>
+                </td><td>
+                  <p class="text-left">Type: .<a href="ms-xhelp:///?Id=beckhoff-9b6b-4d52-b32d-acc9624e142e">TwinCAT.Ads.Server.NotificationSamplesStamp</a>.<br />
+The array of ADS Stamp Headers to be sent</p>
+                </td></tr><tr><td>
+                  <p class="text-left">cancel</p>
+                </td><td>
+                  <p class="text-left">Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.cancellationtoken">System.Threading.CancellationToken</a><br />
+The cancellation token.</p>
+                </td></tr></tbody></table><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-22ff-4afd-a1cc-b7a3b80c8ab0"></a><a href="ms-xhelp:///?Id=beckhoff-9b6b-4d52-b32d-acc9624e142e"></a></div></div><div class="textmodule" id="9417622283"><h2 class="subheading">Return Value</h2><p>
+Type: <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task-1">Task</a>.<a href="ms-xhelp:///?Id=beckhoff-cde4-405c-aeed-d3c2cfc7482c">AdsErrorCode</a>.<br />
+The ADS error code for this call.</p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-cde4-405c-aeed-d3c2cfc7482c"></a></div></div><div class="textmodule" id="12210670219"><h2 class="subheading">Exceptions</h2><table class="table tabletype-header table-fixed"><colgroup><col style="width: 25.0%;"></col><col style="width: 75.0%;"></col></colgroup><thead><tr><th>
+                  <p class="text-left">Exception</p>
+                </th><th>
+                  <p class="text-left">Condition</p>
+                </th></tr></thead><tbody><tr><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">target</p>
+                </td></tr><tr><td>
+                  <p class="text-left">
+                    <a target="_blank" href="https://learn.microsoft.com/dotnet/api/system.argumentnullexception">ArgumentNullException</a>
+                  </p>
+                </td><td>
+                  <p class="text-left">notificationHeaders</p>
+                </td></tr></tbody></table></div><div class="textmodule" id="9417623307"><h2 class="subheading">Reference</h2><p>
+          <a href="ms-xhelp:///?Id=beckhoff-be6e-49a9-8410-74a5ea9701e8">AdsServer
+Class</a>
+        </p><p>
+          <a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e">TwinCAT.Ads.Server
+Namespace</a>
+        </p><div class="linklist"><a href="ms-xhelp:///?Id=beckhoff-be6e-49a9-8410-74a5ea9701e8"></a><a href="ms-xhelp:///?Id=beckhoff-905d-47d9-b16c-7e94efdb371e"></a></div></div></article><footer><p class="text-muted">© 2023 Beckhoff Automation</p></footer><script src="assets/js/00-jquery.min.js"></script><script src="assets/js/01-bootstrap.min.js"></script></body></html>
